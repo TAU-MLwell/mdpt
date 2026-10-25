@@ -24,7 +24,7 @@ def load_scorer_token(env_path=None):
     value = os.environ.get("TABLE_SCORER_TOKEN")
     if value is not None:
         return value
-    path = Path(env_path) if env_path else Path(__file__).resolve().parents[1] / ".env"
+    path = Path(env_path) if env_path else Path(__file__).resolve().parents[2] / ".env"
     try:
         for line in path.read_text(encoding="utf-8").splitlines():
             key, sep, raw = line.strip().partition("=")

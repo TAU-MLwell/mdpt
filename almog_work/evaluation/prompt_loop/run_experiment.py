@@ -19,18 +19,18 @@ from pathlib import Path
 from uuid import uuid4
 
 if __package__ in (None, ""):
-    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 
-from almog_work.table1_experiment.extractor import (
+from almog_work.evaluation.prompt_loop.extractor import (
     DEFAULT_MAX_NEW_TOKENS, DEFAULT_PROMPT_PATH, MAX_TABLE_SECTION_CHARS,
     InvalidModelOutput, extract_table_one, validate_prompt_config,
 )
-from almog_work.table1_experiment.scorer_client import (
+from almog_work.evaluation.prompt_loop.scorer_client import (
     DEFAULT_SCORER_URL, load_scorer_token, score_predictions, validate_connection,
     validate_public_report,
 )
 
-DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+RUNS_DIR = Path(__file__).resolve().parents[1] / "runs"
 DEFAULT_CONFIG_PATH = Path(__file__).resolve().parent / "config.json"
 
 
@@ -234,7 +234,7 @@ def main():
         if not separator or not path or key in papers:
             parser.error("Each --paper must specify a unique KEY=TEXT_PATH")
         papers[key] = Path(path)
-    run_dir = args.run_dir or DATA_DIR / "table1_experiments" / (
+    run_dir = args.run_dir or RUNS_DIR / "single" / (
         datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
     try:
         report = run_experiment(papers, run_dir, prompt_path=args.prompt_config,

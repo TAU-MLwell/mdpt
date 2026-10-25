@@ -18,11 +18,11 @@ from collections import Counter
 from pathlib import Path
 
 if __package__ in (None, ""):
-    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 
-from almog_work.validation.score_table_extraction import normalize_text
+from almog_work.evaluation.scorer.score_table_extraction import normalize_text
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 GOLD_DIR = ROOT / "data" / "gold_tables"
 MARKERS = "*#\u2020\u2021\u00a7\u00b6"
 
@@ -58,7 +58,7 @@ def f1(tp, g, p):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("loop_dir", type=Path)
-    parser.add_argument("--config", type=Path, default=Path(__file__).with_name("config.json"))
+    parser.add_argument("--config", type=Path, default=Path(__file__).resolve().parents[1] / "prompt_loop" / "config.json")
     args = parser.parse_args()
     dev = json.loads(args.config.read_text(encoding="utf-8"))["splits"]["dev"]["papers"]
     gold = {k: json.loads((GOLD_DIR / f"{k}_table_1_gold.json").read_text(encoding="utf-8"))["cells"]

@@ -6,11 +6,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from almog_work.table1_experiment.optimizer import (
+from almog_work.evaluation.prompt_loop.optimizer import (
     MAX_GUIDANCE_CHARS, build_optimizer_messages, propose_guidance, run_loop,
 )
-from almog_work.table1_experiment.run_experiment import run_experiment
-from almog_work.table1_experiment.test_experiment import SOURCE, public_report, table
+from almog_work.evaluation.prompt_loop.run_experiment import run_experiment
+from almog_work.evaluation.prompt_loop.test_experiment import SOURCE, public_report, table
 
 BASE = {"version": "base", "system": "SYSTEM_TEXT",
         "user": "FIXED_FORMAT\nGuidance:\n__GUIDANCE__\nTable:\n__TABLE_TEXT__",

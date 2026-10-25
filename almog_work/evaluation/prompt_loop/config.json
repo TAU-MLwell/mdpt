@@ -1,5 +1,5 @@
 {
-  "papers_dir": "../data/table1_papers",
+  "papers_dir": "../../data/table1_papers",
   "split_seed": 42,
   "split_note": "test_paper is dev (used while building the extractor); other 9 shuffled with the seed: 5 dev, 4 holdout. Chosen from file names only.",
   "splits": {

@@ -9,3 +9,6 @@ venv/
 !.env.example
 almog_work/data/test_paper.txt
 *.pdf
+
+# LLM scorer judgment cache and results
+almog_work/evaluation/llm_scorer/cache/

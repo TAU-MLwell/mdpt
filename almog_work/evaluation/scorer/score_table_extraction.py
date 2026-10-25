@@ -190,6 +190,13 @@ def compare_paper(gold_path: Path, pred_path: Optional[Path]) -> Tuple[PaperScor
         return paper_score, examples
 
     pred_cells = load_cells(pred_path)
+    return compare_cells(paper, gold_cells, pred_cells)
+
+
+def compare_cells(paper: str, gold_cells: List[dict], pred_cells: List[dict]) -> Tuple[PaperScore, List[ErrorExample]]:
+    gold_key_map: Dict[CellKey, str] = {cell_key(c): safe_get(c, "value") for c in gold_cells}
+    if len(gold_key_map) != len(gold_cells):
+        raise ValueError("Gold table contains duplicate normalized cell keys")
 
     # Multiset matching: each gold cell can match at most one prediction.
     gold_tuples = Counter(cell_tuple(c) for c in gold_cells)

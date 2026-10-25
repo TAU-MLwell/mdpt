@@ -193,7 +193,7 @@ def load_scorer_token():
     if value is not None:
         return value
     try:
-        for line in (Path(__file__).resolve().parents[1] / ".env").read_text(encoding="utf-8").splitlines():
+        for line in (Path(__file__).resolve().parents[2] / ".env").read_text(encoding="utf-8").splitlines():
             key, sep, raw = line.strip().partition("=")
             if sep and key.strip() == "TABLE_SCORER_TOKEN":
                 return raw.strip().strip('"').strip("'")

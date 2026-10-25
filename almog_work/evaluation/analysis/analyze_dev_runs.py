@@ -22,11 +22,11 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 if __package__ in (None, ""):
-    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 
-from almog_work.validation.score_table_extraction import cell_key, cell_tuple, normalize_text
+from almog_work.evaluation.scorer.score_table_extraction import cell_key, cell_tuple, normalize_text
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 GOLD_DIR = ROOT / "data" / "gold_tables"
 CATEGORIES = ("exact", "value_differs", "column_label", "row_group", "row_missing", "other")
 
@@ -144,7 +144,7 @@ def sd(xs):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("loop_dir", type=Path)
-    parser.add_argument("--config", type=Path, default=Path(__file__).with_name("config.json"))
+    parser.add_argument("--config", type=Path, default=Path(__file__).resolve().parents[1] / "prompt_loop" / "config.json")
     args = parser.parse_args()
     dev_papers = json.loads(args.config.read_text(encoding="utf-8"))["splits"]["dev"]["papers"]
     runs_dir = args.loop_dir / "runs"

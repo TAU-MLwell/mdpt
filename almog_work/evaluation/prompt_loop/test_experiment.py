@@ -12,14 +12,14 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from unittest.mock import patch
 
-from almog_work.table1_experiment.extractor import (
+from almog_work.evaluation.prompt_loop.extractor import (
     _parse_table_json, DEFAULT_PROMPT_PATH, extract_table_one, find_table_section,
     render_user_prompt, validate_prompt_config, validate_table_result,
 )
-from almog_work.table1_experiment.run_experiment import (
-    DATA_DIR, DEFAULT_CONFIG_PATH, load_split, run_experiment,
+from almog_work.evaluation.prompt_loop.run_experiment import (
+    RUNS_DIR, DEFAULT_CONFIG_PATH, load_split, run_experiment,
 )
-from almog_work.table1_experiment.scorer_client import (
+from almog_work.evaluation.prompt_loop.scorer_client import (
     ScoringError, score_predictions, validate_connection, validate_public_report,
 )
 
@@ -291,7 +291,7 @@ class ClientTests(unittest.TestCase):
             validate_public_report(report)
 
     def test_oversized_request_is_rejected_before_connection(self):
-        with patch("almog_work.table1_experiment.scorer_client.build_opener") as opener:
+        with patch("almog_work.evaluation.prompt_loop.scorer_client.build_opener") as opener:
             with self.assertRaises(ScoringError):
                 score_predictions({"synthetic": {"cells": ["x" * (4 * 1024 * 1024)]}}, token=TOKEN)
             opener.assert_not_called()
@@ -300,7 +300,7 @@ class ClientTests(unittest.TestCase):
 class HttpIntegrationTests(ExperimentFixture):
     """Full runner-to-service integration with temporary synthetic references."""
     def start_gateway(self, *, two_papers=False, value="0", max_evaluations=2):
-        validation = Path(__file__).resolve().parents[1] / "validation"
+        validation = Path(__file__).resolve().parents[1] / "scorer"
         sys.path.insert(0, str(validation))
         from scoring_service import ScoringGateway, make_server
         private = self.root / "private_references"
@@ -359,8 +359,8 @@ class HttpIntegrationTests(ExperimentFixture):
 
 class CliTests(unittest.TestCase):
     def test_cli_help_needs_no_model_or_credentials(self):
-        result = subprocess.run([sys.executable, "-m", "almog_work.table1_experiment.run_experiment", "--help"],
-                                capture_output=True, text=True, cwd=Path(__file__).resolve().parents[2])
+        result = subprocess.run([sys.executable, "-m", "almog_work.evaluation.prompt_loop.run_experiment", "--help"],
+                                capture_output=True, text=True, cwd=Path(__file__).resolve().parents[3])
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("Table-1", result.stdout)
 
@@ -372,9 +372,9 @@ class CliTests(unittest.TestCase):
             run = root / "run"
             env = dict(os.environ, TABLE_SCORER_TOKEN="")
             result = subprocess.run([
-                sys.executable, "-m", "almog_work.table1_experiment.run_experiment",
+                sys.executable, "-m", "almog_work.evaluation.prompt_loop.run_experiment",
                 "--paper", f"synthetic={paper}", "--run-dir", str(run)],
-                capture_output=True, text=True, cwd=Path(__file__).resolve().parents[2], env=env)
+                capture_output=True, text=True, cwd=Path(__file__).resolve().parents[3], env=env)
             self.assertEqual(result.returncode, 1)
             self.assertNotIn("Traceback", result.stderr)
             self.assertFalse(run.exists())
@@ -382,8 +382,8 @@ class CliTests(unittest.TestCase):
     def run_cli(self, *args):
         env = dict(os.environ, TABLE_SCORER_TOKEN="")
         return subprocess.run(
-            [sys.executable, "-m", "almog_work.table1_experiment.run_experiment", *args],
-            capture_output=True, text=True, cwd=Path(__file__).resolve().parents[2], env=env)
+            [sys.executable, "-m", "almog_work.evaluation.prompt_loop.run_experiment", *args],
+            capture_output=True, text=True, cwd=Path(__file__).resolve().parents[3], env=env)
 
     def test_cli_holdout_requires_final_flag(self):
         result = self.run_cli("--split", "holdout")
@@ -576,7 +576,7 @@ class ExtractorTests(unittest.TestCase):
             self.assertNotIn(bytes([92]) + b"u00b1", saved)
 
     def test_default_data_dir_is_not_the_gold_folder(self):
-        self.assertNotIn("gold_tables", DATA_DIR.parts)
+        self.assertNotIn("gold_tables", RUNS_DIR.parts)
 
     def test_guidance_is_rendered_and_baseline_is_valid(self):
         baseline = json.loads(DEFAULT_PROMPT_PATH.read_text(encoding="utf-8"))

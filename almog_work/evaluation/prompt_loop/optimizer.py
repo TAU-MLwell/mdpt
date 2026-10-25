@@ -17,15 +17,15 @@ from pathlib import Path
 from uuid import uuid4
 
 if __package__ in (None, ""):
-    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 
-from almog_work.table1_experiment.extractor import (
+from almog_work.evaluation.prompt_loop.extractor import (
     DEFAULT_MAX_NEW_TOKENS, DEFAULT_PROMPT_PATH, _parse_table_json, validate_prompt_config,
 )
-from almog_work.table1_experiment.run_experiment import (
-    DATA_DIR, DEFAULT_CONFIG_PATH, _check_path, _write_json, load_split, run_experiment,
+from almog_work.evaluation.prompt_loop.run_experiment import (
+    RUNS_DIR, DEFAULT_CONFIG_PATH, _check_path, _write_json, load_split, run_experiment,
 )
-from almog_work.table1_experiment.scorer_client import DEFAULT_SCORER_URL, validate_public_report
+from almog_work.evaluation.prompt_loop.scorer_client import DEFAULT_SCORER_URL, validate_public_report
 
 MAX_GUIDANCE_CHARS = 8000
 OPTIMIZER_MAX_NEW_TOKENS = 8000
@@ -311,7 +311,7 @@ def main():
         loop_config = json.loads(args.config.read_text(encoding="utf-8"))["loop"]
     except (OSError, ValueError, KeyError):
         parser.error("Invalid config")
-    loop_dir = args.loop_dir or DATA_DIR / "table1_experiments" / (
+    loop_dir = args.loop_dir or RUNS_DIR / "loops" / (
         "loop_" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
     try:
         print(f"Loop folder: {loop_dir}", flush=True)
