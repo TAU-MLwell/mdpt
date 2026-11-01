@@ -106,6 +106,7 @@ Python virtual environment using `requirements.txt`. LLM access will use the Azu
 | PubMed day-snapshot ingestion is implemented. | The script retrieves PubMed IDs for a chosen date and extracts paper metadata. | `pubmed_day_snapshot.py` | 2026-08-13 |
 | Extraction and validation agent POCs are complete, and a full end-to-end run (ingestion → extraction → validation) works and is rerunnable. | Core pipeline shape is proven on real PMC papers. | `almog_work/extraction/extraction_agent.py`, `almog_work/validation/validation_agent.py` | 2026-09-05 |
 | Local IBM Granite model runs on GPU by default, and JSON parsing from LLM output is more resilient (falls back to `json_repair` on truncated/malformed output). | Makes the local-vs-GPT comparison (task 7) practical to run at scale instead of taking minutes per paper on CPU. | `almog_work/common/local_granite_client.py`, `almog_work/extraction/extraction_agent.py`, `almog_work/validation/validation_agent.py` | 2026-09-05 |
+| Table-1 evaluation framework for the extraction agent: 10 hand-made gold tables (6 dev, 4 holdout), a deterministic scorer with limited feedback, an automatic prompt-improvement loop, and an LLM scorer that judges label and value meaning. | Supports task 7 (refine prompts and agents) by measuring extraction against gold. The best prompt gained only about +0.04 F1 on the unseen holdout papers; most strict-scorer losses were label formatting, and the LLM scorer's answers vary between runs. | `almog_work/evaluation/EXPERIMENT_LOG.md` | 2026-10-25 |
 
 ## Current Roadmap
 
