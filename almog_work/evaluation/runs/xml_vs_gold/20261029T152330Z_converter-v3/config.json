@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-10-29T15:23:30.457331+00:00",
+  "completed_at": "2026-10-29T15:25:23.856060+00:00",
+  "papers": [
+    "PMC13649618",
+    "PMC13649870",
+    "PMC13650419",
+    "PMC13651293",
+    "PMC13651901",
+    "PMC13652246",
+    "PMC13652250",
+    "PMC13652315",
+    "PMC13652390"
+  ],
+  "judge": "luna-6",
+  "drafts": "data/xml_tables",
+  "gold_cells": 707,
+  "draft_cells": 696,
+  "strict_exact": 405,
+  "strict_f1": 0.5773,
+  "meaning_f1": 0.9522,
+  "usage": {
+    "input": 55976,
+    "output": 21710
+  }
+}

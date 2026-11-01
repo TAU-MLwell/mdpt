@@ -1,0 +1,451 @@
+Introduction
+The immediate postnatal transition is a critical and vulnerable period, marked by profound physiological changes required for adaptation to extrauterine life [
+1
+,
+2
+]. In utero, blood flow bypasses the lungs due to the elevated pulmonary vascular resistance. With lung aeration at birth, pulmonary vascular resistance decreases substantially, increasing pulmonary blood flow and left ventricular cardiac output. These changes strongly influence circulatory stability, particularly in preterm neonates, who are more prone to haemodynamic instability than term neonates [
+3
+].
+Current neonatal resuscitation guidelines recommend heart rate monitoring by pulse oximetry and/or electrocardiography as routine cardio-circulatory monitoring [
+4
+,
+5
+]. However, these modalities may not reliably detect early cardiovascular compromise in preterm neonates. Non-invasive oscillometric arterial blood pressure (ABP) offers complementary insight into cardiovascular stability [
+6
+]. In critically ill preterm neonates, impaired cerebral autoregulation may lead to pressure-dependent cerebral perfusion [
+7
+], increasing the risk of intraventricular haemorrhage (IVH) [
+8
+]. Our group recently established gestational age-specific reference values for oscillometric ABP during the immediate postnatal transition, facilitating interpretation of early postnatal measurements [
+9
+,
+10
+].
+This study investigated the association between ABP during immediate transition and IVH grade ≥II in very and extremely preterm neonates. We hypothesized that neonates who later developed IVH grade ≥II would show lower ABP than those without IVH.
+As secondary aims, we examined whether this association was modified by infection status or cord clamping strategy.
+Materials and Methods
+Design
+This retrospective matched case-control study was approved by the Regional Ethics Committee of the Medical University of Graz (EC No. 1196/2025) and conducted per the Declaration of Helsinki. Written informed consent was not required per the Committee’s decision.
+Data were derived from preterm neonates born at the University Hospital of Graz between January 2009 and December 2025. Eligible participants were neonates born before 32 weeks of gestation who developed IVH grade ≥ II within the first week after birth and had oscillometric ABP measurement at 15 min after birth.
+Neonates with IVH grade ≥ II were matched 1:1 to neonates without IVH based on gestational age (±3 days), birth weight (±70 g), sex, mode of delivery, and cord clamping strategy (time-based delayed cord clamping versus physiological-based cord clamping, PBCC) and required to be born within 4 years of one another to limit temporal practice changes. Matched-pair statistical methods were used for all inferential analyses.
+Exclusion criteria included major congenital malformations and an umbilical artery pH <7.00.
+Demographic and Monitoring Data
+Demographic data and antepartum medical history were extracted from patient charts. Routine monitoring included continuous pulse oximetry and electrocardiography. Systolic, mean, and diastolic ABP (SABP, MABP, DABP) were measured non-invasively at 15 min after birth on the right calf using an oscillometric blood pressure cuff (IntelliVue MP 30 Monitor, Philips, Amsterdam, The Netherlands), with cuff size selected according to calf circumference.
+Catecholamine administration denotes postnatal cardiovascular support with intravenous dopamine and/or dobutamine, with noradrenaline added if required during the first postnatal week.
+Cranial ultrasound was performed per standard protocol on postnatal days 1, 3, 5, and 7, with daily scans in smaller, more unstable infants; where multiple scans were performed, the highest IVH grade during the first week was used for group assignment.
+As routine practice, a low initial ABP reading was repeated after approximately 1 min; if persistently low and judged by the attending neonatologist to reflect the clinical presentation, it was documented as such.
+Statistical Analysis
+Demographic and clinical data are presented as mean ± SD for normally distributed variables or median (IQR) for skewed variables; normality was assessed using Kolmogorov-Smirnov and Shapiro-Wilk tests.
+Given the matched design, continuous variables were compared using paired
+t
+tests or Wilcoxon signed-rank tests and paired categorical variables using McNemar’s exact test. The primary endpoint was MABP at 15 min after birth; secondary endpoints were SABP and DABP. Effect estimates are presented as paired differences (Δ) with 95% CI.
+Robustness was assessed using sign-flip permutation testing and multivariate Hotelling T
+2
+analysis of paired SABP and DABP differences. Parameter-specific comparisons of SABP, MABP, and DABP were adjusted within each analysis using the Holm procedure.
+Subgroup analyses were performed for neonates with and without infection and for those undergoing PBCC.
+Infection during the first postnatal week was defined by at least 1 clinical sign (e.g., petechiae, bradycardia, new/increased apnoea) combined with an abnormal infection-related laboratory finding (leukocytosis/leukopenia, thrombocytopenia, and/or elevated CRP). Microbiological confirmation was not mandatory.
+Physiological-based cord clamping was defined per criteria adapted from the ABC3 trial protocol as initial stabilization with the cord intact until adequate ventilation was established; as PBCC was implemented progressively, these criteria could not always be fully met in earlier years. All subgroup analyses preserved the matched-pair design.
+Only the overall matched-cohort analysis was confirmatory; subgroup analyses were exploratory. Holm adjustment controlled the family-wise error rate across the three ABP comparisons within each cohort/subgroup, while Hotelling’s T
+2
+was interpreted separately as a global test. Benjamini-Hochberg adjustment controlled the false discovery rate across all nine exploratory subgroup comparisons using unadjusted
+p
+values. Two-sided adjusted
+p
+< 0.05 was significant. Analyses used IBM SPSS Statistics v29.0 (IBM Corporation, Armonk, NY, USA).
+Results
+Of 228 eligible preterm neonates <32 weeks’ gestation with an ABP measurement at 15 min after birth, 9 were excluded because of an umbilical artery pH <7.00, leaving 219 neonates (175 without IVH and 44 with IVH grade ≥ II;
+Fig. 1
+). All 44 neonates with IVH grade ≥II were delivered by cesarean section and matched 1:1 with neonates without IVH. Although not an inclusion criterion, all included neonates were delivered by cesarean section, reflecting both the predominance of cesarean delivery among ELBW neonates and inclusion of eligible infants from prior observational studies restricted to cesarean deliveries.
+Fig. 1.
+Flow chart of preterm neonates with IVH grade ≥ II and without IVH.
+Of 228 eligible preterm neonates <32 weeks’ gestation with an ABP measurement at 15 minutes after birth, 9 were excluded because of an umbilical artery pH <7.00, leaving 219 neonates (175 without IVH and 44 with IVH grade ≥ II; Figure 1). All 44 neonates with IVH grade ≥II were delivered by Cesarean section and matched 1:1 with neonates without IVH.
+Causes of preterm birth among neonates with IVH included preterm labour (
+n
+= 15), premature rupture of membranes (
+n
+= 11), chorioamnionitis (
+n
+= 9), placental abruption (
+n
+= 5), and preeclampsia/HELLP syndrome (
+n
+= 4). Among neonates without IVH, the causes were preterm labour (
+n
+= 20), premature rupture of membranes (
+n
+= 17), and preeclampsia/HELLP syndrome (
+n
+= 7).
+Baseline characteristics were similar between IVH cases and matched controls, with differences observed only for ABP measurements and infection rates (
+Table 1
+).
+Table 1. Demographic Information, Clinical Characteristics, and Blood Pressure Values of Preterm Neonates With IVH Grade ≥ II and Without IVH
+​
+With IVH grade ≥ II (n = 44)
+Without IVH (n = 44)
+p value
+Gestational age, weeks
+25.00 (24.0–27.0)
+25.00 (24.0–27.0)
+0.939
+Birth weight, g
+725 (604–1,098)
+755 (595–1,095)
+0.695
+Female, n (%)
+18 (40.9)
+18 (40.9)
+1.000
+Umbilical artery pH
+7.32±0.07
+7.29±0.09
+0.209
+Apgar 1 minutes
+6 (4–7)
+5 (4–7)
+0.292
+Apgar 5 minutes
+8 (7–8)
+8 (7–8)
+0.816
+Apgar 10 minutes
+9 (8–9)
+9 (8–9)
+0.235
+SABP, mm Hg
+46±11
+51±8
+0.010**
+DABP, mm Hg
+24±8
+29±7
+0.009**
+MABP, mm Hg
+31±8
+36±9
+0.004**
+Catecholamines, n (%)
+25 (56.8)
+17 (38.6)
+0.135
+PBCC, n (%)
+10 (22.7)
+10 (22.7)
+1.000
+Infections, n (%)
+14 (31.8)
+0 (0)
+0.000***
+Data are presented as mean ± SD, median (IQR), or n (%).DABP, diastolic arterial blood pressure; MABP, mean arterial blood pressure; SABP, systolic arterial blood pressure; PBCC, physiological-based cord clamping.**p < 0.01; ***p < 0.001: p values indicate a significant difference between neonates with and without IVH.
+At 15 min, ABP was lower in IVH cases than controls: MABP (Δ = −5.09 mm Hg; 95% CI −8.47 to −1.71;
+p
+= 0.004), SABP (Δ = −5.23 mm Hg; 95% CI −9.12 to −1.34;
+p
+= 0.010), and DABP (Δ = −4.89 mm Hg; 95% CI −8.48 to −1.29;
+p
+= 0.009).
+After Holm adjustment, all 3 remained significant (SABP
+p
+= 0.018, MABP
+p
+= 0.012, DABP
+p
+= 0.018). Robustness analyses confirmed this, including the multivariate Hotelling T
+2
+test of SABP and DABP (
+p
+= 0.018).
+Infections occurred in 14 of 44 IVH cases and in none of the controls (
+Table 1
+). Only 1 was culture-confirmed, whereas the remaining 13 were classified as clinical infections.
+Infection Subgroup
+Baseline characteristics were comparable between infected IVH cases and their matched controls (
+Table 2
+). Among 14 matched pairs, SABP (Δ = −8.00 mm Hg; Holm-adjusted
+p
+= 0.012) and MABP (Δ = −6.43 mm Hg; Holm-adjusted
+p
+= 0.040) were lower in cases; DABP did not differ (Δ = −4.29 mm Hg;
+p
+= 0.166). Hotelling T
+2
+was significant (
+p
+= 0.018).
+Table 2. Demographic Information, Clinical Characteristics, and Blood Pressure Values of Preterm Neonates With Infection and With IVH Grade ≥ II or Without Infection and Without IVH
+​
+With IVH grade ≥ II (n = 14)
+Without IVH (n = 14)
+p value
+Gestational age, weeks
+24.5 (24.0–26.8)
+24.5 (24.0–26.8)
+1.000
+Birth weight, g
+670 (627–818)
+680 (615–824)
+0.945
+Female, n (%)
+5 (36)
+5 (36)
+1.000
+Umbilical artery pH
+7.32±0.09
+7.27±0.07
+0.130
+Apgar 1 minutes
+7 (4–7)
+7 (6–7)
+0.430
+Apgar 5 minutes
+8 (7–8)
+8 (7–8)
+0.654
+Apgar 10 minutes
+9 (7–9)
+9 (8–9)
+0.496
+SABP, mm Hg
+45±7
+53±5
+0.004**
+DABP, mm Hg
+26±8
+30±7
+0.166
+MABP, mm Hg
+31±7
+38±5
+0.020*
+Catecholamines, n (%)
+8 (57.1)
+7 (50.0)
+0.705
+PBCC, n (%)
+8 (57.1)
+8 (57.1)
+1.000
+Infection, n (%)
+14 (100)
+0 (0)
+0.000***
+Data are presented as mean ± SD, median (IQR), or n (%).DABP, diastolic arterial blood pressure; MABP, mean arterial blood pressure; SABP, systolic arterial blood pressure, PBCC, physiological-based cord clamping.**p < 0.01; ***p < 0.001: p values indicate a significant difference between neonates with and without IVH.
+Non-Infection Subgroup
+Baseline characteristics were comparable between groups (
+Table 3
+).
+Table 3. Demographic Information, Clinical Characteristics, and Blood Pressure Values of Preterm Neonates Without Infection and With IVH Grade ≥ II or Without IVH
+​
+With IVH grade ≥ II (n = 30)
+Without IVH (n = 30)
+p value
+Gestational age, weeks
+25.0 (24.0–27.8)
+25.0 (24.0–27.8)
+0.926
+Birth weight, g
+759 (563–1,149)
+790 (572–1,118)
+0.577
+Female, n (%)
+13 (43)
+13 (43)
+1.000
+Umbilical artery pH
+7.32±0.07
+7.29±0.09
+0.845
+Apgar 1 minutes
+6 (4–7)
+6 (5–7)
+0.874
+Apgar 5 minutes
+8 (7–8)
+8 (7–8)
+0.830
+Apgar 10 minutes
+8 (7–9)
+9 (8–9)
+0.224
+SABP, mm Hg
+46±13
+51±9
+0.123
+DABP, mm Hg
+23±8
+29±10
+0.011*
+MABP, mm Hg
+31±9
+36±9
+0.022*
+Catecholamines, n (%)
+17 (56.7)
+10 (33.3)
+0.069
+PBCC, n (%)
+2 (6.7)
+2 (6.7)
+1.000
+Infection, n (%)
+0 (0)
+0 (0)
+1.000
+Data are presented as mean ± SD, median (IQR), or n (%).DABP, diastolic arterial blood pressure; MABP, mean arterial blood pressure; SABP, systolic arterial blood pressure, PBCC, physiological-based cord clamping.*p < 0.05: p values indicate a significant difference between neonates with and without IVH.
+Among 30 matched pairs, MABP (Δ = −5.63 mm Hg; Holm-adjusted
+p
+= 0.044) and DABP (Δ = −6.23 mm Hg; Holm-adjusted
+p
+= 0.033) were lower in cases; SABP did not differ (Δ = −4.73 mm Hg;
+p
+= 0.123). Hotelling T
+2
+was significant (
+p
+= 0.036).
+PBCC Subgroup
+Within 10 matched pairs (20 neonates), Apgar scores at 10 min were numerically lower and infections more frequent in IVH cases than controls. SABP, MABP, and DABP did not differ significantly, though MABP tended lower in cases (
+Table 4
+).
+Table 4. Demographic Information, Clinical Characteristics, and Blood Pressure Values of Preterm Neonates With Physiological-Based Cord Clamping and With IVH Grade ≥ II or Without IVH
+​
+With IVH grade ≥ II (n = 10)
+Without IVH (n = 10)
+p value
+Gestational age, weeks
+25.00±1.15
+25.20±1.40
+0.731
+Birth weight, g
+700 (613–738)
+705 (653–725)
+0.887
+Female, n (%)
+3 (30)
+3 (30)
+1.000
+Umbilical artery pH
+7.27±0.08
+7.30±0.10
+0.094
+Apgar 1 minutes
+7 (5–7)
+7 (6–7)
+0.969
+Apgar 5 minutes
+8 (7–8)
+8 (7–8)
+0.522
+Apgar 10 minutes
+8 (8–9)
+9 (8–9)
+0.041*
+SABP, mm Hg
+45±10
+49±8
+0.218
+DABP, mm Hg
+24±8
+27±7
+0.284
+MABP, mm Hg
+30±8
+34±7
+0.109
+Catecholamines, n (%)
+5 (50)
+1 (10)
+0.147
+Infections, n (%)
+8 (80)
+0 (0)
+0.001***
+Data are presented as mean ± SD, median (IQR), or n (%).DABP, diastolic arterial blood pressure; MABP, mean arterial blood pressure; SABP, systolic arterial blood pressure.*p < 0.05; ***p < 0.001: p values indicate a significant difference between neonates with and without IVH.
+Jointly correcting all nine subgroup comparisons using Benjamini-Hochberg, SABP (
+p
+= 0.0360) and MABP (
+p
+= 0.0495) in the infection subgroup, and MABP and DABP (both
+p
+= 0.0495) in the non-infection subgroup, remained nominally significant; all other comparisons, including all PBCC comparisons, did not (
+p
+≥ 0.2199). These borderline values warrant cautious interpretation.
+Discussion
+In this retrospective matched case-control study, neonates who later developed IVH grade ≥ II showed significantly lower ABP at 15 min after birth than matched controls, confirmed for MABP, SABP, and DABP in matched-pair and robustness analyses.
+This association persisted in neonates without infection, suggesting infection alone does not explain it, and supports the concept that impaired cardiovascular adaptation during transition may contribute to IVH in vulnerable preterm neonates with impaired cerebral autoregulation [
+11
+,
+12
+].
+The exact temporal and causal relationship between early ABP and IVH cannot be determined here as cranial imaging was not performed in the immediate postnatal period and IVH onset was not systematically recorded; lower ABP at 15 min may thus represent an epiphenomenon or marker of vulnerability rather than a causal factor. Although residual confounding cannot be excluded, consistent findings across sensitivity analyses argue against a chance association.
+This is consistent with previous findings [
+9
+] and supports the concept that very and extremely preterm neonates frequently exhibit impaired or absent cerebral autoregulation during transition, rendering cerebral blood flow pressure dependent [
+11
+,
+13
+], consistent with reports that cerebral tissue oxygenation closely tracks blood pressure fluctuations in infants with impaired autoregulation [
+14
+,
+15
+]. Insufficient systemic blood pressure during transition may thus cause cerebral hypoperfusion and abrupt perfusion fluctuations, both recognized IVH contributors [
+16
+]. Conversely, neonates with favourable outcomes exhibited higher blood pressure at 15 min [
+9
+]. Our multivariate analyses further suggest this association reflects an overall haemodynamic phenotype rather than isolated systolic or diastolic changes. Adequate systemic ABP may also facilitate the shift from right-to-left to left-to-right ductal shunting, improving perfusion [
+16
+,
+17
+]. This is a mechanism potentially linking early circulatory instability with subsequent IVH.
+Perinatal infection is a well-established IVH risk factor and was highly prevalent among our IVH cases [
+18
+]. In infected preterm neonates, IVH was associated with significantly lower early ABP, primarily affecting SABP and MABP, suggesting impaired cardiovascular adaptation during systemic inflammation. Here, hypotension likely reflects disease severity rather than hypovolaemia alone and may therefore not be corrected by PBCC [
+19
+]. Consistent with this, the VentFirst trial of assisted ventilation before cord clamping found no reduction in IVH or early death, supporting that IVH risk here is driven predominantly by disease severity rather than clamping or ventilation strategy [
+20
+].
+Among non-infected neonates, lower MABP and DABP remained associated with IVH, confirming this association is independent of infection. The haemodynamic pattern differed between subgroups, with SABP predominating in infected neonates and DABP in non-infected neonates, suggesting different underlying mechanisms.
+We also examined the PBCC subgroup as increased circulating blood volume may be protective; prior studies reported similar ABP between PBCC and 60-second delayed clamping in infants ≥32 weeks [
+21
+]. As clamping strategy was itself a matching variable, PBCC controls were drawn from the same period PBCC was practised. In the 10 matched PBCC pairs, ABP did not differ significantly between groups in either the Holm-adjusted or multivariate analyses, though MABP, SABP, and DABP remained consistently lower in cases; the small sample precludes firm conclusions.
+This suggests IVH reflects overall cardiovascular instability rather than a process preventable by placental transfusion alone; PBCC may aid adaptation via improved pulmonary aeration and left ventricular filling but may not fully compensate for underlying vulnerability [
+18
+,
+19
+,
+21
+,
+22
+].
+Notably, all ten PBCC-subgroup IVH neonates had conditions likely limiting transfusion benefit: 2 had placental abruption, and 8 were born in the context of maternal infection.
+Apgar scores at 10 min were also numerically lower in the PBCC neonates who developed IVH (median 8 vs. 9), whereby clinical relevance of this difference remains questionable.
+Given the small PBCC sample size, these findings should be interpreted as hypothesis-generating. Similar IVH severity and mortality between PBCC and non-PBCC groups further suggest that the underlying pathophysiology outweighs the delivery-room strategy.
+While treating blood pressure values solely according to numerical thresholds remains controversial, early postnatal ABP may reflect the adequacy of cardiovascular adaptation and, therefore, serve primarily as a marker of vulnerability rather than being a direct therapeutic target.
+These findings support our hypothesis that very and extremely preterm neonates who later develop IVH grade ≥ II exhibit lower ABP values at 15 min after birth. Therefore, early ABP assessment should be considered during delivery-room stabilization, with interpretation of systolic, mean, and diastolic values individually.
+Applying published gestational age-specific centiles [
+10
+] to our data, ABP values in IVH cases were consistently below the 10th percentile for SABP, DABP, and MABP. As these reference values derive from extremely preterm neonates during the same postnatal window, they are directly applicable to our cohort and allow an infant’s ABP to be interpreted relative to peers of the same maturity, making them practically useful for bedside risk stratification.
+Thus, the observed differences appear clinically as well as statistically relevant.
+Rather than defining a strict treatment threshold, early ABP may help identify neonates requiring closer haemodynamic surveillance, including cerebral monitoring with near-infrared spectroscopy, and targeted stabilization strategies.
+Future prospective studies combining early ABP trajectories with cerebral monitoring and standardized imaging time points are needed to clarify temporality and mechanisms.
+Strengths and Limitations
+Strengths include the comparatively large cohort of very and extremely preterm neonates with IVH grade ≥ II, strict 1:1 matching for gestational age, birth weight, sex, mode of delivery, and cord clamping strategy, and complementary sign-flip permutation and Hotelling T
+2
+analyses. The paired design reduced confounding by the matching variables. Benjamini-Hochberg correction addressed multiplicity across the nine subgroup comparisons, although the borderline adjusted results warrant caution.
+Several limitations should be acknowledged. Because invasive ABP monitoring is not feasible during immediate transition, only a single oscillometric measurement at 15 min was available, precluding assessment of trends. Measurement error related to cuff selection or the distal measurement site cannot be excluded. Exact cord clamping times were unavailable, so clamping strategy was analysed categorically. Arterial blood pressure was used as a surrogate for cerebral perfusion without concurrent cardiac output, near-infrared spectroscopy, or autoregulation measurements.
+The retrospective design inherently limits control over confounders. The 16-year study period (2009–2025) saw substantial evolution in resuscitation and clamping practices; although matched pairs were required to be born within 4 years of one another, residual temporal heterogeneity cannot be excluded. The single-centre setting limits generalizability, and the distal measurement site (right calf) may introduce variability. Finally, subgroup analyses, particularly the PBCC subgroup (
+n
+= 20), were exploratory and should be interpreted cautiously given limited power, and the overall sample size, though comparatively large for this cohort type, remains modest for detecting subtler associations.
+Conclusion
+During immediate postnatal transition, ABP provides clinically relevant information in very and extremely preterm neonates. Neonates who developed IVH grade ≥ II had lower ABP at 15 min than matched controls; this association persisted in infection-stratified analyses and was supported by robustness analyses, suggesting low early ABP is an independent marker of increased IVH risk.
+Early ABP assessment may therefore improve risk stratification and support targeted haemodynamic monitoring; prospective studies are needed to determine whether early identification and treatment of low ABP can improve neurological outcomes.
+Acknowledgments
+AI-assisted language tools were used to help refine sentence structure and improve the clarity of the manuscript. The study design, data analysis, and interpretation were conducted solely by the authors.
+Statement of Ethics
+This retrospective matched case-control study was approved by the Regional Ethics Committee of the Medical University of Graz (EC No. 1196/2025) and conducted in accordance with the Declaration of Helsinki. According to the decision of the Regional Ethics Committee of the Medical University of Graz, written informed consent was not required due to the retrospective, register-based design of the study.
+Conflict of Interest Statement
+The authors have no conflicts of interest to declare.
+Funding Sources
+Open access funding was provided by the Medical University of Graz.
+Author Contributions
+D.P. and G.P. collected data, performed analyses, drafted the main manuscript, and prepared figures and tables; C.T. collected data; and L.P.M., E.S., N.H., N.B.-S., M.W., and B.S. collected data and critically reviewed and revised the manuscript.

@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "papers_scored": 6,
+    "cells": {
+      "tp_exact": 446,
+      "fp_exact": 44,
+      "fn_exact": 68,
+      "precision": 0.910204,
+      "recall": 0.867704,
+      "f1": 0.888446
+    },
+    "keys_only": {
+      "tp": 458,
+      "fp": 32,
+      "fn": 56,
+      "precision": 0.934694,
+      "recall": 0.891051,
+      "f1": 0.912351,
+      "value_accuracy_on_matched_keys": 0.973799
+    },
+    "missing_prediction_files": []
+  },
+  "per_paper": [
+    {
+      "paper": "test_paper",
+      "gold_cells": 150,
+      "pred_cells": 125,
+      "missing_prediction_file": false,
+      "cell_precision": 0.776,
+      "cell_recall": 0.646667,
+      "cell_f1": 0.705455,
+      "key_precision": 0.872,
+      "key_recall": 0.726667,
+      "value_accuracy_on_matched_keys": 0.889908
+    },
+    {
+      "paper": "PMC13651293",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652250",
+      "gold_cells": 44,
+      "pred_cells": 45,
+      "missing_prediction_file": false,
+      "cell_precision": 0.977778,
+      "cell_recall": 1.0,
+      "cell_f1": 0.988764,
+      "key_precision": 0.977778,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652315",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13651901",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652390",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 0.5,
+      "cell_recall": 0.5,
+      "cell_f1": 0.5,
+      "key_precision": 0.5,
+      "key_recall": 0.5,
+      "value_accuracy_on_matched_keys": 1.0
+    }
+  ],
+  "error_examples": [
+    {
+      "paper": "PMC13652390",
+      "error_type": "missing_cell",
+      "row_group": "Digital engagement, n (%)",
+      "row_label": "Internet hospital, n (%)",
+      "column_label": "Secondary general hospitals (n=40)",
+      "predicted_value": null
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "",
+      "row_label": "Sex (female), n (%)",
+      "column_label": "Allergic infants (n = 6,911)",
+      "predicted_value": null
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "wrong_value",
+      "row_group": "Number of older siblingsa, n (%)",
+      "row_label": "0",
+      "column_label": "Total (n = 370,298)",
+      "predicted_value": "161,243"
+    },
+    {
+      "paper": "PMC13652390",
+      "error_type": "extra_cell",
+      "row_group": "Digital engagement, n (%)",
+      "row_label": "Hospitals with official websites",
+      "column_label": "Traditional Chinese medicine hospitals (n=39)",
+      "predicted_value": "31 (79.5)"
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "Number of older siblingsa, n (%)",
+      "row_label": "1",
+      "column_label": "Allergic infants (n = 6,911)",
+      "predicted_value": null
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "Maternal atopic comorbidities, n (%)",
+      "row_label": "Food allergy",
+      "column_label": "p value",
+      "predicted_value": null
+    }
+  ],
+  "feedback_remaining": 1000000,
+  "evaluations_remaining": 1000000
+}

@@ -1,0 +1,816 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Actas Esp Psiquiatr</journal-id><journal-id journal-id-type="iso-abbrev">Actas Esp Psiquiatr</journal-id><journal-id journal-id-type="pmc-domain-id">4213</journal-id><journal-id journal-id-type="pmc-domain">aep</journal-id><journal-id journal-id-type="nlm-id">100886502</journal-id><journal-id journal-id-type="publisher-id">stme</journal-id><journal-title-group><journal-title>Actas Españolas de Psiquiatría</journal-title></journal-title-group><issn pub-type="ppub">1139-9287</issn><issn pub-type="epub">1578-2735</issn><publisher><publisher-name>Fundación Juan José López-Ibor</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13714465</article-id><article-id pub-id-type="pmcid-ver">PMC13714465.1</article-id><article-id pub-id-type="pmcaid">13714465</article-id><article-id pub-id-type="pmcaiid">13714465</article-id><article-id pub-id-type="pmid">42928674</article-id><article-id pub-id-type="doi">10.62641/aep.2337</article-id><article-id pub-id-type="publisher-id">10.62641/aep.2337</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Associations of Combined Transcranial Magnetic Stimulation and Transcranial Direct Current Stimulation With Psychological and Functional Outcomes After Stroke: A Retrospective Cohort Study</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0009-0000-2268-9126</contrib-id><name name-style="western"><surname>Wu</surname><given-names initials="Y">Yuehao</given-names></name><xref rid="aff1" ref-type="aff"><sup>1</sup>
+</xref><xref rid="cor1" ref-type="corresp"><sup>*</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Shen</surname><given-names initials="Y">Yusha</given-names></name><xref rid="aff1" ref-type="aff"><sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Huang</surname><given-names initials="M">Meng</given-names></name><xref rid="aff1" ref-type="aff"><sup>1</sup>
+</xref></contrib></contrib-group><aff id="aff1"><sup>1</sup>Department of Neurology, The First People’s Hospital of Linping District, 311100 Hangzhou, Zhejiang, China
+</aff><author-notes><corresp id="cor1"><sup>*</sup>Corresponding author details: Yuehao Wu, Department of Neurology, The First People’s Hospital of Linping District, 311100 Hangzhou, Zhejiang, China. Email: <email>17794537979@163.com</email>
+</corresp></author-notes><pub-date pub-type="epub"><day>15</day><month>10</month><year>2026</year></pub-date><pub-date pub-type="collection"><season>Sep-Oct</season><year>2026</year></pub-date><volume>54</volume><issue>5</issue><issue-id pub-id-type="pmc-issue-id">524256</issue-id><fpage>1627</fpage><lpage>1640</lpage><history><date date-type="received"><day>23</day><month>5</month><year>2026</year></date><date date-type="rev-recd"><day>27</day><month>8</month><year>2026</year></date><date date-type="accepted"><day>4</day><month>9</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>15</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>29</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-29 00:07:49.460"><day>29</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>Copyright: © 2026 The Author(s).</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">
+CC BY 4.0 license</ext-link>.
+</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ActEsp-54-5-1627-1640.pdf"/><abstract><sec><title>Background:</title><p>To examine whether combined transcranial magnetic stimulation (TMS) and transcranial direct current stimulation (tDCS), delivered with standard rehabilitation, was associated with post-stroke depression and anxiety symptoms and secondary neurological and motor outcomes.</p></sec><sec><title>Methods:</title><p>This retrospective cohort study included 180 patients classified according to treatment received in routine clinical practice: combined TMS + tDCS + standard rehabilitation (<italic toggle="yes">n</italic> = 60), standard rehabilitation alone (<italic toggle="yes">n</italic> = 60), TMS + standard rehabilitation (<italic toggle="yes">n</italic> = 30), or tDCS + standard rehabilitation (<italic toggle="yes">n</italic> = 30). Treatment selection reflected physician recommendations and patient preference. Beck Depression Inventory (BDI) and Generalized Anxiety Disorder 7-item scale (GAD-7) scores were primary outcomes; National Institutes of Health Stroke Scale (NIHSS), modified Rankin Scale (mRS), and Fugl-Meyer Assessment (FMA) scores were secondary outcomes. Outcomes were assessed at baseline, 4 weeks, and 8 weeks. Generalized estimating equations adjusted for prespecified measured covariates assessed group, time, and group × time associations. Dunnett-adjusted comparisons used standard rehabilitation as the reference.
+</p></sec><sec><title>Results:</title><p>No statistically significant differences were detected in the measured baseline characteristics (all <italic toggle="yes">p</italic> &gt; 0.05). At 8 weeks, the combined group had lower median BDI scores [8.0 (6.0, 10.0) vs. 14.5 (11.5, 17.0)] and GAD-7 scores [6.0 (4.0, 8.0) vs. 9.0 (7.0, 11.0)] than the Standard Rehabilitation Group (both Dunnett-adjusted <italic toggle="yes">p</italic> &lt; 0.001). Significant group × time associations were identified for BDI, GAD-7, NIHSS, mRS, and FMA outcomes (all <italic toggle="yes">p</italic> &lt; 0.05). The combined group also had lower NIHSS and mRS scores and higher FMA scores than the standard rehabilitation group at 4 and 8 weeks. No severe adverse events were documented. Total recorded adverse-event rates were 8.3%, 5.0%, 3.3%, and 3.3% across the four groups, respectively, with no significant between-group difference (Fisher’s exact <italic toggle="yes">p</italic> = 0.584).
+</p></sec><sec><title>Conclusions:</title><p>In this retrospective cohort, combined TMS and tDCS with standard rehabilitation was associated with lower depression and anxiety symptom scores and more favorable neurological and motor outcome trajectories than standard rehabilitation. Non-random treatment allocation and residual confounding preclude causal interpretation; prospective randomized studies are required.</p></sec></abstract><kwd-group kwd-group-type="author"><kwd>stroke</kwd><kwd>neuromodulation therapy</kwd><kwd>TMS</kwd><kwd>tDCS</kwd><kwd>Fugl-Meyer Assessment</kwd><kwd>post-stroke rehabilitation</kwd></kwd-group><funding-group><award-group id="award01"><funding-source>Hangzhou Municipal Medical and Health 
+Science and Technology Project</funding-source><award-id>B20253346</award-id></award-group><funding-statement>This study was supported by the Hangzhou Municipal Medical and Health 
+Science and Technology Project (Approval Number: B20253346).</funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="S1"><title>Introduction</title><p id="S1.p1">As a global public health crisis, stroke stands as the second most common cause 
+of death and the primary driver of enduring disability [<xref rid="b1" ref-type="bibr">1</xref>, <xref rid="b2" ref-type="bibr">2</xref>]. Each year, over 
+15 million people experience a stroke, with approximately 5 million surviving with 
+permanent disability and another 5 million dying from the condition [<xref rid="b3" ref-type="bibr">3</xref>]. For 
+survivors, the consequences of stroke involve both physical and psychological 
+impairments, and post-stroke depression and anxiety have become the most common 
+and harmful psychiatric outcomes, with a prevalence of 30%–50% in post-stroke 
+patients [<xref rid="b4" ref-type="bibr">4</xref>]. Clinically, post-stroke depression and anxiety are not merely 
+secondary emotional reactions; they are the strongest independent predictors of 
+rehabilitation non-compliance, delayed motor recovery, and long-term functional 
+decline [<xref rid="b5" ref-type="bibr">5</xref>]. Patients with elevated depressive or anxiety symptoms show 
+significantly lower participation rates in rehabilitation training (reduced by 
+approximately 40%–50%) [<xref rid="b6" ref-type="bibr">6</xref>], which directly translates into poorer functional 
+independence outcomes [<xref rid="b7" ref-type="bibr">7</xref>]. Therefore, prioritizing the assessment and treatment 
+of post-stroke psychiatric disturbances as primary therapeutic targets is not only 
+clinically meaningful but also strategically essential: by establishing a baseline 
+of psychological readiness, the efficacy of subsequent physical rehabilitation can 
+be substantially amplified. These emotional disturbances not only directly reduce 
+the quality of life of patients, but also significantly reduce rehabilitation 
+compliance, inhibit the recovery of motor and neurological function, and even 
+increase the risk of stroke recurrence and mortality [<xref rid="b8" ref-type="bibr">8</xref>]. In contrast, motor 
+dysfunction (affecting 70–80% of patients) and neurological deficit are secondary 
+physical impairments, which are also closely related to psychological state—patients 
+with severe depression and anxiety often show slower motor function recovery [<xref rid="b9" ref-type="bibr">9</xref>]. 
+However, current post-stroke rehabilitation strategies mostly focus on physical 
+impairment improvement (e.g., motor function training), while ignoring the diagnosis 
+and treatment of depression and anxiety, leading to unsatisfactory overall rehabilitation 
+effects. These physical and psychological challenges not only bring heavy mental and 
+economic burdens to individuals and families, but also impose significant pressure 
+on healthcare systems worldwide.</p><p id="S1.p2">In recent decades, advances in acute stroke care—such as intravenous thrombolysis 
+and mechanical thrombectomy—have improved survival rates by restoring blood flow 
+to the ischemic brain tissue [<xref rid="b10" ref-type="bibr">10</xref>, <xref rid="b11" ref-type="bibr">11</xref>]. However, these treatments primarily target 
+the acute phase and do not address the long-term neural repair and functional recovery 
+needed to reduce disability. Typical post-stroke care strategies involving physical, 
+occupational, and speech therapies, rely on repetitive motor training and task-specific 
+practice to promote neural plasticity [<xref rid="b12" ref-type="bibr">12</xref>]. While these approaches can yield modest 
+improvements, their efficacy is often limited, particularly in patients with 
+moderate-to-severe impairments or those in the chronic post-stroke phase (more than 
+6 months after onset) [<xref rid="b13" ref-type="bibr">13</xref>]. Many patients remain unable to perform basic activities 
+of daily living (ADL), such as dressing, feeding, or walking, even after prolonged 
+rehabilitation, highlighting the need for more effective adjunctive therapies.</p><p id="S1.p3">Neuromodulation therapy has emerged as a promising non-invasive approach to address 
+this unmet need. Unlike traditional rehabilitation, which focuses on external motor 
+training, neuromodulation directly targets the brain’s neural circuits to enhance 
+plasticity and reorganize damaged networks [<xref rid="b14" ref-type="bibr">14</xref>]. Transcranial magnetic stimulation 
+(TMS) and transcranial direct current stimulation (tDCS) are highly studied neuromodulation 
+tools [<xref rid="b15" ref-type="bibr">15</xref>]. TMS uses pulsed magnetic fields to induce electrical currents in the 
+cerebral cortex, modulating the excitability of specific brain regions—such as the 
+primary motor cortex (M1)—that are critical for motor control [<xref rid="b16" ref-type="bibr">16</xref>]. tDCS employs 
+a low-strength direct current (1-2 mA) via surface electrodes, altering neuron resting 
+potential to raise excitability (anodal) or lower it (cathodal) [<xref rid="b17" ref-type="bibr">17</xref>]. Both techniques 
+are non-invasive, well-tolerated, and have been shown in preclinical studies to promote 
+synaptic strengthening, increase the expression of plasticity-related proteins (e.g., 
+brain-derived neurotrophic factor, BDNF), and facilitate the reorganization of neural 
+networks after stroke [<xref rid="b18" ref-type="bibr">18</xref>, <xref rid="b19" ref-type="bibr">19</xref>].</p><p id="S1.p4">Despite growing interest in neuromodulation for post-stroke rehabilitation, clinical 
+evidence regarding its efficacy in alleviating post-stroke depression and anxiety 
+remains inconsistent. Most earlier studies took motor or neurological function as the 
+primary outcome, only set depression and anxiety as secondary indicators, and even 
+lacked relevant assessment indicators. In addition, the limitations of previous studies 
+with small sample sizes (fewer than 50 patients), short follow-up periods (less than 4 
+weeks), and single-modality neuromodulation treatment also make it difficult to draw 
+definitive conclusions about the effect of neuromodulation on post-stroke emotional 
+disorders. Meanwhile, the efficacy of combined TMS + tDCS in improving post-stroke 
+depression and anxiety has not been fully verified, and there is a lack of comparative 
+studies with single-modality neuromodulation and standard rehabilitation alone.</p><p id="S1.p5">Compared with previous studies, this research has three key innovations: First, we 
+expanded the sample size to 180 cases, including two additional control groups (TMS 
++ Standard Rehabilitation and tDCS + Standard Rehabilitation) to clarify the additional 
+effect of combined neuromodulation. Second, we extended the outcome measures to include 
+psychiatric indicators (Beck Depression Inventory (BDI) and Generalized Anxiety Disorder 7-item scale (GAD-7)) to comprehensively evaluate post-stroke recovery. Third, we optimized 
+the combined therapy parameters (80% resting motor threshold (RMT) for TMS and 2 mA for tDCS) based on previous 
+evidence and consensus guidelines to enhance therapeutic efficacy [<xref rid="b20" ref-type="bibr">20</xref>, <xref rid="b21" ref-type="bibr">21</xref>].</p><p id="S1.p6">This study examined whether treatment with combined TMS and tDCS plus standard rehabilitation 
+was associated with longitudinal changes in BDI, GAD-7, National Institutes of Health Stroke Scale (NIHSS), modified Rankin Scale (mRS), and Fugl-Meyer Assessment (FMA) scores compared 
+with standard rehabilitation alone or neuromodulation with a single modality. Because 
+treatment assignment was based on routine clinical practice rather than randomization, 
+the analysis was intended to characterize associations rather than establish causal 
+treatment effects. Adverse events were also compared across the four treatment groups.</p></sec><sec id="S2"><title>Methods</title><sec id="S2.SS1"><title>Study Design</title><p id="S2.SS1.p1">This retrospective cohort study was approved by the Ethics Committee of The First 
+People’s Hospital of Linping District, Hangzhou City (Approval No.: LPYY-2024-101). 
+All patients or their legal representatives provided written informed consent, which 
+was documented in the medical record system. This retrospective cohort study was 
+conducted at The First People’s Hospital of Linping District, Hangzhou City from 
+January 2022 to December 2024. Inclusion criteria: (1) Cranial computed tomography 
+(CT) or magnetic resonance imaging (MRI) confirmation of ischemic or hemorrhagic 
+stroke; (2) Time since stroke onset: 1–6 months; (3) Age: 18–80 years; (4) Presence 
+of motor dysfunction with the motor function component score of FMA <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w1" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 100 (the full 
+score of FMA motor function component is 100) [<xref rid="b22" ref-type="bibr">22</xref>]; (5) Stable vital signs and no 
+contraindications to neuromodulation therapy; (6) Ability to complete follow-up 
+assessments. Exclusion criteria: (1) History of neurological conditions like epilepsy 
+or brain tumors; (2) Implanted electronic devices (e.g., cardiac pacemaker); (3) Severe 
+cognitive decline, defined as an Mini-Mental State Examination (MMSE) total score <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w2" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>10 (range 0–30), which indicates 
+severe cognitive impairment [<xref rid="b23" ref-type="bibr">23</xref>]; (4) Pregnancy or lactation; (5) Allergic to 
+materials used in neuromodulation devices; (6) Refusal to participate or loss to 
+follow-up; (7) Pre-existing psychiatric diagnoses (prior to stroke onset) or ongoing 
+psychotropic medication use, to ensure that depression and anxiety outcomes measured 
+were attributable to post-stroke emotional disturbances rather than pre-existing 
+psychiatric conditions.</p><p id="S2.SS1.p2">180 eligible patients were divided into four groups based on treatment records in 
+the medical record system: the Combined Neuromodulation Group (<italic toggle="yes">n</italic> = 60, combined TMS 
++ tDCS + standard rehabilitation), the Standard Rehabilitation Group (<italic toggle="yes">n</italic> = 60, standard 
+rehabilitation alone), the TMS + Standard Rehabilitation Group (<italic toggle="yes">n</italic> = 30, TMS + standard 
+rehabilitation), and the tDCS + Standard Rehabilitation Group (<italic toggle="yes">n</italic> = 30, tDCS + standard 
+rehabilitation). It should be noted that the unequal group sizes reflect the actual 
+distribution of patients in our clinical records, as combined neuromodulation and 
+standard rehabilitation were prescribed far more frequently than single-modality 
+neuromodulation treatments during the study period. All 180 enrolled patients had 
+complete data at baseline, 4 weeks, and 8 weeks, with no attrition or missing data 
+exclusions. 
+</p></sec><sec id="S2.SS2"><title>Treatment Protocols</title><p id="S2.SS2.p1">Standard rehabilitation (all four groups)</p><p id="S2.SS2.p2">All patients received standard rehabilitation therapy for 
+5 days a week, 45 minutes per session, for 8 weeks. The program included:</p><p id="S2.SS2.p3">(1) Physical therapy: Gait training, balance training, range of motion 
+exercises, and strength training;</p><p id="S2.SS2.p4">(2) Occupational therapy: ADL training, fine motor skill training, and 
+cognitive training;</p><p id="S2.SS2.p5">(3) Speech therapy (if needed): Language comprehension and expression training 
+for patients with aphasia.</p><p id="S2.SS2.p6">Neuromodulation therapy parameters</p><p id="S2.SS2.p7">Patients in the Combined Neuromodulation Group, TMS + Standard Rehabilitation 
+Group, and tDCS + Standard Rehabilitation Group received neuromodulation therapy 
+in addition to standard rehabilitation, administered once daily, 5 days a week, 
+for 8 weeks (total 40 sessions). To ensure comparability across neuromodulation 
+groups, identical stimulation parameters were used for single-modality and 
+combined treatment:</p><p id="S2.SS2.p8">(1) TMS (applied in both the Combined Neuromodulation Group and the TMS + Standard 
+Rehabilitation Group): We applied a figure-of-eight coil (Magstim Rapid2; Magstim Company Ltd., Whitland, Carmarthenshire, UK) to 
+stimulate the M1 region opposite the affected limb. The stimulation level was fixed 
+at 80% of the RMT. Each session included 10 trains of 50 
+pulses at 10 Hz, with a 1-minute inter-train interval (total 500 pulses per session).</p><p id="S2.SS2.p9">(2) tDCS (applied in both the Combined Neuromodulation Group and the tDCS + Standard 
+Rehabilitation Group): A DC stimulator (DC-STIMULATOR MC; NeuroConn GmbH, Ilmenau, Germany) with 5 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w3" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> 7 cm electrodes was 
+used. Anode over M1 (contralateral to the affected limb), cathode over the ipsilateral 
+supraorbital area. Current: 2 mA; duration: 20 minutes per session.</p></sec><sec id="S2.SS3"><title>Outcome Measures</title><p id="S2.SS3.p1">All outcome measures were extracted and verified by two independent rehabilitation 
+physicians who were blinded to the treatment assignment, based on medical records.</p><sec id="S2.SS3.SSS1"><title>Baseline Assessments</title><p id="S2.SS3.SSS1.p1">Demographic data (age, gender, stroke type, time since stroke, comorbidities), NIHSS, 
+mRS, FMA scores (total, upper limb, lower limb, balance) and RMT (for the Combined 
+Neuromodulation Group and the TMS + Standard Rehabilitation Group). Depression and 
+anxiety status at baseline was determined by BDI and GAD-7 scores obtained upon hospital 
+admission. Patients with pre-existing psychiatric diagnoses or ongoing psychotropic 
+medications were excluded (see exclusion criterion 7).</p></sec><sec id="S2.SS3.SSS2"><title>Follow-Up Assessments</title><p id="S2.SS3.SSS2.p1">NIHSS, mRS, FMA, BDI, and GAD-7 scores were extracted from the medical record system 
+at 4 weeks and 8 weeks after treatment initiation.</p></sec><sec id="S2.SS3.SSS3"><title>Safety Outcomes</title><p id="S2.SS3.SSS3.p1">Adverse events (e.g., headache, dizziness) were extracted from the medical record 
+system and treatment logs, including records from treatment sessions and follow-up visits.</p></sec><sec id="S2.SS3.SSS4"><title>Scale Descriptions</title><p id="S2.SS3.SSS4.p1">NIHSS: Assesses neurological deficits including consciousness, language, motor 
+function, and sensory function. It consists of 15 items, with scores ranging from 
+0 to 42. Higher scores indicate more severe neurological impairment. In our study 
+population, the NIHSS demonstrated excellent inter-rater reliability (intraclass correlation coefficient (ICC) = 0.94 
+[95% confidence interval (CI): 0.91–0.96]) and construct validity (correlation with mRS: r = 0.78, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w4" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001). The scale has high inter-rater reliability (ICC = 0.92–0.96) 
+and construct validity [<xref rid="b24" ref-type="bibr">24</xref>].</p><p id="S2.SS3.SSS4.p2">mRS: Evaluates functional independence and disability in daily life. It has 7 grades 
+(0–6), with higher scores indicating greater disability (6 = death). In our population, 
+the mRS showed good inter-rater reliability (weighted <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w5" alttext="\kappa" display="inline" overflow="scroll"><mml:mi>κ</mml:mi></mml:math></inline-formula> = 0.83 [95% CI: 0.79–0.87]) 
+and criterion validity. It shows good reliability (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w6" alttext="\kappa" display="inline" overflow="scroll"><mml:mi>κ</mml:mi></mml:math></inline-formula> = 0.81–0.86) and validity [<xref rid="b25" ref-type="bibr">25</xref>].</p><p id="S2.SS3.SSS4.p3">FMA: Assesses post-stroke motor recovery. The motor domain comprises 33 upper-limb 
+items (0–66 points) and 17 lower-limb items (0–34 points), yielding a motor total 
+score of 0–100; higher scores indicate better motor function. The 7-item balance 
+subscale (0–14 points) was analyzed separately. In our study cohort, the FMA motor 
+scores and balance subscale demonstrated excellent internal consistency (Cronbach’s 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w7" alttext="\alpha" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.95–0.97) and test-retest reliability (ICC = 0.93–0.96). The scale has 
+excellent reliability (ICC = 0.95–0.98) and validity [<xref rid="b26" ref-type="bibr">26</xref>].</p><p id="S2.SS3.SSS4.p4">BDI: Assesses depression severity. It has 21 items, with scores ranging from 0 to 
+63 [<xref rid="b27" ref-type="bibr">27</xref>]. In the present study, BDI total scores were analyzed as continuous 
+raw scores, and no depression-severity grading was performed. In our study population, 
+the BDI showed excellent internal consistency (Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w8" alttext="\alpha" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.91) and convergent 
+validity with clinical diagnostic interviews (area under the curve (AUC) = 0.89, 95% CI: 0.84–0.93). 
+Reliability: Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w9" alttext="\alpha" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.87–0.92; Validity: r = 0.78 with Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition (DSM-IV) criteria.</p><p id="S2.SS3.SSS4.p5">GAD-7: Evaluates anxiety severity. It has 7 items, with scores ranging from 0 to 21. 
+Scores <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w10" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>5 = no anxiety, 5–9 = mild anxiety, 10–14 = moderate anxiety, <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w11" alttext="\geq" display="inline" overflow="scroll"><mml:mo>≥</mml:mo></mml:math></inline-formula>15 = severe 
+anxiety [<xref rid="b28" ref-type="bibr">28</xref>]. In our study population, the GAD-7 demonstrated high internal 
+consistency (Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w12" alttext="\alpha" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.88) and diagnostic accuracy (AUC = 0.85, 95% CI: 
+0.79–0.90) for identifying clinically significant anxiety. Reliability: Cronbach’s 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w13" alttext="\alpha" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula>=0.89; Validity: AUC = 0.83 for diagnosing GAD [<xref rid="b29" ref-type="bibr">29</xref>].</p></sec></sec><sec id="S2.SS4"><title>Statistical Analysis</title><p id="S2.SS4.p1">Analyses were performed using SPSS 26.0 (IBM Corp., Armonk, NY, USA). Continuous and 
+ordinal outcome measures (BDI, GAD-7, NIHSS, mRS, FMA motor total and subscores) 
+were non-normally distributed or ordinal and are reported as median (25th percentile, 
+75th percentile). Categorical data are presented as counts (%). Baseline continuous 
+and ordinal variables were compared among the four groups using the Kruskal-Wallis H 
+test, because resting motor threshold (RMT) was measured in only two groups (Combined 
+Neuromodulation Group and TMS + Standard Rehabilitation Group), the between-group 
+difference in RMT was assessed using the Mann-Whitney U test; categorical variables 
+were compared using the chi-square test or Fisher’s exact test when expected cell 
+frequencies were <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w14" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>5. When an omnibus Kruskal-Wallis test was significant, prespecified 
+many-to-one comparisons of each neuromodulation group with the Standard Rehabilitation 
+Group were performed using Dunnett-adjusted pairwise tests. Generalized estimating 
+equations (GEE) with an exchangeable working correlation structure evaluated longitudinal 
+associations across baseline, 4 weeks, and 8 weeks. All GEE models used a Gaussian 
+family with an identity link and robust sandwich variance estimators. Because the four 
+treatment groups occupied ordered positions on a gradient of neuromodulation intensity, 
+the four-level group variable was entered as an ordinal (linear) predictor coded 0 = 
+Standard Rehabilitation, 1 = TMS + standard rehabilitation, 2 = tDCS + standard 
+rehabilitation, and 3 = Combined (TMS + tDCS) + standard rehabilitation, so that a 
+single group coefficient was estimated for each outcome. Time was likewise entered 
+as a continuous linear predictor coded in weeks (0, 4, and 8). The group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w15" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time 
+interaction was represented by the product of these two coded terms. Models were 
+adjusted for age, gender, stroke type (ischemic vs. hemorrhagic), time since stroke 
+onset, education level, and comorbidity burden (number of chronic conditions, 
+including hypertension and diabetes).</p><p id="S2.SS4.p2">These covariates were selected a priori based on their clinical relevance and 
+availability in the medical records. Under this parameterization, the group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w16" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> 
+represents the estimated change in the outcome per one-category increase in 
+neuromodulation intensity, the time <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w17" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> represents the estimated change in 
+the outcome per week, and the group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w18" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w19" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> represents the difference in 
+the weekly rate of change per one-category increase in neuromodulation intensity. 
+Because outcomes were modeled on their original scales with an identity link, all 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w20" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> coefficients are expressed in the units of the corresponding outcome measure 
+(e.g., BDI points); negative <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w21" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> values for BDI, GAD-7, NIHSS, and mRS and positive 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w22" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> values for FMA indicate more favorable trajectories. A single group, time, 
+and interaction coefficient (with corresponding Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w23" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> statistic and 95% CI) 
+is therefore reported for each outcome in the text and in Tables <xref rid="S3.T2" ref-type="table">2</xref>–<xref rid="S3.T5" ref-type="table">5</xref>, which ensures 
+that the reported <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w24" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> coefficients and Wald statistics are presented consistently. 
+GEE estimates are reported as regression coefficients (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w25" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula>), standard errors (SE), 
+Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w26" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> statistics, <italic toggle="yes">p</italic> values, and 95% CI 
+in the text; corresponding Wald statistics and <italic toggle="yes">p</italic> values are summarized in Tables <xref rid="S3.T2" ref-type="table">2</xref>–<xref rid="S3.T5" ref-type="table">5</xref>. 
+The Wilcoxon signed-rank test was used for within-group comparisons over time. Where 
+reported, the Wilcoxon effect size was expressed as r = Z/√N. All tests were two-sided, 
+and <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w27" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05 was considered statistically significant.</p></sec></sec><sec id="S3"><title>Results</title><sec id="S3.SS1"><title>Baseline Characteristics of the Study Population</title><p id="S3.SS1.p1">Data for all 180 enrolled patients were included in the final analysis; no patients 
+were excluded because of missing data or loss to follow-up. Patients were classified 
+into the Combined Neuromodulation Group (<italic toggle="yes">n</italic> = 60), Standard Rehabilitation Group 
+(<italic toggle="yes">n</italic> = 60), TMS + Standard Rehabilitation Group (<italic toggle="yes">n</italic> = 30), and tDCS + Standard 
+Rehabilitation Group (<italic toggle="yes">n</italic> = 30). No statistically significant differences were 
+detected among the groups in the measured baseline demographics, comorbidities, or 
+primary and secondary outcome scores (all <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w28" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05; Table <xref rid="S3.T1" ref-type="table">1</xref>). 
+The absence of statistically significant differences does not establish equivalence 
+or exclude imbalance in unmeasured characteristics.</p><table-wrap position="anchor" id="S3.T1" orientation="portrait"><label>Table 1.
+</label><caption><p><bold>Baseline demographic and clinical characteristics of the four groups [M (P25, P75) or n(%)]</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td colspan="2" rowspan="1">Characteristic</td><td rowspan="1" colspan="1">Combined Neuromodulation Group</td><td rowspan="1" colspan="1">Standard Rehabilitation Group</td><td rowspan="1" colspan="1">TMS + Std Rehab Group</td><td rowspan="1" colspan="1">tDCS + Std Rehab Group</td><td rowspan="1" colspan="1">Test statistic</td><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">(<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">(<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">(<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1">(<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Age (years), M (P25, P75)</td><td rowspan="1" colspan="1">62.0 (55.0, 70.0)</td><td rowspan="1" colspan="1">63.5 (56.0, 71.0)</td><td rowspan="1" colspan="1">61.5 (54.0, 69.0)</td><td rowspan="1" colspan="1">64.0 (57.0, 72.0)</td><td rowspan="1" colspan="1">H = 1.03</td><td rowspan="1" colspan="1">0.789</td></tr><tr><td colspan="2" rowspan="1">Gender, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w29" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 0.33</td><td rowspan="1" colspan="1">0.915</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Male</td><td rowspan="1" colspan="1">35 (58.3)</td><td rowspan="1" colspan="1">33 (55.0)</td><td rowspan="1" colspan="1">18 (60.0)</td><td rowspan="1" colspan="1">17 (56.7)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">-</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Female</td><td rowspan="1" colspan="1">25 (41.7)</td><td rowspan="1" colspan="1">27 (45.0)</td><td rowspan="1" colspan="1">12 (40.0)</td><td rowspan="1" colspan="1">13 (43.3)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">-</td></tr><tr><td colspan="2" rowspan="1">Stroke type, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w30" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 0.65</td><td rowspan="1" colspan="1">0.876</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Ischemic</td><td rowspan="1" colspan="1">48 (80.0)</td><td rowspan="1" colspan="1">46 (76.7)</td><td rowspan="1" colspan="1">24 (80.0)</td><td rowspan="1" colspan="1">23 (76.7)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">-</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Hemorrhagic</td><td rowspan="1" colspan="1">12 (20.0)</td><td rowspan="1" colspan="1">14 (23.3)</td><td rowspan="1" colspan="1">6 (20.0)</td><td rowspan="1" colspan="1">7 (23.3)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">-</td></tr><tr><td colspan="2" rowspan="1">Time since stroke (months)</td><td rowspan="1" colspan="1">3.0 (2.0, 4.5)</td><td rowspan="1" colspan="1">3.5 (2.5, 5.0)</td><td rowspan="1" colspan="1">3.2 (2.1, 4.7)</td><td rowspan="1" colspan="1">3.3 (2.3, 4.8)</td><td rowspan="1" colspan="1">H = 1.52</td><td rowspan="1" colspan="1">0.692</td></tr><tr><td colspan="2" rowspan="1">Hypertension</td><td rowspan="1" colspan="1">38 (63.3)</td><td rowspan="1" colspan="1">40 (66.7)</td><td rowspan="1" colspan="1">19 (63.3)</td><td rowspan="1" colspan="1">20 (66.7)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w31" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 0.61</td><td rowspan="1" colspan="1">0.894</td></tr><tr><td colspan="2" rowspan="1">Diabetes</td><td rowspan="1" colspan="1">22 (36.7)</td><td rowspan="1" colspan="1">20 (33.3)</td><td rowspan="1" colspan="1">11 (36.7)</td><td rowspan="1" colspan="1">10 (33.3)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w32" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 0.29</td><td rowspan="1" colspan="1">0.961</td></tr><tr><td colspan="2" rowspan="1">BDI score</td><td rowspan="1" colspan="1">14.0 (11.0, 17.0)</td><td rowspan="1" colspan="1">13.5 (10.0, 16.5)</td><td rowspan="1" colspan="1">14.0 (10.5, 17.0)</td><td rowspan="1" colspan="1">13.5 (10.5, 16.5)</td><td rowspan="1" colspan="1">H = 0.68</td><td rowspan="1" colspan="1">0.912</td></tr><tr><td colspan="2" rowspan="1">GAD-7 score</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">9.0 (6.0, 11.0)</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">H = 0.73</td><td rowspan="1" colspan="1">0.865</td></tr><tr><td colspan="2" rowspan="1">NIHSS</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">8.5 (6.5, 10.5)</td><td rowspan="1" colspan="1">8.8 (7.0, 10.7)</td><td rowspan="1" colspan="1">8.7 (6.8, 10.6)</td><td rowspan="1" colspan="1">H = 0.91</td><td rowspan="1" colspan="1">0.834</td></tr><tr><td colspan="2" rowspan="1">mRS</td><td rowspan="1" colspan="1">3.0 (2.0, 3.0)</td><td rowspan="1" colspan="1">3.0 (2.0, 3.0)</td><td rowspan="1" colspan="1">3.0 (2.0, 3.0)</td><td rowspan="1" colspan="1">3.0 (2.0, 3.0)</td><td rowspan="1" colspan="1">H = 1.01</td><td rowspan="1" colspan="1">0.791</td></tr><tr><td colspan="2" rowspan="1">FMA total score</td><td rowspan="1" colspan="1">52.0 (44.0, 60.0)</td><td rowspan="1" colspan="1">52.0 (43.0, 59.0)</td><td rowspan="1" colspan="1">52.0 (44.0, 59.0)</td><td rowspan="1" colspan="1">52.0 (43.0, 59.0)</td><td rowspan="1" colspan="1">H = 0.71</td><td rowspan="1" colspan="1">0.98</td></tr><tr style="border-bottom:1px solid #000;"><td colspan="2" rowspan="1">RMT (% MSI), Median (P25, P75)</td><td rowspan="1" colspan="1">42.0 (38.0, 46.0)</td><td rowspan="1" colspan="1">—</td><td rowspan="1" colspan="1">41.0 (37.0, 45.0)</td><td rowspan="1" colspan="1">—</td><td rowspan="1" colspan="1">U = 1686</td><td rowspan="1" colspan="1">0.778</td></tr></tbody></table><table-wrap-foot><fn><p>Abbreviations: TMS, transcranial magnetic stimulation; 
+tDCS, transcranial direct current stimulation; Std Rehab, standard rehabilitation; BDI, 
+Beck Depression Inventory; GAD-7, Generalized Anxiety Disorder 7-item scale; NIHSS, 
+National Institutes of Health Stroke Scale; mRS, modified Rankin Scale; FMA, Fugl-Meyer 
+Assessment; RMT, resting motor threshold; MSI, maximal stimulator output; M (P25, P75), 
+median (25th percentile, 75th percentile); H, Kruskal-Wallis H statistic; <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w33" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup>, 
+chi-square statistic; U, Mann-Whitney U statistic. 
+Data are expressed as median (interquartile range) or n (%). RMT was measured only 
+in the Combined Neuromodulation Group and the TMS + Standard Rehabilitation Group and 
+was compared using the Mann-Whitney U test. No statistically significant differences 
+were detected in the measured baseline characteristics.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS2"><title>Changes in BDI and GAD-7 Scores Over Time</title><p id="S3.SS2.p1">GEE analysis identified significant group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w34" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time interactions for both BDI 
+(<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w35" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −1.85, SE = 0.24, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w36" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 58.24, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w37" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −2.32–−1.38) and GAD-7 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w38" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −1.52, SE = 0.22, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w39" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 45.67, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w40" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 
+95% CI: −1.95–−1.09). The main effects of group were also significant (BDI: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w41" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −4.52, 
+SE = 0.42, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w42" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 112.35, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w43" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −5.34–−3.70; GAD-7: 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w44" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −3.18, SE = 0.34, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w45" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 89.64, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w46" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −3.85–−2.51), 
+as were the main effects of time (BDI: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w47" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −3.28, SE = 0.26, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w48" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 156.78, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w49" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −3.79–−2.77; GAD-7: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w50" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −2.24, SE = 0.19, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w51" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 134.52, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w52" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −2.61–−1.87). 
+</p><p id="S3.SS2.p2">At 4 and 8 weeks, the Combined Neuromodulation Group had the lowest median BDI and GAD-7 
+scores. In the prespecified Dunnett-adjusted comparisons with the Standard Rehabilitation 
+Group, the combined, TMS, and tDCS groups each had lower BDI and GAD-7 scores at both 
+follow-up assessments (Table <xref rid="S3.T2" ref-type="table">2</xref>). These many-to-one comparisons did not test direct 
+differences among the three neuromodulation groups.</p><table-wrap position="anchor" id="S3.T2" orientation="portrait"><label>Table 2.
+</label><caption><p><bold>Changes in BDI and GAD-7 scores over time in the four groups [M (P25, P75)]</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Outcome measure</td><td rowspan="1" colspan="1">Time point</td><td rowspan="1" colspan="1">Combined neuromodulation</td><td rowspan="1" colspan="1">Standard rehabilitation</td><td rowspan="1" colspan="1">TMS + Std Rehab</td><td rowspan="1" colspan="1">tDCS + Std Rehab</td><td rowspan="1" colspan="1">Group effect</td><td rowspan="1" colspan="1">Time effect</td><td rowspan="1" colspan="1">Interaction Wald</td><td rowspan="1" colspan="1">Pairwise comparison <italic toggle="yes">p</italic> value</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1">Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w53" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1">Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w54" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w55" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1">(Dunnett-adjusted vs. Std)</td></tr><tr><td rowspan="1" colspan="1">BDI score</td><td rowspan="1" colspan="1">Baseline</td><td rowspan="1" colspan="1">14.0 (11.0, 17.0)</td><td rowspan="1" colspan="1">13.5 (10.0, 16.5)</td><td rowspan="1" colspan="1">14.0 (10.5, 17.0)</td><td rowspan="1" colspan="1">13.5 (10.5, 16.5)</td><td rowspan="1" colspan="1">112.35 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w56" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">156.78 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w57" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">58.24 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w58" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w59" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">4 weeks</td><td rowspan="1" colspan="1">10.0 (8.0, 13.0)</td><td rowspan="1" colspan="1">16.0 (13.0, 19.0)</td><td rowspan="1" colspan="1">13.5 (11.0, 16.0)</td><td rowspan="1" colspan="1">14.0 (11.5, 16.5)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w60" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w61" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>tDCS vs. Std: 0.002</p>
+</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">8 weeks</td><td rowspan="1" colspan="1">8.0 (6.0, 10.0)</td><td rowspan="1" colspan="1">14.5 (11.5, 17.0)</td><td rowspan="1" colspan="1">11.5 (9.0, 14.0)</td><td rowspan="1" colspan="1">12.0 (9.5, 14.5)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p> Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w62" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w63" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>tDCS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w64" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</p>
+</td></tr><tr><td rowspan="1" colspan="1">GAD-7 score</td><td rowspan="1" colspan="1">Baseline</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">9.0 (6.0, 11.0)</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">89.64 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w65" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">134.52 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w66" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">45.67 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w67" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w68" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">4 weeks</td><td rowspan="1" colspan="1">7.0 (5.0, 9.0)</td><td rowspan="1" colspan="1">10.0 (8.0, 12.0)</td><td rowspan="1" colspan="1">8.5 (6.0, 10.0)</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w69" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w70" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>tDCS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w71" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001 </p>
+</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">8 weeks</td><td rowspan="1" colspan="1">6.0 (4.0, 8.0)</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">8.0 (6.0, 10.0)</td><td rowspan="1" colspan="1">8.0 (6.0, 10.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w72" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w73" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>tDCS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w74" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</p>
+</td></tr></tbody></table><table-wrap-foot><fn><p>Abbreviations: BDI, Beck Depression Inventory; GAD-7, Generalized Anxiety Disorder 7-item scale; Std, standard rehabilitation; TMS, transcranial magnetic stimulation; tDCS, transcranial direct current stimulation; M (P25, P75), median (25th percentile, 75th percentile). Data are expressed as median (interquartile range). Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w75" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> and <italic toggle="yes">p</italic> values for the group, time, and group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w76" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time terms were derived from generalized estimating equation models adjusted for age, gender, stroke type, time since stroke onset, education level, and comorbidity burden. Pairwise P values are Dunnett-adjusted comparisons with the Standard Rehabilitation Group as reference.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS3"><title>Changes in NIHSS Scores Over Time</title><p id="S3.SS3.p1">NIHSS scores decreased over time in all four groups. At both follow-up 
+assessments, each neuromodulation group had lower NIHSS scores than the 
+Standard Rehabilitation Group (all Dunnett-adjusted <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w77" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001), 
+and the Combined Neuromodulation Group had the lowest median scores. GEE 
+analysis identified a significant group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w78" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time interaction (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w79" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −1.28, 
+SE = 0.20, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w80" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 42.36, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w81" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −1.67–−0.89), 
+together with significant main effects of group (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w82" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −2.85, SE = 0.31, Wald 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w83" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 86.52, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w84" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −3.46–−2.24) and time 
+(<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w85" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −1.96, SE = 0.18, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w86" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 118.43, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w87" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 
+95% CI: −2.31–−1.61) (Table <xref rid="S3.T3" ref-type="table">3</xref>).</p><table-wrap position="anchor" id="S3.T3" orientation="portrait"><label>Table 3.
+</label><caption><p><bold>Median (IQR) NIHSS score changes over time [M (P25, P75)]</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Time point</td><td rowspan="1" colspan="1">Combined neuromodulation</td><td rowspan="1" colspan="1">Standard rehabilitation</td><td rowspan="1" colspan="1">TMS + Std Rehab</td><td rowspan="1" colspan="1">tDCS + Std Rehab</td><td rowspan="1" colspan="1">Group Wald</td><td rowspan="1" colspan="1">Time Wald</td><td rowspan="1" colspan="1">Group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w88" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time Wald</td><td rowspan="1" colspan="1">Pairwise comparison <italic toggle="yes">p</italic> value</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w89" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w90" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w91" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1">(Dunnett-adjusted vs. Std)</td></tr><tr><td rowspan="1" colspan="1">Baseline</td><td rowspan="1" colspan="1">9.0 (7.0, 11.0)</td><td rowspan="1" colspan="1">8.5 (6.5, 10.5)</td><td rowspan="1" colspan="1">8.8 (7.0, 10.7)</td><td rowspan="1" colspan="1">8.7 (6.8, 10.6)</td><td rowspan="1" colspan="1">86.52 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w92" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">118.43 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w93" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">42.36 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w94" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w95" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05</td></tr><tr><td rowspan="1" colspan="1">4 weeks</td><td rowspan="1" colspan="1">5.0 (3.0, 7.0)</td><td rowspan="1" colspan="1">7.5 (5.0, 9.0)</td><td rowspan="1" colspan="1">6 (4.0, 8.0)</td><td rowspan="1" colspan="1">6.2 (4.2, 8.1)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w96" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w97" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>tDCS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w98" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</p>
+</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1">8 weeks</td><td rowspan="1" colspan="1">3.0 (2.0, 5.0)</td><td rowspan="1" colspan="1">6.0 (4.0, 8.0)</td><td rowspan="1" colspan="1">4.5 (3.0, 6.5)</td><td rowspan="1" colspan="1">4.8 (3.2, 6.8)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w99" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w100" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>tDCS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w101" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</p>
+</td></tr></tbody></table><table-wrap-foot><fn><p>Abbreviations: NIHSS, National Institutes of Health Stroke Scale; Std, standard rehabilitation; TMS, transcranial magnetic stimulation; tDCS, transcranial direct current stimulation; M (P25, P75), median (25th percentile, 75th percentile); IQR, interquartile range. Data are expressed as median (interquartile range). Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w102" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> and <italic toggle="yes">p</italic> values were derived from generalized estimating equation models adjusted for prespecified covariates. Pairwise <italic toggle="yes">p</italic> values are Dunnett-adjusted comparisons with the Standard Rehabilitation Group as reference.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS4"><title>Changes in mRS Scores Over Time</title><p id="S3.SS4.p1">mRS scores decreased over time in all four groups. At 4 and 8 weeks, 
+each neuromodulation group had lower mRS scores than the Standard 
+Rehabilitation Group in Dunnett-adjusted comparisons (all <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w103" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05). 
+GEE analysis identified a significant group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w104" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time interaction (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w105" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −0.48, 
+SE = 0.08, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w106" alttext="\chi" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 35.72, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w107" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −0.64–−0.32), 
+as well as significant main effects of group (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w108" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −0.85, SE = 0.10, Wald 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w109" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 72.18, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w110" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: −1.05–−0.65) and time 
+(<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w111" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = −0.62, SE = 0.06, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w112" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 98.65, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w113" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% 
+CI: −0.74–−0.50). Because mRS is an ordinal scale, values are reported 
+as medians (Table <xref rid="S3.T4" ref-type="table">4</xref>).</p><table-wrap position="anchor" id="S3.T4" orientation="portrait"><label>Table 4.
+</label><caption><p><bold>Median (IQR) mRS scores changes over time [M (P25, P75)]</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Time point</td><td rowspan="1" colspan="1">Combined neuromodulation</td><td rowspan="1" colspan="1">Std Rehab</td><td rowspan="1" colspan="1">TMS + Std Rehab</td><td rowspan="1" colspan="1">tDCS + Std Rehab</td><td rowspan="1" colspan="1">Group Wald</td><td rowspan="1" colspan="1">Time Wald</td><td rowspan="1" colspan="1">Group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w114" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time Wald</td><td rowspan="1" colspan="1">Pairwise comparison <italic toggle="yes">p</italic></td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w115" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w116" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w117" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> (<italic toggle="yes">p</italic>)</td><td rowspan="1" colspan="1">(Dunnett-adjusted vs. Std)</td></tr><tr><td rowspan="1" colspan="1">Baseline</td><td rowspan="1" colspan="1">3.0 (2.0, 3.0)</td><td rowspan="1" colspan="1">3.0 (2.0, 3.0)</td><td rowspan="1" colspan="1">3.0 (2.0, 3.0)</td><td rowspan="1" colspan="1">3.0 (2.0, 3.0)</td><td rowspan="1" colspan="1">72.18 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w118" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">98.65 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w119" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">35.72 (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w120" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001)</td><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w121" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05</td></tr><tr><td rowspan="1" colspan="1">4 weeks</td><td rowspan="1" colspan="1">2.0 (1.0, 2.0)</td><td rowspan="1" colspan="1">2.0 (1.5, 3.0)</td><td rowspan="1" colspan="1">2.0 (1.5, 2.5)</td><td rowspan="1" colspan="1">2.0 (1.5, 2.5)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w122" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: 0.038; </p>
+<p>tDCS vs. Std: 0.026</p>
+</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1">8 weeks</td><td rowspan="1" colspan="1">1.0 (0.0, 1.0)</td><td rowspan="1" colspan="1">2.0 (1.0, 2.5)</td><td rowspan="1" colspan="1">1.0 (1.0, 2.0)</td><td rowspan="1" colspan="1">1.0 (1.0, 2.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w123" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: 0.042; </p>
+<p>tDCS vs. Std: 0.031</p>
+</td></tr></tbody></table><table-wrap-foot><fn><p>Abbreviations: mRS, modified Rankin Scale; Std, standard rehabilitation; TMS, transcranial magnetic stimulation; tDCS, transcranial direct current stimulation; M(P25, P75), median (25th percentile, 75th percentile); IQR, interquartile range. Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w124" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> and <italic toggle="yes">p</italic> values were derived from generalized estimating equation models adjusted for prespecified covariates. Pairwise <italic toggle="yes">p</italic> values are Dunnett-adjusted comparisons with the Standard Rehabilitation Group as reference. mRS is an ordinal scale (0–6); results are reported as medians. Test statistics (group, time, interaction effects) derived from GEE with Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w125" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup>.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS5"><title>Changes in FMA Scores (Total and Subscores) Over Time</title><p id="S3.SS5.p1">A ceiling effect was suggested for the FMA lower-limb and balance scores 
+in the Combined Neuromodulation Group at 8 weeks [lower limb: 32.0 (30.0, 34.0); 
+balance: 13.0 (12.0, 14.0)]. Interpretation of these subscores should therefore 
+consider their limited discrimination among patients approaching the upper end 
+of the scale.</p><p id="S3.SS5.p2">FMA motor total, upper-limb, lower-limb, and balance scores increased over 
+time in all four groups (all Wilcoxon <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w126" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001; r = 0.68−0.78). In 
+Dunnett-adjusted comparisons, each neuromodulation group had higher FMA scores 
+than the Standard Rehabilitation Group at both follow-up assessments (all 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w127" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05). GEE analyses identified significant group, time, and 
+group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w128" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time terms for all FMA outcomes (Table <xref rid="S3.T5" ref-type="table">5</xref>).</p><table-wrap position="anchor" id="S3.T5" orientation="portrait"><label>Table 5.
+</label><caption><p><bold>Changes in FMA scores in the four groups at different time points [M(P25, P75)]</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Outcome measure</td><td rowspan="1" colspan="1">Time point</td><td rowspan="1" colspan="1">Combined neuromodulation</td><td rowspan="1" colspan="1">Std Rehab group</td><td rowspan="1" colspan="1">TMS + Std Rehab</td><td rowspan="1" colspan="1">tDCS + Std Rehab</td><td rowspan="1" colspan="1">Overall group</td><td rowspan="1" colspan="1">Overall time</td><td rowspan="1" colspan="1">Group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w129" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time</td><td rowspan="1" colspan="1">Pairwise comparison <italic toggle="yes">p</italic></td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">(<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> (Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w130" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup>)</td><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> (Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w131" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup>)</td><td rowspan="1" colspan="1">Interaction <italic toggle="yes">p</italic></td><td rowspan="1" colspan="1">(Dunnett-adjusted vs. Std)</td></tr><tr><td rowspan="1" colspan="1">FMA total score</td><td rowspan="1" colspan="1">Baseline</td><td rowspan="1" colspan="1">52.0 (44.0, 60.0)</td><td rowspan="1" colspan="1">52.0 (43.0, 59.0)</td><td rowspan="1" colspan="1">52.0 (44.0, 59.0)</td><td rowspan="1" colspan="1">52.0 (43.0, 59.0)</td><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w132" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001</td><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w133" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001</td><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w134" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001</td><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w135" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">4 weeks</td><td rowspan="1" colspan="1">68.0 (60.0, 75.0)</td><td rowspan="1" colspan="1">60.0 (52.0, 67.0)</td><td rowspan="1" colspan="1">63.5 (56.0, 70.0)</td><td rowspan="1" colspan="1">63.0 (55.0, 69.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w136" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w137" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001;</p>
+<p>tDCS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w138" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</p>
+</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">8 weeks</td><td rowspan="1" colspan="1">83.0 (76.0, 89.0)</td><td rowspan="1" colspan="1">70.0 (63.0, 77.0)</td><td rowspan="1" colspan="1">75.0 (68.0, 82.0)</td><td rowspan="1" colspan="1">74.5 (67.0, 81.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w139" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: 0.012; </p>
+<p>tDCS vs. Std: 0.010</p>
+</td></tr><tr><td rowspan="1" colspan="1">FMA upper limb</td><td rowspan="1" colspan="1">Baseline</td><td rowspan="1" colspan="1">24.0 (18.0, 30.0)</td><td rowspan="1" colspan="1">23.0 (17.0, 29.0)</td><td rowspan="1" colspan="1">24.0 (17.0, 29.0)</td><td rowspan="1" colspan="1">23.0 (17.0, 28.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w140" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">4 weeks</td><td rowspan="1" colspan="1">45.0 (38.0, 52.0)</td><td rowspan="1" colspan="1">32.0 (26.0, 38.0)</td><td rowspan="1" colspan="1">38.0 (31.0, 44.0)</td><td rowspan="1" colspan="1">37.0 (30.0, 43.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w141" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: 0.008; </p>
+<p>tDCS vs. Std: 0.015</p>
+</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">8 weeks</td><td rowspan="1" colspan="1">52.0 (46.0, 58.0)</td><td rowspan="1" colspan="1">38.0 (32.0, 44.0)</td><td rowspan="1" colspan="1">45.0 (39.0, 51.0)</td><td rowspan="1" colspan="1">44.0 (38.0, 50.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w142" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w143" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.05; </p>
+<p>tDCS vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w144" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.05</p>
+</td></tr><tr><td rowspan="1" colspan="1">FMA lower limb</td><td rowspan="1" colspan="1">Baseline</td><td rowspan="1" colspan="1">24.0 (20.0, 28.0)</td><td rowspan="1" colspan="1">23.5 (20.0, 27.0)</td><td rowspan="1" colspan="1">24.0 (20.0, 27.0)</td><td rowspan="1" colspan="1">23.5 (20.0, 27.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w145" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">4 weeks</td><td rowspan="1" colspan="1">30.0 (27.0, 32.0)</td><td rowspan="1" colspan="1">28.0 (25.0, 30.0)</td><td rowspan="1" colspan="1">29.0 (26.0, 31.0)</td><td rowspan="1" colspan="1">28.5 (26.0, 31.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w146" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: 0.032; </p>
+<p>tDCS vs. Std: 0.021</p>
+</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">8 weeks</td><td rowspan="1" colspan="1">32.0 (30.0, 34.0)</td><td rowspan="1" colspan="1">30.0 (27.0, 32.0)</td><td rowspan="1" colspan="1">31.0 (28.0, 33.0)</td><td rowspan="1" colspan="1">31.0 (28.0, 33.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: 0.003; </p>
+<p>TMS vs. Std: 0.047; </p>
+<p>tDCS vs. Std: 0.038</p>
+</td></tr><tr><td rowspan="1" colspan="1">FMA balance</td><td rowspan="1" colspan="1">Baseline</td><td rowspan="1" colspan="1">8.0 (7.0, 10.0)</td><td rowspan="1" colspan="1">8.0 (7.0, 10.0)</td><td rowspan="1" colspan="1">8.0 (7.0, 10.0)</td><td rowspan="1" colspan="1">8.0 (7.0, 10.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">All <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w147" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">4 weeks</td><td rowspan="1" colspan="1">11.0 (10.0, 12.0)</td><td rowspan="1" colspan="1">10.0 (9.0, 11.0)</td><td rowspan="1" colspan="1">10.5 (9.5, 12.0)</td><td rowspan="1" colspan="1">10.5 (9.5, 11.5)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w148" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: 0.028; </p>
+<p>tDCS vs. Std: 0.035</p>
+</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">8 weeks</td><td rowspan="1" colspan="1">13.0 (12.0, 14.0)</td><td rowspan="1" colspan="1">11.0 (10.0, 13.0)</td><td rowspan="1" colspan="1">12.0 (11.0, 13.0)</td><td rowspan="1" colspan="1">12.0 (11.0, 13.0)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">
+<p>Combined vs. Std: <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w149" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001; </p>
+<p>TMS vs. Std: 0.015; </p>
+<p>tDCS vs. Std: 0.020</p>
+</td></tr></tbody></table><table-wrap-foot><fn><p>Abbreviations: FMA, Fugl-Meyer Assessment; Std, 
+standard rehabilitation; TMS, transcranial magnetic stimulation; tDCS, transcranial 
+direct current stimulation; M(P25, P75), median (25th percentile, 75th percentile); 
+IQR, interquartile range. Data are expressed as median (interquartile range). Wald 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w150" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> and <italic toggle="yes">p</italic> values were derived from generalized estimating equation 
+models adjusted for prespecified covariates. Pairwise <italic toggle="yes">p</italic> values are 
+Dunnett-adjusted comparisons with the Standard Rehabilitation Group as reference. 
+The between-group comparisons for FMA outcomes are presented as Dunnett-adjusted 
+<italic toggle="yes">p</italic> values in Table <xref rid="S3.T5" ref-type="table">5</xref>.</p></fn></table-wrap-foot></table-wrap><p id="S3.SS5.p3">For FMA motor total, the group effect was <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w151" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 12.84 (SE = 1.18, Wald 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w152" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 118.73, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w153" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 10.53−15.15), the time effect 
+was <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w154" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 15.67 (SE = 1.02, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w155" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 236.45, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w156" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% 
+CI: 13.67−17.67), and the group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w157" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time interaction was <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w158" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 3.85 (SE = 0.68, 
+Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w159" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 31.92, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w160" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 2.52−5.18).</p><p id="S3.SS5.p4">For FMA upper limb, the corresponding estimates were <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w161" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 7.42 (SE = 0.95, 
+Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w162" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 60.89, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w163" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 5.56−9.28), <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w164" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 8.36 
+(SE = 0.82, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w165" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 103.47, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w166" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 6.75−9.97), 
+and <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w167" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 2.15 (SE = 0.54, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w168" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 15.84, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w169" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 1.09−3.21).</p><p id="S3.SS5.p5">For FMA lower limb, the estimates were <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w170" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 2.18 (SE = 0.52, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w171" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 17.58, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w172" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 1.16−3.20), <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w173" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 3.24 (SE = 0.48, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w174" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 45.56, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w175" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 2.30−4.18), and <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w176" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 0.72 (SE = 0.31, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w177" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 5.42, 
+<italic toggle="yes">p</italic> = 0.020, 95% CI: 0.11−1.33).</p><p id="S3.SS5.p6">For FMA balance, the estimates were <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w178" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 1.35 (SE = 0.38, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w179" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 12.68, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w180" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 0.61−2.09), <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w181" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 2.16 (SE = 0.35, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w182" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 38.01, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w183" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, 95% CI: 1.48−2.84), and <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w184" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 0.56 (SE = 0.24, Wald <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w185" alttext="\chi{}" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup> = 5.44, 
+<italic toggle="yes">p</italic> = 0.020, 95% CI: 0.09−1.03), respectively.</p></sec><sec id="S3.SS6"><title>Safety Outcomes</title><p id="S3.SS6.p1">Across all groups, no severe adverse events were reported during the whole 
+treatment period. Mild adverse events were self-limiting or resolvable with 
+simple intervention. Mild headache occurred in 3.3%−5.0% of patients, and 
+mild skin redness at tDCS sites was observed in 2 patients (3.3%) in the 
+Combined Neuromodulation Group, resolving after adjusting electrode placement. 
+Given that several cells in the contingency table had frequencies less than 5, 
+Fisher’s exact test was used rather than the Chi-square test to compare 
+adverse event incidence. The incidence of adverse events did not vary 
+significantly by group (<italic toggle="yes">p</italic> = 0.584) (Table <xref rid="S3.T6" ref-type="table">6</xref>).</p><table-wrap position="anchor" id="S3.T6" orientation="portrait"><label>Table 6.
+</label><caption><p><bold>Incidence of adverse events in the four groups [n(%)]</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Adverse event type</td><td rowspan="1" colspan="1">Combined neuromodulation</td><td rowspan="1" colspan="1">Std Rehab group</td><td rowspan="1" colspan="1">TMS + Std Rehab</td><td rowspan="1" colspan="1">tDCS + Std Rehab</td><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">(<italic toggle="yes">n</italic> = 60)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1">Group (<italic toggle="yes">n</italic> = 30)</td><td rowspan="1" colspan="1">(fisher’s exact test)</td></tr><tr><td rowspan="1" colspan="1">Mild headache</td><td rowspan="1" colspan="1">3 (5.0)</td><td rowspan="1" colspan="1">2 (3.3)</td><td rowspan="1" colspan="1">1 (3.3)</td><td rowspan="1" colspan="1">1 (3.3)</td><td rowspan="1" colspan="1">0.782</td></tr><tr><td rowspan="1" colspan="1">Skin redness</td><td rowspan="1" colspan="1">2 (3.3)</td><td rowspan="1" colspan="1">0 (0.0)</td><td rowspan="1" colspan="1">0 (0.0)</td><td rowspan="1" colspan="1">0 (0.0)</td><td rowspan="1" colspan="1">0.245</td></tr><tr><td rowspan="1" colspan="1">Dizziness</td><td rowspan="1" colspan="1">0 (0.0)</td><td rowspan="1" colspan="1">1 (1.7)</td><td rowspan="1" colspan="1">0 (0.0)</td><td rowspan="1" colspan="1">0 (0.0)</td><td rowspan="1" colspan="1">0.467</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1">Total adverse events</td><td rowspan="1" colspan="1">5 (8.3)</td><td rowspan="1" colspan="1">3 (5.0)</td><td rowspan="1" colspan="1">1 (3.3)</td><td rowspan="1" colspan="1">1 (3.3)</td><td rowspan="1" colspan="1">0.584</td></tr></tbody></table><table-wrap-foot><fn><p>Abbreviations: Std Rehab, standard rehabilitation; TMS, transcranial magnetic stimulation; tDCS, transcranial direct current stimulation; n, number of patients. Data are presented as n (%). <italic toggle="yes">p</italic> values were derived from Fisher’s exact test because several expected cell frequencies were <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w186" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>5.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec id="S4"><title>Discussion</title><p id="S4.p1">This retrospective cohort study compared longitudinal psychological, neurological, 
+and motor outcomes across four treatment patterns over 8 weeks. The Combined 
+Neuromodulation Group had the lowest median BDI and GAD-7 scores at follow-up, 
+and the adjusted GEE models identified significant group <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w187" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> time associations. 
+More favorable NIHSS, mRS, and FMA trajectories were also observed in the 
+neuromodulation groups compared with standard rehabilitation. Recorded 
+adverse-event rates did not differ significantly among groups. These 
+findings describe associations and should not be interpreted as proof 
+of treatment efficacy or causality.</p><p id="S4.p2">The associations observed for BDI and GAD-7 are biologically plausible, but 
+the present data cannot establish a mechanism. Both 10-Hz TMS and anodal 
+tDCS were applied to the M1 contralateral to the affected limb (the ipsilesional M1) 
+and may modulate cortical excitability and network plasticity [<xref rid="b30" ref-type="bibr">30</xref>, <xref rid="b31" ref-type="bibr">31</xref>, <xref rid="b32" ref-type="bibr">32</xref>]. 
+Emotional recovery after stroke involves distributed limbic, prefrontal, and 
+motor networks, so modulation of sensorimotor circuits could be related to 
+psychological outcomes. This explanation remains hypothetical because cortical 
+excitability and network connectivity were not measured.</p><p id="S4.p3">Preclinical and neurophysiological studies have linked non-invasive brain stimulation 
+to changes in BDNF expression, synaptic plasticity, and motor-network organization [<xref rid="b33" ref-type="bibr">33</xref>, <xref rid="b34" ref-type="bibr">34</xref>]. 
+These findings provide context for the observed associations but cannot be extrapolated 
+as the molecular basis of the present results. The study did not measure BDNF or other 
+molecular markers, and the contributions of spontaneous recovery, rehabilitation exposure, 
+and nonspecific treatment effects cannot be separated.</p><p id="S4.p4">Prior research has reported favorable motor outcomes after combined or dual 
+neuromodulation strategies [<xref rid="b35" ref-type="bibr">35</xref>]. The current study extends this evidence 
+by including psychological outcomes and three assessment time points in a larger 
+clinical cohort. Nevertheless, differences in design, stimulation targets, treatment 
+allocation, and outcome definitions limit direct comparison with earlier trials.</p><p id="S4.p5">At 4 and 8 weeks, each neuromodulation group was compared with the Standard 
+Rehabilitation Group using Dunnett-adjusted tests. The combined group had the 
+most favorable median values for several outcomes; however, these many-to-one 
+comparisons do not establish superiority over the single-modality groups. In 
+addition, the study was not designed as a factorial trial and did not test a 
+TMS <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w188" alttext="\times" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> tDCS interaction. The data therefore cannot confirm a synergistic effect.</p><p id="S4.p6">The lower BDI and GAD-7 scores observed in the Combined Neuromodulation Group may 
+be clinically relevant because post-stroke depression and anxiety are associated 
+with poorer rehabilitation participation and quality of life [<xref rid="b36" ref-type="bibr">36</xref>, <xref rid="b37" ref-type="bibr">37</xref>]. Psychological 
+and physical recovery may influence each other, but their temporal direction cannot 
+be determined from the present analyses. Changes in motor function could affect mood, 
+mood could affect rehabilitation engagement, and both may reflect shared recovery-related 
+factors.</p><p id="S4.p7">These observations support further evaluation of combined neuromodulation as an 
+adjunct to standard rehabilitation rather than its immediate adoption as an 
+established superior treatment. Future studies should prospectively document 
+treatment adherence, concomitant therapies, changes in psychotropic medication, 
+and rehabilitation dose, and should use randomized allocation when feasible.</p><p id="S4.p8">The absence of neurophysiological measurements is especially relevant to mechanistic 
+interpretation. Multimodal neuroimaging, motor-evoked potentials, and molecular markers 
+could help determine whether changes in cortical excitability or network connectivity 
+mediate psychological and motor outcomes. Until such evidence is available, mechanistic 
+explanations should be regarded as hypotheses.</p><p id="S4.p9">No severe adverse events were documented, and overall recorded adverse-event incidence 
+did not differ among the four groups (<italic toggle="yes">p</italic> = 0.584). The stimulation parameters were 
+within ranges commonly used in clinical research [<xref rid="b38" ref-type="bibr">38</xref>, <xref rid="b39" ref-type="bibr">39</xref>]. However, retrospective 
+ascertainment may miss mild or delayed events, and the sample was not powered to exclude 
+uncommon harms. The findings therefore indicate no detected safety signal during the 
+8-week observation period rather than establish safety.</p><p id="S4.p10">This study has several limitations. Treatment assignment was not randomized and reflected 
+physician recommendations and patient preference, creating selection and indication bias. 
+Although the GEE models adjusted for age, gender, stroke type, time since stroke, education 
+level, and comorbidity burden, lesion location and volume, baseline motivation, socioeconomic 
+status, rehabilitation adherence and intensity, family support, and other concomitant 
+treatments were not fully captured. Residual and unmeasured confounding may therefore 
+explain part of the observed associations. The absence of statistically significant 
+differences in measured baseline variables does not establish equivalence among groups. 
+Unequal group sizes may also reduce precision, particularly for the single-modality 
+groups. The analysis was limited to the 180 patients with complete data at baseline, 
+4 weeks, and 8 weeks; this complete-case restriction may have introduced selection 
+bias and reduced the representativeness of the analytic cohort. Although robust 
+variance estimators were used, the sensitivity of the GEE estimates to alternative 
+distribution families, link functions, and working correlation structures was not 
+formally assessed. Follow-up was limited to 8 weeks, cognitive function and quality 
+of life were not assessed, and the single-center setting limits generalizability.</p><p id="S4.p11">Accordingly, the results should be considered hypothesis-generating. Multicenter 
+prospective studies with adequate sample sizes, prespecified confounder control, 
+direct comparisons among neuromodulation regimens, and longer follow-up are needed 
+to determine whether combined TMS and tDCS confers additional clinical benefit.</p></sec><sec id="S5"><title>Conclusions</title><p id="S5.p1">Among patients in this retrospective cohort, combined TMS and tDCS plus 
+standard rehabilitation was associated with lower depression and anxiety 
+symptom scores and more favorable neurological and motor outcome trajectories 
+than standard rehabilitation over 8 weeks. No between-group difference in 
+recorded adverse events was detected. Because treatment allocation was 
+non-random and residual confounding remained, these findings do not establish 
+causality, superiority over single-modality neuromodulation, or a synergistic 
+mechanism. Prospective randomized studies are needed to confirm these associations.</p></sec><sec sec-type="data-availability" id="S6"><title>Availability of Data and Materials</title><p id="S6.p1">All the data of this study are included in this article. The datasets used and/or analyzed during the current study are available from the corresponding author on reasonable request.</p></sec></body><back><ack id="S9"><title>Acknowledgment</title><p id="S9.p1">Not applicable.</p></ack><sec id="S7"><title>Author Contributions</title><p id="S7.p1">YHW and YSS designed the research study. YHW and MH performed the research. YHW and 
+YSS drafted the manuscript. All authors read and approved the final manuscript. All 
+authors have participated sufficiently in the work and agreed to be accountable for 
+all aspects of the work.</p></sec><sec id="S8"><title>Ethics Approval and Consent to Participate</title><p id="S8.p1">This study was approved by the Ethics Committee of The First People’s Hospital of Linping 
+District, Hangzhou (Approval No.: LPYY-2024-101) and was performed in accordance with the 
+principles of the Declaration of Helsinki. All eligible participants signed an informed 
+consent form.</p></sec><sec id="S10"><title>Funding</title><p id="S10.p1">This study was supported by the Hangzhou Municipal Medical and Health 
+Science and Technology Project (Approval Number: B20253346). 
+</p></sec><sec sec-type="COI-statement" id="S11"><title>Conflict of Interest</title><p id="S11.p1">The authors declare no conflict of interest.</p></sec><ref-list><title>References</title><ref id="b1"><label>[1]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Feigin</surname><given-names>VL</given-names></name>
+<name name-style="western"><surname>Brainin</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Norrving</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Martins</surname><given-names>SO</given-names></name>
+<name name-style="western"><surname>Pandian</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Lindsay</surname><given-names>P</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>World Stroke Organization: Global Stroke Fact Sheet 2025</article-title><source>
+<italic toggle="yes">International journal of stroke: official journal of the International Stroke Society</italic>
+</source><year>2025</year><volume>20</volume><fpage>132</fpage><lpage>144</lpage><pub-id pub-id-type="doi">10.1177/17474930241308142</pub-id><pub-id pub-id-type="pmcid">PMC11786524</pub-id><pub-id pub-id-type="pmid">39635884</pub-id></element-citation></ref><ref id="b2"><label>[2]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Miao</surname><given-names>ZW</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Zheng</surname><given-names>SL</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>SN</given-names></name>
+<name name-style="western"><surname>Miao</surname><given-names>CY</given-names></name>
+</person-group><article-title>Anti-stroke biologics: from recombinant proteins to stem cells and organoids</article-title><source>
+<italic toggle="yes">Stroke and vascular neurology</italic>
+</source><year>2024</year><volume>9</volume><fpage>467</fpage><lpage>480</lpage><pub-id pub-id-type="doi">10.1136/svn-2023-002883</pub-id><pub-id pub-id-type="pmcid">PMC11732845</pub-id><pub-id pub-id-type="pmid">38286483</pub-id></element-citation></ref><ref id="b3"><label>[3]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<collab>GBD 2021 Nervous System Disorders Collaborators</collab>
+</person-group><article-title>Global, regional, and national burden of disorders affecting the nervous system, 1990-2021: a systematic analysis for the Global Burden of Disease Study 2021</article-title><source>
+<italic toggle="yes">The Lancet. Neurology</italic>
+</source><year>2024</year><volume>23</volume><fpage>344</fpage><lpage>381</lpage><pub-id pub-id-type="doi">10.1016/S1474-4422(24)00038-3</pub-id><pub-id pub-id-type="pmcid">PMC10949203</pub-id><pub-id pub-id-type="pmid">38493795</pub-id></element-citation></ref><ref id="b4"><label>[4]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Gothe</surname><given-names>NP</given-names></name>
+<name name-style="western"><surname>Bourbeau</surname><given-names>K</given-names></name>
+</person-group><article-title>Associations Between Physical Activity Intensities and Physical Function in Stroke Survivors</article-title><source>
+<italic toggle="yes">American journal of physical medicine &amp; rehabilitation</italic>
+</source><year>2020</year><volume>99</volume><fpage>733</fpage><lpage>738</lpage><pub-id pub-id-type="doi">10.1097/PHM.0000000000001410</pub-id><pub-id pub-id-type="pmid">32167953</pub-id></element-citation></ref><ref id="b5"><label>[5]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Zhao</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Lin</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>X</given-names></name>
+<name name-style="western"><surname>Shang</surname><given-names>X</given-names></name>
+</person-group><article-title>Post-stroke anxiety analysis via machine learning methods</article-title><source>
+<italic toggle="yes">Frontiers in aging neuroscience</italic>
+</source><year>2021</year><volume>13</volume><fpage>657937</fpage><pub-id pub-id-type="doi">10.3389/fnagi.2021.657937</pub-id><pub-id pub-id-type="pmcid">PMC8267915</pub-id><pub-id pub-id-type="pmid">34248599</pub-id></element-citation></ref><ref id="b6"><label>[6]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Almhdawi</surname><given-names>KA</given-names></name>
+<name name-style="western"><surname>Alazrai</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Kanaan</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Shyyab</surname><given-names>AA</given-names></name>
+<name name-style="western"><surname>Oteir</surname><given-names>AO</given-names></name>
+<name name-style="western"><surname>Mansour</surname><given-names>ZM</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Post-stroke depression, anxiety, and stress symptoms and their associated factors: a cross-sectional study</article-title><source>
+<italic toggle="yes">Neuropsychological rehabilitation</italic>
+</source><year>2021</year><volume>31</volume><fpage>1091</fpage><lpage>1104</lpage><pub-id pub-id-type="doi">10.1080/09602011.2020.1760893</pub-id><pub-id pub-id-type="pmid">32419606</pub-id></element-citation></ref><ref id="b7"><label>[7]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Kuo</surname><given-names>WY</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>MC</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>CY</given-names></name>
+</person-group><article-title>Impact of rehabilitation adherence and depressive symptoms on post-stroke self-care ability and quality of life: a longitudinal study</article-title><source>
+<italic toggle="yes">Topics in stroke rehabilitation</italic>
+</source><year>2024</year><volume>31</volume><fpage>361</fpage><lpage>371</lpage><pub-id pub-id-type="doi">10.1080/10749357.2023.2259652</pub-id><pub-id pub-id-type="pmid">37722691</pub-id></element-citation></ref><ref id="b8"><label>[8]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Shahid</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Kashif</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Shahid</surname><given-names>MK</given-names></name>
+</person-group><article-title>A Comprehensive Review of Physical Therapy Interventions for Stroke Rehabilitation: Impairment-Based Approaches and Functional Goals</article-title><source>
+<italic toggle="yes">Brain sciences</italic>
+</source><year>2023</year><volume>13</volume><fpage>717</fpage><pub-id pub-id-type="doi">10.3390/brainsci13050717</pub-id><pub-id pub-id-type="pmcid">PMC10216461</pub-id><pub-id pub-id-type="pmid">37239189</pub-id></element-citation></ref><ref id="b9"><label>[9]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Viktorisson</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Andersson</surname><given-names>EM</given-names></name>
+<name name-style="western"><surname>Lundström</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Sunnerhagen</surname><given-names>KS</given-names></name>
+</person-group><article-title>Levels of physical activity before and after stroke in relation to early cognitive function</article-title><source>
+<italic toggle="yes">Scientific reports</italic>
+</source><year>2021</year><volume>11</volume><fpage>9078</fpage><pub-id pub-id-type="doi">10.1038/s41598-021-88606-9</pub-id><pub-id pub-id-type="pmcid">PMC8079693</pub-id><pub-id pub-id-type="pmid">33907260</pub-id></element-citation></ref><ref id="b10"><label>[10]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Matsumoto</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Mikami</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Iwagami</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Briasoulis</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Ikeda</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Takagi</surname><given-names>H</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Mechanical Thrombectomy and Intravenous Thrombolysis in Patients with Acute Stroke: A Systematic Review and Network Meta-Analysis</article-title><source>
+<italic toggle="yes">Journal of stroke and cerebrovascular diseases: the official journal of National Stroke Association</italic>
+</source><year>2022</year><volume>31</volume><fpage>106491</fpage><pub-id pub-id-type="doi">10.1016/j.jstrokecerebrovasdis.2022.106491</pub-id><pub-id pub-id-type="pmid">35468495</pub-id></element-citation></ref><ref id="b11"><label>[11]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Pouget</surname><given-names>AM</given-names></name>
+<name name-style="western"><surname>Costa</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Mounié</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Gombault-Datzenko</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Derumeaux</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Pagès</surname><given-names>A</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Mechanical Thrombectomy with Intravenous Thrombolysis versus Thrombolysis Alone for the Treatment of Stroke: A Systematic Review of Economic Evaluations</article-title><source>
+<italic toggle="yes">Journal of vascular and interventional radiology: JVIR</italic>
+</source><year>2023</year><volume>34</volume><fpage>1749</fpage><lpage>1759.e2</lpage><pub-id pub-id-type="doi">10.1016/j.jvir.2023.06.015</pub-id><pub-id pub-id-type="pmid">37331591</pub-id></element-citation></ref><ref id="b12"><label>[12]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Chen</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Yang</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Liao</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Sun</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Mei</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>W</given-names></name>
+</person-group><article-title>Pathophysiology and Management Strategies for Post-Stroke Spasticity: An Update Review</article-title><source>
+<italic toggle="yes">International journal of molecular sciences</italic>
+</source><year>2025</year><volume>26</volume><fpage>406</fpage><pub-id pub-id-type="doi">10.3390/ijms26010406</pub-id><pub-id pub-id-type="pmcid">PMC11721500</pub-id><pub-id pub-id-type="pmid">39796261</pub-id></element-citation></ref><ref id="b13"><label>[13]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Chen</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Cheng</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Cai</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Zhu</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>Y</given-names></name>
+</person-group><article-title>Robot-Assisted Mirror Rehabilitation for Post-Stroke Upper Limbs: A Personalized Control Strategy</article-title><source>
+<italic toggle="yes">Sensors</italic>
+</source><year>2025</year><volume>25</volume><fpage>5659</fpage><pub-id pub-id-type="doi">10.3390/s25185659</pub-id><pub-id pub-id-type="pmcid">PMC12473150</pub-id><pub-id pub-id-type="pmid">41012897</pub-id></element-citation></ref><ref id="b14"><label>[14]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Keser</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Ikramuddin</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Shekhar</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Feng</surname><given-names>W</given-names></name>
+</person-group><article-title>Neuromodulation for Post-Stroke Motor Recovery: a Narrative Review of Invasive and Non-Invasive Tools</article-title><source>
+<italic toggle="yes">Current neurology and neuroscience reports</italic>
+</source><year>2023</year><volume>23</volume><fpage>893</fpage><lpage>906</lpage><pub-id pub-id-type="doi">10.1007/s11910-023-01319-6</pub-id><pub-id pub-id-type="pmid">38015351</pub-id></element-citation></ref><ref id="b15"><label>[15]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Edwards</surname><given-names>JD</given-names></name>
+<name name-style="western"><surname>Dominguez-Vargas</surname><given-names>AU</given-names></name>
+<name name-style="western"><surname>Rosso</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Branscheidt</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Sheehy</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Quandt</surname><given-names>F</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>A translational roadmap for transcranial magnetic and direct current stimulation in stroke rehabilitation: Consensus-based core recommendations from the third stroke recovery and rehabilitation roundtable</article-title><source>
+<italic toggle="yes">Neurorehabilitation and neural repair</italic>
+</source><year>2024</year><volume>38</volume><fpage>19</fpage><lpage>29</lpage><pub-id pub-id-type="doi">10.1177/15459683231209136</pub-id><pub-id pub-id-type="pmcid">PMC10860359</pub-id><pub-id pub-id-type="pmid">37837350</pub-id></element-citation></ref><ref id="b16"><label>[16]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sheng</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Yu</surname><given-names>P</given-names></name>
+</person-group><article-title>Repetitive transcranial magnetic stimulation for stroke rehabilitation: insights into the molecular and cellular mechanisms of neuroinflammation</article-title><source>
+<italic toggle="yes">Frontiers in immunology</italic>
+</source><year>2023</year><volume>14</volume><fpage>1197422</fpage><pub-id pub-id-type="doi">10.3389/fimmu.2023.1197422</pub-id><pub-id pub-id-type="pmcid">PMC10239808</pub-id><pub-id pub-id-type="pmid">37283739</pub-id></element-citation></ref><ref id="b17"><label>[17]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>González-Rodriguez</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Serradell-Ribé</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Viejo-Sobera</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Romero-Muñoz</surname><given-names>JP</given-names></name>
+<name name-style="western"><surname>Marron</surname><given-names>EM</given-names></name>
+</person-group><article-title>Transcranial direct current stimulation in neglect rehabilitation after stroke: a systematic review</article-title><source>
+<italic toggle="yes">Journal of neurology</italic>
+</source><year>2022</year><volume>269</volume><fpage>6310</fpage><lpage>6329</lpage><pub-id pub-id-type="doi">10.1007/s00415-022-11338-x</pub-id><pub-id pub-id-type="pmcid">PMC9618519</pub-id><pub-id pub-id-type="pmid">36138161</pub-id></element-citation></ref><ref id="b18"><label>[18]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Zhao</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Gao</surname><given-names>F</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Efficacy observation of combined transcutaneous vagus nerve stimulation and transcranial direct current stimulation on gait in 169 subacute stroke patients</article-title><source>
+<italic toggle="yes">Journal of rehabilitation medicine</italic>
+</source><year>2024</year><volume>56</volume><fpage>jrm40348</fpage><pub-id pub-id-type="doi">10.2340/jrm.v56.40348</pub-id><pub-id pub-id-type="pmcid">PMC11558862</pub-id><pub-id pub-id-type="pmid">39508575</pub-id></element-citation></ref><ref id="b19"><label>[19]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Markowska</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Tarnacka</surname><given-names>B</given-names></name>
+</person-group><article-title>Molecular Changes in the Ischemic Brain as Non-Invasive Brain Stimulation Targets-TMS and tDCS Mechanisms, Therapeutic Challenges, and Combination Therapies</article-title><source>
+<italic toggle="yes">Biomedicines</italic>
+</source><year>2024</year><volume>12</volume><fpage>1560</fpage><pub-id pub-id-type="doi">10.3390/biomedicines12071560</pub-id><pub-id pub-id-type="pmcid">PMC11274560</pub-id><pub-id pub-id-type="pmid">39062133</pub-id></element-citation></ref><ref id="b20"><label>[20]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lv</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>JJ</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Ju</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Zhao</surname><given-names>Y</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Determining the optimal stimulation sessions for TMS-induced recovery of upper extremity motor function post stroke: a randomized controlled trial</article-title><source>
+<italic toggle="yes">Brain Sciences</italic>
+</source><year>2023</year><volume>13</volume><fpage>1662</fpage><pub-id pub-id-type="doi">10.3390/brainsci13121662</pub-id><pub-id pub-id-type="pmcid">PMC10741851</pub-id><pub-id pub-id-type="pmid">38137110</pub-id></element-citation></ref><ref id="b21"><label>[21]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Fregni</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>El-Hagrassy</surname><given-names>MM</given-names></name>
+<name name-style="western"><surname>Pacheco-Barrios</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Carvalho</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Leite</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Simis</surname><given-names>M</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Evidence-Based Guidelines and Secondary Meta-Analysis for the Use of Transcranial Direct Current Stimulation in Neurological and Psychiatric Disorders</article-title><source>
+<italic toggle="yes">The international journal of neuropsychopharmacology</italic>
+</source><year>2021</year><volume>24</volume><fpage>256</fpage><lpage>313</lpage><pub-id pub-id-type="doi">10.1093/ijnp/pyaa051</pub-id><pub-id pub-id-type="pmcid">PMC8059493</pub-id><pub-id pub-id-type="pmid">32710772</pub-id></element-citation></ref><ref id="b22"><label>[22]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>de Blas-Zamorano</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Montagut-Martínez</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Pérez-Cruzado</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Merchan-Baeza</surname><given-names>JA</given-names></name>
+</person-group><article-title>Fugl-Meyer Assessment for upper extremity in stroke: A pyschometric systematic review</article-title><source>
+<italic toggle="yes">Journal of hand therapy: official journal of the American Society of Hand Therapists</italic>
+</source><year>2025</year><volume>39</volume><fpage>22</fpage><lpage>51</lpage><pub-id pub-id-type="doi">10.1016/j.jht.2025.04.004</pub-id><pub-id pub-id-type="pmid">40533328</pub-id></element-citation></ref><ref id="b23"><label>[23]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Salis</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Costaggiu</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Mandas</surname><given-names>A</given-names></name>
+</person-group><article-title>Mini-Mental State Examination: Optimal Cut-Off Levels for Mild and Severe Cognitive Impairment</article-title><source>
+<italic toggle="yes">Geriatrics</italic>
+</source><year>2023</year><volume>8</volume><fpage>12</fpage><pub-id pub-id-type="doi">10.3390/geriatrics8010012</pub-id><pub-id pub-id-type="pmcid">PMC9844353</pub-id><pub-id pub-id-type="pmid">36648917</pub-id></element-citation></ref><ref id="b24"><label>[24]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kumar</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Roy</surname><given-names>I</given-names></name>
+<name name-style="western"><surname>Bosch</surname><given-names>PR</given-names></name>
+<name name-style="western"><surname>Fehnel</surname><given-names>CR</given-names></name>
+<name name-style="western"><surname>Garnica</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Cook</surname><given-names>J</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Medicare Claim-Based National Institutes of Health Stroke Scale to Predict 30-Day Mortality and Hospital Readmission</article-title><source>
+<italic toggle="yes">Journal of general internal medicine</italic>
+</source><year>2022</year><volume>37</volume><fpage>2719</fpage><lpage>2726</lpage><pub-id pub-id-type="doi">10.1007/s11606-021-07162-0</pub-id><pub-id pub-id-type="pmcid">PMC9411458</pub-id><pub-id pub-id-type="pmid">34704206</pub-id></element-citation></ref><ref id="b25"><label>[25]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Nimbvikar</surname><given-names>AA</given-names></name>
+<name name-style="western"><surname>Panchawagh</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Chavan</surname><given-names>AP</given-names></name>
+<name name-style="western"><surname>Ingole</surname><given-names>JR</given-names></name>
+<name name-style="western"><surname>Pargaonkar</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Pai</surname><given-names>R</given-names></name>
+</person-group><article-title>Modified rankin scale is a reliable tool for the rapid assessment of stroke severity and predicting disability outcomes</article-title><source>
+<italic toggle="yes">Journal of family medicine and primary care</italic>
+</source><year>2024</year><volume>13</volume><fpage>1085</fpage><lpage>1090</lpage><pub-id pub-id-type="doi">10.4103/jfmpc.jfmpc_1431_23</pub-id><pub-id pub-id-type="pmcid">PMC11086762</pub-id><pub-id pub-id-type="pmid">38736805</pub-id></element-citation></ref><ref id="b26"><label>[26]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wiesner</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Schwarz</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Meya</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Kaufmann</surname><given-names>JE</given-names></name>
+<name name-style="western"><surname>Traenka</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Luft</surname><given-names>AR</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Interrater reliability of the Fugl-Meyer Motor assessment in stroke patients: a quality management project within the ESTREL study</article-title><source>
+<italic toggle="yes">Frontiers in neurology</italic>
+</source><year>2024</year><volume>15</volume><fpage>1335375</fpage><pub-id pub-id-type="doi">10.3389/fneur.2024.1335375</pub-id><pub-id pub-id-type="pmcid">PMC11034517</pub-id><pub-id pub-id-type="pmid">38651097</pub-id></element-citation></ref><ref id="b27"><label>[27]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Beck</surname><given-names>AT</given-names></name>
+<name name-style="western"><surname>Ward</surname><given-names>CH</given-names></name>
+<name name-style="western"><surname>Mendelson</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Mock</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Erbaugh</surname><given-names>J</given-names></name>
+</person-group><article-title>An inventory for measuring depression</article-title><source>
+<italic toggle="yes">Archives of general psychiatry</italic>
+</source><year>1961</year><volume>4</volume><fpage>561</fpage><lpage>571</lpage><pub-id pub-id-type="doi">10.1001/archpsyc.1961.01710120031004</pub-id><pub-id pub-id-type="pmid">13688369</pub-id></element-citation></ref><ref id="b28"><label>[28]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Spitzer</surname><given-names>RL</given-names></name>
+<name name-style="western"><surname>Kroenke</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Williams</surname><given-names>JB</given-names></name>
+<name name-style="western"><surname>Löwe</surname><given-names>B</given-names></name>
+</person-group><article-title>A brief measure for assessing generalized anxiety disorder: the GAD-7</article-title><source>
+<italic toggle="yes">Archives of internal medicine</italic>
+</source><year>2006</year><volume>166</volume><fpage>1092</fpage><lpage>1097</lpage><pub-id pub-id-type="doi">10.1001/archinte.166.10.1092</pub-id><pub-id pub-id-type="pmid">16717171</pub-id></element-citation></ref><ref id="b29"><label>[29]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Villarreal-Zegarra</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Paredes-Angeles</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Mayo-Puchoc</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Arenas-Minaya</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Huarcaya-Victoria</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Copez-Lonzoy</surname><given-names>A</given-names></name>
+</person-group><article-title>Psychometric properties of the GAD-7 (General Anxiety Disorder-7): a cross-sectional study of the Peruvian general population</article-title><source>
+<italic toggle="yes">BMC psychology</italic>
+</source><year>2024</year><volume>12</volume><fpage>183</fpage><pub-id pub-id-type="doi">10.1186/s40359-024-01688-8</pub-id><pub-id pub-id-type="pmcid">PMC10985987</pub-id><pub-id pub-id-type="pmid">38566138</pub-id></element-citation></ref><ref id="b30"><label>[30]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bucur</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Zambon</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Pisoni</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Baruzzo</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Casarotto</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Rosanova</surname><given-names>M</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Feasibility of combining tDCS with TMS-EEG to probe neuroplasticity in post-stroke aphasia</article-title><source>
+<italic toggle="yes">Neuropsychological rehabilitation</italic>
+</source><year>2026</year><volume>36</volume><fpage>1464</fpage><lpage>1494</lpage><pub-id pub-id-type="doi">10.1080/09602011.2025.2603397</pub-id><pub-id pub-id-type="pmid">41401798</pub-id></element-citation></ref><ref id="b31"><label>[31]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Buetefisch</surname><given-names>CM</given-names></name>
+<name name-style="western"><surname>Haut</surname><given-names>MW</given-names></name>
+<name name-style="western"><surname>Revill</surname><given-names>KP</given-names></name>
+<name name-style="western"><surname>Shaeffer</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Edwards</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Barany</surname><given-names>DA</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Stroke Lesion Volume and Injury to Motor Cortex Output Determines Extent of Contralesional Motor Cortex Reorganization</article-title><source>
+<italic toggle="yes">Neurorehabilitation and neural repair</italic>
+</source><year>2023</year><volume>37</volume><fpage>119</fpage><lpage>130</lpage><pub-id pub-id-type="doi">10.1177/15459683231152816</pub-id><pub-id pub-id-type="pmcid">PMC10079613</pub-id><pub-id pub-id-type="pmid">36786394</pub-id></element-citation></ref><ref id="b32"><label>[32]</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Williamson</surname><given-names>JN</given-names></name>
+<name name-style="western"><surname>James</surname><given-names>SA</given-names></name>
+<name name-style="western"><surname>He</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Peng</surname><given-names>RH</given-names></name>
+<name name-style="western"><surname>Mulyana</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Yang</surname><given-names>Y</given-names></name>
+</person-group><article-title>Bilateral High-Definition Transcranial Direct Current Stimulation for Upper Extremity Rehabilitation in Stroke</article-title><source>
+<italic toggle="yes">Annual International Conference of the IEEE Engineering in Medicine and Biology Society</italic>
+</source><publisher-name>IEEE Engineering in Medicine and Biology Society. Annual International Conference</publisher-name><year>2024</year><fpage>1</fpage><lpage>4</lpage><pub-id pub-id-type="doi">10.1109/EMBC53108.2024.10782733</pub-id><pub-id pub-id-type="pmcid">PMC12930530</pub-id><pub-id pub-id-type="pmid">40038978</pub-id></element-citation></ref><ref id="b33"><label>[33]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bembenek</surname><given-names>JP</given-names></name>
+<name name-style="western"><surname>Kurczych</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Kłysz</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Cudna</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Antczak</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Członkowska</surname><given-names>A</given-names></name>
+</person-group><article-title>Prediction of Recovery and Outcome Using Motor Evoked Potentials and Brain Derived Neurotrophic Factor in Subacute Stroke</article-title><source>
+<italic toggle="yes">Journal of stroke and cerebrovascular diseases: the official journal of National Stroke Association</italic>
+</source><year>2020</year><volume>29</volume><fpage>105202</fpage><pub-id pub-id-type="doi">10.1016/j.jstrokecerebrovasdis.2020.105202</pub-id><pub-id pub-id-type="pmid">33066924</pub-id></element-citation></ref><ref id="b34"><label>[34]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sims</surname><given-names>SK</given-names></name>
+<name name-style="western"><surname>Rizzo</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Howard</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Farrand</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Boger</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Adkins</surname><given-names>DL</given-names></name>
+</person-group><article-title>Comparative Enhancement of Motor Function and BDNF Expression Following Different Brain Stimulation Approaches in an Animal Model of Ischemic Stroke</article-title><source>
+<italic toggle="yes">Neurorehabilitation and neural repair</italic>
+</source><year>2020</year><volume>34</volume><fpage>925</fpage><lpage>935</lpage><pub-id pub-id-type="doi">10.1177/1545968320952798</pub-id><pub-id pub-id-type="pmcid">PMC7572816</pub-id><pub-id pub-id-type="pmid">32909525</pub-id></element-citation></ref><ref id="b35"><label>[35]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kuo</surname><given-names>IJ</given-names></name>
+<name name-style="western"><surname>Tang</surname><given-names>CW</given-names></name>
+<name name-style="western"><surname>Tsai</surname><given-names>YA</given-names></name>
+<name name-style="western"><surname>Tang</surname><given-names>SC</given-names></name>
+<name name-style="western"><surname>Lin</surname><given-names>CJ</given-names></name>
+<name name-style="western"><surname>Hsu</surname><given-names>SP</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Neurophysiological signatures of hand motor response to dual-transcranial direct current stimulation in subacute stroke: a TMS and MEG study</article-title><source>
+<italic toggle="yes">Journal of neuroengineering and rehabilitation</italic>
+</source><year>2020</year><volume>17</volume><fpage>72</fpage><pub-id pub-id-type="doi">10.1186/s12984-020-00706-1</pub-id><pub-id pub-id-type="pmcid">PMC7291576</pub-id><pub-id pub-id-type="pmid">32527268</pub-id></element-citation></ref><ref id="b36"><label>[36]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhao</surname><given-names>JD</given-names></name>
+<name name-style="western"><surname>Qiu</surname><given-names>SW</given-names></name>
+<name name-style="western"><surname>Lin</surname><given-names>KY</given-names></name>
+<name name-style="western"><surname>Lin</surname><given-names>HY</given-names></name>
+<name name-style="western"><surname>Yu</surname><given-names>CW</given-names></name>
+</person-group><article-title>Risk factors and early identification markers for post-ischemic stroke anxiety and depression</article-title><source>
+<italic toggle="yes">World journal of psychiatry</italic>
+</source><year>2026</year><volume>16</volume><fpage>113104</fpage><pub-id pub-id-type="doi">10.5498/wjp.v16.i1.113104</pub-id><pub-id pub-id-type="pmcid">PMC12836235</pub-id><pub-id pub-id-type="pmid">41607440</pub-id></element-citation></ref><ref id="b37"><label>[37]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Gu</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Ding</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Ruchi</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Feng</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Fan</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Fayyaz</surname><given-names>A</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Post-stroke dizziness, depression and anxiety</article-title><source>
+<italic toggle="yes">Neurological research</italic>
+</source><year>2024</year><volume>46</volume><fpage>466</fpage><lpage>478</lpage><pub-id pub-id-type="doi">10.1080/01616412.2024.2328490</pub-id><pub-id pub-id-type="pmid">38488118</pub-id></element-citation></ref><ref id="b38"><label>[38]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Trapp</surname><given-names>NT</given-names></name>
+<name name-style="western"><surname>Purgianto</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Taylor</surname><given-names>JJ</given-names></name>
+<name name-style="western"><surname>Singh</surname><given-names>MK</given-names></name>
+<name name-style="western"><surname>Oberman</surname><given-names>LM</given-names></name>
+<name name-style="western"><surname>Mickey</surname><given-names>BJ</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Consensus review and considerations on TMS to treat depression: A comprehensive update endorsed by the National Network of Depression Centers, the Clinical TMS Society, and the International Federation of Clinical Neurophysiology</article-title><source>
+<italic toggle="yes">Clinical neurophysiology: official journal of the International Federation of Clinical Neurophysiology</italic>
+</source><year>2025</year><volume>170</volume><fpage>206</fpage><lpage>233</lpage><pub-id pub-id-type="doi">10.1016/j.clinph.2024.12.015</pub-id><pub-id pub-id-type="pmcid">PMC11825283</pub-id><pub-id pub-id-type="pmid">39756350</pub-id></element-citation></ref><ref id="b39"><label>[39]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bikson</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Hanlon</surname><given-names>CA</given-names></name>
+<name name-style="western"><surname>Woods</surname><given-names>AJ</given-names></name>
+<name name-style="western"><surname>Gillick</surname><given-names>BT</given-names></name>
+<name name-style="western"><surname>Charvet</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Lamm</surname><given-names>C</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Guidelines for TMS/tES clinical services and research through the COVID-19 pandemic</article-title><source>
+<italic toggle="yes">Brain stimulation</italic>
+</source><year>2020</year><volume>13</volume><fpage>1124</fpage><lpage>1149</lpage><pub-id pub-id-type="doi">10.1016/j.brs.2020.05.010</pub-id><pub-id pub-id-type="pmcid">PMC7217075</pub-id><pub-id pub-id-type="pmid">32413554</pub-id></element-citation></ref></ref-list></back></article></pmc-articleset>

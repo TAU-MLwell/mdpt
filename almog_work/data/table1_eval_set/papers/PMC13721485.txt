@@ -1,0 +1,353 @@
+Introduction
+Osteoradionecrosis of the jaw (ORNJ) remains one of the most severe late toxicities following radiotherapy (RT) for head and neck cancer (HNC), characterized by exposed, non-healing irradiated bone in the absence of tumor recurrence [
+1
+,
+2
+]. Despite advances in RT techniques, including intensity-modulated RT (IMRT), ORNJ continues to pose substantial clinical challenges due to its chronic course, impaired healing capacity, and significant impact on quality of life [
+3
+,
+4
+]. In particular, patients with locally advanced nasopharyngeal carcinoma (LA-NPC), who are routinely treated with high-dose definitive concurrent chemoradiotherapy (CCRT), constitute a population with prolonged survival and sustained exposure to late radiation-related toxicities, including ORNJ [
+5
+].
+Traditionally, ORNJ has been considered a predominantly dose-dependent complication, with mandibular radiation exposure identified as a key determinant of risk [
+6
+,
+7
+]. Dose–volume parameters, including mean dose and high-dose thresholds, have been consistently associated with the development of ORNJ [
+6
+,
+7
+]. In addition, dental factors—particularly tooth extractions—are well-established local triggers, likely due to trauma-induced disruption of irradiated bone within a compromised microenvironment characterized by vascular injury and reduced cellularity [
+8
+,
+9
+]. However, these models, largely centered on dosimetric and local factors, do not fully explain the substantial inter-individual variability observed in ORNJ occurrence among patients with comparable radiation exposure. This discrepancy highlights a critical limitation of current risk stratification approaches and suggests that local determinants alone are insufficient to account for individual susceptibility.
+Emerging evidence suggests that systemic host-related factors, particularly those reflecting the interplay between inflammatory and nutritional status, may influence tissue susceptibility to radiation injury [
+2
+,
+10
+–
+12
+]. Chronic inflammation, microvascular damage, hypoxia, and impaired regenerative capacity are central components of the radiation-induced fibroatrophic process underlying ORNJ pathogenesis [
+2
+,
+10
+]. Accordingly, composite indices integrating inflammatory and nutritional parameters have gained increasing attention as predictors of oncologic outcomes and treatment-related toxicities [
+11
+,
+12
+]. By capturing the balance between systemic inflammatory burden and host resilience, these indices may provide a more comprehensive framework than conventional models based solely on dosimetric and local factors.
+The Oxygenation–Nutritional–Inflammatory (ONI) index is an a priori biologically constructed composite biomarker integrating oxygen-carrying capacity, nutritional reserve, and systemic inflammatory burden. While its individual components have been associated with adverse outcomes in cancer patients—including the impact of tumor hypoxia and anemia on treatment response [
+13
+] and the prognostic relevance of composite inflammation–nutrition indices such as the C-reactive protein–to–albumin ratio [
+14
+]—their combined association with radiation-induced bone toxicity has not been investigated. By integrating oxygenation, nutritional, and inflammatory components of systemic host status, ONI may provide a more refined characterization of individual susceptibility to ORNJ and complement conventional dosimetric and dental factors in explaining inter-individual variability in risk.
+Therefore, the primary objective of this study was to evaluate whether pretreatment ONI was independently associated with ORNJ risk in patients with locally advanced nasopharyngeal carcinoma treated with definitive CCRT. A secondary objective was to characterize the ONI–ORNJ relationship within a multidimensional framework incorporating dosimetric, dental, and systemic host-related factors.
+Materials and methods
+Ethics approval and consent to participate
+This retrospective study was approved by the Institutional Review Board of Başkent University Faculty of Medicine (Approval No. DKA 19/39-b) and conducted in accordance with the Declaration of Helsinki and its subsequent amendments. Written informed consent was obtained from all patients prior to inclusion. All data were anonymized prior to analysis and handled in compliance with institutional and national regulations to ensure patient confidentiality. The study was conducted and reported in accordance with the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) guidelines (Supplementary Appendix 1) [
+15
+].
+Patients and study design
+This retrospective cohort study was conducted through a collaboration between the Departments of Radiation Oncology and Oral and Maxillofacial Surgery at Başkent University’s Adana Research and Treatment Center. The institutional database was screened for patients with locally advanced nasopharyngeal carcinoma (LA-NPC) treated with definitive CCRT between June 2010 and October 2021. The process of patient identification, eligibility assessment, and cohort derivation is summarized in Supplementary Figure S1. Among 417 patients assessed for eligibility, 119 were excluded: 7 because of missing hemoglobin, albumin, or C-reactive protein data; 8 because of missing dental or radiographic records; 4 because of prior malignancy; 1 because of direct mandibular tumor invasion; 9 because of systemic corticosteroid use within 30 days before treatment; 8 because of active immune-mediated or chronic inflammatory disease; 72 because of induction chemotherapy; and 10 because of hypofractionated radiotherapy. The final analytic cohort comprised 298 patients.
+Eligibility criteria
+Eligible patients were aged 18–80 years with a Karnofsky Performance Score ≥ 70 and histologically confirmed nonkeratinizing or undifferentiated nasopharyngeal carcinoma. All patients had locoregionally advanced disease (AJCC 8th edition: T3–4N0–3M0 or T1–4N1–3M0) and were treated with definitive CCRT, defined as receipt of at least one cycle of platinum-based chemotherapy administered concomitantly with radiotherapy. To ensure data completeness and uniform baseline assessment, only patients with available pre-treatment imaging (¹⁸F-FDG PET/CT, head and neck MRI, and chest CT), complete baseline hematological and biochemical profiles, and systematically documented pre- and post-treatment oral and dental examinations were included.
+Patients were excluded if they had incomplete clinical data (missing hemoglobin, albumin, or C-reactive protein values, or unavailable dental and radiographic records); a history of prior malignancy, previous systemic chemotherapy, or prior head and neck radiotherapy; direct mandibular tumor involvement or pre-existing ORNJ; or systemic corticosteroid use within 30 days prior to treatment initiation. To minimize confounding related to systemic inflammation, patients with active immune-related or chronic inflammatory conditions—including rheumatologic diseases, chronic renal or respiratory inflammatory disorders, viral hepatitis, or collagen vascular diseases—were excluded. In addition, to maintain treatment uniformity, patients who received induction chemotherapy or non-standard radiotherapy fractionation schedules (hyperfractionated or hypofractionated regimens) were not eligible for inclusion.
+Pre-treatment oral and dental evaluation
+Prior to initiation of CCRT, all patients underwent a comprehensive clinical and radiographic oral assessment, irrespective of symptomatic status, in accordance with established recommendations, including those of the American Dental Association (ADA) [
+16
+]., the Multinational Association of Supportive Care in Cancer/International Society of Oral Oncology (MASCC/ISOO) [
+17
+]., and evidence-based dental management strategies for patients undergoing cancer therapy [
+18
+]. All evaluations were performed by a single experienced oral and maxillofacial surgeon (E.S.) to ensure inter-examiner consistency. The standardized assessment included high-resolution panoramic imaging and detailed intraoral examination encompassing dental status (carious lesions, residual roots, defective restorations), periodontal condition (probing depth, clinical attachment loss, bleeding on probing), and identification of odontogenic infectious foci [
+17
+,
+18
+]., as well as evaluation of mucosal integrity, oral hygiene status, and tooth mobility. Teeth with a poor long-term prognosis—defined as irreversible caries extending to the gingival margin, non-restorable structural defects, advanced periodontal disease (probing depth > 5 mm), or severe erosive bone loss—were scheduled for extraction prior to RT [
+18
+]. Only mandibular teeth extracted before RT were included in the present analysis, ensuring anatomical consistency with the study endpoint, as all cases of ORNJ occurred in the mandible. All procedures were performed using atraumatic techniques with primary closure whenever feasible to facilitate optimal healing, whereas teeth not meeting extraction criteria were preserved through appropriate restorative or endodontic interventions. Following dental interventions, a 10–14-day interval was observed before initiation of CCRT to allow adequate mucosal healing while avoiding unnecessary delays in oncologic treatment (4).
+Treatment protocol
+All patients were treated with simultaneous integrated boost IMRT (SIB-IMRT) using advanced treatment planning systems, as previously described [
+19
+]. Target volume delineation was performed using a multimodality imaging approach, incorporating pre-treatment co-registered CT, ¹⁸F-FDG PET/CT, and/or MRI of the nasopharyngeal primary tumor and the entire neck region. Target delineation and dose prescription were conducted in accordance with institutional protocols and internationally accepted radiotherapy guidelines applicable during the study period, including ICRU Report 83 and established IMRT-based treatment frameworks for nasopharyngeal carcinoma [
+19
+–
+21
+]. The prescribed doses to the planning target volumes (PTVs) were 70 Gy for high-risk, 59.4 Gy for intermediate-risk, and 54 Gy for low-risk regions, delivered in 33 fractions over 6.5 weeks (5 fractions per week).
+Concurrent chemotherapy was planned as three cycles of cisplatin (80 mg/m²) administered every 21 days during RT. Following completion of CCRT, patients were scheduled to receive two additional cycles of cisplatin plus 5-fluorouracil every 21 days as adjuvant chemotherapy. Supportive care, including antiemetic prophylaxis, nutritional support, and symptomatic management, was provided throughout treatment according to institutional standards.
+Laboratory assessments and ONI index calculation
+To evaluate baseline systemic host status, hematological and biochemical parameters were obtained on the first day of CCRT, prior to administration of the initial treatment dose. Serum albumin (ALB), C-reactive protein (CRP), and hemoglobin (Hb) levels were measured using standardized automated analyzers at the institutional central laboratory operating under international quality control standards. Peripheral venous blood samples were collected following an overnight fast to minimize potential postprandial variation.
+The Oxygenation–Nutritional–Inflammatory (ONI) index, a composite biomarker reflecting oxygen-carrying capacity, nutritional reserve, and systemic inflammatory burden, was calculated using the following formula:
+\documentclass[12pt]{minimal}
+                                                  \usepackage{amsmath}
+                                                  \usepackage{wasysym}
+                                                  \usepackage{amsfonts}
+                                                  \usepackage{amssymb}
+                                                  \usepackage{amsbsy}
+                                                  \usepackage{mathrsfs}
+                                                  \usepackage{upgreek}
+                                                  \setlength{\oddsidemargin}{-69pt}
+                                                  \begin{document}$$\begin{aligned}ONI\;&=Hemoglobin\:(g/dL)\:\times\:\:Albumin\:(g/dL)\:/\:C\\&-reactive\:protein\:(mg/L)\end{aligned}$$\end{document}
+The ONI formula was prespecified on the basis of biological rationale rather than derived through empirical optimization within the present cohort. Hemoglobin and albumin were multiplicatively combined to reflect complementary facets of systemic reparative capacity—namely, oxygen-carrying capacity and nutritional reserve—whereas C-reactive protein (CRP) was incorporated in the denominator, consistent with the hypothesis that elevated systemic inflammatory burden would antagonize these favorable host characteristics. Equal implicit weighting was employed to ensure that the index remained parsimonious and clinically interpretable and to preclude data-driven coefficient estimation.
+ONI was incorporated into subsequent clinico-dosimetric analyses as a continuous variable to evaluate its independent association with the risk of ORNJ.
+Follow-up oral examination and ORNJ assessment
+After completion of CCRT, patients were followed according to the institutional head and neck cancer surveillance protocol, with clinical evaluations every 3 months during the first 2 years, every 6 months during years 3–5, and annually thereafter, or more frequently when clinically indicated. Follow-up oral and dental examinations were conducted in accordance with the baseline assessment protocol, and each scheduled visit included a comprehensive examination of the oral cavity and mandible. Patients with suspected ORNJ or other clinically significant dental complications underwent further evaluation by the oral and maxillofacial surgery service. Panoramic radiography and/or computed tomography were performed when clinically indicated; routine imaging surveillance specifically for asymptomatic ORNJ was not undertaken.
+ORNJ was defined as exposed irradiated bone, or bone detectable through an intraoral or extraoral fistula, persisting for at least 3 months in the absence of residual, recurrent, or metastatic tumor [
+1
+,
+2
+]. Diagnosis was established through combined clinical evaluation and radiological confirmation. In the present cohort, all ORNJ events involved the mandible, and no cases of maxillary osteoradionecrosis were identified. Accordingly, only mandibular teeth extracted before RT were included in the dental analyses. ORNJ severity was classified according to the Notani classification system based on the anatomical extent of mandibular involvement [
+22
+]: Stage I, disease confined to the alveolar bone; Stage II, involvement extending above the inferior alveolar canal; and Stage III, involvement extending below the inferior alveolar canal and/or associated with pathological fracture, cutaneous fistula, or extensive bone destruction. For statistical analysis, ORNJ was treated as a binary outcome (present vs. absent).
+Statistical analysis
+The primary endpoint was the occurrence of ORNJ, analyzed as a binary outcome. The primary objective was to evaluate the association between pretreatment ONI and ORNJ risk, with ONI modeled continuously. Categorical variables are presented as counts and percentages, and continuous variables as mean ± standard deviation (SD). Between-group comparisons were performed using the Student’s t-test or Mann–Whitney U test for continuous variables and the chi-square test or Fisher’s exact test for categorical variables, as appropriate. Logistic regression was selected because the study aimed to evaluate associations between baseline variables and ORNJ occurrence rather than the timing of ORNJ onset. Univariable logistic regression analyses were conducted to assess associations between individual variables and ORNJ, followed by multivariable logistic regression to estimate the independent associations of ONI and prespecified clinical variables with ORNJ.
+To minimize overfitting in the context of a limited number of events, the multivariable model was restricted to a parsimonious set of clinically relevant variables, including ONI, mandibular mean dose, number of extracted teeth, and smoking status. ONI was modeled as a continuous variable, with effect estimates expressed per unit increase, and all continuous variables were retained in their original form without categorization to preserve statistical power and avoid information loss. Because hemoglobin, albumin, and C-reactive protein are components of ONI, they were not entered separately into the model to avoid structural collinearity. Nonlinearity in the association between ONI and ORNJ risk was explored using penalized logistic regression with restricted cubic splines (3 knots at default quantiles), with adjusted predicted probabilities derived via marginal standardization. For descriptive purposes, ONI was additionally categorized into tertiles, which were not included in multivariable analyses. Potential effect modification was assessed using interaction terms between ONI and selected clinical variables (mandibular mean dose and number of extracted teeth), with continuous variables mean-centered and interactions evaluated using likelihood ratio tests. Mandibular mean dose was selected as the representative dosimetric covariate for the regression analyses because the study was not designed to compare the prognostic performance of different dosimetric metrics, and inclusion of multiple highly correlated mandibular dose variables was avoided. Penalized modeling approaches yielded consistent results, supporting the robustness of the findings. Model calibration was assessed using the Hosmer–Lemeshow goodness-of-fit test. All statistical analyses were performed using IBM SPSS Statistics (version 26.0; IBM Corp., Armonk, NY, USA) and R software (version 4.5.1; R Foundation for Statistical Computing, Vienna, Austria). All tests were two-sided, and
+p
+< 0.05 was considered statistically significant.
+Results
+Baseline characteristics
+Of 417 patients assessed for eligibility, 119 were excluded according to the prespecified eligibility criteria, leaving 298 patients in the final analysis. The principal reasons for exclusion are summarized in Supplementary Figure S1. During follow-up, 25 patients (8.4%) developed ORNJ, and all cases were confined to the mandible. All patients completed the planned radiotherapy course. Regarding concurrent chemotherapy compliance, 209 patients (70.1%) completed all three planned concurrent cisplatin cycles, whereas 89 patients (29.9%) received two cycles. Completion of all three cycles was comparable between patients who developed ORNJ and those who did not (68.0% vs. 70.3%, respectively;
+P
+= 0.802). Baseline characteristics stratified by ORNJ status are summarized in Table
+1
+. Patients who developed ORNJ exhibited a higher number of extracted teeth (5.8 ± 2.3 vs. 3.6 ± 1.9,
+p
+< 0.001) and a greater mandibular mean radiation dose (53.9 ± 6.2 Gy vs. 33.1 ± 9.3 Gy,
+p
+< 0.001). In contrast, ONI values were significantly lower in the ORNJ group (4.58 ± 1.96 vs. 10.03 ± 4.90,
+p
+< 0.001). Smoking was more prevalent among patients who developed ORNJ (88.0% vs. 62.3%,
+p
+= 0.018), whereas other demographic and tumor-related variables were not significantly different between groups.
+Table 1. Baseline characteristics according to ORNJ status
+Variable
+ORNJ (n = 25)Mean ± SD / n (%)
+No ORNJ (n = 273)Mean ± SD / n (%)
+p-value
+Test
+Demographic factors
+Age, years
+52.6 ± 14.8
+54.7 ± 13.2
+0.58
+Mann–Whitney U
+Male sex, n (%)
+15 (60.0)
+183 (67.0)
+0.49
+Fisher’s exact
+Smoking, n (%)
+22 (88.0)
+170 (62.3)
+0.018
+Fisher’s exact
+Alcohol use, n (%)
+11 (44.0)
+112 (41.0)
+0.82
+Fisher’s exact
+Diabetes, n (%)
+3 (12.0)
+54 (19.8)
+0.44
+Fisher’s exact
+Tumor characteristics
+T stage, n (%)
+T1-2
+5 (20.0)
+64 (23.4)
+0.76
+T3-4
+20 (80.0)
+209 (76.6)
+Fisher’s exact
+N stage
+N0-1
+6 (24.0)
+64 (23.4)
+0.85
+Fisher’s exact
+N2-3
+19 (76.0)
+209 (76.6)
+Dental factors
+Number of extracted teeth
+5.8 ± 2.3
+3.6 ± 1.9
+< 0.001
+Student’s t-test
+Periodontal disease, n (%)
+23 (92.0)
+221 (81.0)
+0.21
+Fisher’s exact
+Dosimetric factor
+Mandibular mean dose, Gy
+53.9 ± 6.2
+33.1 ± 9.3
+< 0.001
+Student’s t-test
+Biomarker
+ONI index
+4.58 ± 1.96
+10.03 ± 4.90
+< 0.001
+Student’s t-test
+Abbreviations: ORNJ osteoradionecrosis of the jaw, ONI Oxygenation–Nutritional–Inflammatory index, SD standard deviation
+Regression analyses
+In univariable logistic regression analyses (Table
+2
+), smoking, number of extracted teeth, mandibular mean dose, and ONI were significantly associated with ORNJ risk. In the multivariable model, the number of extracted teeth (OR 1.38, 95% CI 1.12–1.70;
+p
+= 0.002), mandibular mean dose (OR 1.23 per Gy, 95% CI 1.13–1.34;
+p
+< 0.001), and ONI (OR 0.88 per unit increase, 95% CI 0.78–0.99;
+p
+= 0.036) remained independently associated with ORNJ. Smoking was not statistically significant after adjustment. The direction and magnitude of the ONI effect were consistent across modeling approaches, supporting the robustness of the observed association.
+Table 2. Univariable and multivariable logistic regression analyses for ORNJ
+Variable
+Univariable OR (95% CI)
+p-value
+Multivariable OR (95% CI)
+p-value
+Age (per year)
+0.99 (0.96–1.02)
+0.58
+—
+—
+Male sex
+0.75 (0.32–1.75)
+0.50
+—
+—
+Smoking
+3.95 (1.20–13.0)
+0.024
+2.62 (0.74–9.25)
+0.14
+Alcohol use
+1.10 (0.48–2.55)
+0.81
+—
+—
+Diabetes
+0.55 (0.16–1.90)
+0.34
+—
+—
+T stage (T3–4 vs. T1–2)
+0.42 (0.18–0.96)
+0.040
+—
+—
+N stage (N2–3 vs. N0–1)
+0.93 (0.36–2.40)
+0.88
+—
+—
+Number of extracted teeth (per tooth)
+1.55 (1.30–1.85)
+< 0.001
+1.38 (1.12–1.70)
+0.002
+Periodontal disease
+2.10 (0.45–9.80)
+0.34
+—
+—
+Mandibular mean dose (per Gy)
+1.27 (1.19–1.36)
+< 0.001
+1.23 (1.13–1.34)
+< 0.001
+ONI (per unit increase)
+0.82 (0.74–0.90)
+< 0.001
+0.88 (0.78–0.99)
+0.036
+Logistic regression models were used to evaluate univariable and multivariable associations with ORNJ. Continuous variables were analyzed per unit increase. To preserve statistical power and avoid arbitrary categorization, ONI was modeled as a continuous variable. Hemoglobin, albumin, and C-reactive protein were not included as separate covariates due to their incorporation within the ONI index. To minimize overfitting given the limited number of ORNJ events, the multivariable model was restricted to a parsimonious set of clinically relevant variables, including ONI, mandibular mean dose, number of extracted teeth, and smoking status. Variables not retained in the multivariable model are indicated by em dashes (—). No evidence of problematic multicollinearity was observed among variables included in the final modelAbbreviations: ORNJ osteoradionecrosis of the jaw, OR odds ratio, CI confidence interval, ONI Oxygenation–Nutritional–Inflammatory index
+ONI and ORNJ risk
+The association between ONI and ORNJ risk is illustrated in Fig.
+1
+. When categorized into tertiles, ORNJ incidence decreased progressively with increasing ONI levels (17.2%, 6.1%, and 2.0% across ascending tertiles;
+p
+< 0.001) (Fig.
+1
+A). In continuous analyses, penalized logistic regression demonstrated a consistent inverse association, with lower ONI values corresponding to higher predicted probabilities of ORNJ (Fig.
+1
+B). This pattern was further supported by restricted cubic spline analysis, which demonstrated a monotonic inverse relationship between ONI and ORNJ risk (Supplementary Figure S2). Given the limited number of events, spline-based estimates should be interpreted cautiously and considered hypothesis-generating.
+Fig. 1
+Association between ONI and osteoradionecrosis of the jaw (ORNJ).
+A
+Observed incidence of ORNJ across ONI tertiles. Error bars denote 95% confidence intervals calculated using the Wilson method. Percentages reflect the observed incidence within each tertile.
+B
+Adjusted predicted probability of ORNJ across the range of ONI values derived from penalized multivariable logistic regression. The curve represents marginal standardized predictions, and the shaded area indicates 95% confidence intervals. Rug marks along the x-axis represent the distribution of observed ONI values
+Exploratory interaction analyses
+No statistically significant interaction was observed between ONI and mandibular mean dose (
+p
+= 0.304). A modest interaction between ONI and the number of extracted teeth was identified (
+p
+= 0.046); however, given the limited number of events and the exploratory nature of these analyses, this finding should be interpreted cautiously and considered hypothesis-generating (Supplementary Table S2).
+Discussion
+In this cohort of patients with LA-NPC treated with definitive CCRT, the ONI index was independently associated with the risk of ORNJ, with lower values corresponding to a higher probability of disease. This association was consistent across modeling approaches and was maintained when ONI was analyzed as a continuous variable, demonstrating a progressive increase in ORNJ risk with decreasing ONI levels. In addition to ONI, established local factors—namely mandibular mean radiation dose and the number of extracted teeth— remained independently associated with ORNJ. Although patients who developed ORNJ exhibited a greater burden of pre-treatment tooth loss, this factor did not retain independent significance after adjustment. No statistically significant interaction was observed between ONI and mandibular dose, while a modest interaction with extraction burden was identified and should be interpreted cautiously. Collectively, these findings suggest that systemic host-related factors, as captured by ONI, may contribute to inter-individual variability in ORNJ susceptibility beyond conventional dosimetric and dental determinants.
+The observed association between ONI and ORNJ risk can be interpreted within the framework of radiation-induced tissue injury and impaired reparative capacity. As a composite index, ONI integrates key biological determinants of tissue resilience. Hemoglobin reflects oxygen-carrying capacity, and reduced levels may promote tissue hypoxia, thereby impairing angiogenesis and wound healing in irradiated tissues [
+23
+]. Albumin serves as a surrogate marker of nutritional status and systemic protein reserve, both of which are essential for fibroblast function, extracellular matrix turnover, and tissue regeneration [
+24
+]. In contrast, elevated C-reactive protein reflects a state of systemic inflammation associated with endothelial dysfunction, microvascular compromise, and sustained radiation-induced tissue injury responses [
+2
+,
+25
+]. Consistent with these mechanisms, clinical studies in LA-NPC and related head and neck cancer cohorts have demonstrated that low pretreatment hemoglobin, increased systemic inflammatory burden, and CRP- and albumin-based composite indices are associated with a higher risk of radiation-related oral complications, including ORNJ and post-treatment tooth loss [
+26
+–
+29
+]. In irradiated mandibular tissues, these processes may converge to impair vascular integrity, disrupt bone remodeling, and reduce mucosal and osseous healing capacity, thereby predisposing to the development of ORNJ [
+30
+].
+In this biologically grounded framework, the inverse relationship between ONI and ORNJ risk suggests that systemic host status may modulate the physiological threshold at which irradiated mandibular tissues transition from subclinical injury to overt necrosis. Rather than acting as direct mediators of local fibrogenic signaling, the components of ONI can be interpreted as integrated indicators of a host milieu characterized by chronic inflammation, impaired oxygenation, and reduced nutritional reserve—factors that collectively compromise microvascular integrity and tissue repair capacity. This interpretation is supported by emerging clinical evidence in LA-NPC and related head and neck cancer cohorts, in which pretreatment anemia and elevated systemic inflammatory burden have been associated with increased radiation-related morbidity [
+31
+–
+33
+]. In parallel, the predictive performance of composite indices such as GLUCAR, CARWL, and the Valero’s host index further reinforces the concept that radiation-induced tissue injury reflects a broader systemic vulnerability rather than an isolated site-specific process [
+27
+–
+29
+]. Notably, the persistence of the ONI effect after adjustment for mandibular radiation dose and extraction burden indicates that systemic host-related factors contribute an independent dimension to ORNJ risk. While local trauma, particularly dental extraction, remains a well-recognized precipitating event, its association with ORNJ appears to be modified by the magnitude of mandibular radiation exposure [
+26
+]. Collectively, these observations support a multidimensional model of ORNJ pathogenesis in which systemic host status and local tissue injury interact to determine clinical outcomes, consistent with contemporary concepts of radiation-induced fibroatrophic injury [
+2
+].
+Within the evolving landscape of systemic inflammation–based biomarkers in head and neck oncology, hematologic and composite indices are increasingly being explored as indicators of host-related susceptibility to treatment toxicity. Emerging evidence in LA-NPC suggests that such markers may be associated with radiation-induced oral complications, including ORNJ [
+27
+–
+29
+]. However, these approaches—including studies evaluating hemoglobin-based markers, hemoglobin-to-platelet ratios, and composite indices such as pan-immune–inflammation value (PIV), GLUCAR, CARWL, and other host-based indices—often rely on heterogeneous endpoints and categorization strategies that may obscure the continuous nature of biological risk [
+27
+–
+29
+,
+34
+–
+36
+].
+In contrast, the present study evaluates ONI in relation to a clinically well-defined endpoint—ORNJ—and models this relationship as a continuous variable, thereby preserving the granularity of the biological signal and mitigating information loss associated with data-driven thresholds. This distinction is particularly relevant given the multifactorial and nonlinear nature of radiation-induced tissue injury, in which systemic and local determinants interact across a spectrum of susceptibility rather than within discrete categories. Importantly, this analytical approach aligns with established methodological principles emphasizing the retention of continuous predictors and appropriate control of model complexity, particularly in settings with limited event counts, where arbitrary categorization and overfitting may lead to unstable or biased estimates [
+37
+,
+38
+]. Accordingly, our findings extend the current literature by demonstrating that a parsimonious composite index integrating oxygenation, nutritional status, and inflammatory burden is independently associated with ORNJ risk after adjustment for conventional dosimetric and dental factors. While direct comparisons between indices were beyond the scope of the present analysis, the conceptual alignment of these findings with existing host-based models supports the broader premise that systemic vulnerability represents a critical, yet under-integrated, dimension of radiation toxicity risk stratification.
+In support of these findings, exploratory categorical analyses demonstrated a stepwise decrease in ORNJ incidence across increasing ONI tertiles, with rates declining from 17.2% in the lowest tertile to 2.0% in the highest (
+p
+< 0.001). While these results should be interpreted as descriptive, they provide clinically intuitive corroboration of the observed inverse association and may facilitate risk communication in clinical settings. However, such categorization inherently simplifies the underlying biological gradient and may result in loss of information. Accordingly, the continuous modeling framework remains the most appropriate representation of the ONI–ORNJ relationship.
+From a clinical standpoint, the observed independent association between pretreatment ONI and the risk of ORNJ suggests that systemic host status may constitute an additional axis of susceptibility not fully captured by mandibular dosimetry and dental parameters. Given the retrospective, single-center nature of the present investigation and the limited number of ORNJ events, ONI should not, at this stage, be regarded as a validated clinical prediction instrument or used as a basis for therapeutic decision-making. Nonetheless, should these findings be corroborated through external validation, ONI may ultimately complement established dosimetric and dental risk factors within future risk-stratification frameworks and facilitate the identification of patients who might benefit from intensified preventive dental management and post-treatment surveillance.
+Several limitations of this study merit consideration. First, the retrospective, single-center design renders the analysis susceptible to selection bias and residual confounding. Second, the limited number of ORNJ events may have compromised the stability of the multivariable estimates and heightened the risk of model overfitting. Specifically, with 25 ORNJ events and four variables included in the multivariable model, the nominal events-per-variable ratio was approximately 6.25, below the conventional rule-of-thumb of 10 [
+37
+,
+39
+]. Consequently, the adjusted estimates may be vulnerable to coefficient instability, sparse-data bias, and overfitting, potentially leading to overestimation of the magnitude of the observed associations. Third, as most excluded patients received induction chemotherapy, the present findings are principally applicable to individuals treated with definitive CCRT without induction therapy and may not be directly generalizable to populations receiving induction chemotherapy. Fourth, although baseline dental variables, including the number of extracted teeth and the presence of periodontal disease, were available, more granular dental information—including the timing of dental extractions, healing interval before radiotherapy, post-radiotherapy extractions, oral hygiene status, denture use, periodontal disease severity, and exact socket-level concordance between individual pre-radiotherapy extraction sites and subsequent ORNJ lesions—was not consistently available because of the retrospective study design and therefore could not be systematically evaluated. In addition, because radiological imaging was performed when clinically indicated rather than routinely in asymptomatic patients, subclinical or very early-stage ORNJ may have been underdetected. Residual confounding attributable to other incompletely characterized clinical factors, including comorbidities and medication use, also cannot be excluded. Fifth, ONI was intentionally assessed at the initiation of CCRT to characterize the patient’s baseline host biological status before treatment-related physiological changes occurred. Nevertheless, ONI was measured at a single pretreatment time point and therefore may not capture dynamic fluctuations in systemic inflammatory and nutritional status during or following therapy. Longitudinal assessment of ONI at multiple time points may provide additional insight into temporal changes in host vulnerability and ORNJ risk. Sixth, while salient clinical and dosimetric variables—including mandibular mean dose, number of extracted teeth, and smoking status—were incorporated into the multivariable model, residual confounding from unmeasured factors such as oral hygiene practices, comorbidities, and medication use cannot be excluded. Seventh, the lack of external validation constrains the generalizability and immediate clinical applicability of ONI. Finally, although an association between ONI and ORNJ risk was observed, the underlying biological mechanisms linking systemic host status to localized radiation-induced mandibular injury remain incompletely elucidated and warrant further investigation in mechanistic and prospective clinical studies.
+Conclusions
+In this cohort of patients with LA-NPC treated with definitive CCRT, ONI was independently associated with ORNJ risk, with lower values linked to a higher likelihood of disease. Modeled as a continuous variable, ONI captured inter-individual variability beyond established dosimetric and dental factors. These findings support a multidimensional risk framework integrating systemic host-related characteristics with local tissue determinants in ORNJ. Although the retrospective design, limited event count, and absence of external validation warrant cautious interpretation, ONI may merit further evaluation as a complementary host-related biomarker in future ORNJ risk-stratification studies.
+Supplementary Information
+Supplementary Material 1.

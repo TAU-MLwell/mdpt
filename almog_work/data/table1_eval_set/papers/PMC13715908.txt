@@ -1,0 +1,482 @@
+Introduction
+Primary open-angle glaucoma (POAG) and Alzheimer's disease (AD) are chronic, age-related neurodegenerative disorders that impose a substantial and growing global health burden.
+1
+,
+2
+Although traditionally conceptualized as distinct entities affecting the visual and central nervous systems, respectively, accumulating evidence suggests that they may share overlapping pathogenic mechanisms, including progressive neuronal loss, axonal degeneration, mitochondrial dysfunction, and dysregulated proteostasis.
+3
+,
+4
+These commonalities have established the retina as a highly accessible, noninvasive window into central neurodegeneration. Optical coherence tomography (OCT) has emerged as a cornerstone modality for in vivo quantification of retinal neurodegeneration.
+5
+In POAG, structural damage is classically characterized by thinning of the peripapillary retinal nerve fiber layer (pRNFL) and the macular ganglion cell layer (GCL), reflecting the loss of retinal ganglion cell axons and somas, respectively.
+6
+,
+7
+However, these changes are typically interpreted using global or broad sectoral thickness metrics. Such approaches inherently average out complex spatial information, potentially obscuring disease-specific patterns of topographical vulnerability and limiting their specificity in differentiating glaucomatous optic neuropathy from other etiologies.
+In parallel, retinal structural alterations in nonglaucomatous central and vascular conditions, such as AD and carotid artery stenosis (CAS), have garnered increasing interest. Some studies report thinning of the pRNFL and inner retinal layers in AD.
+8
+,
+9
+Those retinal changes may not manifest as diffuse global atrophy but rather as region-specific alterations, potentially linked to trans-synaptic degeneration along the visual pathway or differential susceptibility to metabolic stress.
+8
+,
+10
+Similarly, chronic cerebral hypoperfusion observed in CAS introduces ischemia-induced neuronal injury.
+11
+,
+12
+Given the retina's profound metabolic demand,
+13
+sustained reductions in ocular perfusion may lead to preferential vulnerability of the macula, which houses the highest density of ganglion cells.
+14
+Nevertheless, the precise spatial characteristics of retinal damage in these neurodegenerative and ischemic conditions remain incompletely defined, particularly when contrasted directly with glaucomatous processes.
+A fundamental limitation across current diagnostic paradigms is the predominant reliance on absolute thickness measurements, which fail to capture intraeye spatial relationships and heterogeneity. Physiologically, the pRNFL exhibits a characteristic “double-hump” profile, with thicker vertical bundles and thinner horizontal regions.
+15
+Deviations from this precise spatial architecture may provide critical insights into distinct pathophysiological mechanisms. Quantitative descriptors of spatial variation, such as asymmetry indices, dispersion metrics, and intersectoral differences, offer a complementary analytical framework. By moving beyond conventional global averages toward a more nuanced, spatially informed characterization, these metrics may enhance sensitivity to focal changes while substantially improving diagnostic specificity across overlapping disease entities.
+Direct comparisons of topographical and spatial heterogeneity patterns across POAG, AD, and CAS remain scarce. Elucidating whether these disorders exhibit distinct anatomic “signatures” on OCT could address a major clinical challenge: differentiating true glaucomatous optic neuropathy from central neurodegenerative or chronic ischemic damage, particularly in ambiguous or normal-tension presentations. Therefore, the present study aims to systematically characterize and contrast the spatial patterns of inner retinal alterations across POAG, AD, and CAS cohorts. By leveraging both conventional thickness parameters and dispersion-based OCT metrics, we aimed to evaluate whether spatial OCT patterns could provide complementary anatomic information for differential diagnosis.
+Methods
+Study Setting and Participants
+This multicenter cross-sectional analysis was conducted within an ongoing observational study designed to investigate retinal structural alterations in aging-related ocular, neurodegenerative, and vascular diseases.
+16
+–
+18
+Participants were recruited from outpatient clinics, inpatient departments, and community screening settings across five tertiary medical centers and three community health service centers between November 2020 and January 2025. The present study analyzed baseline ophthalmic and OCT data only. The study protocol was approved by the Ethics Committee of the Affiliated People's Hospital of Ningbo University (No. 2021(066)), and all participants provided written informed consent in accordance with the Declaration of Helsinki. The observational study was not prospectively registered in a public study registry.
+In the current study, age- and sex-matched healthy elderly individuals, as well as patients with POAG, AD, and infarction-free CAS, were included. All enrolled participants underwent a comprehensive ophthalmic examination within a single day, which included best-corrected visual acuity (BCVA) testing, slit-lamp examination, ocular fundus examination, and OCT. Healthy controls and patients with POAG underwent additional ultrasound biomicroscopy (UBM), intraocular pressure (IOP) measurement, and visual field testing.
+Diagnostic and Exclusion Criteria
+Diagnostic criteria were based on established disease-specific guidelines and our relevant prior studies,
+16
+–
+18
+as detailed below. The diagnoses were defined as follows: (1) patients with POAG were diagnosed according to the American Academy of Ophthalmology Preferred Practice Pattern guidelines.
+19
+An open anterior chamber angle was defined as Shaffer grade ≥2 in at least three quadrants, without evidence of secondary angle-closure mechanisms. A confirmed diagnosis required an open anterior chamber angle and the presence of at least two of the following three criteria: elevated IOP, optic disc damage (cup-to-disc ratio alteration on fundus photography or pRNFL thinning on OCT), and glaucomatous visual field defects. Glaucoma severity was assessed using standard automated perimetry indices. Visual field mean deviation (MD) and pattern standard deviation were recorded for POAG eyes with reliable visual field tests. POAG severity was categorized according to MD as mild (MD > −6 dB), moderate (−12 dB < MD ≤ −6 dB), or severe (MD ≤ −12 dB). (2) Patients with AD were diagnosed based on the National Institute on Aging–Alzheimer's Association biological framework. A diagnosis required a clinical syndrome of dementia, a Montreal Cognitive Assessment score of <23, and biomarker evidence of AD pathology. All participants with AD underwent plasma Aβ42/Aβ40 ratio and p-tau181 testing. In a small subset of participants, additional p-tau217 testing or clinically available amyloid positron emission tomography (PET) imaging using
+18
+F-florbetapir was used as supportive evidence. Amyloid PET results, when available, were based on routine clinical visual interpretation as amyloid-positive or amyloid-negative. (3) Patients with CAS were diagnosed primarily via carotid duplex ultrasound. Inclusion required the presence of unilateral stenosis >70% or total occlusion, without evidence of cerebral infarction. In addition, age- and sex-matched elderly individuals with no clinical evidence of ophthalmic or neurologic diseases following the aforementioned examinations were included as controls.
+All diagnoses were independently adjudicated by at least two experienced specialists in ophthalmology (S.Q., J.Z., N.Z., X.H., and Q.L.) or neurology (L.C. and B.W.), as appropriate. Discrepancies were resolved through consensus or consultation with a third senior specialist (Q.L. or B.W.). Participants were excluded if they had concomitant neurologic disorders or vision-impairing ocular diseases that could affect OCT acquisition or retinal layer segmentation. These included visually significant cataract affecting fundus or OCT assessment, diabetic retinopathy, age-related macular degeneration, epiretinal membrane, vitreomacular traction, macular edema, retinal vascular occlusion, high myopia–related maculopathy, and other optic nerve or macular diseases unrelated to the target diagnosis. These conditions were identified through slit-lamp examination, dilated fundus examination, fundus photography when available, and review of macular OCT B-scans. Neurologic exclusions included cerebral infarction, other neurodegenerative disorders, intracranial tumors, demyelinating disease, and other conditions involving the visual pathway.
+OCT Imaging and Analysis
+All enrolled participants underwent OCT scanning using the Spectralis OCT system (Heidelberg Engineering GmbH, Heidelberg, Germany) equipped with HEYEX 2 software (version 6.16.11). This system employs a superluminescent diode light source (center wavelength: 870 nm) operating at a scanning speed of 40,000 A-scans per second. Scans were performed in both eyes utilizing proprietary active eye-tracking technology to minimize motion artifacts. All eligible eyes that met the image quality criteria and had no exclusionary ocular comorbidities were included in the primary analysis.
+For the optic nerve head (ONH) assessment, pRNFL thickness was acquired and automatically segmented using a standard circular scan (3.45-mm diameter) centered on the ONH. This scan consisted of a single high-density B-scan (768 A-scans) averaged from 100 consecutive images via the automatic real-time (ART) function (ART = 100) to ensure maximal signal quality. For the macular assessment, the posterior pole asymmetry analysis protocol was utilized to acquire a dense volume scan spanning a 30° × 25° area (61 horizontal B-scans, 768 A-scans per B-scan, ART ≥15). Using the built-in software, the average GCL thickness was automatically segmented and measured within a 1- to 6-mm diameter annulus. This area was partitioned into superior, temporal, inferior, and nasal subregions according to the standard Early Treatment Diabetic Retinopathy Study grid (
+Fig. 1
+).
+Figure 1.
+Flowchart of participant enrollment, OCT quality control, and imaging protocol. (
+A
+) Participant recruitment and OCT quality control process. Of the 1691 participants undergoing OCT assessment, 642 (38.0%) underwent immediate repeat acquisition because the initial scan was considered suboptimal. Participant-level exclusions are shown according to the primary reason for exclusion. Among participants with concomitant ocular diseases, 84 had persistently inadequate OCT image quality attributable to the ocular condition, whereas 62 had adequate OCT image quality but were excluded because of the ocular disease itself. An additional 22 participants had persistently inadequate OCT image quality unrelated to ocular comorbidity. Thus, 106 participants were completely excluded for image quality–related reasons. Among the 1380 retained participants, a further 112 individual eyes were excluded, including 65 because of ocular condition–related inadequate image quality, 43 because of other ocular diseases despite adequate image quality, and 4 because of inadequate image quality unrelated to ocular comorbidity. (
+B
+) Representative OCT scanning protocols and automated segmentation of the pRNFL and macular GCL.
+Multi-panel figure: (A) flowchart of 1,691 recruited participants, exclusions, and eligible eyes for O C T analysis (B) fundus images with scan circles and O C T scans of the p R N F L and G C L.
+To comprehensively evaluate the spatial patterns and heterogeneity of structural alterations, several secondary parameters were derived from the primary sectoral measurements. The GCL/pRNFL ratio was calculated globally and for each corresponding sector by dividing the GCL thickness by the pRNFL thickness. This exploratory metric was used to describe the relative balance between macular GCL and peripapillary pRNFL involvement across disease groups, interpreted as a descriptive metric rather than a validated standalone diagnostic marker. To quantify sectoral asymmetry, two derived indices were calculated from the four quadrant thickness measurements for both pRNFL and GCL. The vertical asymmetry index (VAI) was defined as the absolute difference between the superior and inferior sectors, whereas the horizontal asymmetry index (HAI) was defined as the absolute difference between the temporal and nasal sectors, calculated from the same OCT-derived sectoral measurements. Furthermore, to assess intraeye spatial variability, two dispersion metrics were calculated across the four quadrants for both pRNFL and GCL. The maximum–minimum difference (Max–Min) was defined as the absolute difference, in micrometers, between the thickest and thinnest quadrant: Max–Min = maximum sectoral thickness − minimum sectoral thickness. The coefficient of variation (CV) was defined as the standard deviation of the four sectoral thicknesses divided by the global average.
+All OCT scans underwent quality control according to OSCAR-IB criteria and APOSTEL recommendations. For Heidelberg Spectralis scans, a minimum image quality score of >15 dB was required. Scans were further assessed for correct centration, absence of relevant blink or motion artifacts, and reliable automated segmentation of the pRNFL and GCL boundaries. When the initial acquisition was suboptimal, scans were reacquired when possible, and the highest-quality eligible scan was selected for analysis. Segmentation outputs were visually reviewed by trained investigators, and scans with unresolved segmentation errors affecting the measured regions were excluded. Overall, 642 of 1691 participants (38.0%) underwent repeat OCT acquisition because of suboptimal initial image quality. Image quality–related exclusions included both persistent inadequate image quality attributable to ocular conditions and inadequate image quality unrelated to ocular comorbidity. Participants or eyes with adequate image quality but exclusionary ocular diseases were classified separately and were not considered image quality failures.
+Statistical Analysis
+Continuous variables were assessed for normality using the Shapiro–Wilk test and quantile–quantile plots, and baseline characteristics were summarized as mean ± standard deviation, median [interquartile range], or count (percentage), as appropriate. Group differences in baseline characteristics were assessed using analysis of variance, the Kruskal–Wallis test, or the χ
+2
+test.
+Eye-level OCT comparisons were performed using generalized estimating equations with an exchangeable working correlation matrix to account for intereye correlation within participants. Multivariable models were adjusted for age, sex, hypertension, diabetes, dyslipidemia, and OCT image quality score. For pairwise comparisons of OCT-derived metrics,
+P
+values from these models were adjusted for multiple testing using the Benjamini–Hochberg false discovery rate method. Reported
+P
+values for OCT group comparisons were false discovery rate–adjusted, with adjusted
+P
+< 0.05 considered statistically significant.
+Univariate receiver operating characteristic (ROC) analyses were performed to evaluate the apparent discriminative ability of individual OCT metrics for distinguishing POAG from healthy controls (HCs), AD, and CAS. Because disease classification was defined at the participant level, OCT variables were summarized as participant-level features before ROC analysis. For each OCT metric, the bilateral mean was used when both eyes were available; when only one eligible eye was available, the single-eye value was used. Intereye difference features were calculated as the absolute right–left difference and were treated as missing when bilateral data were unavailable. AUCs and 95% confidence intervals were estimated using DeLong's method. ROC analyses were exploratory, and no clinical decision threshold was prespecified or proposed. All analyses were performed using R software version 4.2.2 (R Project for Statistical Computing, Vienna, Austria).
+Results
+Demographics and Baseline Clinical Characteristics
+Of the 1691 participants undergoing OCT assessment, 311 were excluded for the reasons summarized in
+Figure 1
+. Among these, 106 (6.3%) had no eligible eye because neither eye met the image quality criteria despite repeat acquisition. Among the 1380 participants retained in the analysis, an additional 69 participants had one eye excluded for inadequate image quality while the fellow eye remained eligible. Overall, 175 of 1691 participants (10.3%) had at least one eye excluded for image quality reasons, corresponding to 281 of 3382 attempted eyes (8.3%). The final cohort comprised 695 controls, 331 patients with POAG, 105 with AD, and 249 with CAS. The clinical characteristics of the study cohorts are summarized in
+Table 1
+. The four groups were well matched, with no significant differences observed in terms of age (
+P
+= 0.102) or sex distribution (
+P
+= 0.747). Regarding baseline ocular parameters, the POAG group exhibited a significantly higher intraocular pressure (26.5 ± 4.8 vs. 16.0 ± 3.3 mm Hg;
+P
+< 0.001) and worse BCVA (median logarithm of the minimum angle of resolution 0.22) than the other cohorts (
+P
+< 0.001). For anterior segment biometry, while routine slit-lamp examinations showed comparable central and peripheral anterior chamber depths across all four groups (
+P
+= 0.528 and
+P
+= 0.561, respectively), UBM revealed subtle anatomic differences. Specifically, the POAG cohort demonstrated a shallower central anterior chamber depth on UBM than controls (median 3.1 vs. 3.4 mm;
+P
+< 0.001). Importantly, despite this biometric difference, UBM-based angle assessment showed that the anterior chamber angles remained anatomically open in the POAG group (median Shaffer grade: 4.0). At the eye level, visual field staging showed that the POAG cohort included 314 mild, 219 moderate, and 129 severe eyes based on MD criteria. The mean MD was −8.8 ± 7.0 dB, indicating that the POAG group included a substantial proportion of moderate-to-advanced disease.
+Table 1. Baseline Demographic, Clinical, and Ocular Characteristics
+Variable
+Controls (n = 695)
+POAG (n = 331)
+AD (n = 105)
+CAS (n = 249)
+P Value
+Male sex, n (%)
+382 (55.0)
+171 (51.7)
+59 (56.2)
+133 (53.4)
+0.747
+Age, y
+59.2 ± 11.0
+60.3 ± 12.3
+61.8 ± 9.6
+59.8 ± 7.6
+0.102
+Hypertension, n (%)
+146 (21.0)
+161 (48.6)
+32 (30.5)
+176 (70.7)
+<0.001
+Diabetes, n (%)
+68 (9.8)
+70 (21.1)
+24 (22.9)
+112 (45.0)
+<0.001
+Dyslipidemia, n (%)
+70 (10.1)
+74 (22.4)
+23 (21.9)
+80 (32.1)
+<0.001
+Central ACD (slit-lamp grade)
+5.0 [4.0, 5.5]
+5.0 [4.0, 5.5]
+5.0 [4.0, 5.5]
+5.0 [4.0, 5.5]
+0.528
+Peripheral ACD (slit-lamp grade)
+1.0 [0.5, 1.0]
+1.0 [0.5, 1.0]
+1.0 [0.5, 1.0]
+1.0 [0.5, 1.0]
+0.561
+Central ACD (UBM), mm
+3.4 [3.1, 3.7]
+3.1 [2.8, 3.3]
+—
+—
+<0.001
+Mean Shaffer grade (UBM)
+4.0 [4.0, 4.0]
+4.0 [3.5, 4.0]
+—
+—
+<0.001
+IOP, mm Hg
+16.0 ± 3.3
+26.5 ± 4.8
+—
+—
+<0.001
+VFI, %
+96.1 ± 3.4
+80.9 ± 15.8
+—
+—
+<0.001
+MD, dB
+−1.1 ± 1.6
+−8.8 ± 7.0
+—
+—
+<0.001
+PSD, dB
+1.5 ± 1.3
+4.5 ± 2.3
+—
+—
+<0.001
+MoCA, score
+—
+—
+14 [11, 21]
+—
+—
+Carotid stenosis, %
+—
+—
+—
+83 [77, 90]
+—
+BCVA, logMAR
+0.05 [0.00, 0.10]
+0.22 [0.10, 0.40]
+0.10 [0.10, 0.15]
+0.10 [0.10, 0.22]
+<0.001
+ACD, anterior chamber depth; logMAR, logarithm of the minimum angle of resolution; MoCA, Montreal Cognitive Assessment; PSD, pattern standard deviation; VFI, visual field index.Continuous variables are presented as mean ± standard deviation or median [interquartile range], as appropriate. Categorical variables are presented as count (percentage). Participant-level variables include sex, age, hypertension, diabetes, dyslipidemia, MoCA score, and carotid stenosis severity. Ocular variables, including ACD, IOP, visual field indices, and BCVA, are summarized at the eye level among eligible eyes with available measurements. P values for variables available across all four groups were derived from four-group comparisons; for UBM, IOP, and visual field indices, P values refer to comparisons between the control and POAG groups only. Ultrasound biomicroscopy was not routinely performed in the AD and CAS cohorts. Visual field indices were available for control and POAG eyes with reliable standard automated perimetry. MoCA score and carotid stenosis severity were disease-specific clinical assessment metrics used for inclusion or characterization of the AD and CAS cohorts, respectively, and were not routinely acquired for the other groups. “—” indicates not available or not applicable.
+Distinct Spatial Patterns of pRNFL and GCL Alterations
+Comparisons of the global and derived spatial OCT metrics across the four study cohorts are illustrated in
+Figure 2
+and
+Supplementary Table S1
+. The POAG group exhibited substantial glaucomatous structural loss, with significantly reduced overall pRNFL (64.59 ± 14.78 µm) and GCL (28.15 ± 6.75 µm) thicknesses compared with controls (both
+P
+< 0.001). Conversely, global pRNFL thickness remained largely preserved in both the AD and CAS cohorts, showing no significant differences from controls (
+P
+= 0.091 and
+P
+= 0.605, respectively).
+Figure 2.
+Comparison of pRNFL and GCL metrics across the study cohorts. The boxplots illustrate the distribution of global thickness, layer ratios, VAI, HAI, Max–Min, and CV for both pRNFL and GCL. The diagnostic groups are color-coded as healthy controls (HCs,
+green
+), POAG (
+red
+), AD (
+blue
+), and CAS (
+purple
+).
+P
+values were derived from multivariable generalized estimating equation models adjusted for age, sex, hypertension, diabetes, dyslipidemia, and OCT image quality score and were corrected for multiple comparisons using the Benjamini–Hochberg false discovery rate method.
+Asterisks
+indicate false discovery rate–adjusted significance levels (*adjusted
+P
+< 0.05, **adjusted
+P
+< 0.01, ***adjusted
+P
+< 0.001). The upper row of
+asterisks
+denotes comparisons against the HC group, whereas the lower row of
+asterisks
+designates comparisons against the POAG group.
+Boxplots of p R N F L and G C L thickness, ratio, asymmetry, and variability in healthy controls, glaucoma, Alzheimer's, and carotid stenosis.
+Beyond global thinning, the analysis of derived spatial parameters uncovered divergent patterns of topographical alteration. The glaucomatous damage in the POAG cohort manifested as a marked loss of pRNFL spatial heterogeneity; this was evidenced by significantly decreased pRNFL VAI, HAI, Max–Min, and CV (all
+P
+< 0.001). Interestingly, this compression of the pRNFL sectoral thickness range (i.e., flattening of the spatial profile) in POAG was accompanied by increased focal variability within the GCL, which showed significantly higher VAI, HAI, Max–Min, and CV compared with controls (all
+P
+< 0.001). OCT metrics stratified by eye-level POAG severity are provided in
+Supplementary Table S2
+. Global pRNFL thickness showed a clear severity-dependent decrease, from 73.96 ± 13.04 µm in mild POAG to 61.44 ± 9.42 µm in moderate POAG and 47.19 ± 4.60 µm in severe POAG (all pairwise
+P
+< 0.001;
+Supplementary Table S2
+).
+In stark contrast to the POAG profile, the neurologic cohorts (AD and CAS) exhibited increased spatial heterogeneity within the pRNFL despite their preserved global thickness. Specifically, patients with both AD and CAS demonstrated significantly higher pRNFL VAI, HAI, and Max–Min values relative to controls (all
+P
+< 0.05). Consequently, the derived spatial profiles of the neurologic cohorts were fundamentally distinct from the flattened profile of the POAG cohort, yielding highly significant differences across nearly all dispersion metrics (all
+P
+< 0.001).
+Topographical Vulnerability of the Inner Retina
+Sector-wise analysis (
+Table 2
+) revealed disease-specific topographical patterns of retinal layer vulnerability. In the POAG cohort, profound and widespread structural loss was universally observed, with both pRNFL and GCL thicknesses significantly reduced across all four quadrants (all
+P
+< 0.001 vs. controls). Notably, the GCL/pRNFL ratio in the POAG group significantly increased in the vertical poles (superior and inferior) but decreased in the horizontal poles (temporal and nasal).
+Table 2. Comparison of OCT Measures among Study Participants
+P Values
+Variable
+HC
+POAG
+AD
+CAS
+POAG vs. HC
+AD vs. HC
+CAS vs. HC
+AD vs. POAG
+CAS vs. POAG
+pRNFL, µm
+Superior
+122.5 ± 19.7
+71.1 ± 22.1
+126.8 ± 38.6
+125.0 ± 33.7
+<0.001
+0.018
+0.125
+<0.001
+<0.001
+Temporal
+61.9 ± 19.2
+55.5 ± 9.2
+57.1 ± 9.6
+59.6 ± 18.4
+<0.001
+0.002
+0.016
+0.187
+<0.001
+Inferior
+125.8 ± 20.7
+67.8 ± 24.0
+129.1 ± 28.2
+127.4 ± 26.2
+<0.001
+0.041
+0.318
+<0.001
+<0.001
+Nasal
+71.9 ± 16.4
+64.0 ± 11.9
+75.9 ± 16.6
+72.6 ± 17.1
+<0.001
+0.001
+0.560
+<0.001
+<0.001
+GCL, µm
+Superior
+43.6 ± 3.6
+30.7 ± 9.5
+43.7 ± 4.2
+42.7 ± 5.1
+<0.001
+0.746
+0.009
+<0.001
+<0.001
+Temporal
+37.8 ± 3.2
+23.4 ± 5.7
+37.6 ± 3.7
+37.0 ± 4.6
+<0.001
+0.453
+<0.001
+<0.001
+<0.001
+Inferior
+41.9 ± 3.7
+26.18 ± 10.2
+41.7 ± 4.6
+41.07 ± 5.3
+<0.001
+0.746
+0.020
+<0.001
+<0.001
+Nasal
+45.0 ± 3.5
+32.28 ± 7.0
+45.0 ± 4.5
+43.91 ± 5.4
+<0.001
+0.916
+<0.001
+<0.001
+<0.001
+GCL/pRNFL ratio
+Superior
+0.36 ± 0.06
+0.46 ± 0.19
+0.35 ± 0.06
+0.35 ± 0.07
+<0.001
+0.256
+0.174
+<0.001
+<0.001
+Temporal
+0.64 ± 0.12
+0.44 ± 0.15
+0.67 ± 0.10
+0.64 ± 0.12
+<0.001
+0.024
+0.560
+<0.001
+<0.001
+Inferior
+0.34 ± 0.05
+0.42 ± 0.19
+0.33 ± 0.05
+0.33 ± 0.05
+<0.001
+0.160
+0.132
+<0.001
+<0.001
+Nasal
+0.65 ± 0.14
+0.54 ± 0.24
+0.61 ± 0.11
+0.65 ± 0.06
+<0.001
+0.107
+0.838
+0.056
+<0.001
+HC, healthy control.Data are presented as mean ± standard deviation. P values were derived from multivariable generalized estimating equation models adjusted for age, sex, hypertension, diabetes, dyslipidemia, and OCT image quality score and were corrected for multiple comparisons using the Benjamini–Hochberg false discovery rate method.
+Conversely, the neurologic cohorts presented with remarkably different regional profiles. The AD group did not show statistically significant macular GCL thinning in any of the four sectors compared with controls after adjustment. By contrast, only the temporal pRNFL sector was thinner in AD than in controls (
+P
+= 0.002), whereas the remaining quadrants were not thinner than controls. Meanwhile, the CAS cohort demonstrated a pattern of mild but generalized macular inner retinal atrophy; GCL thickness was significantly reduced in all four sectors relative to controls (all
+P
+< 0.05), whereas pRNFL thinning was confined only to the temporal sector (
+P
+= 0.016). Consequently, the regional thickness profiles and layer ratios of the central nervous system cohorts (AD and CAS) were fundamentally distinct from those of the POAG group across almost all individual sectors (predominantly
+P
+< 0.001).
+Diagnostic Performance of Spatial OCT Metrics
+Univariate ROC analyses were performed at the participant level using bilateral mean and intereye difference features derived from eligible eye-level OCT measurements (
+Fig. 3
+). The pRNFL Max–Min difference showed the highest apparent discrimination across POAG-versus-HC, POAG-versus-AD, and POAG-versus-CAS comparisons. These findings suggest that loss of pRNFL spatial heterogeneity may be a useful anatomic descriptor of glaucomatous damage. However, because the analyses were exploratory and conducted within a cross-sectional dataset without external validation, the AUC estimates should not be interpreted as establishing clinical diagnostic thresholds.
+Figure 3.
+Discriminative performance of global and asymmetric OCT metrics across different diagnostic scenarios. The multipanel forest plot illustrates the area under the receiver operating characteristic curve (AUC) and 95% confidence intervals (CIs) for distinguishing POAG from healthy controls (HCs,
+left
+,
+red
+), AD (
+middle
+,
+blue
+), and CAS (
+right
+,
+green
+). AUCs were calculated using participant-level OCT features. “Mean” indicates the bilateral mean of eligible eyes, whereas “difference” indicates the absolute intereye difference between right and left eyes; intereye difference features were calculated only for participants with bilateral eligible measurements. Metrics are ordered on the y-axis according to their descending AUC performance in the POAG versus HC comparison.
+Squares
+represent the point estimate of the AUC, with
+horizontal lines
+denoting the 95% CIs. The exact AUC values and CIs are provided in line to the right of each variable. The
+vertical dashed gray line
+at 0.50 indicates the reference level of no discrimination. AUC values significantly below 0.50 (e.g., intereye pRNFL HAI Diff in the AD and CAS cohorts) indicate an inverse predictive relationship, suggesting an opposite anatomic alteration pattern compared to POAG.
+Three forest plots of A U C separating glaucoma from healthy, Alzheimer's, and carotid stenosis groups.
+After excluding advanced POAG eyes based on visual field MD, participant-level ROC analyses were repeated using the remaining eligible eyes (
+Supplementary Table S3
+). The AUCs for pRNFL Max–Min remained high but were modestly attenuated, supporting the interpretation that the high apparent discrimination in the primary analysis was partly influenced by moderate-to-advanced glaucomatous structural damage.
+Discussion
+In this comprehensive cross-sectional study, we delineated and contrasted the spatial and topographical signatures of inner retinal alterations across POAG, AD, and CAS. While global retinal thinning remains a well-established hallmark of glaucomatous damage, our findings extend beyond conventional paradigms by demonstrating that disease-specific patterns of spatial heterogeneity provide critical discriminatory information. Specifically, we identified that POAG is uniquely characterized by a profound loss of intraeye spatial variability, whereas AD and CAS exhibit preserved or even increased heterogeneity despite selective or mild structural loss. These results suggest that retinal neurodegeneration may differ not only in magnitude but also in spatial architecture and that such patterns may provide complementary information for differential diagnosis.
+A key observation in the POAG cohort was the marked reduction in pRNFL spatial dispersion, reflecting compression of the physiological sectoral thickness range, which we refer to here as “flattening” of the pRNFL profile. Importantly, this spatial flattening is conceptually distinct from absolute pRNFL thinning; both were present in the POAG cohort.
+20
+Under normal conditions, the pRNFL demonstrates a characteristic double-hump configuration driven by the dense aggregation of nerve fiber bundles in the superior and inferior poles.
+15
+These regions are structurally predisposed to glaucomatous injury due to the biomechanical properties of the lamina cribrosa, including larger pore sizes and reduced connective tissue support.
+21
+Preferential loss of these initially thick vertical bundles during disease progression can reduce the sectoral thickness range and produce a flatter pRNFL profile.
+22
+In the present cohort, this pattern should be interpreted in the context of glaucoma severity, as visual field indices indicated that a substantial proportion of POAG eyes had moderate-to-advanced disease.
+23
+Therefore, the reduced pRNFL Max–Min difference observed here likely reflects a spatial signature that becomes more prominent as glaucomatous structural damage advances, rather than a universal feature of all POAG stages.
+In contrast, a notable finding in the AD cohort was selective temporal pRNFL thinning in the context of preserved macular GCL thickness.
+24
+,
+25
+This layer-specific pattern may provide insight into AD-related visual pathway involvement. The temporal pRNFL predominantly comprises fibers of the papillomacular bundle, which are composed of small-caliber, unmyelinated parvocellular axons with high metabolic demand.
+26
+These fibers are particularly susceptible to mitochondrial dysfunction and oxidative stress (processes that are central to AD pathogenesis).
+26
+Furthermore, this pattern may be compatible with a retrograde degeneration hypothesis, in which neurodegenerative changes along the visual pathway could contribute to retinal axonal alterations. However, because brain magnetic resonance imaging (MRI) or visual pathway imaging was not available in the present study, this interpretation remains hypothesis-generating.
+14
+,
+27
+In this framework, axonal degeneration within the pRNFL may precede overt loss of retinal ganglion cell bodies, thereby explaining the structural preservation of the GCL at this stage. This dissociation between axonal and somatic compartments underscores the importance of layer-specific and spatially resolved analyses when evaluating retinal biomarkers in AD. The absence of statistically significant macular GCL thinning in the AD cohort should be interpreted in the context of the heterogeneous AD-OCT literature. Although several studies
+28
+,
+29
+have reported reduced macular ganglion cellinner plexiform layer (GC-IPL)/GCL thickness in AD, results have varied across cohorts and imaging protocols. This discrepancy may relate to differences in OCT platform and segmentation definitions, particularly Spectralis-derived GCL versus Cirrus-derived GC-IPL, as well as retinal partitioning, ocular exclusion criteria, and disease severity. Thus, our results suggest selective temporal pRNFL vulnerability without detectable macular GCL thinning in this cohort, rather than a universal retinal phenotype of AD.
+The CAS cohort demonstrated a third, distinct pattern characterized by generalized macular GCL thinning accompanied by relatively limited, predominantly temporal pRNFL involvement. This configuration may be consistent with chronic vascular insufficiency or ischemia-related retinal neurodegeneration.
+12
+,
+30
+,
+31
+The macula contains the highest density of retinal ganglion cells and has substantial metabolic demand, which may render it vulnerable to low-grade hypoperfusion. However, without OCT angiography, ocular perfusion measurements, or longitudinal follow-up, the present data cannot determine whether these structural changes were directly caused by carotid stenosis–related hypoperfusion.
+From a clinical perspective, these findings suggest that spatial dispersion metrics may complement conventional OCT thickness measurements when evaluating glaucomatous and nonglaucomatous retinal changes. A reduced pRNFL Max–Min difference is anatomically interpretable because it captures compression of the physiological sectoral thickness range rather than global thinning alone. This metric can be calculated from routine quadrant pRNFL outputs and may serve as a simple adjunctive descriptor of pRNFL spatial architecture. However, given the exploratory design, the substantial structural damage in the POAG cohort, and the absence of external validation, we do not propose a clinical cutoff for routine diagnostic use, and its performance in early or glaucoma-suspect cases requires further study.
+Several limitations should be acknowledged. First, although this was a multicenter study, the analyses were conducted within a single harmonized cross-sectional dataset without an independent external validation cohort. This may limit the generalizability of the high apparent diagnostic performance, particularly because the POAG cohort contained a substantial proportion of moderate-to-advanced structural damage. Independent validation in cohorts enriched for early-stage or diagnostically uncertain POAG is therefore required before these spatial OCT metrics can be considered for routine clinical use. Second, the cross-sectional design precludes causal inference and limits interpretation of the longitudinal evolution of retinal spatial alterations. Accordingly, the proposed retrograde degeneration in AD and ischemia-related injury in CAS should be regarded as hypothesis-generating, especially given the lack of concurrent brain MRI, OCT angiography, and ocular perfusion measurements. Third, although eyes with visually significant cataract, macular disease, and poor OCT image quality were excluded, residual confounding from media opacity or unmeasured lens status cannot be fully ruled out. Fourth, although the OCT group comparisons were adjusted for age, sex, hypertension, diabetes, dyslipidemia, and OCT image quality score, axial length and refractive error were not uniformly available across all participants and could not be incorporated into the multivariable models. Residual confounding related to ocular biometry or refractive status therefore remains possible. Finally, UBM was used to confirm open-angle status in the POAG and control groups but was not routinely performed in the AD and CAS cohorts, limiting comprehensive anterior segment biometry comparisons across all disease groups.
+Conclusions
+This study shows that spatial and topographical OCT metrics provide complementary information for characterizing retinal neurodegeneration across POAG, AD, and CAS. By moving beyond global thickness measurements to incorporate intraeye heterogeneity and regional patterning, we identified disease-specific anatomic profiles that may help distinguish glaucomatous optic neuropathy from central neurodegenerative and ischemic conditions. These findings support the potential value of spatial OCT analysis while emphasizing the need for external validation before routine clinical application.
+Supplementary Material
+Supplement 1

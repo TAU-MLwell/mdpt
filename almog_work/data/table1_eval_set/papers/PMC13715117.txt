@@ -1,0 +1,480 @@
+Background
+Primary hypertension-defined as systolic blood pressure ≥ 140 mmHg and/or diastolic blood pressure ≥ 90 mmHg-affects 33% of adults and constitutes a major cardiovascular disease (CVD) risk factor [
+1
+]. Coronary heart disease (CHD), characterized by atherosclerotic coronary artery stenosis, represents the most prevalent clinical CVD. A complex pathophysiological linkage exists between hypertension and CHD, with their comorbidity rate reaching 21.71% [
+2
+]. This comorbidity demonstrates a rapidly increasing incidence trajectory and drives cardiovascular complications and mortality [
+3
+]. Critically, multimorbidity (≥ 2 chronic conditions) elevates functional impairment and treatment burden. Notably, according to WHO 2019 data, four major chronic diseases accounted for 33.3 million deaths globally, of which 53.6% were attributable to CVD [
+4
+].
+The 2019 Global Burden of Diseases, Injuries, and Risk Factors Study identified depression and anxiety disorders as the two most disabling mental conditions, both ranking among the top 25 global burden contributors [
+5
+]. Concurrently, the China Mental Health Survey (2013–2015) revealed anxiety disorders as the most prevalent lifetime mental disorder, followed by depressive disorders [
+6
+]. International evidence indicates depressive disorders affect 6–25% of the general population lifetime, projected to become the leading global disability cause by 2030 [
+7
+]. Critically, depression and anxiety substantially diminish quality of life (QoL), impair long-term psychological adaptation, increase healthcare expenditures [
+8
+], and elevate all-cause and cardiovascular mortality [
+9
+]. Reflecting this burden, the European Cardiovascular Prevention Guidelines now assign Class II/A recommendations for assessing psychosocial risk factors-including anxiety-depression-in high-risk and established CVD patients [
+10
+].
+CVD and mental disorders constitute two leading global causes of mortality and disability. Studies indicate a bidirectional relationship between hypertension and symptoms of depression/anxiety, with hypertensive patients exhibiting a 2.69-fold higher likelihood of comorbid psychiatric conditions compared to normotensive individuals [
+11
+]. Hypertension development mediates the association between anxiety-depression and CVD [
+12
+], where elevated anxiety and depression scores independently increase coronary event risk by 12% [
+13
+]. Among comorbid patients, psychosomatic multimorbidity accounts for 47.2% of cases, with CVD and depression demonstrating high comorbidity rates. These conditions collectively rank as the top two contributors to global disability [
+14
+]. CVD patients face elevated risks of depression and anxiety versus non-CVD populations [
+15
+], correlating with increased short- and long-term adverse cardiovascular events, excess healthcare expenditures, and reduced QoL [
+16
+–
+18
+]. Annual healthcare visits are significantly higher for psychosomatic comorbidities than somatic multimorbidity combinations [
+19
+].
+Investigating risk factors for anxiety and depression in CVD patients has emerged as a key research focus. A 2025 meta-analysis of 63,444 CVD patients established significant associations between CVD and anxiety-depression, confirming these disorders as mortality risk factors. Addressing depressive symptoms in CVD patients is necessary to mitigate adverse cardiovascular outcomes [
+20
+]. A 2021 multicenter study of 2,775 patients with arterial hypertension and CHD in primary care settings demonstrated strong associations between anxiety - depression and several factors, including elevated stress levels, low social support, unemployment, reduced household income, and unhealthy lifestyles (e.g., physical inactivity, inadequate fruit and vegetable intake, and excessive salt consumption) [
+21
+]. Female, hypertension, hyperlipidemia, and New York Heart Association class IV cardiac function were identified as independent risk factors for anxiety-depression in CVD [
+22
+]. However, these factors lack widespread clinical application. Studies indicate increased CVD onset risk in patients > 40 years [
+23
+]. However, relatively few studies have focused on risk stratification for moderate‑to‑severe anxiety‑depression in this population using machine learning (ML) approaches. Furthermore, the key factors associated with these symptoms in patients with hypertension and/or CHD have not been fully elucidated. Given the cross-sectional, self-report design, our study is explicitly positioned as hypothesis-generating and proof-of-concept. Our findings are intended to identify candidate risk factors and generate hypotheses for future prospective studies, not to provide a clinically ready tool.
+Methods
+Study population and data source
+This cross-sectional, self‑report survey population-based study utilized data from the Psychology and Behavior Investigation of Chinese Residents (PBICR) conducted between June and August 2023. Data collection employed the Wenjuanxing platform for electronic questionnaire distribution, with quota sampling applied to reflect China’s demographic profile. From the initial pool, 30,054 valid questionnaires were included in the final analysis based on predefined inclusion and exclusion criteria.
+We established the following inclusion and exclusion criteria:
+Inclusion Criteria: (1)Age ≥ 40 years, (2)Chinese nationality, (3)Permanent residency in China (≤ 1 month annual absence), (4)Capacity to independently complete online questionnaires or with investigator assistance, (5) Clinically diagnosed hypertension and/or CHD.
+Exclusion Criteria: (1) Active delirium or diagnosed psychiatric disorders, (2) Cognitive impairment, (3) Current participation in similar studies or prior enrollment in the PBICR cohort, (4) Declined informed consent.
+The questionnaire included demographic characteristics, body mass index (BMI), self-reported health status, quality of life, quality of sleep, and exercise level. Patient Health Questionnaire 9 (PHQ-9) and Generalized Anxiety Disorder 7-item (GAD-7) scores were assessed as primary outcomes.
+Data preprocessing and feature selection
+Variable selection was guided by clinical expertise and current literature on the etiology, pathology, and management of CHD and hypertension. After applying inclusion/exclusion criteria, 43 variables were retained for model development and feature screening.
+Primary outcomes were defined based on screening results: moderate‑to‑severe depressive symptoms (PHQ‑9 score ≥ 10) and/or moderate‑to‑severe anxiety symptoms (GAD‑7 score ≥ 10).
+The study incorporated the following information: (1) Sociodemographic Characteristics: Gender, age, employment status, living alone, education level, marital status, household registration, residential duration, family structure, monthly income, residence location. (2) Health Behaviors and Lifestyle: Smoking intensity, alcohol consumption, sleep quality, chronotype, appetite score, unhealthy diet, physical activity level, sedentary risk. (3) Health Status: BMI, Diabetes, Hypertension grade. (4) Healthcare Utilization and Access: Family doctor contract, insurance type. (5) Subjective Health Perception and Quality of Life: Living quality, self-rated health. (6) Social Support: Neighborhood relations, social status, social support. (7) Psychological Traits: Personality traits (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism), psychological resilience, Risk propensity, Self-efficacy, Perceived stress. (8) Health Literacy: Family health literacy, family communication, eHealth literacy, Medication literacy, general health literacy.
+Statistical analysis
+Data processing and analysis utilized SPSS 25.0 (IBM Corp., Armonk, NY) and R 4.4.3 (R Foundation for Statistical Computing, Vienna, Austria). Variables exceeding 30% missing values were excluded. Normally distributed quantitative data are expressed as mean ± standard deviation and analyzed using t-tests or ANOVA; non-normally distributed data are presented as median (interquartile range) with Mann-Whitney U tests. Categorical variables are reported as percentages (%) with χ² tests.
+To assess common method bias, Harman’s single‑factor test was performed on all self‑reported items. The dataset was randomly split into training 70% and test 30% sets for internal validation. To prevent overfitting, we performed least absolute shrinkage and selection operator (LASSO) regression with 10‑fold cross‑validation for feature selection in the training set, followed by the development of eight machine learning models: Random Forest (RF), XGBoost, Support Vector Machine (SVM), LightGBM, k‑Nearest Neighbors (k-NN), Neural Network (NN), Decision Tree (DT), and Ridge Regression (Ridge).
+To address class imbalance, we applied a hybrid resampling approach (random undersampling + SMOTE) strictly within each cross‑validation fold [
+24
+]; validation folds and the test set retained their original distribution. We also performed a sensitivity analysis without resampling to assess robustness.
+Model performance was evaluated using confusion matrix metrics: accuracy, the area under the receiver operating characteristic curve (AUROC), sensitivity, specificity, positive predictive value (PPV), negative predictive value (NPV), Cohen’s kappa, and Brier score. The Brier score quantifies the discrepancy between predicted probabilities and actual outcomes, with lower values indicating superior model performance [
+25
+]. All eight models underwent comprehensive evaluation on the test set, with optimal model selection based on these metrics. We also compared XGBoost with logistic regression as a baseline using the DeLong test for AUC differences and assessed calibration via slopes and intercepts. For the optimal model, SHAP analysis was performed to quantify the contribution of each feature to the risk stratification output. To address potential conceptual overlap between predictors and the outcome, we conducted two additional analyses: collinearity diagnostics using variance inflation factors (VIF), and a sensitivity analysis removing sleep quality, appetite score, and perceived stress before retraining the model. Stratified analyses were performed by disease status, with the modeling pipeline repeated independently for each subgroup. The significance level (α) was set at 0.05 for all statistical tests. This study followed the Transparent Reporting of a multivariable prediction model for individual prognosis or diagnosis-Artificial Intelligence (TRIPOD-AI) reporting guidelines. The study protocol was approved by the Ethics Review Committee of Shandong Provincial Hospital (SWYX: NO.2023‑198), and all participants provided informed consent.
+Results
+Baseline characteristics of the study population
+Following quota sampling aligned with China’s demographic profile, 30,054 complete questionnaires were initially selected. Harman’s test showed that a single factor explained only 10.68% of the variance, indicating that common method bias is unlikely to be a major concern (Table
+S1
+). Application of predefined inclusion and exclusion criteria yielded 4,006 eligible participants who were randomly allocated to training and test set in a 7:3 ratio (
+n
+= 2,805 training;
+n
+= 1,201 test), with detailed screening procedures illustrated in Fig.
+1
+. Table
+1
+presents baseline characteristics of enrolled patients aged ≥ 40 years with CHD and hypertension, including demographic, lifestyle, comorbidity, and psychometric scale data, demonstrating balanced distribution between sets. Among the cohort, 13.1% (
+n
+= 525) screened positive for moderate‑to‑severe anxiety, and 20.1% (
+n
+= 813) screened positive for moderate‑ to‑severe depression. The total number of patients screening positive for either condition was 886. There were 621 events in the training set (22.1%) and 265 in the test set (22.1%). The median age was 62 years in the training set and 61 years in the test set. The detailed data are shown in Table
+1
+(see the end of the manuscript for the full table).
+Fig. 1
+A concise flow chart illustrating the steps for subject selection
+Table 1. Baseline characteristics of study participants with hypertension and/or CHD
+Characteristic
+OverallN = 4006
+Training SetN = 2805
+Test SetN = 1201
+P
+Anxiety severity (%)
+0.996
+NoneMildModerate-to-severe
+2311(57.7)1170(29.2)525(13.1)
+1619(57.7)815(29.1)371(13.2)
+692(57.6)355(29.6)154(12.8)
+Depression severity (%)
+0.979
+NoneMildModerate-to-severe
+1927(48.1)1266(31.6)813(20.3)
+1341(47.8)895(31.9)569(20.3)
+586(48.8)371(30.9)244(20.3)
+Gender (%)
+0.990
+MaleFemale
+2255(56.3)1751(43.7)
+1581(56.4)1224(43.6)
+674(56.1)527(43.9)
+Age (median [IQR])
+62[53,71]
+62[53,71]
+61[53,71]
+0.535
+Employment status (%)
+0.971
+EmployedStudentRetiredFreelanceUnemployed
+1025(25.6)26(0.6)1616(40.3)743(18.5)596(14.9)
+706(25.2)19(0.7)1143(40.7)511(18.2)426(15.2)
+319(26.6)7(0.6)473(39.4)232(19.3)170(14.2)
+Living alone (%)
+0.617
+YesNo
+601(15.0)3405(85.0)
+431(15.4)2374(84.6)
+170(14.2)1031(85.8)
+Education level (%)
+0.968
+Junior high or belowHigh school/vocational CollegeBachelor’s+
+2285(57.0)870(21.7)353(8.8)498(12.4)
+1604(57.2)612(21.8)251(8.9)338(12.0)
+681(56.7)258(21.5)102(8.5)160(13.3)
+Marital status (%)
+0.803
+SingleIn relationshipMarriedDivorced/Widowed
+90(2.2)43(1.1)3316(82.8)557(13.9)
+64(2.3)26(0.9)2314(82.5)401(14.3)
+26(2.2)17(1.4)1002(83.4)156(13.0)
+Household registration (%)
+> 0.99
+Non-agriculturalAgricultural
+1676(41.8)2330(58.2)
+1174(41.9)1631(58.1)
+502(41.8)699(58.2)
+Residential duration (%)
+0.430
+Native-born≥5 years1–5 years≤ 1 year
+2615(65.3)1074(26.8)235(5.9)82(2.0)
+1808(64.5)779(27.8)166(5.9)52(1.9)
+807(67.2)295(24.6)69(5.7)30(2.5)
+Family structure (%)
+0.915
+NuclearStemCouple-onlySingle-parentSingle-personExtendedSkip-generationDINKOther
+986(24.6)1592(39.7)750(18.7)216(5.4)72(1.8)269(6.7)73(1.8)16(0.4)32(0.8)
+699(24.9)1101(39.3)531(18.9)145(5.2)52(1.9)201(7.2)48(1.7)10(0.4)18(0.6)
+287(23.9)491(40.9)219(18.2)71(5.9)20(1.7)68(5.7)25(2.1)6(0.5)14(1.2)
+Family doctor contract (%)
+0.701
+UnawareYesNo
+2109(52.6)424(10.6)1473(36.8)
+1480(52.8)284(10.1)1041(37.1)
+629(52.4)140(11.7)432(36.0)
+Smoking intensity (%)
+0.843
+NeverLight (≤ 10/day)Moderate (11–20)Heavy (> 20)
+2750(68.6)782(19.5)335(8.4)139(3.5)
+1921(68.5)540(19.3)239(8.5)105(3.7)
+829(69.0)242(20.1)96(8.0)34(2.8)
+Alcohol consumption (%)
+0.974
+NeverLight (≤ 50 mL/day) | Moderate (51–150)Heavy (> 150)
+2994(74.7)645(16.1)240(6.0)127(3.2)
+2107(75.1)441(15.7)166(5.9)91(3.2)
+887(73.9)204(17.0)74(6.2)36(3.0)
+Monthly income (%)
+0.970
+<20002000–40004000–6000>6000
+778(19.4)1460(36.4)1034(25.8)734(18.3)
+548(19.5)1035(36.9)717(25.6)505(18.0)
+230(19.2)425(35.4)317(26.4)229(19.1)
+BMI (median [IQR])
+23.10[20.81, 25.25]
+23.03[20.81,25.15]
+23.23[20.81,25.35]
+0.561
+Diabetes(%)
+0.997
+YesNo
+661(16.5)3345(83.5)
+462(16.5)2343(83.5)
+199(16.6)1002(83.4)
+Hypertension grade (%)
+0.915
+NoneStage 1Stage 2Stage 3
+662(16.5)2276(56.8)937(23.4)131(3.3)
+464(16.5)1577(56.2)673(24.0)91(3.2)
+198(16.5)699(58.2)264(22.0)40(3.3)
+Insurance type (%)Self-pay
+0.998
+Employee insuranceResident insurancePublic serviceNew Rural CooperativeCommercialMultiple
+122(3.0)560(14.0)1571(39.2)196(4.9)767(19.1)22(0.5)768(19.2)
+88(3.1)394(14.0)1104(39.4)132(4.7)536(19.1)18(0.6)533(19.0)
+34(2.8)166(13.8)467(38.9)64(5.3)231(19.2)4(0.3)235(19.6)
+Sleep quality (median [IQR])
+5[3,7]
+5[3,7]
+5[3,7]
+0.825
+Chronotype (%)
+0.924
+MorningIntermediateEvening
+31(0.8)3008(75.1) 967(24.1)
+21(0.7)2118(75.5)666(23.7)
+10(0.8)890(74.1)301(25.1)
+Residence Location (%)
+0.443
+CityRural Area
+2339(58.4)1667(41.6)
+1656(59.0)1149(41.0)
+683(56.9)518(43.1)
+Appetite score (median [IQR])
+15[13,16]
+15[13,16]
+15[13,16]
+0.570
+Unhealthy Diet (%)
+0.934
+NoneUltra-processed foodsHigh-sugar/fatHigh-saltMultiple
+2623(65.5)105(2.6)137(3.4)386(9.6)755(18.8)
+1844(65.7)66(2.4)93(3.3)271(9.7)531(18.9)
+779(64.9)39(3.2)44(3.7)115(9.6)224(18.7)
+Physical activity level (%)
+0.979
+LowModerateHigh
+1202(30.0)2336(58.3) 468(11.7)
+841(30.0)1644(58.6)320(11.4)
+361(30.1)692(57.6)148(12.3)
+Living quality (median [IQR])
+0.942[0.831,1.00]
+0.942[0.828, 1.00]
+0.942[0.831,1.00]
+0.906
+Sedentary risk(%)
+0.892
+LowModerateHigh
+1883(47.0)1865(46.6)259(6.4)
+1334(47.6)1298(46.3)173(6.2)
+549(45.7)567(47.2)85(7.1)
+Self-rated health (median [IQR])
+70[58,81]
+70[58,81]
+71[57,81]
+0.824
+Neighborhood relations (median [IQR])
+6[5,6]
+6[4,6]
+6[5,6]
+0.192
+Social status (median [IQR])
+4[3,5]
+4[3,5]
+4[3,5]
+0.794
+Family health literacy (median [IQR])
+40[35,44]
+40[35,44]
+40 [35,44]
+0.816
+Family communication (median [IQR])
+16[14,17]
+16[14,17]
+16[14,17]
+0.984
+eHealth literacy (median [IQR])
+14[10,15]
+14[10,15]
+10[10,15]
+0.521
+Social support (median [IQR])
+16[13,18]
+16[13,18]
+16[13,18]
+0.969
+Perceived stress (median [IQR])
+7.96 ± 1.113
+7.96 ± 1.127
+7.95 ± 1.079
+0.926
+Medication literacy (median [IQR])
+18[16,22]
+18[16,21]
+18[16,22]
+0.209
+General health literacy (median [IQR])
+11[9,12]
+11[9,12]
+11[9,12]
+0.300
+Personality traits (median [IQR])
+OpennessConscientiousnessExtraversionAgreeablenessNeuroticism
+6[5,6]7[6,8]6[5,7]7[6,8]6[5,6]
+6[5,6]7[6,8]6[5,7]7[6,8]6[5,6]
+6[5,6]7[6,8]6[5,7]7[6,8]6[5,6]
+0.8880.597>0.990.8740.944
+Psychological resilience (median [IQR])
+5[4,6]
+5[4,6]
+5[4,6]
+0.699
+Risk propensity (median [IQR])
+24[17,28]
+24[17,28]
+24[18,28]
+0.838
+Self-efficacy (median [IQR])
+11[9,12]
+11[9,12]
+11[9,12]
+0.341
+Features selected in models
+LASSO regression was applied to the training set for automated feature selection (Fig.
+2
+). This technique minimizes the binomial deviance loss function by incrementally increasing the regularization parameter λ, ultimately shrinking the coefficients of irrelevant variables to zero. To formally evaluate the stability of the selected predictors, we performed a bootstrap analysis with 500 resamples drawn from the training set. In each bootstrap iteration, LASSO regression with 10‑fold cross‑validation was reapplied, and the set of retained predictors was recorded. The selection frequency-defined as the proportion of iterations in which each variable was selected-was then calculated to assess the consistency of feature selection across resampled datasets.
+The bootstrap stability analysis confirmed the robustness of the feature selection process. As shown in Table
+S2
+, the majority of predictors selected in the final model exhibited high stability. Notably, sleep quality, appetite score, QoL, neuroticism, and conscientiousness were selected in 100% of bootstrap samples, while variables such as hypertension grade and diabetes were selected in over 70% of iterations. These findings indicate that the feature selection process is highly stable and not unduly influenced by sample variability, addressing concerns about potential overfitting or instability due to correlations among psychosocial variables.
+Fig. 2
+LASSO regression model was employed to choose demographic information and clinical characteristics. (
+A
+) Graph of coefficient paths for LASSO regression; (
+B
+) Cross-validation plot for LASSO regression
+Fifteen optimal predictors were selected from 43 initial features at a shrinkage parameter (lambda.1se) of 0.020818 for inclusion in ML models. These predictors comprised: age, diabetes, self-rated health, and Big Five personality traits (Conscientiousness, Agreeableness, Neuroticism), alongside risk propensity score, physical activity, family communication, sleep quality, appetite score, unhealthy diet, QoL, e-health literacy, and family health literacy.
+Development and comparison of prediction models
+We employed eight machine learning models, including RF, XGBoost, SVM, LightGBM, k‑NN, NN, DT, and Ridge, for risk stratification of moderate‑to‑severe anxiety-depression in patients with CHD and/or hypertension. Following hyperparameter tuning, models were trained using the full training set and evaluated on the test set. ROC curves were generated from model probability outputs to assess discriminative performance. RF achieved the highest AUC of 0.837 (95% CI: 0.811–0.862), followed by XGboost 0.809 (95% CI: 0.781–0.837), SVM 0.787 (95% CI: 0.755–0.819), LightGBM 0.823 (95% CI: 0.796–0.850), k-NN 0.761 (95% CI: 0.730–0.792), NN 0.791 (95% CI: 0.763–0.820), DT 0.722(95% CI: 0.689–0.755), Ridge 0.810(95% CI: 0.783–0.838), as shown in Fig.
+3
+.
+Fig. 3
+Comparison of ROC curves of eight models in the training set
+To evaluate the robustness of the model to the chosen resampling strategy, we conducted a sensitivity analysis by repeating the XGBoost modeling process without SMOTE or undersampling, while keeping the same data splitting, 10‑fold cross‑validation, and hyperparameter tuning procedures. As shown in Supplementary Table S3, the model trained with SMOTE achieved a test AUC of 0.755 (95% CI: 0.722–0.788), compared to 0.750 (95% CI: 0.716–0.783) for the model trained without resampling (Fig.
+S1
+). The overlapping confidence intervals and the non‑significant DeLong test (
+p
+= 0.64) suggest that SMOTE did not inflate model performance. It should be noted that this sensitivity analysis was designed specifically to assess the impact of resampling and does not reflect the performance of the final tuned XGBoost reported above. These findings confirm that the main results are robust and not unduly influenced by the resampling approach.
+Internal validation via a random split was performed using multiple metrics, including AUROC, sensitivity, specificity, accuracy, Cohen’s kappa, NPV and PPV (Table
+S4
+). Calibration curves for all models demonstrated agreement between predicted and observed outcomes. (Fig.
+S2
+). Among the eight ML models, the RF model exhibited optimal calibration (Brier score = 0.134) and achieved the highest AUROC (0.838).
+Figure
+4
+A illustrates the calibration characteristics of the RF model. Predicted probabilities for test set observations are plotted against actual dichotomous outcomes as grey markers. A locally weighted scatterplot smoothing curve (red solid line; 95% confidence band: pale yellow) shows reasonable agreement with the ideal calibration line (y = x, black dashes). Binned probability estimates (filled circles scaled by bin sample size) suggest adequate calibration across 0.05 probability intervals. Calibration appeared acceptable, with intercept − 0.041 (95% CI: -0.243- 0.171) and slope 0.978 (95% CI: 0.839–1.144). Decision curve analysis (DCA) showed that the RF model provided higher net benefit across threshold probabilities of 0.1–0.4 (Fig.
+4
+B).
+Fig. 4
+(
+A
+) Calibration curve and (
+B
+) DCA of the RF model
+Optimal model selection and evaluation
+To visually interpret key predictors, we applied SHAP analysis within the RF model to demonstrate feature contributions to moderate-to-severe anxiety-depression in patients with hypertension and/or CHD (Fig.
+5
+). Figure
+5
+A displays the 15 most significant features ranked vertically by importance (Y-axis), with horizontal SHAP values (X-axis) quantifying their directional influence [
+26
+]. Features are listed in descending order: Family Health; Risk Taking; QoL; Unhealthy Diet; Appetite Score; Family Communication; Sleep Quality; Self-Rated Health; Agreeableness; Conscientiousness; Neuroticism; Age; eHealth Literacy; Diabetes; and Physical activity.
+SHAP analysis revealed the directional association of each feature with model predictions (Fig.
+5
+B). (1) Positively associated with higher predicted risk: Risk Taking, Unhealthy Diet, Sleep Quality, eHealth Literacy, Diabetes, Physical activity, Neuroticism. (2) Negatively associated with higher predicted risk: Family Health, QoL, Appetite, Family Communication, Self‑Rated Health, Agreeableness, Conscientiousness, Age.
+Fig. 5
+SHAP analysis of the RF model. (
+A
+) Feature importance ranking of key predictors. (
+B
+) Directional association of features with model predictions. Positive SHAP values (yellow) are associated with a higher likelihood of screening positive for anxiety-depression, and negative values (purple) with a lower likelihood. Each point represents a patient, color-coded by feature value (yellow: high, purple: low). Greater horizontal dispersion indicates stronger feature contribution
+Additionally, we present two representative cases demonstrating model interpretability (Fig. S3). Case 1 involved a patient with hypertension and CHD who screened positive for moderate-to-severe anxiety-depression, with a high predicted probability (0.644). Case 2, who screened negative, showed a low predicted probability (0.253).
+Subgroup analysis by cardiovascular condition
+To evaluate whether model performance varied across distinct patient subgroups, we conducted a stratified analysis based on CVD status. Participants were divided into three mutually exclusive groups: hypertension-only (
+n
+= 3,471), CHD-only (
+n
+= 466), and both hypertension and CHD (
+n
+= 69). The XGBoost model was retrained and evaluated separately in each subgroup using the same pipeline (70/30 split, 10‑fold cross‑validation, hyperparameter tuning). As shown in Table
+S5
+, the model achieved an AUC of 0.861 (95% CI: 0.836–0.887) in the hypertension‑only group and 0.729 (95% CI: 0.633–0.825) in the CHD-only group. The non‑overlapping confidence intervals suggest better discrimination in patients with hypertension alone. For the comorbid group, sample size was insufficient to obtain stable estimates (the model failed due to complete separation); therefore, no performance metrics are reported for this small subgroup.
+Because the model performed well in the hypertension-only subgroup, we tentatively applied the hypothetical two-stage workflow to this subgroup. Within the net benefit range of 0.1–0.4 and prioritizing a false negative rate below 10%, we proposed a risk threshold of 0.15. At this threshold, the model achieved a sensitivity of 93%, a false negative rate of 7%, and a negative predictive value of 96.8%, while 44.2% of patients could avoid full PHQ‑9 and GAD‑7 administration (Table
+S6
+).
+Sensitivity analysis for conceptually overlapping predictors
+To assess whether model performance was driven by predictors that overlap conceptually with the outcome (sleep quality, appetite, perceived stress), we removed these three variables and retrained the RF model. In the hypertension‑only subgroup test set, the reduced model achieved an AUC of 0.839 compared with 0.851 for the full model-a minimal decrease of 0.012 (approximately 1.4%). Meanwhile, to assess multicollinearity among predictors, we calculated VIF. All VIF values were below 2.5 (max = 2.04), well below the conventional threshold of 5, indicating no severe multicollinearity (Table
+S7
+).
+Incremental value of cardiovascular and psychosocial variables
+To assess whether cardiovascular variables provided additional contribution beyond psychosocial factors, we compared three nested models (Table
+2
+). The sociodemographic model achieved an AUC of 0.656 (95% CI: 0.620–0.693). Adding cardiovascular variables improved the AUC to 0.678 (95% CI: 0.640–0.715), a corresponding AUC increase of 0.022. The full model, which further included psychosocial factors, attained an AUC of 0.844 (95% CI: 0.820–0.869), and compared with the cardiovascular‑augmented model, its AUC increased by 0.166.
+Table 2. Incremental value of cardiovascular and psychosocial variables for risk stratification of anxiety-depression
+Model
+AUC (95% CI)
+AUC increase
+Sociodemographic model
+0.656 (0.620–0.693)
+Reference
+Sociodemographic + cardiovascular model
+0.678 (0.640–0.715)
++ 0.022
+Full model
+0.844 (0.820–0.869)
++ 0.166
+Model performance: ML versus logistic regression
+To evaluate whether the added complexity of the ML model was justified, we compared the XGBoost model with logistic regression as a baseline. XGBoost achieved a modest but statistically significant improvement in AUC (0.837 vs. 0.813,
+p
+= 0.0065). More importantly, calibration in the high-risk region (predicted probability > 0.8) was substantially better for XGBoost, with a mean bias of -0.067 vs. -0.178 for logistic regression, a more than two‑fold difference.
+Discussion
+Anxiety and depression are independent risk factors for cardiovascular morbidity and mortality [
+27
+,
+28
+]. Current European guidelines recommend routine screening for anxiety and depression in patients with cardiovascular disease, given their well‑established associations with poorer clinical outcomes and treatment adherence [
+29
+]. In this multicenter cross‑sectional study of patients with hypertension and/or CHD, we developed and internally validated eight machine learning models for risk stratification of moderate-to-severe anxiety-depression. The RF model achieved the best discrimination (AUC = 0.838), with family health, risk-taking propensity, and QoL identified as the strongest correlates. We also reported the Brier score, calibration curve, and DCA for model evaluation. A two‑stage screening workflow was proposed as a hypothetical framework.
+Notably, cardiovascular variables provided a modest but independent contribution to model performance, whereas psychosocial factors were the strongest correlates. This suggests that while clinical factors are relevant, psychosocial factors play a dominant role in association with psychological distress in this population. Among these, SHAP analysis identified family health, risk taking, and QoL as the strongest correlates, aligning with prior evidence linking psychosocial factors to distress in cardiovascular patients [
+30
+]. Physical symptoms, treatment burden, functional limitations, and financial strain reduce QoL, contributing to persistent psychological distress, which manifests as tension, worry, anhedonia, and hopelessness. QoL impairment has also been associated with suicidal ideation severity [
+31
+]. Risk taking may influence health-related decision-making; a higher propensity could lead to unhealthy behaviors or poor treatment adherence, thereby increasing vulnerability to distress. Family health may serve as a systemic moderator: effective communication and support enhance illness awareness and self‑management, thereby reducing distress and improving QoL [
+32
+]. This evidence underscores that anxiety and depression in cardiovascular patients arise from complex interactions among multiple factors rather than independent effects.
+We observed that among the Big Five personality traits, agreeableness and conscientiousness were negatively associated with the predicted probability of screening positive, while neuroticism showed the opposite pattern. These findings are consistent with established literature linking these traits to psychological well‑being [
+33
+–
+38
+]. Previous research suggests that agreeableness and conscientiousness may confer reduced risk of psychological distress through adaptive coping strategies, health‑promoting behaviors, and low risk-taking propensity, whereas neuroticism may increase vulnerability via maladaptive coping, poor health behaviors, and elevated risk propensity. Overall, our results are consistent with these established patterns.
+Beyond stable personality traits, modifiable behavioral and metabolic factors formed a distinct domain associated with anxiety and depression. Consistent with prior evidence, each has been linked to mental health through interrelated pathways involving inflammation, autonomic regulation, and health behaviors [
+39
+–
+41
+]. Sleep quality emerged as the strongest correlate within this domain, supporting the bidirectional relationship between sleep disturbance and psychological distress, likely via neuroendocrine dysregulation [
+42
+–
+45
+]. Interestingly, Higher appetite scores paradoxically predicted lower screening positivity, whereas unhealthy diet showed the opposite. Poor appetite may reflect nutritional insufficiency, a condition associated with depression risk, whereas pro-inflammatory dietary patterns have been independently linked to depression [
+46
+,
+47
+]. Likewise, low physical activity has been linked to symptom deterioration in CVD patients and may mediate the relationship between depressive symptoms and CHD prognosis [
+48
+,
+49
+]. Diabetes showed a modest SHAP ranking despite its well‑documented psychosocial burden [
+50
+], suggesting that behavioral patterns may be more directly relevant in this population.
+Other identified correlates, including self‑rated health, eHealth literacy, and family communication, further highlighted the importance of subjective perception and information processing. Self‑rated health was negatively associated with screening positivity. It reflects perceived physical, psychological, and social functioning; its deterioration may lower self‑esteem and heighten future uncertainty, potentially contributing to anxiety and depressive symptoms [
+51
+]. eHealth literacy, defined as the ability to search, evaluate, and apply online health information using digital platforms [
+52
+], showed a positive association with screening positivity. Notably, the absence of authoritative tele‑rehabilitation portals in China may limit the benefits of eHealth literacy and increase risks from unregulated online content. Furthermore, the eHealth scale employed in this study is a self‑reported instrument susceptible to recall bias and social desirability effects [
+53
+]. Family communication overlaps with family health but captures the more dynamic aspect of illness‑related information exchange within the family; poor communication may impede shared decision‑making and amplify distress.
+Age was negatively associated with the predicted probability of screening positive, with negative SHAP values. One possible explanation is that older patients in our sample may have developed greater psychological resilience over time, a finding consistent with studies suggesting age‑related improvements in emotion regulation [
+54
+]. Alternatively, this finding may partly reflect a survival effect, as our sample was restricted to individuals aged 40 years or older with confirmed cardiovascular disease.
+Stratified analysis revealed that model performance was superior in the hypertension‑only subgroup compared with the CHD‑only subgroup. This heterogeneity may reflect differences in disease burden and clinical management. Hypertension is often a long‑term condition requiring daily medication, which may amplify health-related anxiety and depression. This may make psychological symptoms more predictable from psychosocial factors. In contrast, CHD patients may have more complex symptom presentations influenced by acute cardiac events, post‑infarction adjustment, and varying coping mechanisms; these factors are not fully captured by our predictors. These findings suggest that a single model may not fit all cardiovascular patients well, and future work could develop condition‑specific models. The comorbid group was too small for reliable estimation, highlighting the need for larger studies in this population.
+Several sensitivity analyses supported the model’s robustness. Removing conceptually overlapping variables minimally reduced model performance, suggesting that the model captures risk information beyond these symptom‑related constructs. VIF values were all below 2.5, indicating that multicollinearity did not compromise model stability. Additionally, the model performed similarly with and without SMOTE resampling, indicating that the resampling strategy did not inflate performance estimates.
+We also compared XGBoost with logistic regression. XGBoost showed better calibration in the high-risk region and automatically captured non‑linear interactions (e.g., age × sleep quality, Fig. S4) that a main-effects logistic model would miss. These advantages support the use of a more complex model in exploratory, hypothesis‑generating analyses.
+This study has several strengths. First, this multicenter investigation was conducted across 150 Chinese cities, enhancing the geographic representativeness of the findings, and a large sample size was obtained, incorporating nationally representative and clinically diverse variables. Second, this study demonstrates the feasibility of risk stratification for moderate‑to‑severe anxiety-depression in this population. The proposed two-stage workflow provides a hypothetical framework for future research, with the potential to optimize resource allocation by focusing full assessments on high‑risk patients. Third, in our internal validation, DCA suggested net benefit across risk thresholds of 0.1–0.4, and we propose 0.15 as a candidate threshold for future testing. Finally, a key strength of this study is the transparent delineation of model applicability boundaries. We explicitly specified both the conditions under which the model is appropriate and those under which it should not be applied, including CHD‑only patients and settings where data on sleep quality, appetite score, or perceived stress are unavailable. This transparency enhances clinical interpretability and helps guard against overgeneralization of the findings.
+The current study has several limitations. First, Lack of external validation. Our evaluation was internal (70/30 split), which typically yields more optimistic estimates than external validation. Before any clinical use of this model, including the hypothetical two‑stage screening workflow we proposed, at least one proper external validation study is needed. Second, Cross‑sectional, self-report design. Both predictors and the outcome came from the same self‑report questionnaire, completed at a single time point. Therefore, our models do not predict a truly independent clinical endpoint. Instead, they detect patterns among symptoms that were reported together. Our results should be taken as a descriptive look at symptom clustering and as hypothesis‑generating, not as evidence of causality or independent prognosis. The SHAP values simply reflect patterns in the data, and they do not imply cause and effect. Third, Conceptual overlap between predictors and outcome. Sleep quality, appetite, and perceived stress overlap conceptually with PHQ‑9 and GAD‑7 outcomes. Our sensitivity analysis showed that removing these variables minimally reduced model performance. However, the model remains a tool for describing symptom patterns, not an independent prognostic instrument. Fourth, measurement and questionnaire burden. All data came from a long, detailed questionnaire. The length may have tired some respondents, which could affect the accuracy of answers given later in the survey. Such non-differential misclassification tends to attenuate associations toward the null, meaning it likely underestimates the model’s true performance. Additionally, some variables (e.g., family communication) have not been extensively studied in the existing literature. Our assessment of psychological symptoms relied solely on the PHQ‑9 and GAD‑7 screening tools, without confirmation by a mental health professional. Finally, there may be unmeasured confounders, including laboratory values, that could influence the reported associations.
+Conclusions
+Our study developed and internally validated a machine learning‑based risk stratification model to identify key factors associated with moderate‑to‑severe anxiety‑depression among patients with confirmed hypertension and/or CHD. The RF model achieved the best performance (AUC = 0.838). SHAP analysis revealed that family health, risk taking, and QoL were among the strongest correlates. Our findings demonstrate the possibility of risk stratification in this population and provide a source of candidate predictors for future research. Given the cross‑sectional, self‑report design and the absence of external validation, the proposed two‑stage screening workflow is hypothetical. It is provided solely to illustrate a possible implementation scenario and should not be interpreted as a validated clinical protocol.
+Supplementary Information
+Below is the link to the electronic supplementary material.
+Supplementary Material 1

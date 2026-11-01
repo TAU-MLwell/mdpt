@@ -2,7 +2,7 @@
 
 Single place for the whole history of this work: how it started, what was built, what was run, what came out, and what it means. Add new events to section 0 (newest at the bottom), new results to section 6, and update sections 7 and 8; do not rewrite earlier results.
 
-Last updated: 2026-10-25
+Last updated: 2026-10-29
 
 ---
 
@@ -21,8 +21,10 @@ Last updated: 2026-10-25
 | `evaluation/scorer/` | strict scorer, scoring service, their tests | this sub-step |
 | `evaluation/prompt_loop/` | the prompt-improvement loop: extractor, runner, optimizer, scorer client, config, baseline prompt, tests | this sub-step |
 | `evaluation/llm_scorer/` | the LLM scorer (3 files) and its judgment cache | this sub-step |
-| `evaluation/analysis/` | two read-only analysis scripts for finished loops | this sub-step |
-| `evaluation/runs/loops/`, `runs/holdout/`, `runs/llm_scorer/` | outputs of the loops, the holdout runs and the LLM scorer | this sub-step |
+| `evaluation/analysis/` | three read-only analysis scripts: two for finished loops, `compare_judges.py` for the judge comparison | this sub-step |
+| `evaluation/runs/loops/`, `runs/holdout/`, `runs/llm_scorer/`, `runs/granite/`, `runs/judge_comparison/` | outputs of the loops, the holdout runs, the LLM scorer re-scoring, the Granite runs and the judge comparison summaries | this sub-step |
+| `data_acquisition/pmc_table_xml.py`, `data/pmc_xml/`, `data/xml_tables/` | Table 1 read straight from PMC XML (section 6.12): the reader, cached article XML, the drafts | this sub-step |
+| `evaluation/runs/xml_vs_gold/` | drafts compared with the gold, one folder per converter version | this sub-step |
 | `evaluation/EXPERIMENT_LOG.md` | this log | this sub-step |
 
 **Old to new paths** (sections 0 and 6 are history and use the old names; moved on 2026-10-25): `validation/score_table_extraction.py` and `validation/scoring_service.py` now `evaluation/scorer/`; `table1_experiment/` now `evaluation/prompt_loop/`, except `analyze_dev_runs.py` and `rescore_normalized.py` now `evaluation/analysis/`; `scorer_comparison/` now `evaluation/llm_scorer/`; `data/table1_experiments/loop_*` now `evaluation/runs/loops/`, `holdout_*` now `evaluation/runs/holdout/`; `scorer_comparison/results/` now `evaluation/runs/llm_scorer/`; this log was `table1_experiment/EXPERIMENT_LOG.md`.
@@ -53,6 +55,9 @@ Dates are 2026. Details after 2026-10-11 come from the chat session record; the 
 | 10-23 | Experiment 2 (section 6.6): LLM scorer built in `almog_work/scorer_comparison/` and run with the existing `gpt-5.1` deployment on all 66 saved dev runs. `gpt-6-luna` and Decision-1 backends not built yet. |
 | 10-24 | LLM scorer rewritten as cell-to-cell matching with a per-field check (section 6.7), judge prompts v2 to v5; two independent runs of the final prompt showed that the judge's answers are noisy (section 6.7). Older result folders and the review sample were deleted. |
 | 10-25 | Folders reorganized: the evaluation work now lives under `almog_work/evaluation/` (see "Start here"). All three test suites pass (68, 25 and 4 tests) and the strict F1 of all 66 saved dev runs is reproduced from the moved code. |
+| 10-25 | Third independent run of the LLM scorer with the final judge prompt, and averages over the three runs (section 6.8). |
+| 10-29 | Experiment 5 (section 6.11): two more judges for the LLM scorer, `gpt-6-luna` and `Microsoft-Decision-1`; the Experiment 4 loop rerun with each, and re-scoring of loop 4's saved predictions (3 runs with `gpt-6-luna`, 1 with Decision-1 because of its rate limit). |
+| 10-29 | Advisor target: extractor precision at least 0.9, on more than 10 papers. Experiment 6 (section 6.12): Table 1 read straight from the PMC XML without an LLM, compared with the validated gold (0.95 by meaning on 9 papers), as the source of drafts for a larger gold set. |
 
 ---
 
@@ -118,6 +123,11 @@ Unchanged originals: `extraction/table_extraction_agent.py`, `pipeline/run_table
 | `loop_20261018T115610Z_3e75ae0c` | loop 4, the final 10-iteration loop; has `analysis/` |
 | `holdout_baseline` | baseline prompt on the 4 holdout papers |
 | `holdout_best_v02` | loop-4 `v02` on the 4 holdout papers |
+| `loop_llm-scorer_5iter` | Experiment 4 loop, LLM scorer, judge `gpt-5.1` (section 6.10) |
+| `loop_llm-scorer_5iter_luna-6` | Experiment 5 part A, same loop, judge `gpt-6-luna` (section 6.11) |
+| `loop_llm-scorer_5iter_decision-1` | Experiment 5 part A, same loop, judge `Microsoft-Decision-1` (section 6.11) |
+| `granite/` | Experiment 3, Granite extractor runs (section 6.9) |
+| `llm_scorer/` | LLM scorer re-scoring runs: `<time>_cells_almog-gpt-5.1` (section 6.8, loop 4), `<time>_cells_<deployment>__<loop>_fresh` (section 6.11 part B; each has `config.json`) |
 
 Each loop folder: `prompts/vNN.json`, `runs/vNN/{prompt.json,run.json,scores.json,predictions/}`, `results.csv`, `loop.json`, `best_prompt.json`.
 
@@ -317,6 +327,204 @@ Remaining problem: v3 is now too strict on the case the lenient policy was meant
 
 **Noise between the two identical runs.** Mean difference per paper and version 0.077; maximum 0.45 (`PMC13652315`, baseline); 14 of 66 paper-versions differ by more than 0.1. `PMC13651293`, `PMC13651901` and `PMC13652250` are identical in both runs (1.00, 1.00, 0.95). Paper means over the 11 versions (run 1 / run 2): `PMC13652315` 0.61 / 0.59, `PMC13652390` 0.67 / 0.97, `test_paper` 0.64 / 0.60. The overall baseline swings from 0.743 to 0.528. The top four versions are the same set in both runs (v07, v03, v02, v09; v07 best both times) and v04, v05 and v08 are low both times, but the exact order and any difference under about 0.1 per paper (0.2 overall) is not reliable from one run. Earlier v3-wording results (above) came from a single run.
 
+### 6.8 Experiment 2: average of three independent runs (judge prompt v5, gpt-5.1, dev only)
+
+Runs: `20261024T094418Z_...`, `20261024T095300Z_...`, `20261025T111427Z_...` in `evaluation/runs/llm_scorer/`. The third run started from an empty cache. Averages are the plain mean of each run's `per_version.csv` and `per_paper.csv`; no script was added.
+
+| Version | Strict | Run 1 | Run 2 | Run 3 | Mean | SD |
+|---|---|---|---|---|---|---|
+| baseline | 0.310 | 0.743 | 0.528 | 0.755 | 0.675 | 0.128 |
+| v01 | 0.649 | 0.838 | 0.856 | 0.828 | 0.841 | 0.014 |
+| v02 | 0.698 | 0.880 | 0.902 | 0.876 | 0.886 | 0.014 |
+| v03 | 0.554 | 0.905 | 0.925 | 0.899 | 0.910 | 0.013 |
+| v04 | 0.430 | 0.589 | 0.631 | 0.621 | 0.614 | 0.022 |
+| v05 | 0.437 | 0.616 | 0.657 | 0.602 | 0.625 | 0.028 |
+| v06 | 0.442 | 0.708 | 0.648 | 0.654 | 0.670 | 0.033 |
+| v07 | 0.343 | 0.923 | 0.943 | 0.905 | **0.924** | 0.019 |
+| v08 | 0.439 | 0.623 | 0.692 | 0.615 | 0.643 | 0.042 |
+| v09 | 0.448 | 0.870 | 0.915 | 0.880 | 0.888 | 0.024 |
+| v10 | 0.397 | 0.830 | 0.832 | 0.822 | 0.828 | 0.005 |
+
+Ranking by mean: v07, v03, v09, v02, v01, v10, baseline, v06, v08, v05, v04.
+
+Findings:
+
+- The version averages are stable: SD 0.005 to 0.042 for the ten loop versions. Only the baseline varies a lot (0.528 to 0.755, SD 0.128); run 2 was the low outlier.
+- The noise sits in three papers. Mean SD of a paper's score across the three runs: `PMC13652390` 0.229 (paper mean 0.67, 0.97, 0.53 per run), `PMC13652315` 0.055, `test_paper` 0.049. `PMC13651293`, `PMC13651901` and `PMC13652250` are identical in all runs (1.00, 1.00, 0.95). Mean SD over all 66 paper-versions: 0.055.
+- Baseline to best on the averages: 0.675 to 0.924 (v07), +0.25; to v03 +0.24; to v02 +0.21. Strict scorer: +0.39 (v02).
+- Versions v04, v05, v06 and v08 do not beat the baseline on the averages (0.614 to 0.670 against 0.675). Under the strict scorer all of them scored above the baseline.
+- Still open: the judge's decisions are not checked by a person, the judge is the same model as the extractor, and the holdout is not scored with the LLM scorer.
+
+### 6.9 Experiment 3: Granite as the Table-1 extractor (baseline prompt only; 8B and 30B run)
+
+**Question:** which local Granite model can replace the Azure `gpt-5.1` as the Table-1 extractor, with the same baseline prompt on the 6 dev papers, scored by the strict scorer (reference: `gpt-5.1` baseline, 0.31 to 0.67 across runs).
+
+**Candidate models** (sizes from the Hugging Face file listing; no Granite model is built for text-table-to-cells, so the choice is the largest general text model that fits):
+
+| Model | Format | Size | Cached locally | Fits in free GPU memory (6.8 GB and 9.3 GB free on 2 shared GPUs) | Status |
+|---|---|---|---|---|---|
+| `ibm-granite/granite-4.2-30b-nvfp4` | 4-bit | 17.7 GB | no | no | not tried |
+| `ibm-granite/granite-4.2-8b` | bf16 | 17.6 GB | no | no | not tried |
+| `ibm-granite/granite-4.2-8b-fp8` | fp8 | 9.6 GB | no | no | not tried |
+| `ibm-granite/granite-4.2-8b-nvfp4` | 4-bit | 6.1 GB | yes (downloaded 2026-10-25) | expected yes | **failed: out of memory at load** |
+| `ibm-granite/granite-4.2-3b` | bf16 | 7.3 GB | no | barely | not tried |
+| `ibm-granite/granite-4.1-8b` | bf16 | 17 GB | yes | no | not tried |
+| `ibm-granite/granite-4.1-3b` | bf16 | 6.4 GB | yes | barely | not tried |
+
+**Changes made:** `compressed-tensors` 0.19.0 installed in the venv; `common/local_granite_client.py` restored from commit `1fb7a2d^` and now calls the chat template with `enable_thinking=False` (the 4.2 models think by default); `prompt_loop/run_experiment.py` has a new option `--model azure|granite` (default azure); the local model is chosen with `MDPT_LOCAL_MODEL` and the GPU with `MDPT_DEVICE`, for example `cuda:1`.
+
+**What happened:** loading `granite-4.2-8b-nvfp4` on GPU 1 ran out of memory (about 9 GB used by this process, GPU full). With `transformers` and `compressed-tensors` the 4-bit weights are decompressed to bf16 while loading, so the 4-bit file does not save GPU memory here; the quantized checkpoints would need a serving library that runs 4-bit weights directly (for example vLLM, not installed). The two GPUs are mostly used by other jobs. No model output was produced.
+
+**Update, 2026-10-25 (GPUs freed):** two runs with `--model granite`, baseline prompt, 6 dev papers, strict scorer. Folders `evaluation/runs/granite/granite-4.2-8b__baseline__dev` and `evaluation/runs/granite/granite-4.2-30b__baseline__dev`. Reference: `gpt-5.1` with the same prompt scored 0.31 to 0.67 across runs (strict).
+
+| Model | Cell F1 | Precision | Recall | `test_paper` | `PMC13651293` | `PMC13652250` | `PMC13652315` | `PMC13651901` | `PMC13652390` | Invalid papers |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `granite-4.2-8b` (bf16) | 0.063 | 0.098 | 0.047 | 0.00 | 0.20 | 0.00 | 0.00 | 0.00 | 0.00 | `PMC13652250` (3 attempts) |
+| `granite-4.2-30b` (bf16) | 0.116 | 0.139 | 0.099 | 0.00 | 0.00 | 0.95 | 0.00 | 0.33 | 0.00 | `test_paper` (3 attempts) |
+
+The 8B run took about 20 minutes (8 of them downloading the model) and the 30B run about 49 minutes. On `PMC13651901` and `PMC13652390` the 8B put the table's row labels in as column labels and the study groups in as row labels, so almost no cell matched although many values were right; why the 30B scores 0 on `PMC13651293` (144 cells extracted) and `PMC13652315` (130 cells) was not examined. Only the baseline prompt was tried, with no tuning for Granite. Both models are far below `gpt-5.1`.
+
+### 6.10 Experiment 4: does the prompt-improvement loop help? (baseline prompt versus a loop scored by the LLM scorer)
+
+**Question:** starting from the baseline prompt (the one-sentence guidance), does running the loop with the LLM scorer improve extraction on papers the loop never saw, by enough to justify the loop?
+
+**Design (fixed before running):**
+
+1. Loop on the 6 dev papers, starting from the baseline, extractor and optimizer `gpt-5.1`, scored by the LLM scorer (judge `gpt-5.1`, judge prompt v5), at most 5 iterations, no early stop. The optimizer sees only the 6 bounded mistake examples per evaluation, as before; the score and examples come from the LLM scorer in the loop process instead of the scoring service.
+2. Freeze the best prompt of that loop.
+3. Extract the 4 holdout papers 3 times with the baseline prompt and 3 times with the frozen prompt.
+4. Score every extraction with the strict scorer and with the LLM scorer.
+5. Compare per paper (mean of 3 runs) and overall, with the spread.
+
+**Decision rule:** the loop helps if the frozen prompt beats the baseline by at least 0.05 F1 under the LLM scorer, improves at least 3 of the 4 holdout papers, and the strict score does not drop. Otherwise the loop is overkill for this task.
+
+**Known limits:** only 4 holdout papers (two scored near 0 with both prompts earlier), so the result is suggestive; the holdout was scored once before (baseline and `v02`, strict) and nothing was changed because of it; the LLM judge is the same model as the extractor and can be exploited by the optimizer, which is why the strict score is also reported; the judge's answers vary between runs (section 6.8), so the dev scores inside the loop are noisy.
+
+**Loop result (step 1, folder `evaluation/runs/loops/loop_llm-scorer_5iter`):** baseline plus 5 iterations, extractor and optimizer `gpt-5.1`, LLM scorer from `evaluation/llm_scorer/` run in the loop process (new option `--scorer llm`; also `--max-iterations`). Dev cell F1 by the LLM scorer:
+
+| Version | Overall | `test_paper` | `PMC13651293` | `PMC13652250` | `PMC13652315` | `PMC13651901` | `PMC13652390` |
+|---|---|---|---|---|---|---|---|
+| baseline | **0.896** | 0.76 | 1.00 | 0.95 | 1.00 | 1.00 | 0.50 |
+| v01 | 0.614 | 0.66 | 1.00 | 0.95 | 0.00 | 1.00 | 0.50 |
+| v02 | 0.876 | 0.69 | 1.00 | 0.95 | 1.00 | 1.00 | 0.50 |
+| v03 | 0.561 | 0.46 | 1.00 | 0.99 | 0.00 | 1.00 | 0.50 |
+| v04 | 0.888 | 0.71 | 1.00 | 0.99 | 1.00 | 1.00 | 0.50 |
+| v05 | 0.598 | 0.61 | 1.00 | 0.95 | 0.00 | 1.00 | 0.50 |
+
+Stop reason `max_iterations`; best version: the baseline (no version beat 0.896). Per the decision rule above, the loop found no improvement over the baseline on the dev papers. What separates the versions: `PMC13652315` is 1.00 for baseline, v02 and v04 and 0.00 for v01, v03 and v05 (the two-level header, the same all-or-nothing behaviour seen in earlier loops), and `test_paper` varies from 0.46 to 0.76. The baseline's 0.896 here is a different extraction from the baseline scored 0.53 to 0.76 by the same scorer earlier (section 6.8), so one extraction run per version is noisy and the baseline may have had a good draw. Steps 2 to 5 (frozen prompt on the holdout, 3 runs each) are not run yet because the frozen prompt would be the baseline itself.
+
+### 6.11 Experiment 5: other judge models for the LLM scorer (gpt-6-luna, Microsoft-Decision-1)
+
+**Question:** do other judge models make the LLM scorer better than the `gpt-5.1` judge, and does the prompt loop of Experiment 4 (section 6.10) give a different result when scored by them?
+
+**Judges** (all on the same Azure resource as `gpt-5.1`, same key; endpoints and deployments in `almog_work/.env`):
+
+| Judge name (`--judge`) | Deployment | API | How it scores |
+|---|---|---|---|
+| `gpt-5.1` (reference) | `almog-gpt-5.1` | Azure chat | one call per paper: matches every gold cell to a predicted cell, four true/false fields per pair (judge prompt v5) |
+| `luna-6` | `gpt-6-luna` | OpenAI v1 chat (`SCORER_LUNA6_*`) | same as `gpt-5.1`: same prompt v5, same parsing |
+| `decision-1` | `Almog-Decision-1` | TypeSafe `system_one` (`SCORER_DECISION1_*`, package `typesafe-sdk` 0.7.5 in the venv) | yes/no probabilities, cannot search; see below (pair prompt `p1`) |
+
+**Decision-1 design (chosen by you, 2026-10-29).** Decision-1 answers named yes/no questions about a given input with a probability and never writes text, so it cannot return the cell matching that the chat judges return. Instead each gold cell is paired only with the predicted cells whose value has exactly the same numbers (thousands separators removed, signs ignored; values without numbers compared as text), which the value rule of prompt v5 requires anyway. For every such pair Decision-1 gets both cells and four questions (same row group, same row label, same column label, same numbers) with the same leniency rules and examples as prompt v5. A pair counts when all four probabilities are above 0.5; pairs are assigned one-to-one, highest joint probability first; then `compare_cells` counts as usual. About 170 pairs (calls) per paper and version. Code: `match_cells_by_pairs` in `llm_scorer.py`.
+
+**Code changes** (`evaluation/` only): `llm_scorer.py` has `JUDGES`, `PAIR_JUDGES`, `matcher_for`, the pair matcher, and a `judge` argument for `azure_chat` and `llm_score_fn_for`; `optimizer.py` and `run_experiment.py` have `--judge` (needs `--scorer llm`), and the loop writes `"scorer"` into `loop.json`; `run_comparison.py` has `--judge` and `--fresh` (empty cache, judgments kept in the run folder as `judgments.json`, so repeated runs are independent), names its folder `<time>_cells_<deployment>__<loop folder>[_fresh]` and writes `config.json` (judge, prompt version, loop, versions, papers, cache, usage). Defaults are unchanged, so earlier commands give the same results. Tests: 7 (LLM scorer), 68 (loop), 25 (strict scorer), all pass.
+
+**Two parts:**
+
+- **Part A, loops (your request):** exactly the Experiment 4 loop (baseline plus 5 iterations, no early stop, extractor and optimizer `gpt-5.1`, 6 mistake examples per evaluation), only the judge changed. Folders `runs/loops/loop_llm-scorer_5iter_luna-6/` and `runs/loops/loop_llm-scorer_5iter_decision-1/`; reference `runs/loops/loop_llm-scorer_5iter/` (`gpt-5.1`, section 6.10). The extraction is rerun in every loop, so differences between the loops mix judge and extraction noise.
+- **Part B, same predictions (controlled):** each new judge re-scores the saved predictions of loop 4 (11 versions x 6 dev papers, no extraction), 3 independent runs each (`--fresh`), to compare with the three `gpt-5.1` runs of section 6.8 on identical input. Folders `runs/llm_scorer/<time>_cells_gpt-6-luna__loop_20261018T115610Z_3e75ae0c_fresh/` and `..._cells_Almog-Decision-1__..._fresh/`.
+
+**Checks before the runs** (throwaway scripts, nothing saved): `luna-6` on the loop-4 baseline gave `PMC13652390` 1.00 (strict 0.27, lenient label matches accepted) and `PMC13651901` 1.00. `decision-1` gave `PMC13652390` 1.00 and `PMC13652315` 0.06 (strict 0.03; the wrong columns stay rejected).
+
+**Decision-1 rate limit (2026-10-29).** The first Decision-1 runs (up to 48 calls at once) got `429 ... exceeded request rate limit` after about 830 calls in 2.3 minutes (about 360 a minute), and the SDK's own retries gave up; a second try with at most 4 calls at once also failed, because the server's suggested waits were too short. Now every process spaces its Decision-1 calls to at most 200 a minute (`PAIR_MAX_PER_MINUTE`), runs at most 4 at once, and on 429 waits at least 2, 4, 8 ... 60 seconds (12 tries); the Decision-1 loop and its three re-scoring runs run one after another so they do not share the limit. The failed attempts (one stopped loop, four re-scoring folders without results) were deleted. Each re-scoring run records `calls` and `rate_limited` in its `config.json`.
+
+**Analysis script:** `evaluation/analysis/compare_judges.py` (read-only, no model calls) groups the complete re-scoring runs of one loop by judge and writes `runs/judge_comparison/<loop>/{runs.csv, per_version.csv, per_paper.csv}` (means and sample SDs over each judge's runs). It reproduces the section 6.8 numbers of `gpt-5.1` exactly.
+
+#### Part A results: the Experiment 4 loop with each judge (one extraction per version, each loop its own extraction)
+
+| Version | judge `gpt-5.1` (6.10) | judge `luna-6` | judge `decision-1` |
+|---|---|---|---|
+| baseline | **0.896** | 0.885 | 0.822 |
+| v01 | 0.614 | **0.886** | 0.595 |
+| v02 | 0.876 | 0.624 | **0.859** |
+| v03 | 0.561 | 0.885 | 0.668 |
+| v04 | 0.888 | 0.850 | 0.638 |
+| v05 | 0.598 | 0.653 | 0.857 |
+| best | baseline | v01 (+0.0005 over baseline) | v02 (+0.037 over baseline) |
+
+`luna-6` loop per paper (`test_paper`, `PMC13651293`, `PMC13652250`, `PMC13652315`, `PMC13651901`, `PMC13652390`): baseline 0.64, 1.00, 0.82, 1.00, 1.00, 1.00; v01 0.62, 1.00, 0.95, 1.00, 1.00, 1.00; v02 0.59, 1.00, 0.95, 0.00, 1.00, 1.00; v03 0.61, 1.00, 0.95, 1.00, 1.00, 1.00; v04 0.50, 1.00, 0.95, 1.00, 1.00, 0.98; v05 0.69, 1.00, 0.95, 0.00, 1.00, 1.00. Repeated cells dropped in `test_paper`: 5 (baseline), 13 (v03), 5 (v04), 14 (v05); no invalid papers. Started 13:24, finished 13:43 UTC; console output saved as `console.log` in the loop folder.
+
+`decision-1` loop per paper (same order): baseline 0.45, 1.00, 0.81, 0.96, 1.00, 1.00; v01 0.65, 1.00, 0.95, 0.02, 1.00, 0.17; v02 0.52, 1.00, 0.95, 1.00, 1.00, 1.00; v03 0.73, 1.00, 0.95, 0.02, 1.00, 1.00; v04 0.62, 1.00, 0.95, 0.02, 1.00, 1.00; v05 0.54, 1.00, 0.95, 1.00, 1.00, 0.81. Repeated cells dropped in `test_paper`: 34 (v01), 4 (v02), 11 (v05); no invalid papers. Started 13:43, finished 14:04 UTC (21 minutes, no rate-limit waits); `console.log` in the loop folder. Best version `v02` (0.859), +0.037 over the baseline, below the 0.05 of the decision rule, and v05 (0.857) is as good; the drops (v01, v03, v04) are again `PMC13652315` going to 0.02. `PMC13652390` at 0.17 in v01 was not examined.
+
+As with `gpt-5.1`, the `luna-6` loop found no real improvement: the best version beats the baseline by 0.0005, far below the 0.05 of the decision rule (section 6.10). The big drops (v02, v05) are again `PMC13652315` going from 1.00 to 0.00 (the two-level header), an extractor effect seen under every scorer. `PMC13652390` is 0.98 to 1.00 in every `luna-6` version against 0.50 in every `gpt-5.1` version, but the extractions differ, so part B is the fair comparison.
+
+#### Part B results: the same saved predictions of loop 4, 3 independent runs per judge
+
+Runs: `gpt-5.1` = the three runs of section 6.8; `luna-6` = `20261029T133401Z_...`, `20261029T134216Z_...`, `20261029T134523Z_...` (`_cells_gpt-6-luna__loop_20261018T115610Z_3e75ae0c_fresh`); `decision-1` = **one run only** (your decision, to save about two hours of rate-limited calls), `20261029T140426Z_cells_Almog-Decision-1__loop_20261018T115610Z_3e75ae0c_fresh` (3,827 calls, 0 rate-limited, 19 minutes; a second run was stopped as it started and left no folder). Output of `compare_judges.py`: `runs/judge_comparison/loop_20261018T115610Z_3e75ae0c/`. Mean (sample SD) over 3 runs; `decision-1` is a single run, so it has no SD:
+
+| Version | Strict | `gpt-5.1` | `luna-6` | `decision-1` |
+|---|---|---|---|---|
+| baseline | 0.310 | 0.675 (0.128) | 0.517 (0.005) | 0.520 |
+| v01 | 0.649 | 0.841 (0.014) | 0.856 (0.000) | 0.878 |
+| v02 | 0.698 | 0.886 (0.014) | 0.905 (0.004) | 0.904 |
+| v03 | 0.554 | 0.910 (0.013) | 0.920 (0.005) | 0.921 |
+| v04 | 0.430 | 0.614 (0.022) | 0.645 (0.009) | 0.639 |
+| v05 | 0.437 | 0.625 (0.028) | 0.622 (0.004) | 0.630 |
+| v06 | 0.442 | 0.670 (0.033) | 0.623 (0.005) | 0.648 |
+| v07 | 0.343 | **0.924** (0.019) | **0.935** (0.000) | **0.935** |
+| v08 | 0.439 | 0.643 (0.042) | 0.682 (0.001) | 0.682 |
+| v09 | 0.448 | 0.888 (0.024) | 0.889 (0.017) | 0.901 |
+| v10 | 0.397 | 0.828 (0.005) | 0.835 (0.012) | 0.834 |
+
+Per paper, mean over the 11 versions (mean SD between runs): `test_paper` strict 0.44, `gpt-5.1` 0.64 (0.049), `luna-6` 0.57 (0.013); `PMC13651293` 0.48, 1.00, 1.00; `PMC13652250` 0.95, 0.95, 0.95; `PMC13652315` 0.25, 0.60 (0.055), 0.58 (0.006); `PMC13651901` 1.00, 1.00, 1.00; `PMC13652390` 0.27, 0.72 (0.229), 0.99 (0.000). `decision-1` (one run), same order: 0.59, 1.00, 0.95, 0.58, 1.00, 0.99. Tokens per `luna-6` run: about 255k input, 110k to 124k output (66 calls). `decision-1`: about 460 input tokens per call (measured on one call; output tokens are free), so about 1.8M input tokens for the run.
+
+Findings (`luna-6` against `gpt-5.1`):
+
+- **Much more stable.** SD between runs is 0.000 to 0.017 per version (`gpt-5.1` 0.005 to 0.128), and per paper at most 0.013 (`gpt-5.1` up to 0.229 on `PMC13652390`). The three runs agree almost exactly.
+- **Same ranking of the loop versions:** v07, v03, v02, v09 best; v04, v05, v06, v08 low. The prompt-loop conclusions of section 6.8 do not depend on the judge.
+- **`PMC13652390`** (lenient labels such as `Total hospitals (N=158)` = `Total hospitals`): 0.99 in every version and run, as the lenient policy intends; `gpt-5.1` swung between 0.5 and 1.0.
+- **Lower baseline (0.517 against 0.675), from two papers.** `PMC13652315` baseline: `luna-6` 0.03 to 0.06 in all runs, which matches the known wrong columns of that extraction (sections 6.6 and 6.7: strict 0.03, staged v1 judge 0.05); `gpt-5.1` gave 0.49, 0.05, 0.50, so it accepted wrong columns in two of three runs. `test_paper` baseline: `luna-6` 0.16 in all runs, `gpt-5.1` 0.65, 0.21, 0.73. That prediction has 11 exact cells and 23 cells with row group and row label swapped (section 6.6); 0.16 means about 21 matches, so `luna-6` rejects the swaps, while `gpt-5.1` matched roughly 85 to 95 cells. Whether swaps should count is still the open policy question of section 6.6.
+- Caveat: no judgment has been checked by a person yet; `luna-6` is a different model from the extractor (`gpt-5.1`), which removes the self-preference concern of section 6.6.
+
+Findings (`decision-1`, one run):
+
+- **Agrees with `luna-6` almost exactly**, although it works in a completely different way (one yes/no question per field of each same-number pair, instead of matching all cells in one reply): per version within 0.025 of the `luna-6` mean (baseline 0.520 against 0.517, v07 0.935 against 0.935), and per paper within 0.02. It also scores `PMC13652390` 0.99 and the `PMC13652315` and `test_paper` baselines low, as `luna-6` does.
+- Two independent judges that agree with each other and disagree with `gpt-5.1` on the same cases make `gpt-5.1` the outlier: its higher baseline (0.675) comes from accepting wrong columns and group/label swaps in some runs.
+- One run only, so its run-to-run noise is not measured. Its same-number pairing is a hard rule, so it can never match a cell whose numbers differ, which the value rule rejects anyway.
+
+### 6.12 Experiment 6: reading Table 1 straight from the PMC XML (no LLM), compared with the validated gold
+
+**Why (2026-10-29).** The advisor's target is extractor precision of at least 0.9, and 10 gold tables are too few to show that. The gold tables were made by validating LLM extractions, which is slow and lets the gold inherit the extractor's habits. PMC delivers every table as structured XML (rows, columns, merged header cells), but `data_acquisition/pmc_fetch.py` flattens it on purpose to one cell per line, and the LLM then has to guess the structure back; most extraction errors (two-level headers, labels, row groups) come from that guess. Plan: (1) read the XML table directly into the gold JSON structure, so drafts for validation come from the real structure and not from the model being tested, which makes about 50 gold tables feasible; (2) then compare the extractor on flattened text (current) with the extractor on the structured table. This section is step (1) on the existing gold.
+
+**Code.** `data_acquisition/pmc_table_xml.py` (`fetch_pmc_xml`, `table_from_xml`; article XML cached in `data/pmc_xml/`) expands colspan/rowspan into a grid and writes the gold JSON fields; its rules are in its docstring (header rows, `Group: Leaf` column labels, neighbouring cells under one header merged into one value, row groups from rows without values or with only a few values, indentation ends a group). `evaluation/analysis/xml_vs_gold.py` writes the drafts to `data/xml_tables/<paper>_table_1_xml.json` and compares them with the gold (strict, meaning with the `luna-6` judge, and a per-paper `differences.md`). `test_paper` is not a PMC article (Karger website), so 9 papers.
+
+**Results** (`evaluation/runs/xml_vs_gold/`; draft vs gold, F1):
+
+| Paper | Split | v1 strict | v1 meaning | v2 strict | v2 meaning | v3 strict | v3 meaning |
+|---|---|---|---|---|---|---|---|
+| `PMC13651293` | dev | 0.48 | 1.00 | 0.48 | 1.00 | 0.92 | 1.00 |
+| `PMC13651901` | dev | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| `PMC13652250` | dev | 0.88 | 0.88 | 0.88 | 0.88 | 0.88 | 0.88 |
+| `PMC13652315` | dev | 0.00 | 1.00 | 0.00 | 1.00 | 0.00 | 1.00 |
+| `PMC13652390` | dev | 0.27 | 0.83 | 0.27 | 1.00 | 0.27 | 1.00 |
+| `PMC13649618` | holdout | 0.08 | 0.10 | 0.16 | 0.96 | 0.16 | 0.96 |
+| `PMC13649870` | holdout | 0.09 | 0.57 | 0.09 | 0.96 | 0.96 | 0.96 |
+| `PMC13650419` | holdout | 0.00 | 0.38 | 0.63 | 0.63 | 0.63 | 0.63 |
+| `PMC13652246` | holdout | 0.90 | 0.99 | 0.90 | 0.99 | 0.90 | 0.99 |
+| **All 9** | | **0.32** | **0.70** | **0.40** | **0.95** | **0.58** | **0.95** |
+
+v1 (`20261029T150446Z_converter-v1`): first version. v3 (`20261029T152330Z_converter-v3`): a line break inside a cell (`<break/>`) becomes a space (v1 and v2 joined the words, e.g. `20–30 years(n = 20)`), and a label area wider than one column (sub-rows in the second label column, found in the new evaluation set) is read as indentation. v2 (`20261029T150909Z_converter-v2`): row groups end at the first non-indented row when the table indents, header rows found inside the body and data rows found inside `<thead>`, neighbouring cells under one header merged, rows with only a p-value start a group.
+
+**What the differences are (dev papers only; see integrity note).** Strict scores are lower than meaning scores because the drafts copy the published text exactly: dash type (`20–30 years (n = 20)`, gold `20-30 years (n = 20)`; in v1 and v2 also a missing space that was a converter bug, fixed in v3), footnote letters (`(IQR)c`), `SCHEDULE (n = 83) a: Everolimus (n = 38)` (gold `SCHEDULE: Everolimus (n = 38)`); the judge counts these as the same. Some differences are habits the gold inherited from the LLM drafts: in `PMC13652250` the Sex p-value `0.90` is printed once (on `Male`) but the gold has it on `Male` and `Female` (same for two other groups); in `PMC13652390` the gold column `Total hospitals (N=158)` takes `(N=158)` from the caption, the table header is `Total hospitals`. Genuinely ambiguous: `PMC13652250` `Years of residence` has no indentation, so whether it belongs to `Employment status` cannot be read from the table; a cell printed as `–` is a record in the draft and absent from the gold.
+
+**Preprocessing bug found (not fixed).** `data_acquisition/pmc_fetch.py` (`_cell_text`) has the same line-break bug as converter v1 and v2: words on both sides of a `<break/>` in a table cell are joined without a space. So the flattened text the extractor reads already has `20–30 years(n = 20)`; section 6.4 attributed the missing space to the source paper, but it comes from our preprocessing, and it cost `PMC13651293` 45% of its cells under the strict scorer. Fixing it changes the extractor's input, so it is left for the next experiment (flattened text vs structured table) and must be fixed before that experiment, for both conditions.
+
+**New evaluation set (2026-10-29).** `data/table1_eval_set/` (see its `README.md`): 40 new PMC papers with a descriptive Table 1, found by `fetch_table1_candidates.py --n 40 --search-pool 400` (the 9 PMC papers above excluded; the script's relative-path bug when saving was fixed), and a draft of each Table 1 from the XML (`data_acquisition/make_table1_drafts.py`, converter v3) in `drafts/`, with `drafts/index.csv` listing what to check per paper (17 papers nothing; most common: row groups without indentation, 11 papers). Validated copies go to `gold/` (empty so far). These papers are test papers only. Provisional gold convention, chosen because the decision was left to me: record what the table prints (exact published text; a printed dash is a value; a value printed once belongs to its own row). Selection caveat: the finder keeps only tables that pass a text heuristic (captions with "characteristic", "comparison" or "demographic", at least two `(n = ...)`, a p-value or SMD column), so the set leans toward classic baseline tables.
+
+**Integrity note.** Four of the nine papers are holdout papers. Their drafts were compared with their gold only for the numbers in the table above; the converter changes of v2 were made from the XML of those papers and from the dev differences, without reading the holdout gold-versus-draft differences. `PMC13650419` (0.63) was not examined further for that reason. Earlier in this session (before this experiment) the first cell of each gold table was printed once, holdout included, to learn the gold conventions.
+
+**Open decisions (you and your advisor):** the label conventions for the gold (exact published text, or normalized spacing and no footnote letters; whether `(n = ...)` of a group header stays), whether a dash is a value, and whether a p-value printed once for a group belongs to its first row only.
+
 ## 7. Conclusions so far
 
 1. Dev gain (0.31 to 0.70) is inflated: best of 10 versions chosen on the same 6 papers, plus an unusually low baseline run.
@@ -325,6 +533,9 @@ Remaining problem: v3 is now too strict on the case the lenient policy was meant
 4. The weak papers fail mostly on label conventions (spacing, added or cut text, header combination), not extraction. The loop saw few such examples because the dev set is small, so guidance fixed dev-specific cases and did not generalize.
 5. The loop never recovered `PMC13652315` after v03; the header-combination rule is unstable.
 6. (Experiment 2, preliminary) Under an LLM scorer that judges meaning, the dev scores rise a lot (versions now score 0.65 to 0.94), every version beats the baseline, and the late versions look much better than under the strict scorer. Most of the strict scorer's penalty was label formatting and header combination. This needs a check of the judge itself before it replaces the strict metric.
+7. (Experiment 2, three runs averaged, section 6.8) The version averages of the LLM scorer are stable to about 0.03; the instability is in three papers (`PMC13652390`, `PMC13652315`, `test_paper`). On the averages v07, v03, v09 and v02 are the best versions (0.89 to 0.92 against a baseline of 0.68), and v04, v05, v06 and v08 are not better than the baseline.
+8. (Experiment 5, section 6.11) `gpt-6-luna` is a better judge than `gpt-5.1` on the evidence so far: almost no noise between runs (SD at most 0.017 against up to 0.128), the lenient label rule applied consistently, and wrong columns rejected where `gpt-5.1` sometimes accepted them; it is also not the extractor model. `Microsoft-Decision-1`, built in a completely different way, gives almost the same scores (one run). With the better judges the baseline is 0.52 instead of 0.68, so the loop versions v07, v03, v02, v09 gain about +0.39 to +0.42 over it on dev, but this is still the best of 10 versions picked on the same 6 papers.
+9. (Experiment 5, loops) Rerunning the Experiment 4 loop with `gpt-6-luna` or `Decision-1` as the scorer gives the same answer as with `gpt-5.1`: no version beats the baseline by the 0.05 of the decision rule (+0.0005 and +0.037). The swings inside each loop come from the extractor (`PMC13652315` flipping between about 1.00 and 0.00), not from the judge. Still open: whether swapped row group and row label should count (section 6.6), and a hand check of a sample of judgments.
 
 ## 8. Open items and ideas (not started)
 
@@ -362,6 +573,11 @@ PYTHONPATH=. almog_work/.venv/bin/python almog_work/evaluation/analysis/rescore_
 # LLM scorer: offline check against the official strict scores, then the live judge
 PYTHONPATH=. almog_work/.venv/bin/python almog_work/evaluation/llm_scorer/run_comparison.py --workers 6 [--versions v02] [--papers PMC13651293]
 python3 -m unittest discover -s almog_work/evaluation/llm_scorer -p 'test_*.py' -t .
+
+# Experiment 5 (section 6.11): other judges (--judge gpt-5.1 | luna-6 | decision-1)
+PYTHONPATH=. almog_work/.venv/bin/python -m almog_work.evaluation.prompt_loop.optimizer --scorer llm --judge luna-6 --max-iterations 5 --timeout 120 --loop-dir almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6
+PYTHONPATH=. almog_work/.venv/bin/python almog_work/evaluation/llm_scorer/run_comparison.py --judge luna-6 --fresh --workers 6 --loop-dir almog_work/evaluation/runs/loops/loop_20261018T115610Z_3e75ae0c   # run 3 times
+almog_work/.venv/bin/python almog_work/evaluation/analysis/compare_judges.py   # summary of all judges' re-scoring runs of loop 4
 python3 -m unittest discover -s almog_work/evaluation/scorer -p 'test_*.py'   # run from the scorer folder's own top level
 ```
 

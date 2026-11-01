@@ -1,0 +1,511 @@
+Introduction
+Surgical resection remains the cornerstone of curative treatment for gastric and colorectal cancers, yet postoperative recovery is frequently compromised by nutritional deterioration [
+1
+,
+2
+]. Patients undergoing these procedures face a confluence of metabolic stressors: preexisting malnutrition (present in 30–60% of gastrointestinal cancer patients), surgical trauma-induced hypermetabolism, altered gastrointestinal anatomy, and prolonged catabolism [
+3
+,
+4
+]. The consequences extend beyond weight loss—impaired wound healing, increased infectious complications, delayed recovery, and diminished quality of life are well-documented sequelae of suboptimal postoperative nutrition [
+5
+,
+6
+].
+Nutritional support during the post-discharge period represents a critical window for intervention. While inpatient nutritional care is typically protocolized, the transition to home introduces substantial variability [
+7
+]. Discharge nutritional advice—often delivered as standardized pamphlets or brief verbal instructions—frequently lacks the granularity required to address individual patient needs: specific surgical anatomy (distal versus total gastrectomy, colon versus rectal resection), baseline nutritional status, laboratory abnormalities, and culturally embedded dietary practices [
+8
+,
+9
+]. This one-size-fits-all approach yields predictable outcomes: poor adherence, inadequate nutrient intake, and preventable nutritional decline [
+10
+].
+Artificial intelligence, particularly large language models, has recently emerged as a transformative force in clinical medicine [
+11
+]. Unlike traditional decision-support tools, these systems generate human-like, context-sensitive responses that can be tailored to individual patient profiles [
+12
+]. Early applications of AI in chronic disease management—particularly in personalized nutrition—have revealed a dual potential and limitation. Hou et al. [
+13
+] found that standalone large language models, such as GPT-4o, achieved only 62% accuracy on dietary supplement effectiveness questions, whereas a retrieval-augmented generation system anchored in a structured, evidence-based knowledge base reached 99% accuracy. This contrast underscores that while AI holds promise for delivering precise nutritional guidance, its current capabilities remain shallow and inconsistent without robust, domain-specific data scaffolding. Thus, AI’s clinical utility is contingent on the quality of its foundational knowledge and the integration of curated evidence.
+The surgical nutrition context presents an ideal test case for AI-assisted guidance. Post-discharge nutritional needs vary substantially by procedure type, anastomotic location, and functional outcomes (e.g., dumping syndrome risk after gastrectomy, stoma management after colorectal resection) [
+14
+]. Moreover, the temporal dimension—progressive dietary advancement from liquids to solids—demands phased, actionable recommendations [
+15
+]. A well-designed AI system, when equipped with structured prompts incorporating surgical details, laboratory values, and cultural food preferences, could theoretically generate individualized guidance superior to standard discharge templates.
+To date, however, no randomized controlled trial has evaluated AI-assisted nutritional guidance in surgical populations. The existing literature is confined to descriptive evaluations of AI output quality or cross-sectional comparisons with guidelines [
+13
+,
+16
+,
+17
+]. Whether AI-generated guidance translates into meaningful improvements in patient-level outcomes—dietary intake, nutritional status, symptoms, or recovery—remains unknown.
+We therefore conducted this randomized controlled trial to test the hypothesis that an AI-facilitated, structured, individualized, quantified nutritional guidance strategy would improve energy and protein intake adequacy at 30 days post-discharge compared with standard generic discharge advice in patients undergoing gastric or colorectal cancer surgery. This design evaluates the clinical effectiveness of the combined strategy rather than the isolated contribution of AI itself. We further evaluated process measures (expert-rated quality, provider time), clinical outcomes (weight change, serum markers, complications), and patient-reported outcomes (quality of life, gastrointestinal symptoms). This study represents the first prospective evaluation of AI-assisted nutritional guidance in surgical patients and provides foundational evidence for integrating AI into perioperative nutritional care pathways.
+Methods
+Study design
+This was a single-center, parallel-group, randomized controlled trial with a 1:1 allocation ratio to compare the efficacy of an AI-facilitated individualized and quantified nutritional guidance strategy versus standard discharge dietary advice in patients undergoing gastrointestinal cancer surgery. We designed and reported this trial in accordance with the Consolidated Standards of Reporting Trials (CONSORT) 2010-AI extension statement [
+18
+] (Supplemental Table 1). The study protocol received approval from the Institutional Review Board of Tongji Hospital (approval number: TJ-IRB202512137) and was registered with the Chinese Clinical Trial Registry (registration number: ChiCTR2500111035, Registration Date: 2025/10/24) prior to participant enrollment. This study adhered to the principles of the Declaration of Helsinki. All participants provided written informed consent before enrollment.
+Participants
+We screened consecutive patients scheduled for elective laparoscopic gastrointestinal cancer surgery at the Department of Gastrointestinal Surgery, Tongji Hospital, between January 2026 and March 2026.
+Inclusion criteria were as follows: (1) age between 18 and 80 years; (2) diagnosis of gastric cancer (distal, proximal, or total gastrectomy) or colorectal cancer (right hemicolectomy, left hemicolectomy, sigmoidectomy, or rectal resection) confirmed by pathology; (3) scheduled for elective laparoscopic surgery; (4) expected postoperative hospital stay ≥ 5 days; and (5) ability to understand and provide written informed consent.
+Exclusion criteria were as follows: (1) preoperative severe malnutrition defined as body mass index < 16 kg/m
+2
+or serum albumin < 25 g/L; (2) emergency surgery; (3) severe organ dysfunction (heart failure New York Heart Association class III or IV, end-stage renal disease requiring dialysis, Child-Pugh class C liver cirrhosis); (4) cognitive impairment or psychiatric disorders precluding adherence to dietary guidance; (5) residence outside the hospital catchment area precluding 30-day follow-up; and (6) concurrent participation in another interventional trial.
+Randomization and blinding
+We randomly assigned eligible participants in a 1:1 ratio to either the AI-guided group or the standard care group using a computer-generated randomization sequence. To ensure balanced allocation across surgical types, we performed stratified randomization by surgery type (gastric cancer versus colorectal cancer) with permuted blocks of sizes 4 and 6. An independent statistician not involved in participant recruitment generated the allocation sequence using SAS version 9.4 (SAS Institute, Cary, NC, USA).
+We concealed allocation using sequentially numbered, opaque, sealed envelopes. A research coordinator independent of the clinical team opened the envelopes and assigned participants to interventions after baseline data collection. Due to the nature of the interventions, participants and the personnel delivering the interventions could not be blinded to group assignment. However, outcome assessors—including the dietitians evaluating dietary intake, laboratory technicians, and the statistician performing the primary analysis—remained blinded to group allocation throughout the study period. We maintained blinding by using coded identifiers for all outcome data and ensuring that the research team members responsible for data collection and analysis did not have access to the randomization list.
+Intervention: AI-guided group
+Participants assigned to the AI-guided group received individualized nutritional guidance generated by DeepSeek v3.2 (DeepSeek Company, Hangzhou, China), a large language model optimized for Chinese-language interactions. The model architecture employs a mixture-of-experts design with 671 billion total parameters, of which 37 billion are activated per token, enabling efficient inference while maintaining high performance on complex reasoning tasks. DeepSeek v3.2 utilizes multi-head latent attention mechanisms and achieves state-of-the-art performance on Chinese-language benchmarks, making it suitable for generating culturally appropriate nutritional guidance.
+We implemented the AI-guided intervention using a structured prompt template designed to ensure consistency across participants while enabling individualization based on patient-specific factors. The prompt framework followed a three-module structure—Analysis, Blueprint, Concrete Plan (ABC framework)—developed through iterative pilot testing with 10 patients prior to trial initiation.
+The intervention was therefore multicomponent. It combined (1) AI generation; (2) individualization using patient-specific clinical and cultural data; (3) explicit quantified energy, protein, and fluid targets; (4) phased, actionable written guidance; and (5) clinician review before delivery. The trial evaluates this combined strategy and cannot isolate the independent effect of AI from the other components.
+Within 24 h before hospital discharge, a research nurse collected the following patient-specific data: age, sex, height, weight (both preoperative and current), surgery type and extent, postoperative day at discharge, current diet tolerance status, key laboratory values (hemoglobin, albumin, prealbumin, creatinine), and any special considerations (comorbidities, dumping syndrome risk, diabetes). The research nurse then inputs these data into the structured prompt template (Supplemental Table 2) and submitted the prompt to DeepSeek v3.2 through the application programming interface.
+A clinical dietitian reviewed each AI-generated output for safety and clinical appropriateness—a process requiring approximately 3–5 min per patient—before printing and providing the guidance to participants. The review focused exclusively on identifying potentially dangerous recommendations (e.g., excessive caloric targets, contraindicated foods) and did not involve substantive modifications to the AI-generated content. Participants also received a brief verbal explanation of the guidance from the research nurse.
+Standard care group
+Participants assigned to the standard care group received the institution’s conventional discharge dietary advice. This consisted of a standardized one-page handout (approximately 310 words) outlining general principles for post-discharge nutrition after gastrointestinal surgery: eating small, frequent meals; choosing soft, easily digestible foods; drinking adequate fluids; including protein at each meal; and recognizing warning signs of complications (examples for AI-guided generated nutritional guidance and standard care nutritional guidance were provided in Supplementary materials). The attending surgeon or ward nurse delivered this advice verbally during routine discharge teaching, with duration varying according to clinical practice but typically ranging from 5 to 15 min. No individualization occurred based on patient-specific factors, and no quantified energy or protein targets were routinely provided.
+Primary outcome
+The primary outcome was energy intake adequacy at 30 days post-discharge, defined as achieving ≥ 90% of the target energy intake. We calculated target energy requirements as 25–30 kcal per kilogram of body weight per day based on the participant's discharge weight, in accordance with European Society for Clinical Nutrition and Metabolism (ESPEN) guidelines. The ≥ 90% threshold was prespecified as a pragmatic indicator of near-target intake, rather than as a surrogate for improved nutritional status or clinical outcomes. Participants completed 3-day dietary records (including two weekdays and one weekend day) during the fourth week post-discharge. Trained dietitians blinded to group assignment analyzed the dietary records using the Nutritionist Pro software (version 7.0, AXXYA Systems, Stafford, TX, USA) to calculate average daily energy intake.
+Secondary outcomes
+Protein intake adequacy served as the primary secondary outcome, defined as achieving ≥1.2 g of protein per kilogram of body weight per day based on the 3-day dietary records, consistent with ESPEN recommendations for surgical patients.
+Nutritional status outcomes included (1) percentage weight change from discharge to 30 days, calculated as (weight at 30 days − discharge weight)/discharge weight × 100%, (2) changes in serum albumin and hemoglobin from preoperative to 30-day values, and (3) changes in serum prealbumin, measured at 30 days. These outcomes were interpreted as short-term secondary endpoints and not as definitive measures of overall nutritional recovery.
+Patient-reported outcomes comprised (1) quality of life assessed using the European Organization for Research and Treatment of Cancer (EORTC) Quality of Life Questionnaire Core 30 (QLQ-C30), with higher scores indicating better functioning on functional scales and worse symptoms on symptom scales [
+19
+]; (2) disease-specific modules: the EORTC QLQ-STO22 for gastric cancer patients [
+20
+] and the EORTC QLQ-CR29 for colorectal cancer patients [
+21
+]; and (3) gastrointestinal symptoms evaluated using the Gastrointestinal Symptom Rating Scale (GSRS), a 15-item instrument assessing abdominal pain, reflux, diarrhea, constipation, and indigestion on a 7-point Likert scale, with higher scores indicating more severe symptoms [
+22
+].
+Clinical outcomes were exploratory and included the following: (1) postoperative complications within 30 days, graded according to the Clavien-Dindo classification [
+23
+]; we specifically recorded nutrition-related complications: anastomotic leak, infectious complications (surgical site infection, pneumonia, intra-abdominal abscess), dumping syndrome, dehydration requiring intravenous fluid administration, and electrolyte disturbances; (2) 30-day readmission rates for any cause and specifically for nutrition-related reasons. Because the trial was powered for dietary intake adequacy and followed patients for only 30 days, these clinical outcomes should be considered hypothesis-generating.
+Process measures included the following: (1) quality of the nutritional guidance assessed by two independent registered dietitians blinded to group assignment. The dietitians rated each guidance document (AI-generated for the intervention group and the standardized handout for the control group) on a 5-point Likert scale (1 = very poor, 5 = excellent) across five domains: completeness (coverage of key nutritional elements), accuracy (concordance with ESPEN guidelines), individualization (tailoring to patient-specific factors), actionability (practical implementation guidance), and safety (absence of potentially harmful recommendations). We defined the average total quality score as the mean across the five domains. (2) Healthcare provider time: we recorded the total time (minutes) spent per patient from information collection to final delivery of guidance, measured by the research nurse using a standardized time-log form. (3) Guidance length: total word count of the written guidance document.
+Adverse event monitoring
+We systematically recorded all adverse events occurring during the 30-day follow-up period. The research team contacted participants by telephone at 7, 14, and 30 days post-discharge to inquire about any health concerns, hospital visits, or unexpected symptoms. We categorized adverse events by severity (mild, moderate, severe) and relationship to the intervention (related, possibly related, unlikely related, unrelated). An independent data safety monitoring board reviewed adverse events quarterly.
+Sample size calculation
+We calculated the required sample size based on the primary outcome of energy intake adequacy at 30 days. From previous studies of post-discharge nutritional support in gastrointestinal cancer patients, we estimated that the energy intake adequacy rate would be approximately 40% in the standard care group. Assuming that AI-guided guidance would increase this rate to 65%, with a two-sided significance level of
+α
+= 0.05 and power of 1 −
+β
+= 0.80, we required 43 participants per group using a chi-square test for two independent proportions. Accounting for an anticipated 10% loss to follow-up, we aimed to enroll 45 participants per group, totaling 90 participants. We performed sample size calculations using PASS version 15.0 (NCSS, LLC, Kaysville, UT, USA).
+Statistical analysis
+We performed all analyses according to the intention-to-treat principle, including all randomized participants in the groups to which they were assigned. We used SAS version 9.4 (SAS Institute, Cary, NC, USA) for all statistical analyses, with two-sided significance tests and a significance level of
+α
+= 0.05.
+We summarized continuous variables as mean ± standard deviation or median with interquartile range, depending on distributional assumptions assessed by Shapiro-Wilk tests. Categorical variables are presented as frequencies with percentages. We compared baseline characteristics between groups using independent
+t
+-tests for normally distributed continuous variables, Mann-Whitney
+U
+tests for non-normally distributed continuous variables, and chi-square or Fisher’s exact tests for categorical variables.
+For the primary outcome (energy intake adequacy), we compared proportions between groups using chi-square tests, reporting odds ratios with 95% confidence intervals. We performed logistic regression analysis to adjust for potential confounders, including age, sex, surgery type, and baseline nutritional status (preoperative albumin), presenting adjusted odds ratios with 95% confidence intervals.
+For continuous secondary outcomes, we compared groups using independent
+t
+-tests or Mann-Whitney
+U
+tests as appropriate. For patient-reported outcome measures (EORTC QLQ-C30, STO22, CR29, and GSRS), we analyzed each domain separately, reporting mean differences with 95% confidence intervals. We assessed inter-rater reliability between the two dietitians for the expert quality ratings using Cohen’s weighted kappa for the overall quality scores and intraclass correlation coefficients for individual domains. We interpreted kappa values as follows: < 0.00, poor; 0.00–0.20, slight; 0.21–0.40, fair; 0.41–0.60, moderate; 0.61–0.80, substantial; 0.81–1.00, almost perfect agreement. We performed prespecified subgroup analyses by surgery type (gastric cancer versus colorectal cancer) to evaluate whether the effect of the intervention differed according to surgical procedure. We tested for interaction by including a treatment-by-subgroup term in the logistic regression model.
+We conducted sensitivity analyses to assess the robustness of our findings: (1) per-protocol analysis excluding participants who deviated from the assigned intervention; (2) multiple imputation for missing outcome data under the missing-at-random assumption; (3) adjustment for additional baseline covariates (body mass index, preoperative hemoglobin) to examine the stability of treatment effect estimates.
+Results
+Study population
+Between December 2025 and February 2026, we screened 187 patients undergoing elective laparoscopic gastrointestinal cancer surgery at Tongji Hospital. Of these, 97 patients met exclusion criteria or declined participation, and 90 eligible patients underwent randomization. All 90 randomized participants (45 per group) completed the 30-day follow-up, with no losses to follow-up. The CONSORT flow diagram details participant enrollment, allocation, and analysis (Fig.
+1
+).
+Fig. 1
+CONSORT flow diagram of participant enrollment, allocation, follow-up, and analysis
+Baseline characteristics were well-balanced between the AI-guided group and the standard care group (Table
+1
+). Mean age was 61.2 ± 9.8 years in the AI-guided group and 60.5 ± 10.3 years in the control group (
+P
+= 0.74). The proportion of male participants was 60.0% and 57.8%, respectively (
+P
+= 0.83). Surgery type distribution was comparable between groups, with gastric cancer accounting for 48.9% of the AI-guided group versus 51.1% of the control group (
+P
+= 0.91). Preoperative laboratory values, including hemoglobin (118.5 ± 14.2 vs. 120.1 ± 13.8 g/L,
+P
+= 0.59) and albumin (36.2 ± 4.1 vs. 35.9 ± 4.3 g/L,
+P
+= 0.74), did not differ significantly between groups. Comorbidity profiles and American Society of Anesthesiologists (ASA) physical status classifications were also comparable (all
+P
+> 0.05).
+Table 1. Baseline characteristics of participants (N = 90)
+Characteristic
+AI-Guided group (n = 45)
+Standard care group (n = 45)
+p value
+Demographics
+Age, (years)
+61.2 ± 9.8
+60.5 ± 10.3
+0.74
+Sex (Male)
+27 (60.0%)
+26 (57.8%)
+0.83
+BMI (kg/m2)
+23.5 ± 3.2
+23.8 ± 3.5
+0.67
+Surgery type
+0.91
+Gastric cancer
+22 (48.9%)
+23 (51.1%)
+Distal gastrectomy
+12
+11
+Proximal gastrectomy
+5
+5
+Total gastrectomy
+5
+7
+Colorectal cancer
+23 (51.1%)
+22 (48.9%)
+Right hemicolectomy
+8
+7
+Left hemicolectomy
+6
+6
+Sigmoid/rectal resection
+9
+9
+Laboratory data
+Hemoglobin (g/L)
+118.5 ± 14.2
+120.1 ± 13.8
+0.59
+Albumin (g/L)
+36.2 ± 4.1
+35.9 ± 4.3
+0.74
+Prealbumin (mg/dL)
+18.5 ± 5.2
+18.9 ± 5.0
+0.71
+Comorbidities
+HypertensionDiabetes mellitus
+18 (40.0%)9 (20.0%)
+16 (35.6%)10 (22.2%)
+0.670.80
+Cardiovascular disease
+6 (13.3%)
+5 (11.1%)
+0.75
+ASA class
+0.86
+I
+10 (22.2%)
+11 (24.4%)
+II
+28 (62.2%)
+26 (57.8%)
+III
+7 (15.6%)
+8 (17.8%)
+Data are presented as mean ± SD or n (%). p-values were calculated using independent t-test for continuous variables and chi-square test for categorical variables. BMI, body mass index; ASA, American Society of Anesthesiologists physical status classification
+Process evaluation
+The AI-guided intervention generated individualized nutritional guidance documents with significantly higher quality scores compared with standard care group (Table
+2
+). Two independent registered dietitians demonstrated moderate to substantial inter-rater agreement across domains (Cohen’s weighted kappa for total quality score = 0.62). The AI-guided group achieved superior ratings in completeness (4.6 ± 0.5 vs. 3.2 ± 0.8,
+P
+< 0.01), individualization (4.8 ± 0.4 vs. 2.8 ± 0.9,
+P
+< 0.01), and actionability (4.5 ± 0.6 vs. 3.5 ± 0.7,
+P
+< 0.01). Accuracy and safety scores did not differ significantly between groups (both
+P
+> 0.05). The average total quality score was substantially higher in the AI-guided group (4.7 ± 0.4 vs. 3.8 ± 0.5,
+P
+< 0.01).
+Table 2. Process evaluation outcomes
+Outcome
+AI-Guided group (n = 45)
+Standard care group (n = 45)
+p value
+Expert-rated quality scores
+(1–5, mean ± SD)
+Completeness
+4.6 ± 0.5
+3.2 ± 0.8
+< 0.01
+Accuracy
+4.7 ± 0.4
+4.5 ± 0.6
+0.07
+Individualization
+4.8 ± 0.4
+2.8 ± 0.9
+< 0.01
+Actionability
+4.5 ± 0.6
+3.5 ± 0.7
+< 0.01
+Safety
+4.9 ± 0.3
+4.8 ± 0.4
+0.2
+Average total quality score
+4.7 ± 0.4
+3.8 ± 0.5
+< 0.01
+Healthcare provider time (mins)
+Time spent per patient
+8.2 ± 2.1
+12.5 ± 3.8
+< 0.01
+Length of written guidance (words)
+845 ± 120
+310 ± 85
+< 0.01
+Proportion of guidance containing quantified targets
+93.3% (42/45)
+51.1% (23/45)
+< 0.01
+Quality scores were rated independently by two experienced dietitians on a 5-point Likert scale (1 = very poor, 5 = excellent) for each domain; the average score of the two raters is presented. Time spent includes total provider time from information collection to delivery of guidance. p-values from t-test or Mann–Whitney U test as appropriate. SD standard deviation
+Healthcare provider time per patient was significantly reduced in the AI-guided group (8.2 ± 2.1 min) compared with the standard care group (12.5 ± 3.8 min,
+P
+< 0.01). The AI-generated guidance documents were substantially longer (845 ± 120 words) than the standard discharge handouts (310 ± 85 words,
+P
+< 0.01). 93.3% AI-guided documents contained quantified nutritional targets, whereas only 51.1% of standard care guidance included such targets (
+P
+< 0.01).
+Primary and secondary outcome
+The AI-guided group achieved significantly higher energy intake adequacy at 30 days post-discharge compared with the standard care group (66.7% vs. 40.0%, odds ratio OR = 3.0, 95% confidence interval CI 1.3–7.1,
+P
+= 0.01) (Table
+3
+, Fig.
+2
+). This finding represents improvement in short-term dietary target achievement, not definitive improvement in overall nutritional status or clinical outcomes.
+Table 3. Dietary, nutritional, and clinical outcomes at 30 days post-discharge
+Outcome
+AI-guided group (n = 45)
+Standard care group (n = 45)
+p value
+Adjusted OR/β (95% CI)
+Energy intake achievement rate (≥ 90% of target)
+30 (66.7%)
+18 (40.0%)
+0.01
+OR 3.0 (1.3–7.1)
+Protein intake achievement rate (≥ 1.2 g/kg/d)
+28 (62.2%)
+16 (35.6%)
+0.01
+OR 2.9 (1.2–6.8)
+Weight change (%)
+− 2.1 ± 1.8
+− 2.5 ± 2.1
+0.33
+β 0.4 (− 0.4 to 1.2)
+Albumin change (g/L)
++ 1.2 ± 3.5
++ 0.8 ± 3.9
+0.61
+β 0.4 (− 1.2 to 2.0)
+Hemoglobin change (g/L)
+− 3.5 ± 8.2
+− 4.1 ± 7.9
+0.72
+β 0.6 (− 2.8 to 4.0)
+Any complication (≥ grade II)
+9 (20%)
+10 (22.2%)
+0.61
+OR 0.77 (0.28–2.1)
+Anastomotic leak
+1 (2.2%)
+0 (0%)
+1.00
+Wound infection
+5 (11.1%)
+6 (13.3%)
+0.75
+Dumping syndrome
+2 (4.4%)
+3 (6.7%)
+1.00
+Electrolyte disorder
+1 (2.2%)
+1 (2.2%)
+1.00
+30-day readmission (nutrition-related)
+1 (2.2%)
+2 (4.4%)
+1.00
+OR 0.49 (0.04–5.6)
+Energy and protein intake achievement rate defined as achieving ≥ 90% of target energy (25–30 kcal/kg/day) and ≥ 1.2 g/kg/day of protein, respectively, based on 3-day dietary records. These dietary outcomes represent short-term target achievement and are not surrogates for improved overall nutritional status or clinical outcomes. Weight change is (weight at 30 days − discharge weight)/discharge weight × 100%. Albumin and hemoglobin change are postoperative day 30 values minus preoperative values. Complications were graded according to Clavien-Dindo classification; only grade II or higher are reported. Clinical comparisons are exploratory and hypothesis-generating. Adjusted OR (odds ratio) and β coefficients were derived from logistic or linear regression models adjusted for age, sex, surgery type, and baseline nutritional status. CI confidence interval
+Fig. 2
+Dietary, nutritional, and clinical outcomes at 30 days post-discharge.
+A
+Energy and protein intake adequacy rates. Energy intake adequacy was defined as achieving ≥ 90% of target energy (25–30 kcal/kg/day). Protein intake adequacy was defined as achieving ≥ 1.2 g/kg/day. The AI-guided group demonstrated significantly higher rates for both outcomes compared with the standard care group (
+P
+= 0.01 for both, chi-square test).
+B
+Overall complication rate (Clavien-Dindo grade ≥ II) at 30 days. No significant difference was observed between the two groups (20.0% vs. 24.4%,
+P
+= 0.61, chi-square test).
+C
+Changes in serum albumin and hemoglobin from preoperative baseline to 30 days post-discharge. Both groups showed mild improvements in albumin and modest declines in hemoglobin, with no significant intergroup differences (albumin: + 1.2 ± 3.5 vs. + 0.8 ± 3.9 g/L,
+P
+= 0.61; hemoglobin: − 3.5 ± 8.2 vs. − 4.1 ± 7.9 g/L,
+P
+= 0.72;
+t
+-test).
+D
+Percentage weight change from discharge to 30 days post-discharge. Weight loss was similar between groups (− 2.1 ± 1.8% vs. –2.5 ± 2.1%,
+P
+= 0.33,
+t
+-test). Data are presented as mean ± SD or percentage. Abbreviations: AI, artificial intelligence; SD, standard deviation
+Protein intake adequacy was also significantly higher in the AI-guided group (62.2% vs. 35.6%, OR 2.9, 95% CI 1.2–6.8,
+P
+= 0.01). Weight change from discharge to 30 days did not differ significantly between groups (− 2.1 ± 1.8% vs. − 2.5 ± 2.1%,
+P
+= 0.33). Similarly, changes in serum albumin (+ 1.2 ± 3.5 vs. + 0.8 ± 3.9 g/L,
+P
+= 0.61) and hemoglobin (− 3.5 ± 8.2 vs. − 4.1 ± 7.9 g/L,
+P
+= 0.72) showed no significant differences between groups.
+Clinical events
+The incidence of postoperative complications within 30 days did not differ between groups (20.0% in the AI-guided group vs. 22.2% in the standard care group, OR 0.77, 95% CI 0.28–2.1,
+P
+= 0.61). Specific nutrition–related complications, including anastomotic leak (2.2% vs. 0%,
+P
+= 1.00), wound infection (11.1% vs. 13.3%,
+P
+= 0.75), dumping syndrome (4.4% vs. 6.7%,
+P
+= 1.00), and electrolyte disorder (2.2% vs. 2.2%,
+P
+= 1.00), occurred with similar frequency between groups. Thirty-day readmission rates for nutrition-related reasons were comparable between groups (2.2% vs. 4.4%, OR 0.49, 95% CI 0.04–5.6,
+P
+= 1.00). These clinical comparisons are exploratory and should not be interpreted as evidence of clinical benefit or harm.
+Patient-reported outcomes at 30 days
+The AI-guided group demonstrated superior outcomes across several patient-reported domains compared with the standard care group (Supplemental Table
+3
+). On the EORTC QLQ-C30, the AI-guided group reported significantly lower symptom burden in fatigue (33.8 ± 16.2 vs. 41.5 ± 18.1,
+P
+= 0.04), nausea/vomiting (12.5 ± 10.3 vs. 18.9 ± 14.2,
+P
+= 0.02), and appetite loss (28.3 ± 20.1 vs. 38.7 ± 22.5,
+P
+= 0.03). Global health status trended higher in the AI-guided group but did not reach statistical significance (68.5 ± 15.2 vs. 62.1 ± 16.8,
+P
+= 0.06).
+On the GSRS, the AI-guided group achieved significantly lower total symptom scores (2.1 ± 0.8 vs. 2.5 ± 0.9,
+P
+= 0.03), with notable improvements in the diarrhea subscale (2.4 ± 1.0 vs. 2.9 ± 1.1,
+P
+= 0.03) and indigestion subscale (2.3 ± 0.9 vs. 2.8 ± 1.0,
+P
+= 0.02). Reflux and abdominal pain scores trended favorably in the AI-guided group but did not achieve statistical significance (both
+P
+> 0.05).
+For disease-specific modules, gastric cancer patients (
+n
+= 22 in AI-guided group,
+n
+= 23 in standard care group) showed improvements in eating restrictions (32.5 ± 18.2 vs. 41.9 ± 20.3,
+P
+= 0.11) and reflux (18.7 ± 13.9 vs. 25.1 ± 17.2,
+P
+= 0.18) that did not reach significance. Colorectal cancer patients (
+n
+= 23 in AI-guided group,
+n
+= 22 in standard care group) reported lower gastrointestinal symptom scores (24.7 ± 15.2 vs. 32.9 ± 18.3,
+P
+= 0.11) and better weight maintenance (32.1 ± 18.5 vs. 38.4 ± 20.1,
+P
+= 0.28) in the AI-guided group, though differences were not statistically significant.
+Subgroup and sensitivity analyses
+Prespecified subgroup analysis by surgery type revealed consistent effects across gastric and colorectal cancer patients, with no significant interaction between treatment group and surgery type for the primary outcome (
+P
+for interaction = 0.78). Per-protocol analysis, which excluded three participants from the standard care group who received additional individualized advice from their attending surgeons, yielded results consistent with the intention-to-treat analysis (energy adequacy 66.7% vs. 37.8%, OR 3.3, 95% CI 1.4–7.8). Multiple imputation for missing outcome data and adjustment for additional baseline covariates did not materially alter the treatment effect estimates.
+Adverse events
+No serious adverse events related to the nutritional guidance interventions occurred during the study period. The data safety monitoring board reviewed all reported adverse events and confirmed no safety concerns requiring protocol modification or early termination. The most common adverse events across both groups were mild gastrointestinal symptoms (nausea, bloating) that resolved spontaneously.
+Discussion
+Principal findings
+In this randomized controlled trial of 90 patients undergoing laparoscopic gastric or colorectal cancer surgery, we demonstrated that an AI-facilitated, individualized, quantified nutritional guidance strategy significantly improved short-term energy and protein intake adequacy at 30 days post-discharge compared with standard generic discharge dietary advice. More than two-thirds of patients in the AI-guided group achieved adequate energy intake, representing a 26.7 percentage point absolute increase over standard care. This improvement translated into clinically meaningful short-term benefits in patient-reported outcomes, including reductions in fatigue, nausea/vomiting, appetite loss, and overall gastrointestinal symptom burden.
+Our study provides prospective evidence that AI-facilitated nutritional guidance can alter patient behavior and improve dietary intake in the post-discharge period. Importantly, these patient-level benefits occurred alongside substantial improvements in process efficiency: the AI-guided intervention required less healthcare provider time (8.2 vs. 12.5 min per patient) while delivering guidance that was more complete, more individualized, and more actionable. The absence of differences in hard clinical endpoints—weight change, serum nutritional markers, complications—was expected given the 30-day time horizon and the multifactorial determinants of these outcomes. The trial therefore establishes short-term dietary and symptom benefits and safety signals, but not sustained nutritional or clinical benefit.
+Comparison with existing literature and mechanistic insights
+Our findings extend the existing literature on AI applications in nutrition in three critical ways. First, previous evaluations of AI chatbots in nutrition have focused exclusively on descriptive assessments of output quality against established guidelines [
+17
+,
+24
+]. Naja and colleagues systematically evaluated ChatGPT’s responses for type 2 diabetes and metabolic syndrome, identifying substantial gaps in weight management recommendations, micronutrient guidance, and monitoring protocols [
+24
+]. While their work revealed the limitations of unsolicited AI output, our study demonstrates that structured prompt engineering—the deliberate design of input templates incorporating patient-specific data—can transform AI from a source of incomplete information into a reliable tool capable of improving clinical outcomes. The superiority of AI-guided documents across completeness, individualization, and actionability scores in our process evaluation directly supports this conclusion. However, because the control condition was standard generic advice, these process advantages cannot be attributed to AI alone.
+Second, our results align with and extend observations from Chatelan and colleagues, who noted that AI-generated dietary advice often lacked cultural contextualization and provided insufficiently detailed implementation guidance [
+16
+]. By incorporating culturally appropriate food choices (such as congee with minced pork for breakfast, soft rice noodles in broth, steamed fish prepared in the Chinese style) and by structuring guidance around a phased, week-by-week progression, our prompt template addressed precisely these deficiencies. The 93.3% inclusion of quantified nutritional targets in AI-generated guidance versus only 51.1% in standard care likely explains the superior intake adequacy we observed. Patients cannot achieve what they cannot measure; the AI-facilitated strategy provided measurable targets that standard advice lacked. This mechanism may depend more on individualization and quantified goal setting than on AI per se.
+Third, the convergence of improved dietary intake with better patient-reported outcomes strengthens the causal interpretation of our findings. The AI-guided group reported significantly lower symptom burden in domains directly related to nutritional status—fatigue, nausea/vomiting, appetite loss, diarrhea, and indigestion. These improvements mirror the physiological consequences of adequate protein and energy provision: reduced catabolism, preserved gut function, and better tolerance of the post-surgical gastrointestinal tract [
+5
+]. The magnitude of symptom improvement in our study (e.g., GSRS total score reduction from 2.5 to 2.1) is clinically meaningful, corresponding to a reduction of approximately one-half standard deviation on this validated instrument. Nevertheless, these patient-reported benefits were observed over 30 days and should not be extrapolated to long-term recovery.
+The reduction in healthcare provider time despite more comprehensive guidance represents a counterintuitive but critical finding. Standard discharge teaching in our institution averaged 12.5 min, during which providers verbally communicated generic principles. The AI-guided intervention consolidated information collection, generation, and review into 8.2 min—a 34% time savings—while producing individualized documents that patients could reference repeatedly. This efficiency gain aligns with the broader promise of AI in clinical practice: augmenting rather than replacing human expertise, freeing clinicians to focus on complex decision-making and patient interaction [
+12
+,
+25
+]. This efficiency finding supports AI as a delivery tool within a multicomponent individualized strategy.
+Clinical implications
+The findings of this trial carry immediate and actionable implications for the practice of surgical nutrition. First, our results demonstrate that an AI-facilitated individualized and quantified discharge strategy can achieve what standardized discharge advice consistently fails to accomplish: translating evidence-based nutritional targets into patient-level behavioral change. The 66.7% energy adequacy rate in the AI-guided group represents a meaningful improvement over the 40% baseline observed with standard care, a magnitude of effect comparable to intensive dietitian-led interventions reported in previous surgical nutrition trials [
+6
+,
+26
+]. Notably, this improvement occurred without requiring additional dietitian time—indeed, the AI-guided intervention required less provider time while delivering superior guidance. This efficiency advantage suggests that AI tools, when properly structured, can expand the reach of limited nutritional expertise rather than compete with it. However, this trial does not show that AI is superior to human-delivered individualized counseling of similar intensity and content.
+Second, the improvements in patient-reported outcomes—particularly fatigue, appetite loss, nausea/vomiting, and gastrointestinal symptoms—establish a compelling patient-centered rationale for adopting AI-facilitated individualized guidance. These symptoms represent primary determinants of quality of life in the early recovery period after gastrointestinal cancer surgery [
+27
+,
+28
+]. Patients frequently cite inadequate dietary guidance and uncertainty about appropriate foods as major sources of distress during the transition home [
+29
+]. By providing clear, quantifiable, culturally appropriate instructions that patients can reference repeatedly, AI guidance reduces this uncertainty and empowers patients to actively participate in their recovery. The convergence of improved dietary intake with reduced symptom burden suggests that the guidance not only informed patients but also enabled them to eat in ways that better accommodated their altered gastrointestinal anatomy. These benefits are short-term and should not be presented as proof of improved overall nutritional status.
+Third, our process evaluation reveals that the critical differentiator between AI guidance and standard care is not the accuracy of information (both groups scored highly on accuracy) but rather the individualization, completeness, and actionability of the recommendations. Standard discharge advice in our institution, like that in most surgical centers worldwide, adheres to established principles: small frequent meals, soft foods, adequate protein, and avoidance of problematic items. Yet this generic approach fails to address the specific questions patients inevitably have: “How much protein do I actually need?” “What does ‘soft food’ mean for someone who typically eats Chinese food?” “Should I take supplements, and if so, which ones?” The AI-generated guidance answered these questions precisely because the prompt template forced explicit articulation of quantifiable targets and culturally specific examples. This observation suggests that the value of AI in clinical nutrition may lie less in its generative capabilities per se than in its capacity to enforce structured, comprehensive, individualized communication. Future studies should compare AI-facilitated guidance with human-delivered guidance of equal individualization and detail to determine the incremental value of AI.
+Fourth, the time efficiency we observed challenges a common concern about AI implementation: that technology will increase rather than decrease clinician workload. In our trial, the structured prompt template reduced the cognitive burden of generating comprehensive guidance from scratch. The research nurse’s role shifted from recalling and tailoring information—a process requiring expertise and time—to collecting structured data and reviewing AI output. This division of labor mirrors successful AI implementations in other clinical domains, where technology handles information synthesis while clinicians focus on oversight and complex decision-making [
+30
+,
+31
+]. For surgical units with limited access to dedicated dietitians—a common challenge globally—this approach offers a scalable mechanism to deliver individualized nutritional guidance without expanding professional staff.
+Fifth, the absence of differences in hard clinical endpoints—weight loss, serum markers, and complication rates—should not be interpreted as evidence against the value of AI guidance. Nutritional interventions operate through upstream mechanisms: they alter dietary intake, which influences nutritional status over time, which may eventually affect clinical outcomes [
+32
+]. The 30-day time horizon of our study was sufficient to detect changes in intake and symptoms but insufficient to observe meaningful differences in weight recovery or complication rates, particularly given the low baseline event rates. Longer follow-up would be required to determine whether improved early dietary intake translates into better long-term nutritional outcomes, as suggested by observational studies of post-discharge nutritional support [
+7
+]. The present trial therefore supports short-term dietary target achievement, not long-term clinical benefit.
+Strengths and limitations
+This study possesses several methodological strengths that enhance confidence in our findings. The randomized controlled design with concealed allocation and blinded outcome assessment eliminates selection bias and ensures that observed differences are attributable to the intervention rather than baseline differences. The prespecified primary outcome—energy intake adequacy measured by 3-day dietary records—represents a robust, objective measure of dietary behavior that directly reflects the intervention’s intended mechanism. The use of a structured prompt template ensures reproducibility and standardization, addressing a common criticism of AI applications in clinical settings [
+33
+].
+Several limitations warrant consideration when interpreting our results. First, the trial cannot isolate the independent effect of AI. The intervention was a multicomponent strategy comprising AI generation, individualization, explicit quantified targets, detailed written guidance, and clinician review, whereas the control was standard non-individualized discharge advice. The observed benefits may therefore reflect individualization, goal setting, information quantity, AI assistance, clinician review, additional patient attention, or a combination of these factors. The trial does not demonstrate that AI itself is superior to similarly individualized non-AI nutritional counseling.
+Second, the primary endpoint was short-term dietary target achievement, not improvement in overall nutritional status or postoperative clinical outcomes. Although energy and protein intake adequacy are clinically relevant intermediate outcomes, they should not be equated with improved nutritional recovery or reduced complications.
+Third, the 30-day follow-up period, while appropriate for assessing dietary behavior change and early symptoms, does not capture longer-term outcomes such as sustained weight recovery, micronutrient status, lean body mass preservation, late complications, or cancer-specific survival. This limitation is particularly relevant for patients undergoing gastric resection, in whom nutritional changes may continue for several months after surgery.
+Fourth, the single-center design restricts generalizability; the effectiveness of AI-assisted guidance may vary across institutions with different standard care practices, patient populations, and cultural contexts. Our study population comprised patients undergoing laparoscopic surgery with relatively favorable baseline nutritional status (mean albumin 36 g/L), and our findings may not extend to patients with severe preoperative malnutrition or those undergoing open surgery with longer recovery trajectories.
+Fifth, although stratified randomization by surgery type was performed, the trial was not powered to compare outcomes across specific procedures or extents of gastric resection. Postoperative dietary capacity and nutritional trajectories may differ substantially between distal gastrectomy, total gastrectomy, and colorectal resection.
+Our intervention required a dedicated research nurse to collect patient-specific data and input prompts. In real-world implementation, integration with electronic health records could automate data extraction, reducing the workload further. However, such integration requires infrastructure and technical support that may not be universally available.
+In addition, the AI model we used (DeepSeek v3.2) represents one of several large language models with demonstrated performance in Chinese-language tasks (although it can also process English-language tasks as well). Whether our findings generalize to other AI models (e.g., GPT-4, Claude, or regional models) remains unknown. Comparative effectiveness studies examining multiple AI platforms would help establish whether our results reflect general properties of structured AI assistance or specific advantages of DeepSeek.
+We cannot entirely exclude the possibility of Hawthorne effects. The AI-guided group received more attention during the intervention (structured data collection, printed document, brief review), and this additional attention—rather than the content of the guidance itself—might have contributed to improved outcomes. However, we deliberately minimized this effect by limiting the AI group’s additional face-to-face interaction to the time required for data collection (approximately 5 min) and by blinding outcome assessors. Moreover, the standard care group received typical discharge teaching, which in our institution includes both verbal and written components; the difference in total provider time was small (4.3 min), making a pure attention-based explanation unlikely. Nevertheless, attention and information-dose effects cannot be fully excluded.
+The use of 3-day dietary records, while more objective than recall questionnaires, depends on patient adherence to recording and accurate estimation of portion sizes. We trained participants on recording techniques and provided standardized portion-size guides to enhance accuracy. However, some degree of measurement error is inherent to self-reported dietary assessment.
+Finally, the generalizability of our findings beyond Chinese cultural contexts requires investigation. Our prompt template emphasized culturally appropriate foods (congee, noodles, steamed fish), and similar cultural adaptation would be necessary for implementation in other settings. The success of AI guidance depends critically on aligning recommendations with local dietary practices; a strength of AI systems is their capacity to incorporate such cultural knowledge when properly prompted.
+Future directions
+The findings of this trial open several promising avenues for future investigation that could further define the role of AI-assisted nutritional guidance in surgical care. First, factorial or dismantling randomized trials are needed to separate the effects of AI assistance, individualization, quantified goal setting, written detail, and clinician review. Such trials should compare AI-facilitated guidance with human-delivered individualized guidance of similar content, intensity, and format.
+Second, multicenter randomized trials across diverse healthcare settings and patient populations are essential to establish the generalizability of our results. Surgical nutrition practices vary substantially across institutions, regions, and countries, influenced by differences in staffing, resource availability, and cultural dietary patterns. Whether AI guidance maintains its effectiveness in centers with existing robust dietitian services, or conversely, whether it proves particularly valuable in resource-limited settings where specialized nutritional expertise is scarce, remains unknown. Such trials should also examine implementation outcomes (adoption, fidelity, sustainability) to understand the real-world barriers and facilitators to integrating AI tools into clinical workflows.
+Third, longer-term follow-up extending to 6 or 12 months post-surgery is necessary to determine whether the early improvements in dietary intake translate into sustained nutritional benefits. The 30-day time horizon of our study, while appropriate for detecting changes in dietary behavior and early symptoms, cannot capture the trajectory of weight recovery, the development of micronutrient deficiencies, or the long-term preservation of lean body mass—all critical outcomes after gastrointestinal cancer surgery. This is especially important for patients undergoing gastric resection. Observational studies suggest that inadequate nutritional intake in the first month after surgery predicts persistent weight loss and functional decline at 6 months [
+3
+]. Our finding of improved energy and protein intake during this critical window raises the hypothesis that AI-guided patients will demonstrate superior nutritional status at later time points. Direct testing of this hypothesis through extended follow-up studies represents a priority.
+Third, integration of AI guidance systems with electronic health records could automate the data collection and prompt generation processes, further reducing provider workload and enabling seamless implementation. In our trial, a research nurse manually collected patient-specific data and entered prompts. With appropriate interoperability standards and natural language processing capabilities, future systems could extract relevant data (demographics, surgical details, laboratory values) directly from the electronic health record, generate individualized guidance automatically, and present it for clinician review within a clinical decision support interface. Such integration would position AI guidance not as an add-on task but as an embedded component of routine discharge planning, with potential to improve both efficiency and consistency of nutritional care.
+Fourth, comparative effectiveness studies examining different large language models and prompt engineering strategies would help establish best practices for AI-assisted nutritional guidance. Our study used DeepSeek v3.2 with a structured three-module prompt template (Analysis, Blueprint, Concrete Plan, ABC framework). Whether other models—GPT-4, Claude, or regional models optimized for specific languages or cultural contexts—produce superior or equivalent guidance remains unexplored. Similarly, the optimal prompt structure, level of detail, and degree of patient-specific data required to achieve maximum benefit warrant systematic investigation. Such studies could identify the minimal effective intervention, balancing guidance quality against implementation burden.
+Fifth, research examining the integration of AI-generated guidance with complementary interventions could amplify its impact. While our trial demonstrated that AI guidance alone improves dietary intake, combining AI recommendations with brief follow-up telephone calls from dietitians, mobile application-based monitoring, or automated symptom tracking might achieve even greater effects. The AI system could serve as the foundational educational tool, with human providers intervening selectively for patients who struggle to achieve intake targets or who develop complications. This stepped-care model could optimize resource allocation while ensuring that patients with the greatest needs receive additional support.
+Sixth, extension of AI-assisted guidance to the preoperative setting represents a natural next step. Preoperative nutritional optimization improves surgical outcomes in gastrointestinal cancer patients. AI systems capable of generating individualized preoperative nutritional plans, incorporating baseline nutritional status, planned surgical approach, and patient preferences, could extend the benefits we observed into the pre-hospitalization period. Such preoperative guidance could be delivered weeks before surgery, giving patients time to improve nutritional reserves before the metabolic stress of surgery.
+Finally, economic evaluations are essential to establish the cost-effectiveness of AI-assisted nutritional guidance. Our trial demonstrated reduced provider time with AI, suggesting potential cost savings, but formal cost-effectiveness analysis incorporating implementation costs, downstream healthcare utilization, and long-term outcomes is needed to inform reimbursement and adoption decisions. If AI guidance reduces readmissions, complications, or the need for post-discharge dietitian visits, its value proposition strengthens considerably.
+Conclusions
+This randomized controlled trial establishes that an AI-facilitated, individualized, quantified nutritional guidance strategy using a structured Analysis-Blueprint-Concrete Plan (ABC) prompt framework significantly improved short-term energy and protein intake adequacy, reduced gastrointestinal symptom burden, and enhanced process efficiency compared with standard generic discharge advice in patients recovering from gastrointestinal cancer surgery. The convergence of process improvements (superior completeness, individualization, and actionability) with behavioral change and symptom reduction supports a coherent mechanistic pathway from structured, individualized communication to improved short-term outcomes. However, this trial does not isolate the independent effect of AI and does not demonstrate that AI itself is superior to similarly individualized, quantified nutritional counseling delivered without AI. It also does not establish longer-term nutritional or clinical benefits. AI-assisted guidance should therefore be viewed as a practical delivery tool that may amplify the reach of clinical dietitians by delivering individualized, culturally appropriate recommendations with reduced provider time. As healthcare systems seek scalable solutions to improve postoperative nutritional care, the integration of structured AI tools into discharge planning represents a promising, evidence-based strategy ready for broader implementation and further evaluation.
+Supplementary information
+Below is the link to the electronic supplementary material.
+Supplementary file1 (DOCX 19 kb)
+Supplementary file2 (DOCX 36 kb)
+Supplementary file3 (DOCX 29 kb)
+Supplementary file4 (DOCX 23 kb)
+Supplementary file5 (DOCX 29 kb)

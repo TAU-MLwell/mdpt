@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "papers_scored": 6,
+    "cells": {
+      "tp_exact": 333,
+      "fp_exact": 173,
+      "fn_exact": 181,
+      "precision": 0.658103,
+      "recall": 0.64786,
+      "f1": 0.652941
+    },
+    "keys_only": {
+      "tp": 350,
+      "fp": 156,
+      "fn": 164,
+      "precision": 0.6917,
+      "recall": 0.680934,
+      "f1": 0.686275,
+      "value_accuracy_on_matched_keys": 0.951429
+    },
+    "missing_prediction_files": []
+  },
+  "per_paper": [
+    {
+      "paper": "test_paper",
+      "gold_cells": 150,
+      "pred_cells": 144,
+      "missing_prediction_file": false,
+      "cell_precision": 0.708333,
+      "cell_recall": 0.68,
+      "cell_f1": 0.693878,
+      "key_precision": 0.826389,
+      "key_recall": 0.793333,
+      "value_accuracy_on_matched_keys": 0.857143
+    },
+    {
+      "paper": "PMC13651293",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652250",
+      "gold_cells": 44,
+      "pred_cells": 42,
+      "missing_prediction_file": false,
+      "cell_precision": 0.97619,
+      "cell_recall": 0.931818,
+      "cell_f1": 0.953488,
+      "key_precision": 0.97619,
+      "key_recall": 0.931818,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652315",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 0.0,
+      "cell_recall": 0.0,
+      "cell_f1": 0.0,
+      "key_precision": 0.0,
+      "key_recall": 0.0,
+      "value_accuracy_on_matched_keys": 0.0
+    },
+    {
+      "paper": "PMC13651901",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652390",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    }
+  ],
+  "error_examples": [
+    {
+      "paper": "PMC13652315",
+      "error_type": "extra_cell",
+      "row_group": "Medication",
+      "row_label": "Calcium antagonist (%)",
+      "column_label": "NOCTET (n = 75)",
+      "predicted_value": "40"
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "extra_cell",
+      "row_group": "Gestational agea, weeks, n (%)",
+      "row_label": "",
+      "column_label": "SMD",
+      "predicted_value": "0.129"
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "wrong_value",
+      "row_group": "Socioeconomic scorea, n (%)",
+      "row_label": "3",
+      "column_label": "Relative risk",
+      "predicted_value": "2,169 (31.38)"
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Echocardiography",
+      "row_label": "E/e' septal",
+      "column_label": "NOCTET: Cyclosporine (n = 38)",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Echocardiography",
+      "row_label": "E' lateral (cm/s)",
+      "column_label": "SCHEDULE: Cyclosporine (n = 45)",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Demographics",
+      "row_label": "Hypertension (%)",
+      "column_label": "SCHEDULE: Everolimus (n = 38)",
+      "predicted_value": null
+    }
+  ],
+  "feedback_remaining": 1000000,
+  "evaluations_remaining": 1000000
+}

@@ -1,0 +1,590 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Cureus</journal-id><journal-id journal-id-type="iso-abbrev">Cureus</journal-id><journal-id journal-id-type="pmc-domain-id">2757</journal-id><journal-id journal-id-type="pmc-domain">cureus</journal-id><journal-id journal-id-type="nlm-id">101596737</journal-id><journal-title-group><journal-title>Cureus</journal-title></journal-title-group><issn pub-type="epub">2168-8184</issn><publisher><publisher-name>Cureus Inc.</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13722976</article-id><article-id pub-id-type="pmcid-ver">PMC13722976.1</article-id><article-id pub-id-type="pmcaid">13722976</article-id><article-id pub-id-type="pmcaiid">13722976</article-id><article-id pub-id-type="pmid">42966978</article-id><article-id pub-id-type="doi">10.7759/cureus.117279</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Otolaryngology</subject></subj-group><subj-group><subject>Public Health</subject></subj-group></article-categories><title-group><article-title>Graft Uptake Following Myringoplasty With Adjuvant Autologous Platelet-Rich Plasma: A Prospective, Non-randomized Comparative Cohort Study in Tiruvannamalai District, Tamil Nadu, South India</article-title></title-group><contrib-group><contrib contrib-type="editor"><name name-style="western"><surname>Muacevic</surname><given-names initials="A">Alexander</given-names></name></contrib><contrib contrib-type="editor"><name name-style="western"><surname>Adler</surname><given-names initials="JR">John R</given-names></name></contrib></contrib-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Sara George</surname><given-names initials="N">Neethu</given-names></name><xref rid="aff-1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>G</surname><given-names initials="AK">Arun Kumar</given-names></name><xref rid="aff-1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Rajan</surname><given-names initials="L">Liju</given-names></name><xref rid="aff-1" ref-type="aff">1</xref></contrib><contrib contrib-type="author" corresp="yes"><name name-style="western"><surname>Mohandas</surname><given-names initials="NV">Neeraj V</given-names></name><xref rid="aff-2" ref-type="aff">2</xref></contrib></contrib-group><aff id="aff-1">
+<label>1</label>
+Otorhinolaryngology, Arunai Medical College and Hospital, Tiruvannamalai, IND </aff><aff id="aff-2">
+<label>2</label>
+Community Medicine, Dhanalakshmi Srinivasan Medical College and Hospital, Perambalur, IND </aff><author-notes><corresp id="cor1">
+Neeraj V. Mohandas <email>drneerajvmohandas@gmail.com</email>
+</corresp></author-notes><pub-date date-type="pub" publication-format="electronic"><day>1</day><month>10</month><year>2026</year></pub-date><pub-date date-type="collection" publication-format="electronic"><month>10</month><year>2026</year></pub-date><volume>18</volume><issue>10</issue><issue-id pub-id-type="pmc-issue-id">522631</issue-id><elocation-id>e117279</elocation-id><history><date date-type="accepted"><day>30</day><month>9</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>01</day><month>11</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-01 09:50:57.190"><day>01</day><month>11</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2026, Sara George et al.</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>Sara George et al.</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY 4.0., which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="cureus-0018-00000117279.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cureus.com/articles/537498-graft-uptake-following-myringoplasty-with-adjuvant-autologous-platelet-rich-plasma-a-prospective-non-randomized-comparative-cohort-study-in-tiruvannamalai-district-tamil-nadu-south-india">This article is available from https://cureus.com/articles/537498-graft-uptake-following-myringoplasty-with-adjuvant-autologous-platelet-rich-plasma-a-prospective-non-randomized-comparative-cohort-study-in-tiruvannamalai-district-tamil-nadu-south-india</self-uri><abstract><p>Background</p><p>Tympanic membrane (TM) perforation may require surgical repair to restore anatomical integrity and hearing. Autologous platelet-rich plasma (PRP) has been used as an adjunct to myringoplasty to support tissue healing and graft uptake. This study was conducted to evaluate graft uptake following myringoplasty with adjunctive autologous PRP and to compare postoperative hearing outcomes between PRP and non-PRP cohorts.</p><p>Materials and methods</p><p>A prospective, non-randomized comparative cohort study was conducted among 174 patients undergoing myringoplasty at a tertiary care teaching hospital and medical college in Tiruvannamalai district, Tamil Nadu, South India. Participants were classified into PRP and non-PRP cohorts according to participant willingness and operating surgeon preference, with 87 patients in each cohort. Successful graft uptake was defined as an intact TM without persistent, residual, or recurrent perforation at three months. Hearing outcome was assessed using pure-tone audiometry (PTA), and PTA gain was calculated from preoperative and postoperative values. Associations with graft uptake were examined using modified Poisson regression with robust variance. Postoperative PTA was additionally assessed using analysis of covariance (ANCOVA) to account for baseline differences. A p-value &lt;0.05 was considered statistically significant.</p><p>Results</p><p>The PRP cohort had a mean (± standard deviation (SD)) age of 34.64 (± 7.22) years, compared with 35.11 (± 8.51) years in the non-PRP cohort. At three months, graft uptake was achieved in 76 (87.4%) patients in the PRP cohort and 68 (78.2%) patients in the non-PRP cohort. After adjustment, PRP remained associated with higher graft uptake, but the association was not statistically significant (adjusted risk ratio (RR): 1.13; 95% confidence interval (CI): 0.98-1.26). Operated-ear PTA improved significantly after surgery, with a mean improvement of 8.81 dB (95% CI: 7.93-9.69; p &lt; 0.001). PTA gain did not differ significantly between the PRP and non-PRP cohorts (9.47 vs 8.15 dB; p = 0.138). After adjustment for baseline PTA, postoperative hearing also showed no significant between-cohort difference (p = 0.662). Patients with successful graft uptake demonstrated greater PTA improvement than those with graft failure (10.42 vs 1.07 dB; p &lt; 0.001).</p><p>Conclusion</p><p>Adjunctive autologous PRP was associated with a numerically higher three-month graft uptake rate, although the adjusted association was not statistically significant. Hearing improved significantly following myringoplasty in both cohorts. No statistically significant difference in postoperative hearing was observed between the PRP and non-PRP cohorts. Larger randomized clinical trials are needed to clarify the clinical value of PRP in myringoplasty.</p></abstract><kwd-group kwd-group-type="author"><kwd>chronic suppurative otitis media</kwd><kwd>graft uptake</kwd><kwd>hearing outcome</kwd><kwd>myringoplasty</kwd><kwd>platelet-rich plasma</kwd><kwd>pure-tone audiometry</kwd><kwd>tympanic membrane perforation</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro"><title>Introduction</title><p>Tympanic membrane (TM) perforation is a common consequence of chronic middle-ear disease, trauma, and other otologic conditions [<xref rid="REF1" ref-type="bibr">1</xref>]. Persistent perforation may result in recurrent otorrhea, conductive hearing loss, and impaired protection of the middle ear from the external environment [<xref rid="REF2" ref-type="bibr">2</xref>].</p><p>Myringoplasty remains an established surgical treatment for persistent TM perforation. Its principal objectives are anatomical closure of the perforation and improvement of hearing [<xref rid="REF3" ref-type="bibr">3</xref>]. However, despite the advances in surgical techniques, graft failure after myringoplasty remains clinically relevant. Reported outcomes vary according to patient characteristics, perforation size, middle-ear status, graft material, and surgical factors. This variability has encouraged interest in biological approaches to improve graft healing [<xref rid="REF4" ref-type="bibr">4</xref>].</p><p>Platelet-rich plasma (PRP) is an autologous platelet concentrate containing multiple growth factors involved in tissue repair, angiogenesis, cellular proliferation, and wound healing [<xref rid="REF5" ref-type="bibr">5</xref>]. Applied during myringoplasty, PRP may provide a local biological environment that supports graft integration and TM regeneration. Its autologous nature also makes it an attractive adjunct because it avoids exposure to allogeneic biological products [<xref rid="REF6" ref-type="bibr">6</xref>].</p><p>Evidence regarding the clinical benefit of PRP in myringoplasty has progressively expanded, although the findings have not been entirely consistent [<xref rid="REF7" ref-type="bibr">7</xref>]. Several comparative studies have reported higher graft uptake and improved postoperative healing with platelet concentrates, suggesting a potential benefit when PRP is used as an adjunct to conventional myringoplasty [<xref rid="REF6" ref-type="bibr">6</xref>]. However, other controlled studies have failed to demonstrate a significant advantage of PRP in anatomical closure or hearing outcomes. In a randomized trial conducted by Sharma et al. in 2021, PRP-assisted surgery produced graft uptake comparable to conventional myringoplasty, with no significant difference in postoperative hearing improvement [<xref rid="REF8" ref-type="bibr">8</xref>].</p><p>The apparent benefit of PRP in myringoplasty therefore remains clinically relevant, but its magnitude is not yet firmly established. Differences in perforation characteristics, graft materials, surgical techniques, PRP preparation methods, application protocols, and duration of follow-up may contribute to the variation between studies [<xref rid="REF9" ref-type="bibr">9</xref>].</p><p>Hence, this prospective, non-randomized comparative cohort study was conducted in Tiruvannamalai district of Tamil Nadu, South India, to evaluate whether adjunctive autologous PRP is associated with improved graft uptake following myringoplasty. Postoperative hearing outcomes were also assessed to determine whether any anatomical benefit was accompanied by measurable functional improvement.</p></sec><sec sec-type="materials|methods"><title>Materials and methods</title><p>Study design and setting</p><p>A prospective, non-randomized comparative cohort study was conducted among patients undergoing myringoplasty for TM perforation. The study was undertaken in the Department of Otorhinolaryngology at a tertiary care hospital and medical college located in Tiruvannamalai district, Tamil Nadu, South India. The study was conducted over a period of 12 months from August 2025 to July 2026, with the last study participant being recruited in April 2026.</p><p>Study population and eligibility criteria</p><p>The study participants were recruited using a non-probability consecutive sampling approach during the study period. The study participants comprised patients clinically diagnosed with tubo-tympanic chronic suppurative otitis media (CSOM) for whom myringoplasty was planned. The diagnosis of CSOM was made according to departmental protocol, and it was primarily based on characteristic history and otoscopic findings [<xref rid="REF10" ref-type="bibr">10</xref>]. Patients were screened clinically before surgery and assessed against the predefined eligibility criteria.</p><p>Participants aged 18-60 years who were willing to undergo surgery and complete postoperative follow-up were considered eligible. Only patients with a dry ear for at least six weeks were included. TM perforations other than attic and marginal perforations were considered suitable for inclusion. Patients with a mixed hearing loss were eligible if they otherwise met the inclusion criteria. Patients were also required to have clinically normal eustachian tube function.</p><p>Patients were excluded if they had any of the following: (1) an actively discharging ear, (2) cholesteatoma, (3) isolated sensorineural hearing loss (SNHL), (4) any immunocompromised condition including uncontrolled diabetes mellitus, (5) any ossicular erosion, (6) retracted TM, and (7) previous history of ear surgery done in the same ear.</p><p>Sample size estimation</p><p>The sample size was estimated using a two-independent-proportions framework for comparison of graft uptake between the PRP and non-PRP cohorts. As no single directly comparable study provided both expected proportions under the same study conditions, literature-derived estimates were used from previously published myringoplasty studies.</p><p>A graft uptake rate of 94.4% was considered for the PRP cohort, as reported by Sharma et al. [<xref rid="REF8" ref-type="bibr">8</xref>], while an expected graft uptake rate of 80% for conventional myringoplasty was derived from Kamath et al. [<xref rid="REF3" ref-type="bibr">3</xref>].</p><p>A two-sided significance level of 5% and statistical power of 80% were assumed, with equal allocation between the two cohorts. Using the two-independent-proportions approach based on Cohen's h in the software G*Power (version 3.1; The G*Power Team, Germany) [<xref rid="REF11" ref-type="bibr">11</xref>], the minimum required sample size per cohort, allowing for an anticipated loss to follow-up of 10%, was calculated as 87. The study, therefore, included 87 participants in each cohort, giving a total sample size of 174.</p><p>Study procedure</p><p>A total of 232 study participants were screened for eligibility, of whom 58 were excluded. Eligible study participants were enrolled before surgery and followed prospectively after myringoplasty. The enrolled study participants were categorized into two cohorts according to the use of autologous PRP during surgery. Both methods of myringoplasty were routinely done by the surgeons in the Department of Otorhinolaryngology at this hospital.</p><p>Allocation of PRP</p><p>Treatment allocation was non-randomized. The decision to use adjunctive PRP was based on participant willingness and operating surgeon preference. No formal randomization, investigator-assigned allocation, or additional standardized allocation criteria were used.</p><p>The study participants were subsequently classified into the PRP and Non-PRP cohorts. Hence, out of the total of 174 study participants, 87 underwent myringoplasty with intraoperative application of autologous PRP, while 87 participants underwent conventional myringoplasty without PRP. The flow diagram of the study is depicted in Figure <xref rid="FIG1" ref-type="fig">1</xref>.</p><fig position="anchor" fig-type="figure" id="FIG1" orientation="portrait"><label>Figure 1</label><caption><title>Flow diagram of the study</title><p>SNHL: Sensorineural hearing loss; PRP: Platelet-rich plasma</p><p>Image created by the authors using Microsoft PowerPoint 2021 (Microsoft® Corp., Redmond, WA)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="cureus-0018-00000117279-i01.webp"/></fig><p>Preoperative clinical assessment</p><p>All study participants underwent a detailed otorhinolaryngological assessment before surgery. Demographic characteristics and relevant clinical findings were documented using a structured data collection format.</p><p>The recorded variables included age, gender, ear-related symptoms, perforation characteristics, and preoperative and postoperative audiological findings. The presence of ear pain, tinnitus, and hearing difficulty was also documented after medical examination.</p><p>The affected ear was recorded as right or left. TM perforations were measured using an otoscope and categorized according to the documented perforation size as small, medium, or large. Small perforations involved one quadrant, medium perforations involved two quadrants, and large perforations involved three or four quadrants of the pars tensa of the TM [<xref rid="REF12" ref-type="bibr">12</xref>]. Preoperative assessment also included evaluation of the middle ear and Eustachian tube function according to routine departmental protocol.</p><p>Audiological assessment</p><p>Preoperative hearing assessment was performed using bedside tuning-fork tests followed by pure-tone audiometry (PTA) as part of the routine assessment before myringoplasty. The preoperative audiological findings were used to characterize hearing status before surgery. Postoperative PTA was also done at three months to assess hearing improvement.</p><p>A 512-Hz tuning fork was used for the Rinne and Weber tests. Both tuning-fork test findings were interpreted together rather than independently. As tuning-fork tests have limited sensitivity for smaller conductive components and may not reliably distinguish mixed from conductive hearing loss, the definitive classification of hearing loss was based on PTA.</p><p>PTA served as the primary tool for identifying the degree and type of hearing loss. Air- and bone-conduction thresholds were assessed according to standard audiometric procedures. Air-conduction thresholds were measured at 500, 1,000, 2,000, 4,000, 6,000, and 8,000 Hz, while bone-conduction thresholds were assessed at the relevant frequencies [<xref rid="REF13" ref-type="bibr">13</xref>]. Hearing loss was classified as conductive, sensorineural, or mixed based on the presence or absence of an air-bone gap in conjunction with the audiometric configuration [<xref rid="REF14" ref-type="bibr">14</xref>]. PTA was conducted using an Equinox model designed by Interacoustics.</p><p>Hearing impairment was defined based on the four-frequency pure-tone average, calculated as the mean hearing threshold at 500 Hz, 1,000 Hz, 2,000 Hz, and 4,000 Hz [<xref rid="REF15" ref-type="bibr">15</xref>]. A pure-tone average of ≥25 dB was considered hearing impairment, which included conductive, sensorineural, as well as mixed hearing loss [<xref rid="REF16" ref-type="bibr">16</xref>]. However, none of the patients in this study had sensorineural hearing loss.</p><p>Myringoplasty procedure</p><p>All study participants underwent myringoplasty using the underlay technique with temporalis fascia, according to the standard surgical protocol followed by multiple surgeons in the Department of Otorhinolaryngology. TM perforation was evaluated before graft placement. Standard perioperative precautions and postoperative care were provided to all the study participants of both cohorts. For the study participants with bilateral TM perforation, the procedure was done for the clinically worse side first, and only the ear undergoing surgery during the study period was considered for operative and audiological outcome assessment in this study. The principal difference between the cohorts was the application of autologous PRP in the PRP cohort.</p><p>Preparation and application of autologous platelet-rich plasma for the PRP cohort</p><p>Autologous PRP was prepared in the National Accreditation Board for Testing and Calibration Laboratories (NABL)-accredited hospital laboratory, which is supervised by the Department of Biochemistry, following standard protocols.</p><p>The PRP was prepared using peripheral venous blood (20-60 mL of whole blood depending on the amount of PRP required for the procedure) collected from the participant under sterile conditions. Blood was collected into tubes containing acid citrate dextrose as an anticoagulant. The collected blood was initially subjected to a low-speed centrifugation step. The plasma fraction containing platelets was then transferred into a sterile tube. A second centrifugation step was performed at a higher speed to concentrate the platelets, following which the platelet-poor plasma fraction was removed. The concentrated platelet fraction was gently resuspended in a minimal volume of plasma [<xref rid="REF17" ref-type="bibr">17</xref>].</p><p>The resulting preparation was used as autologous PRP and transferred to the operating theatre and applied over the graft surface during myringoplasty for the PRP cohort. Participants in the non-PRP cohort underwent the same surgical procedure without PRP application.</p><p>Postoperative follow-up</p><p>The study participants were followed prospectively after surgery. Three postoperative assessments were conducted at approximately 10 days, three weeks, and three months. All the study participants of both cohorts completed all three postoperative assessments with no loss to follow-up, as they were enrolled in a special medical scheme of the hospital which entitled them to postoperative assessments at no additional cost.</p><p>During all postoperative follow-ups, the operated tympanic membrane was examined for graft healing and anatomical closure. Postoperative graft status was assessed during the scheduled clinical follow-up without blinding. PTA was performed at three months as part of the scheduled postoperative assessment.</p><p>Primary and secondary clinical outcomes</p><p>The final scheduled postoperative assessment at three months was used for determination of the primary clinical outcome, which was the successful graft uptake following myringoplasty. Successful graft uptake was defined as an intact TM without persistent, residual, or recurrent perforation at the final postoperative assessment at the end of three months [<xref rid="REF18" ref-type="bibr">18</xref>]. Graft failure was defined as persistence or recurrence of TM perforation at three months [<xref rid="REF18" ref-type="bibr">18</xref>].</p><p>The secondary clinical outcome was change in operated-ear hearing threshold following surgery, which was assessed by PTA gain. The PTA gain was calculated as the difference between the preoperative and postoperative PTA values.</p><p>Statistical analysis</p><p>The collected data were entered into Microsoft Excel (Microsoft® Corp., Redmond, WA), appropriately coded, and analysed using Statistical Product and Service Solutions (SPSS, version 26.0; IBM SPSS Statistics for Windows, Armonk, NY). Continuous variables were summarized using the mean and standard deviation when normally distributed. Categorical variables were presented as frequencies and percentages. Distributional assumptions for continuous variables were assessed using graphical methods and tests of normality. Categorical variables were compared using the chi-square test. Independent-samples t-tests were used for normally distributed continuous variables. Preoperative and postoperative measurements were compared using a paired-samples t-test. As baseline operated-ear PTA differed between the treatment cohorts, postoperative PTA was additionally compared using analysis of covariance (ANCOVA), with preoperative PTA included as a covariate.</p><p>As allocation of the study participants was non-randomized, multivariable analysis was done to account for clinically relevant confounding. Covariates were selected a priori based on clinical relevance and established prognostic factors for graft uptake, with consideration of variables available in the study dataset. As the number of graft failures was limited, the final model was restricted to a parsimonious set of clinically relevant covariates. A modified Poisson regression model with robust variance estimation was used to estimate the adjusted risk ratio (RR) for successful graft uptake. Sensitivity analysis was performed using a multivariable logistic regression model and was reported as an adjusted odds ratio (OR).</p><p>The primary outcome was expressed as the proportion of participants achieving successful graft uptake in each cohort. The association between adjunctive PRP use and successful graft uptake was quantified using the RR with its corresponding 95% confidence interval. All statistical tests were two-sided. A p-value of &lt; 0.05 was considered statistically significant. Effect estimates were reported with corresponding 95% confidence intervals.</p><p>Ethical considerations</p><p>Ethical approval was obtained from the Institutional Ethics Committee of Arunai Medical College and Hospital (IEC/022/3881/2025) before commencement of the study. Written informed consent was obtained from all participants before enrolment and surgery.</p><p>Autologous PRP was prepared from the participant's own peripheral blood. Appropriate sterile precautions were followed during blood collection, processing, and application. Participants were informed about the surgical procedure, PRP intervention, expected benefits, and potential risks before providing consent.</p></sec><sec sec-type="results"><title>Results</title><p>A total of 174 patients undergoing myringoplasty for TM perforation were included in the final analysis. The study participants in the PRP cohort (myringoplasty with PRP) had a mean (± SD) age of 34.64 (± 7.22) years, while the study participants in the non-PRP cohort (myringoplasty without PRP) had a mean (± SD) age of 35.11 (± 8.51) years, with ages ranging from 18 to 60 years in both cohorts. All participants reported hearing difficulty, while none had active ear discharge or giddiness at enrolment. The distribution of age, gender, ear pain, and tinnitus was comparable between the PRP and non-PRP cohorts, with no statistically significant differences observed for any of these baseline characteristics. The distributions of perforation side, perforation size, tuning-fork findings, and operated side were similar between the PRP and non-PRP cohorts (all p &gt; 0.05). However, preoperative operated-ear PTA was higher in the PRP cohort than in the non-PRP cohort (45.28 ± 8.48 vs 42.22 ± 8.77 dB; p = 0.02). The basic characteristics and medical details of the study participants are summarized in Table <xref rid="TAB1" ref-type="table">1</xref>.</p><table-wrap position="float" id="TAB1" orientation="portrait"><label>Table 1</label><caption><title>Baseline demographic and clinical characteristics of the study participants according to the treatment cohort (N = 174)</title><p>*p-value &lt; 0.05 was considered statistically significant. The chi-square test was used for categorical variables.</p><p>Test statistics: age, ꭓ2 = 0.57; gender, χ² = 0.10; ear pain, χ² = 0.39; tinnitus, χ² = 0.05; side of tympanic membrane perforation, χ² = 1.28; perforation size, χ² = 1.52; tuning-fork findings, χ² = 0.10; site of procedure, χ² = 1.15.</p><p>#Preoperative PTA was compared using an independent-samples t-test, t(172) = 2.34.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="background-color:#ccc"><td rowspan="2" colspan="1">
+Sl. No.
+</td><td rowspan="2" colspan="1">
+Baseline characteristics
+</td><td colspan="2" rowspan="1">
+Myringoplasty with PRP (N=87)
+</td><td colspan="2" rowspan="1">
+Myringoplasty without PRP (N=87)
+</td><td rowspan="1" colspan="1">
+p-value
+</td></tr><tr><td rowspan="1" colspan="1">
+Frequency (n)
+</td><td rowspan="1" colspan="1">
+Percentage (%)
+</td><td rowspan="1" colspan="1">
+Frequency (n)
+</td><td rowspan="1" colspan="1">
+Percentage (%)
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="4" colspan="1">
+1.
+</td><td colspan="6" rowspan="1">
+Age (in years)
+</td></tr><tr><td rowspan="1" colspan="1">
+18-25
+</td><td rowspan="1" colspan="1">
+11
+</td><td rowspan="1" colspan="1">
+12.6
+</td><td rowspan="1" colspan="1">
+12
+</td><td rowspan="1" colspan="1">
+13.8
+</td><td rowspan="3" colspan="1">
+0.75
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+26-40
+</td><td rowspan="1" colspan="1">
+56
+</td><td rowspan="1" colspan="1">
+64.4
+</td><td rowspan="1" colspan="1">
+59
+</td><td rowspan="1" colspan="1">
+67.8
+</td></tr><tr><td rowspan="1" colspan="1">
+&gt;40
+</td><td rowspan="1" colspan="1">
+20
+</td><td rowspan="1" colspan="1">
+23
+</td><td rowspan="1" colspan="1">
+16
+</td><td rowspan="1" colspan="1">
+18.4
+</td></tr><tr style="background-color:#ccc"><td rowspan="3" colspan="1">
+2.
+</td><td colspan="6" rowspan="1">
+Gender
+</td></tr><tr><td rowspan="1" colspan="1">
+Male
+</td><td rowspan="1" colspan="1">
+33
+</td><td rowspan="1" colspan="1">
+37.9
+</td><td rowspan="1" colspan="1">
+35
+</td><td rowspan="1" colspan="1">
+40.2
+</td><td rowspan="2" colspan="1">
+0.75
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Female
+</td><td rowspan="1" colspan="1">
+54
+</td><td rowspan="1" colspan="1">
+62.1
+</td><td rowspan="1" colspan="1">
+52
+</td><td rowspan="1" colspan="1">
+59.8
+</td></tr><tr><td rowspan="3" colspan="1">
+3.
+</td><td colspan="6" rowspan="1">
+Ear pain
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Yes
+</td><td rowspan="1" colspan="1">
+56
+</td><td rowspan="1" colspan="1">
+64.4
+</td><td rowspan="1" colspan="1">
+52
+</td><td rowspan="1" colspan="1">
+59.8
+</td><td rowspan="2" colspan="1">
+0.53
+</td></tr><tr><td rowspan="1" colspan="1">
+No
+</td><td rowspan="1" colspan="1">
+31
+</td><td rowspan="1" colspan="1">
+35.6
+</td><td rowspan="1" colspan="1">
+35
+</td><td rowspan="1" colspan="1">
+40.2
+</td></tr><tr style="background-color:#ccc"><td rowspan="3" colspan="1">
+4.
+</td><td colspan="6" rowspan="1">
+Tinnitus
+</td></tr><tr><td rowspan="1" colspan="1">
+Yes
+</td><td rowspan="1" colspan="1">
+12
+</td><td rowspan="1" colspan="1">
+13.8
+</td><td rowspan="1" colspan="1">
+11
+</td><td rowspan="1" colspan="1">
+12.6
+</td><td rowspan="2" colspan="1">
+0.82
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+No
+</td><td rowspan="1" colspan="1">
+75
+</td><td rowspan="1" colspan="1">
+86.2
+</td><td rowspan="1" colspan="1">
+76
+</td><td rowspan="1" colspan="1">
+87.4
+</td></tr><tr><td rowspan="4" colspan="1">
+5.
+</td><td colspan="6" rowspan="1">
+Side of tympanic membrane perforation
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Right
+</td><td rowspan="1" colspan="1">
+29
+</td><td rowspan="1" colspan="1">
+33.3
+</td><td rowspan="1" colspan="1">
+35
+</td><td rowspan="1" colspan="1">
+40.2
+</td><td rowspan="3" colspan="1">
+0.52
+</td></tr><tr><td rowspan="1" colspan="1">
+Left
+</td><td rowspan="1" colspan="1">
+44
+</td><td rowspan="1" colspan="1">
+50.6
+</td><td rowspan="1" colspan="1">
+42
+</td><td rowspan="1" colspan="1">
+48.3
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Bilateral
+</td><td rowspan="1" colspan="1">
+14
+</td><td rowspan="1" colspan="1">
+16.1
+</td><td rowspan="1" colspan="1">
+10
+</td><td rowspan="1" colspan="1">
+11.5
+</td></tr><tr><td rowspan="4" colspan="1">
+6.
+</td><td colspan="6" rowspan="1">
+Size of tympanic membrane perforation
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Small
+</td><td rowspan="1" colspan="1">
+31
+</td><td rowspan="1" colspan="1">
+35.6
+</td><td rowspan="1" colspan="1">
+31
+</td><td rowspan="1" colspan="1">
+35.6
+</td><td rowspan="3" colspan="1">
+0.46
+</td></tr><tr><td rowspan="1" colspan="1">
+Medium
+</td><td rowspan="1" colspan="1">
+36
+</td><td rowspan="1" colspan="1">
+41.4
+</td><td rowspan="1" colspan="1">
+42
+</td><td rowspan="1" colspan="1">
+48.3
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Large
+</td><td rowspan="1" colspan="1">
+20
+</td><td rowspan="1" colspan="1">
+23
+</td><td rowspan="1" colspan="1">
+14
+</td><td rowspan="1" colspan="1">
+16.1
+</td></tr><tr><td rowspan="3" colspan="1">
+7.
+</td><td colspan="6" rowspan="1">
+Tuning fork test results
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Conductive hearing loss
+</td><td rowspan="1" colspan="1">
+56
+</td><td rowspan="1" colspan="1">
+64.4
+</td><td rowspan="1" colspan="1">
+58
+</td><td rowspan="1" colspan="1">
+66.7
+</td><td rowspan="2" colspan="1">
+0.75
+</td></tr><tr><td rowspan="1" colspan="1">
+Mixed hearing loss
+</td><td rowspan="1" colspan="1">
+31
+</td><td rowspan="1" colspan="1">
+35.6
+</td><td rowspan="1" colspan="1">
+29
+</td><td rowspan="1" colspan="1">
+33.3
+</td></tr><tr style="background-color:#ccc"><td rowspan="3" colspan="1">
+8.
+</td><td colspan="6" rowspan="1">
+Site of procedure (even in bilateral tympanic membrane perforation)
+</td></tr><tr><td rowspan="1" colspan="1">
+Right ear
+</td><td rowspan="1" colspan="1">
+34
+</td><td rowspan="1" colspan="1">
+39.1
+</td><td rowspan="1" colspan="1">
+41
+</td><td rowspan="1" colspan="1">
+47.1
+</td><td rowspan="2" colspan="1">
+0.28
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Left ear
+</td><td rowspan="1" colspan="1">
+53
+</td><td rowspan="1" colspan="1">
+60.9
+</td><td rowspan="1" colspan="1">
+46
+</td><td rowspan="1" colspan="1">
+52.9
+</td></tr><tr><td colspan="2" rowspan="2">
+Preoperative PTA (Mean ± SD)<sup> #</sup>
+</td><td colspan="2" rowspan="1">
+45.28 ± 8.48
+</td><td colspan="2" rowspan="1">
+42.22 ± 8.77
+</td><td rowspan="2" colspan="1">
+0.02*
+</td></tr><tr style="background-color:#ccc"><td colspan="4" rowspan="1">
+Mean difference (95% CI): 3.05 (0.47-5.64)
+</td></tr></tbody></table></table-wrap><p>At three months, graft uptake was successful in 76 of 87 patients (87.4%) in the PRP cohort and 68 of 87 patients (78.2%) in the non-PRP cohort. The crude risk ratio for successful graft uptake with PRP compared with no PRP was 1.12 (95% CI: 0.97-1.28), with no statistically significant difference between the cohorts. The absolute difference between the two cohorts is 9.2 percentage points (Table <xref rid="TAB2" ref-type="table">2</xref>).</p><table-wrap position="float" id="TAB2" orientation="portrait"><label>Table 2</label><caption><title>Comparison of graft uptake at three months according to the treatment cohort (N = 174)</title><p>*p-value &lt; 0.05 was considered statistically significant. The chi-square test was used; χ² = 2.58</p><p>PRP: Platelet-rich plasma</p></caption><table frame="hsides" rules="groups"><tbody><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Outcome</td><td rowspan="1" colspan="1">Myringoplasty with PRP (N=87) n (%)</td><td rowspan="1" colspan="1">Myringoplasty without PRP (N=87) n (%)</td><td rowspan="1" colspan="1">Crude Risk Ratio (95 % CI)</td><td rowspan="1" colspan="1">p-value</td></tr><tr><td rowspan="1" colspan="1">Successful graft uptake</td><td rowspan="1" colspan="1">76 (87.36)</td><td rowspan="1" colspan="1">68 (78.16)</td><td rowspan="2" colspan="1">1.12 (0.97-1.28)</td><td rowspan="2" colspan="1">0.10</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Graft failure</td><td rowspan="1" colspan="1">11 (12.64)</td><td rowspan="1" colspan="1">19 (21.84)</td></tr></tbody></table></table-wrap><p>In the multivariable modified Poisson regression analysis, treatment cohort, perforation size, age, and preoperative operated-ear PTA were evaluated as potential factors associated with successful graft uptake (Table <xref rid="TAB3" ref-type="table">3</xref>). Compared with no PRP, adjunctive PRP was associated with a higher probability of successful graft uptake, although the adjusted association did not reach statistical significance. Neither perforation size, age, nor preoperative PTA showed a statistically significant independent association with successful graft uptake.</p><table-wrap position="float" id="TAB3" orientation="portrait"><label>Table 3</label><caption><title>Factors associated with successful graft uptake at three months (N = 174)</title><p>*p-value &lt; 0.05 was considered statistically significant. The modified Poisson regression model was used.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="background-color:#ccc"><td rowspan="2" colspan="1">
+Sl. No.
+</td><td rowspan="2" colspan="1">
+Variables
+</td><td colspan="2" rowspan="1">
+Successful graft uptake
+</td><td rowspan="2" colspan="1">
+Unadjusted RR (95% CI)
+</td><td rowspan="2" colspan="1">
+Adjusted RR (95% CI)
+</td></tr><tr><td rowspan="1" colspan="1">
+Yes n (%)
+</td><td rowspan="1" colspan="1">
+No n (%)
+</td></tr><tr style="background-color:#ccc"><td rowspan="3" colspan="1">
+1.
+</td><td colspan="5" rowspan="1">
+Treatment cohort
+</td></tr><tr><td rowspan="1" colspan="1">
+Myringoplasty without PRP
+</td><td rowspan="1" colspan="1">
+68 (78.2)
+</td><td rowspan="1" colspan="1">
+19 (21.8)
+</td><td rowspan="1" colspan="1">
+1
+</td><td rowspan="1" colspan="1">
+1
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Myringoplasty with PRP
+</td><td rowspan="1" colspan="1">
+76 (87.4)
+</td><td rowspan="1" colspan="1">
+11 (12.6)
+</td><td rowspan="1" colspan="1">
+1.12 (0.97-1.28)
+</td><td rowspan="1" colspan="1">
+1.13 (0.98-1.26)
+</td></tr><tr><td rowspan="4" colspan="1">
+2.
+</td><td colspan="5" rowspan="1">
+Perforation size
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Small
+</td><td rowspan="1" colspan="1">
+51 (82.3)
+</td><td rowspan="1" colspan="1">
+11 (17.7)
+</td><td rowspan="1" colspan="1">
+1
+</td><td rowspan="1" colspan="1">
+1
+</td></tr><tr><td rowspan="1" colspan="1">
+Medium
+</td><td rowspan="1" colspan="1">
+66 (84.6)
+</td><td rowspan="1" colspan="1">
+12 (15.4)
+</td><td rowspan="1" colspan="1">
+1.02 (0.88-1.19)
+</td><td rowspan="1" colspan="1">
+1.01 (0.87-1.17)
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Large
+</td><td rowspan="1" colspan="1">
+27 (79.4)
+</td><td rowspan="1" colspan="1">
+7 (20.6)
+</td><td rowspan="1" colspan="1">
+0.96 (0.78-1.18)
+</td><td rowspan="1" colspan="1">
+0.92 (0.76-1.12)
+</td></tr><tr><td rowspan="1" colspan="1">
+3.
+</td><td colspan="3" rowspan="1">
+Age (in years)
+</td><td rowspan="1" colspan="1">
+1.005 (0.99-1.01)
+</td><td rowspan="1" colspan="1">
+1.005 (0.99-1.01)
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+4.
+</td><td colspan="3" rowspan="1">
+Pre-operative PTA
+</td><td rowspan="1" colspan="1">
+1.003 (0.99-1.01)
+</td><td rowspan="1" colspan="1">
+1.002 (0.99-1.01)
+</td></tr></tbody></table></table-wrap><p>At approximately 10 days (first postoperative assessment), 146 (83.9%) grafts were found to be in situ. At the three-week assessment, two additional graft failures were observed, leaving 144 (82.8%) grafts with successful uptake. At three months (final postoperative assessment), all 144 grafts remained intact, with no further failures. The final successful graft uptake rate was therefore 82.8%.</p><p>Hearing outcomes: Operated-ear PTA improved significantly following surgery. Mean PTA decreased from 43.76 ± 8.74 dB preoperatively to 34.95 ± 7.86 dB postoperatively, corresponding to a mean improvement of 8.81 dB (95% CI: 7.93-9.69; t (173) = 19.799, p &lt; 0.001) (paired t-test was used).</p><p>Preoperative PTA was significantly higher in the PRP cohort than in the non-PRP cohort (45.29 ± 8.49 vs 42.23 ± 8.78 dB; mean difference 3.06 dB, 95% CI: 0.47-5.64; p = 0.021). Postoperative PTA did not differ significantly between the PRP and non-PRP cohorts (35.82 ± 7.71 vs 34.08 ± 7.95 dB; mean difference 1.74 dB, 95% CI: −0.61 to 4.08; p = 0.146). Similarly, mean PTA gain was not significantly different between the PRP and non-PRP cohorts (9.47 ± 5.51 vs 8.15 ± 6.17 dB; mean difference: 1.32 dB, 95% CI: −0.43 to 3.07; p = 0.138). In contrast, PTA gain was substantially greater among patients with successful graft uptake than among those with graft failure (10.42 ± 4.89 vs 1.07 ± 3.56 dB; mean difference 9.36 dB, 95% CI: 7.82-10.90; p &lt; 0.001) (Table <xref rid="TAB4" ref-type="table">4</xref>).</p><table-wrap position="float" id="TAB4" orientation="portrait"><label>Table 4</label><caption><title>Comparison of operated-ear hearing outcomes according to treatment cohort and graft uptake status (N = 174)</title><p>*p-value &lt; 0.05 was considered statistically significant. An independent-samples t-test was used.</p><p>Preoperative PTA: t(172) = 2.34; postoperative PTA: t(172) = 1.47; PTA gain by treatment cohort: t(172) = 1.49; PTA gain by graft uptake status: t(172) = 9.93</p></caption><table frame="hsides" rules="groups"><tbody><tr style="background-color:#ccc"><td colspan="5" rowspan="1">Panel A: Treatment cohort</td></tr><tr><td rowspan="1" colspan="1">Hearing outcome</td><td rowspan="1" colspan="1">Myringoplasty without PRP (n=87)</td><td rowspan="1" colspan="1">Myringoplasty with PRP (n=87)</td><td rowspan="1" colspan="1">Mean difference (95% CI)</td><td rowspan="1" colspan="1">p-value</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Preoperative PTA (dB) Mean (± SD)</td><td rowspan="1" colspan="1">42.22 ± 8.77</td><td rowspan="1" colspan="1">45.28 ± 8.48</td><td rowspan="1" colspan="1">3.05 (0.47-5.64)</td><td rowspan="1" colspan="1">0.02*</td></tr><tr><td rowspan="1" colspan="1">Postoperative PTA (dB) Mean (± SD)</td><td rowspan="1" colspan="1">34.08 ± 7.95</td><td rowspan="1" colspan="1">35.82 ± 7.71</td><td rowspan="1" colspan="1">1.74 (−0.61-4.08)</td><td rowspan="1" colspan="1">0.14</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">PTA gain (dB) Mean (± SD)</td><td rowspan="1" colspan="1">8.15 ± 6.17</td><td rowspan="1" colspan="1">9.47 ± 5.51</td><td rowspan="1" colspan="1">1.32 (−0.43 to 3.07)</td><td rowspan="1" colspan="1">0.13</td></tr><tr><td colspan="5" rowspan="1">Panel B: Graft uptake status</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Hearing outcome</td><td rowspan="1" colspan="1">Successful graft uptake (n=144)</td><td rowspan="1" colspan="1">Failed graft uptake (n=30)</td><td rowspan="1" colspan="1">Mean difference (95% CI)</td><td rowspan="1" colspan="1">p-value</td></tr><tr><td rowspan="1" colspan="1">PTA gain (dB) Mean (± SD)</td><td rowspan="1" colspan="1">10.42 ± 4.89</td><td rowspan="1" colspan="1">1.07 ± 3.56</td><td rowspan="1" colspan="1">9.36 (7.82-10.90)</td><td rowspan="1" colspan="1">&lt;0.001*</td></tr></tbody></table></table-wrap><p>The hearing improvement (calculated as PTA gain) according to the graft uptake status is depicted in Figure <xref rid="FIG2" ref-type="fig">2</xref>. The PTA gain was substantially higher among the study participants with successful graft uptake than among those with graft failure.</p><fig position="anchor" fig-type="figure" id="FIG2" orientation="portrait"><label>Figure 2</label><caption><title>Hearing improvement according to graft uptake status (N = 174)</title><p>PTA Gain: Pure-tone audiometry gain</p><p>Image created by the authors using Python (version 3.12; Python Software Foundation, Beaverton, OR).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="cureus-0018-00000117279-i02.webp"/></fig><p>Preoperative operated-ear PTA differed between the treatment cohorts at baseline (45.29 ± 8.49 vs 42.23 ± 8.78 dB; p = 0.021); therefore, postoperative PTA was compared using ANCOVA adjusted for preoperative PTA. After adjustment for preoperative operated-ear PTA, the adjusted mean postoperative PTA was 34.77 dB (95% CI: 33.67-35.88) in the PRP cohort and 35.12 dB (95% CI: 34.02-36.23) in the non-PRP cohort. The adjusted between-cohort mean difference was −0.35 dB (95% CI: −1.92 to 1.23; p = 0.662), indicating no statistically significant difference in postoperative hearing between the treatment cohorts (Table <xref rid="TAB5" ref-type="table">5</xref>).</p><table-wrap position="float" id="TAB5" orientation="portrait"><label>Table 5</label><caption><title>Adjusted postoperative operated-ear pure-tone audiometry (PTA) according to the treatment cohort (N = 174)</title><p>*p-value &lt; 0.05 was considered statistically significant. Analysis of covariance (ANCOVA) was used; F(1,171) = 0.19.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Treatment cohort</td><td rowspan="1" colspan="1">Adjusted postoperative PTA, mean (95% CI)</td><td rowspan="1" colspan="1">Adjusted mean difference, PRP - No PRP (95% CI)</td><td rowspan="1" colspan="1">p-value</td></tr><tr><td rowspan="1" colspan="1">Myringoplasty with PRP (n=87)</td><td rowspan="1" colspan="1">34.77 (33.67-35.88)</td><td rowspan="1" colspan="1">-0.35 (-1.92 to 1.23)</td><td rowspan="2" colspan="1">0.66</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">Myringoplasty without PRP (n=87)</td><td rowspan="1" colspan="1">35.12 (34.02-36.23)</td><td rowspan="1" colspan="1">1</td></tr></tbody></table></table-wrap><p>As a sensitivity analysis, multivariable binary logistic regression was performed using successful graft uptake as the dependent variable and treatment cohort, perforation size, age, and preoperative operated-ear PTA as predictors. PRP was associated with higher odds of successful graft uptake (adjusted OR: 1.997, 95% CI: 0.860-4.640), although the association was not statistically significant (p = 0.108). None of the other predictors were significantly associated with graft uptake. The Hosmer-Lemeshow test indicated no evidence of significant lack of model fit (χ² = 11.578, df = 8, p = 0.171). The direction of the association between PRP and graft uptake was consistent with the primary modified Poisson regression analysis, although the magnitude of association differed because logistic regression calculated odds ratios rather than risk ratios (Table <xref rid="TAB6" ref-type="table">6</xref>).</p><table-wrap position="float" id="TAB6" orientation="portrait"><label>Table 6</label><caption><title>Sensitivity analysis of factors associated with successful graft uptake (N = 174)</title><p>*p-value &lt; 0.05 was considered statistically significant. The multivariable logistic regression model was used.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="background-color:#ccc"><td rowspan="2" colspan="1">
+Sl. No.
+</td><td rowspan="2" colspan="1">
+Variables
+</td><td colspan="2" rowspan="1">
+Successful graft uptake
+</td><td rowspan="2" colspan="1">
+Adjusted OR (95% CI)
+</td><td rowspan="2" colspan="1">
+p-value
+</td></tr><tr><td rowspan="1" colspan="1">
+Yes n (%)
+</td><td rowspan="1" colspan="1">
+No n (%)
+</td></tr><tr style="background-color:#ccc"><td rowspan="3" colspan="1">
+1.
+</td><td colspan="4" rowspan="1">
+Treatment cohort
+</td><td rowspan="1" colspan="1"> </td></tr><tr><td rowspan="1" colspan="1">
+Myringoplasty without PRP
+</td><td rowspan="1" colspan="1">
+68 (78.2)
+</td><td rowspan="1" colspan="1">
+19 (21.8)
+</td><td rowspan="1" colspan="1">
+1
+</td><td rowspan="1" colspan="1">
+-
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Myringoplasty with PRP
+</td><td rowspan="1" colspan="1">
+76 (87.4)
+</td><td rowspan="1" colspan="1">
+11 (12.6)
+</td><td rowspan="1" colspan="1">
+1.99 (0.86-4.64)
+</td><td rowspan="1" colspan="1">
+0.10
+</td></tr><tr><td rowspan="4" colspan="1">
+2.
+</td><td colspan="4" rowspan="1">
+Perforation size
+</td><td rowspan="1" colspan="1"> </td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Small
+</td><td rowspan="1" colspan="1">
+51 (82.3)
+</td><td rowspan="1" colspan="1">
+11 (17.7)
+</td><td rowspan="1" colspan="1">
+1
+</td><td rowspan="1" colspan="1">
+-
+</td></tr><tr><td rowspan="1" colspan="1">
+Medium
+</td><td rowspan="1" colspan="1">
+66 (84.6)
+</td><td rowspan="1" colspan="1">
+12 (15.4)
+</td><td rowspan="1" colspan="1">
+1.08 (0.42-2.76)
+</td><td rowspan="1" colspan="1">
+0.87
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+Large
+</td><td rowspan="1" colspan="1">
+27 (79.4)
+</td><td rowspan="1" colspan="1">
+7 (20.6)
+</td><td rowspan="1" colspan="1">
+0.62 (0.20-1.94)
+</td><td rowspan="1" colspan="1">
+0.41
+</td></tr><tr><td rowspan="1" colspan="1">
+3.
+</td><td colspan="3" rowspan="1">
+Age (in years)
+</td><td rowspan="1" colspan="1">
+1.03 (0.97-1.09)
+</td><td rowspan="1" colspan="1">
+0.24
+</td></tr><tr style="background-color:#ccc"><td rowspan="1" colspan="1">
+4.
+</td><td colspan="3" rowspan="1">
+Pre-operative PTA
+</td><td rowspan="1" colspan="1">
+1.01 (0.96-1.06)
+</td><td rowspan="1" colspan="1">
+0.65
+</td></tr></tbody></table></table-wrap></sec><sec sec-type="discussion"><title>Discussion</title><p>This prospective comparative cohort study evaluated the association between adjunctive autologous PRP and outcomes following myringoplasty. The principal finding was a higher graft uptake rate in the PRP cohort. However, the difference did not reach statistical significance. Hearing also improved substantially after surgery in the overall study population.</p><p>In this study, graft uptake was achieved in 87.4% of patients receiving PRP, and the corresponding rate was 78.2% without PRP. This represented an absolute difference of 9.2 percentage points, which suggests a potentially clinically meaningful improvement. However, this difference was not found to be statistically significant in this study. These findings are broadly consistent with several studies. Yadav et al. reported graft uptake of 95% with PRP and 85% with conventional underlay myringoplasty at three months, and the difference was statistically significant [<xref rid="REF19" ref-type="bibr">19</xref>]. Vignesh et al. also reported higher graft uptake with PRP at three months, while the conventional group had a three-month graft uptake rate of 84.2% [<xref rid="REF20" ref-type="bibr">20</xref>]. The direction of these findings is similar to the present study. The magnitude of benefit differed across studies, which could be due to several factors. The present study included small, medium, and large perforations. Differences in perforation size can influence graft healing. Larger defects generally have less favourable anatomical outcomes. Previous studies have demonstrated lower closure rates with increasing perforation size [<xref rid="REF21" ref-type="bibr">21</xref>]. Differences in graft material, surgical approach and PRP application may further contribute to variation between studies.</p><p>A randomized trial of temporalis fascia myringoplasty reported graft uptake of 94.4% with PRP and 92.1% without PRP at six months, but the difference was not statistically significant [<xref rid="REF8" ref-type="bibr">8</xref>]. These findings are comparable to the present study. Both studies suggest that conventional myringoplasty can achieve high closure rates. Consequently, the additional effect of PRP may become relatively small when surgical outcomes are already favourable.</p><p>A meta-analysis conducted by Huang et al. reported significantly higher TM closure rates with PRP. However, they found no significant difference in hearing improvement [<xref rid="REF6" ref-type="bibr">6</xref>]. A more recent meta-analysis, which included 13 randomized trials and 1,179 participants, reported improved graft uptake and air-bone gap gain with PRP. However, the authors highlighted small sample sizes and inconsistent reporting among the included trials [<xref rid="REF22" ref-type="bibr">22</xref>]. These findings support the biological plausibility of PRP while explaining why individual clinical studies may produce different results.</p><p>In this study, perforation size was not independently associated with graft uptake. This finding was different compared to previous studies. Das et al. reported markedly lower success with larger perforations and also reported success rates of 100% for small defects, 80% for medium defects [<xref rid="REF21" ref-type="bibr">21</xref>]. A systematic review by Illés et al. similarly identified perforation size as an important predictor of the reconstruction success [<xref rid="REF23" ref-type="bibr">23</xref>]. The absence of a significant association in this study may reflect differences in sample size, perforation classification, and patient selection. In addition, perforation size was categorized clinically as small, medium, or large in this study rather than quantified as a percentage of TM area. This may have reduced the ability to detect smaller differences between categories.</p><p>This study reported an overall improvement in PTA post-procedure, which was statistically significant. This finding supports the established functional benefit of successful TM reconstruction. Similar improvement after myringoplasty has been documented in several clinical series. A large prospective study conducted in the United Kingdom by Karela et al. reported significant hearing improvement following myringoplasty, with an overall graft success rate exceeding 90% [<xref rid="REF24" ref-type="bibr">24</xref>]. Meta-analytic evidence also indicates that myringoplasty generally improves postoperative hearing measures [<xref rid="REF25" ref-type="bibr">25</xref>].</p><p>However, PRP did not provide a statistically significant additional hearing benefit in this study. The mean PTA gain was 9.47 dB and 8.15 dB in the PRP cohort and non-PRP cohort, respectively. This finding agrees with the randomized study by Sharma et al., which found no significant difference in hearing improvement between PRP-assisted and conventional myringoplasty [<xref rid="REF8" ref-type="bibr">8</xref>]. Conversely, Yadav et al. reported a mean hearing threshold gain of 18.62 dB with PRP compared with 13.15 dB in controls [<xref rid="REF19" ref-type="bibr">19</xref>]. This discrepancy in hearing outcomes could be due to multiple factors including middle-ear mechanics, ossicular status, graft position, perforation size, and preoperative hearing, all of which influence postoperative thresholds [<xref rid="REF26" ref-type="bibr">26</xref>]. PRP may principally influence tissue healing rather than sound-conduction mechanics, and its effect on anatomical closure may therefore be greater than its effect on hearing [<xref rid="REF27" ref-type="bibr">27</xref>]. Differences in the definition of hearing gain may also explain the conflicting findings. Some studies have used PTA, while others have used air-bone gap or a predefined hearing-gain threshold. These measures are related but not interchangeable.</p><p>In this study, the patients with successful graft uptake had markedly greater PTA improvement than those with graft failure, which was statistically significant. The finding supports the functional importance of anatomical closure. However, this association should not be interpreted as evidence that successful graft uptake itself caused the entire hearing improvement. Both anatomical healing and postoperative hearing may be influenced by common surgical and middle-ear factors.</p><p>Neither age, perforation size, nor preoperative PTA showed a significant independent association with graft uptake in this study. These findings should be interpreted in the context of the study design. Treatment allocation was non-randomized and was influenced by participant willingness and surgeon preference, creating potential for selection bias and residual confounding. Important unmeasured factors may have influenced the decision to use PRP and the subsequent outcome. Surgeon preference itself may have been related to perceived case complexity or other clinical characteristics.</p><p>Strengths and limitations</p><p>A major strength of this study was its prospective design. Participants were enrolled before surgery and followed systematically. This allowed the temporal sequence between treatment exposure and outcomes to be maintained. The study used standardized temporalis fascia underlay myringoplasty in both cohorts, reducing heterogeneity in the principal surgical technique. Another strength was the use of objective audiological assessment (PTA), which was performed preoperatively, as well as postoperatively at three months. Hearing improvement was quantified using the PTA-gain measure. The study also used ANCOVA because baseline PTA differed between cohorts.</p><p>Several limitations should be considered. First, this was a single-centre study. The findings may therefore not be generalizable to all otological settings. Second, treatment allocation was non-randomized and based on surgeon preference. Selection bias and residual confounding therefore remain possible. Third, the PRP preparation was not characterized using quantitative platelet measurements. Variation in platelet concentration or composition may have influenced treatment response. Fourth, the operative technique and graft-related factors may vary between patients in routine clinical practice. Such variation can affect graft uptake independently of PRP. Fifth, air-bone gap outcomes were not analyzed separately. Sixth, the sample-size calculation was based on graft-uptake estimates derived from different published myringoplasty studies, which may not fully reflect the study population or surgical setting of the present cohort. Next, the perforation size was classified using quadrant-based clinical categories rather than quantitative measurement of perforation area. Finally, follow-up was limited to three months. Longer surveillance would better assess the durability of anatomical closure and hearing outcomes.</p></sec><sec sec-type="conclusions"><title>Conclusions</title><p>Adjunctive autologous PRP was associated with a numerically higher three-month graft uptake rate, although the adjusted association was not statistically significant in this study. Both cohorts showed significant postoperative hearing improvement, with no statistically significant difference in postoperative hearing between the PRP and non-PRP cohorts. Greater hearing improvement was observed among patients achieving successful graft uptake. PRP may therefore have a potential role in promoting graft healing, but its clinical benefit remains uncertain. Larger randomized controlled studies with standardized PRP protocols and longer follow-up are required to measure the clinical benefit of autologous PRP in myringoplasty.</p></sec></body><back><ack><p>The authors would like to extend their sincere gratitude to the patients of Arunai Medical College and Hospital, Tiruvannamalai, Tamil Nadu, India, who graciously consented to participate in this study. The data, analytical methods, and study materials are available upon request from Dr Neeraj Vinod Mohandas (drneerajvmohandas@gmail.com) following ethical and data security protocols.</p></ack><fn-group content-type="conflict"><title>Disclosures</title><fn fn-type="COI-statement"><p><bold>Human subjects:</bold> Informed consent for treatment and open access publication was obtained or waived by all participants in this study. IEC of Arunai Medical College and Hospital, Tiruvannamalai, Tamil Nadu, India issued approval IEC/022/3881/2025. Informed consent for treatment and open-access publication was obtained or waived by all participants in this study. IEC of Arunai Medical College and Hospital, Tiruvannamalai, Tamil Nadu, India, issued approval IEC/022/3881/2025. Ethical approval was obtained from the Institutional Ethics Committee of Arunai Medical College and Hospital (IEC/022/3881/2025) before commencement of the study. Written informed consent was obtained from all participants before enrolment and surgery. Autologous PRP was prepared from the participant's own peripheral blood. Appropriate sterile precautions were followed during blood collection, processing, and application. Participants were informed about the surgical procedure, PRP intervention, expected benefits, and potential risks before providing consent.</p><p><bold>Animal subjects:</bold> All authors have confirmed that this study did not involve animal subjects or tissue.</p><p><bold>Conflicts of interest:</bold> In compliance with the ICMJE uniform disclosure form, all authors declare the following:</p><p><bold>Payment/services info:</bold> All authors have declared that no financial support was received from any organization for the submitted work.</p><p><bold>Financial relationships:</bold> All authors have declared that they have no financial relationships at present or within the previous three years with any organizations that might have an interest in the submitted work.</p><p><bold>Other relationships:</bold> All authors have declared that there are no other relationships or activities that could appear to have influenced the submitted work.</p></fn></fn-group><fn-group content-type="other"><title>Author Contributions</title><fn fn-type="other"><p><bold>Acquisition, analysis, or interpretation of data:</bold>  Neeraj V. Mohandas, Neethu Sara George, Arun Kumar G</p><p><bold>Drafting of the manuscript:</bold>  Neeraj V. Mohandas, Neethu Sara George, Arun Kumar G, Liju Rajan</p><p><bold>Supervision:</bold>  Neeraj V. Mohandas, Neethu Sara George</p><p><bold>Concept and design:</bold>  Neethu Sara George, Arun Kumar G, Liju Rajan</p><p><bold>Critical review of the manuscript for important intellectual content:</bold>  Neethu Sara George, Liju Rajan</p></fn></fn-group><app-group><app><title>Appendices</title><p>Study questionnaire</p><p>Graft Uptake Following Myringoplasty With Adjunctive Autologous Platelet-Rich Plasma: A Prospective, Non-randomized Comparative Cohort Study in Tiruvannamalai District, Tamil Nadu, South India</p><p>A. BASIC DEMOGRAPHIC DETAILS</p><p>Case No:                                                Date:</p><p>Study ID:                                               </p><p>Age (years):                                           Gender: □ Male   □ Female</p><p>Study group: □ PRP-assisted myringoplasty   □ Conventional myringoplasty</p><p>B. CLINICAL HISTORY</p><p>1. Presenting complaints:</p><p>□ Ear discharge   □ Hearing difficulty   □ Ear pain   □ Tinnitus   □ Giddiness</p><p>Other:</p><p>2. Duration of symptoms:</p><p>3. Previous ear complaints: □ Yes   □ No</p><p>4. Relevant past history:</p><p>5. Current / previous medication: □ Yes   □ No</p><p>C. EAR EXAMINATION</p><p>1. Operated ear: □ Right   □ Left</p><p>2. Perforation type/site:</p><p>3. Perforation size: □ Small   □ Medium   □ Large</p><p>4. Dry ear for ≥ 6 weeks: □ Yes   □ No</p><p>5. Clinical Eustachian tube assessment (Valsalva):</p><p>D. HEARING ASSESSMENT</p><p>1. Tuning fork findings:</p><p>Rinne's Test:                                      Weber Test:</p><p>2. Hearing type: □ Conductive   □ Mixed   □ Sensorineural</p><p>3. Pre-operative PTA (500, 1000, 2000 and 4000 Hz):</p><p>Right: __________ dB     Left: __________ dB</p><p>E. OPERATIVE DETAILS</p><p>1. Surgeon:</p><p>2. PRP used: □ Yes   □ No</p><p>If PRP used:</p><p>Blood volume:       mL     Final PRP volume:      mL</p><p>3. Anticoagulant:</p><p>4. PRP preparation/activation details:</p><p>5. Other operative remarks:</p><p>F. POSTOPERATIVE FOLLOW-UP</p><p>1. First follow-up (Approximately 10 days):</p><p>Graft status: □ In situ / satisfactory   □ Not satisfactory</p><p>Remarks:</p><p>2. Second follow-up (Approximately three weeks):</p><p>Graft status: □ Taken well   □ Not taken well</p><p>Remarks:</p><p>3. Third follow-up (Approximately three months):</p><p>Graft status: □ Intact tympanic membrane   □ Persistent / residual / recurrent perforation</p><p>Remarks:</p><p>G. FINAL STUDY OUTCOME</p><p>1. Primary outcome: graft uptake at 3 months:</p><p>□ SUCCESS: intact tympanic membrane without persistent, residual or recurrent perforation</p><p>□ FAILURE: persistent, residual or recurrent perforation</p><p>2. Secondary outcome: Post-operative hearing assessment completed: □ Yes   □ No</p><p>3. Post-operative PTA:</p><p>Right: __________ dB     Left: __________ dB</p><p>4. Any postoperative complication / adverse event: □ No   □ Yes</p><p>5. If yes, specify:</p><p>H. INVESTIGATOR'S REMARKS:</p><p>Investigator's name/signature:                                              Date:</p></app></app-group><ref-list><title>References</title><ref id="REF1"><label>1</label><element-citation publication-type="book"><article-title>Tympanic membrane perforation</article-title><source>StatPearls</source><person-group>
+<name name-style="western"><surname>Sutton</surname><given-names>AE</given-names></name>
+<name name-style="western"><surname>Weimer</surname><given-names>AD</given-names></name>
+</person-group><publisher-loc>Treasure Island, FL</publisher-loc><publisher-name>StatPearls Publishing</publisher-name><year>2025</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/books/NBK557887/">https://www.ncbi.nlm.nih.gov/books/NBK557887/</uri><pub-id pub-id-type="pmid">32491810</pub-id></element-citation></ref><ref id="REF2"><label>2</label><element-citation publication-type="journal"><article-title>The impact of tympanic membrane perforations on middle ear transfer function</article-title><source>Eur Arch Otorhinolaryngol</source><person-group>
+<name name-style="western"><surname>Bevis</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Sackmann</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Effertz</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Lauxmann</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Beutner</surname><given-names>D</given-names></name>
+</person-group><fpage>3399</fpage><lpage>3406</lpage><volume>279</volume><year>2022</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://link.springer.com/article/10.1007/s00405-021-07078-9">https://link.springer.com/article/10.1007/s00405-021-07078-9</uri><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00405-021-07078-9</pub-id><pub-id pub-id-type="pmcid">PMC9130167</pub-id><pub-id pub-id-type="pmid">34570265</pub-id></element-citation></ref><ref id="REF3"><label>3</label><element-citation publication-type="journal"><article-title>Success of myringoplasty: our experience</article-title><source>Indian J Otolaryngol Head Neck Surg</source><person-group>
+<name name-style="western"><surname>Kamath</surname><given-names>MP</given-names></name>
+<name name-style="western"><surname>Sreedharan</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Rao</surname><given-names>AR</given-names></name>
+<name name-style="western"><surname>Raj</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Raju</surname><given-names>K</given-names></name>
+</person-group><fpage>358</fpage><lpage>362</lpage><volume>65</volume><year>2013</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://link.springer.com/article/10.1007/s12070-013-0651-9">https://link.springer.com/article/10.1007/s12070-013-0651-9</uri><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12070-013-0651-9</pub-id><pub-id pub-id-type="pmcid">PMC3851513</pub-id><pub-id pub-id-type="pmid">24427599</pub-id></element-citation></ref><ref id="REF4"><label>4</label><element-citation publication-type="journal"><article-title>A study on the outcome of myringoplasty in small to medium sized perforations using collagen sheet as graft material</article-title><source>Indian J Otolaryngol Head Neck Surg</source><person-group>
+<name name-style="western"><surname>Shamanna</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Jose</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Puttamadaiah</surname><given-names>GM</given-names></name>
+</person-group><fpage>3063</fpage><lpage>3071</lpage><volume>75</volume><year>2023</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12070-023-03851-w</pub-id><pub-id pub-id-type="pmcid">PMC10645714</pub-id><pub-id pub-id-type="pmid">37974814</pub-id></element-citation></ref><ref id="REF5"><label>5</label><element-citation publication-type="journal"><article-title>Platelet-rich plasma (PRP): molecular mechanisms, actions and clinical applications in human body</article-title><source>Int J Mol Sci</source><person-group>
+<name name-style="western"><surname>Wu</surname><given-names>WS</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>LR</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>KH</given-names></name>
+</person-group><fpage>10804</fpage><volume>26</volume><year>2025</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/41226837/">https://pubmed.ncbi.nlm.nih.gov/41226837/</uri><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms262110804</pub-id><pub-id pub-id-type="pmcid">PMC12608683</pub-id><pub-id pub-id-type="pmid">41226837</pub-id></element-citation></ref><ref id="REF6"><label>6</label><element-citation publication-type="journal"><article-title>Comparative efficacy of platelet-rich plasma applied in myringoplasty: a systematic review and meta-analysis</article-title><source>PLoS One</source><person-group>
+<name name-style="western"><surname>Huang</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Shi</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Lv</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Hu</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Shen</surname><given-names>Y</given-names></name>
+</person-group><fpage>0</fpage><volume>16</volume><year>2021</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0245968</pub-id><pub-id pub-id-type="pmcid">PMC7833258</pub-id><pub-id pub-id-type="pmid">33493204</pub-id></element-citation></ref><ref id="REF7"><label>7</label><element-citation publication-type="journal"><article-title>Clinical outcomes of platelet-rich plasma in otology: a systematic review of tympanoplasty, myringoplasty, and hearing loss management</article-title><source>Cureus</source><person-group>
+<name name-style="western"><surname>Bayounos</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Altwairqi</surname><given-names>RG</given-names></name>
+<name name-style="western"><surname>Kabli</surname><given-names>AF</given-names></name>
+<name name-style="western"><surname>Hamed</surname><given-names>MA</given-names></name>
+<name name-style="western"><surname>Almohammdi</surname><given-names>SS</given-names></name>
+<name name-style="western"><surname>Althubaiti</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Altowairqi</surname><given-names>BB</given-names></name>
+</person-group><fpage>0</fpage><volume>18</volume><year>2026</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.7759/cureus.104045</pub-id><pub-id pub-id-type="pmcid">PMC13010322</pub-id><pub-id pub-id-type="pmid">41883890</pub-id></element-citation></ref><ref id="REF8"><label>8</label><element-citation publication-type="journal"><article-title>Outcome of temporalis fascia myringoplasty with and without use of platelet rich plasma: a randomized control trial</article-title><source>Indian J Otolaryngol Head Neck Surg</source><person-group>
+<name name-style="western"><surname>Sharma</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Parida</surname><given-names>PK</given-names></name>
+<name name-style="western"><surname>Preetam</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Mukherjee</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Nayak</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Pradhan</surname><given-names>P</given-names></name>
+</person-group><fpage>3832</fpage><lpage>3840</lpage><volume>74</volume><year>2022</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12070-021-02615-8</pub-id><pub-id pub-id-type="pmcid">PMC9895725</pub-id><pub-id pub-id-type="pmid">36742679</pub-id></element-citation></ref><ref id="REF9"><label>9</label><element-citation publication-type="journal"><article-title>How is PRP being used in ENT practice? Mapping current evidence</article-title><source>Indian J Otolaryngol Head Neck Surg</source><person-group>
+<name name-style="western"><surname>Selim</surname><given-names>AN</given-names></name>
+<name name-style="western"><surname>Eid</surname><given-names>MA</given-names></name>
+<name name-style="western"><surname>Elbakry</surname><given-names>AM</given-names></name>
+<name name-style="western"><surname>Elswaby</surname><given-names>ES</given-names></name>
+<name name-style="western"><surname>Eldarawy</surname><given-names>AA</given-names></name>
+<name name-style="western"><surname>Ali</surname><given-names>MN</given-names></name>
+</person-group><fpage>1616</fpage><lpage>1624</lpage><volume>78</volume><year>2026</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://link.springer.com/article/10.1007/s12070-026-06351-9">https://link.springer.com/article/10.1007/s12070-026-06351-9</uri></element-citation></ref><ref id="REF10"><label>10</label><element-citation publication-type="book"><article-title>Chronic suppurative otitis</article-title><source>StatPearls</source><person-group>
+<name name-style="western"><surname>Jeyakumar</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Sutton</surname><given-names>AE</given-names></name>
+</person-group><publisher-loc>Treasure Island, FL</publisher-loc><publisher-name>StatPearls Publishing</publisher-name><year>2026</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/books/NBK554592/">https://www.ncbi.nlm.nih.gov/books/NBK554592/</uri><pub-id pub-id-type="pmid">32119479</pub-id></element-citation></ref><ref id="REF11"><label>11</label><element-citation publication-type="journal"><article-title>G*Power 3: a flexible statistical power analysis program for the social, behavioral, and biomedical sciences</article-title><source>Behav Res Methods</source><person-group>
+<name name-style="western"><surname>Faul</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Erdfelder</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Lang</surname><given-names>AG</given-names></name>
+<name name-style="western"><surname>Buchner</surname><given-names>A</given-names></name>
+</person-group><fpage>175</fpage><lpage>191</lpage><volume>39</volume><year>2007</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.3758/bf03193146</pub-id><pub-id pub-id-type="pmid">17695343</pub-id></element-citation></ref><ref id="REF12"><label>12</label><element-citation publication-type="journal"><article-title>Tympanic membrane perforation among patients presenting to department of otorhinolaryngology of a tertiary care hospital: a descriptive cross-sectional study</article-title><source>JNMA J Nepal Med Assoc</source><person-group>
+<name name-style="western"><surname>Ghimire</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Basnet</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Aryal</surname><given-names>GR</given-names></name>
+<name name-style="western"><surname>Shrestha</surname><given-names>N</given-names></name>
+</person-group><fpage>246</fpage><lpage>249</lpage><volume>60</volume><year>2022</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.31729/jnma.7269</pub-id><pub-id pub-id-type="pmcid">PMC9226750</pub-id><pub-id pub-id-type="pmid">35633260</pub-id></element-citation></ref><ref id="REF13"><label>13</label><element-citation publication-type="journal"><article-title>Characteristics of patients with hearing aids according to the degree and pattern of hearing loss</article-title><source>J Audiol Otol</source><person-group>
+<name name-style="western"><surname>Byun</surname><given-names>YS</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>SS</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>SH</given-names></name>
+<name name-style="western"><surname>Park</surname><given-names>EB</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>HJ</given-names></name>
+<name name-style="western"><surname>Kim</surname><given-names>SH</given-names></name>
+<name name-style="western"><surname>Yeo</surname><given-names>SG</given-names></name>
+</person-group><fpage>146</fpage><lpage>152</lpage><volume>20</volume><year>2016</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.7874/jao.2016.20.3.146</pub-id><pub-id pub-id-type="pmcid">PMC5144820</pub-id><pub-id pub-id-type="pmid">27942600</pub-id></element-citation></ref><ref id="REF14"><label>14</label><element-citation publication-type="book"><article-title>Conductive hearing loss</article-title><source>StatPearls</source><person-group>
+<name name-style="western"><surname>Sooriyamoorthy</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>De Jesus</surname><given-names>O</given-names></name>
+</person-group><publisher-loc>Treasure Island, FL</publisher-loc><publisher-name>StatPearls Publishing</publisher-name><year>2023</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/books/NBK563267/">https://www.ncbi.nlm.nih.gov/books/NBK563267/</uri><pub-id pub-id-type="pmid">33085414</pub-id></element-citation></ref><ref id="REF15"><label>15</label><element-citation publication-type="journal"><article-title>Audiological profile and factors associated with hearing impairment among adults with allergic rhinitis in Tamil Nadu, India: a hospital-based cross-sectional study</article-title><source>Cureus</source><person-group>
+<name name-style="western"><surname>V</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>George</surname><given-names>NS</given-names></name>
+<name name-style="western"><surname>G</surname><given-names>AK</given-names></name>
+<name name-style="western"><surname>Mohandas</surname><given-names>NV</given-names></name>
+<name name-style="western"><surname>I</surname><given-names>T</given-names></name>
+</person-group><fpage>0</fpage><volume>18</volume><year>2026</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.cureus.com/articles/526992-audiological-profile-and-factors-associated-with-hearing-impairment-among-adults-with-allergic-rhinitis-in-tamil-nadu-india-a-hospital-based-cross-sectional-study#!/authors">https://www.cureus.com/articles/526992-audiological-profile-and-factors-associated-with-hearing-impairment-among-adults-with-allergic-rhinitis-in-tamil-nadu-india-a-hospital-based-cross-sectional-study#!/authors</uri><pub-id pub-id-type="doi" assigning-authority="pmc">10.7759/cureus.115705</pub-id><pub-id pub-id-type="pmcid">PMC13633564</pub-id><pub-id pub-id-type="pmid">42829591</pub-id></element-citation></ref><ref id="REF16"><label>16</label><element-citation publication-type="journal"><article-title>Education, occupation, noise exposure history and the 10-yr cumulative incidence of hearing impairment in older adults</article-title><source>Hear Res</source><person-group>
+<name name-style="western"><surname>Cruickshanks</surname><given-names>KJ</given-names></name>
+<name name-style="western"><surname>Nondahl</surname><given-names>DM</given-names></name>
+<name name-style="western"><surname>Tweed</surname><given-names>TS</given-names></name>
+<etal/>
+</person-group><fpage>3</fpage><lpage>9</lpage><volume>264</volume><year>2010</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.sciencedirect.com/science/article/abs/pii/S0378595509002536">https://www.sciencedirect.com/science/article/abs/pii/S0378595509002536</uri><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.heares.2009.10.008</pub-id><pub-id pub-id-type="pmcid">PMC2868082</pub-id><pub-id pub-id-type="pmid">19853647</pub-id></element-citation></ref><ref id="REF17"><label>17</label><element-citation publication-type="journal"><article-title>Principles and methods of preparation of platelet-rich plasma: a review and author's perspective</article-title><source>J Cutan Aesthet Surg</source><person-group>
+<name name-style="western"><surname>Dhurat</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Sukesh</surname><given-names>M</given-names></name>
+</person-group><fpage>189</fpage><lpage>197</lpage><volume>7</volume><year>2014</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/0974-2077.150734</pub-id><pub-id pub-id-type="pmcid">PMC4338460</pub-id><pub-id pub-id-type="pmid">25722595</pub-id></element-citation></ref><ref id="REF18"><label>18</label><element-citation publication-type="journal"><article-title>Postoperative infection in myringoplasty: impact of surgical technique and timing of infection</article-title><source>Ear Nose Throat J</source><person-group>
+<name name-style="western"><surname>Zhu</surname><given-names>X</given-names></name>
+<name name-style="western"><surname>Lou</surname><given-names>Z</given-names></name>
+</person-group><fpage>0</fpage><volume>0</volume><year>2025</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/01455613251329734</pub-id><pub-id pub-id-type="pmid">40116465</pub-id></element-citation></ref><ref id="REF19"><label>19</label><element-citation publication-type="journal"><article-title>Studying the result of underlay myringoplasty using platelet-rich plasma</article-title><source>J Laryngol Otol</source><person-group>
+<name name-style="western"><surname>Yadav</surname><given-names>SP</given-names></name>
+<name name-style="western"><surname>Malik</surname><given-names>JS</given-names></name>
+<name name-style="western"><surname>Malik</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Sehgal</surname><given-names>PK</given-names></name>
+<name name-style="western"><surname>Gulia</surname><given-names>JS</given-names></name>
+<name name-style="western"><surname>Ranga</surname><given-names>RK</given-names></name>
+</person-group><fpage>990</fpage><lpage>994</lpage><volume>132</volume><year>2018</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0022215118001846</pub-id><pub-id pub-id-type="pmid">30370872</pub-id></element-citation></ref><ref id="REF20"><label>20</label><element-citation publication-type="journal"><article-title>Efficacy of autologous platelet-rich plasma on graft uptake in myringoplasty: a single-blinded randomized control trial</article-title><source>Egypt J Otolaryngol</source><person-group>
+<name name-style="western"><surname>Vignesh</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Nirmal Coumare</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Gopalakrishnan</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Karthikeyan</surname><given-names>P</given-names></name>
+</person-group><fpage>6</fpage><volume>38</volume><year>2022</year></element-citation></ref><ref id="REF21"><label>21</label><element-citation publication-type="journal"><article-title>Myringoplasty: impact of size and site of perforation on the success rate</article-title><source>Indian J Otolaryngol Head Neck Surg</source><person-group>
+<name name-style="western"><surname>Das</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Sen</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Ghosh</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Sengupta</surname><given-names>A</given-names></name>
+</person-group><fpage>185</fpage><lpage>189</lpage><volume>67</volume><year>2015</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s12070-014-0810-7</pub-id><pub-id pub-id-type="pmcid">PMC4460101</pub-id><pub-id pub-id-type="pmid">26075176</pub-id></element-citation></ref><ref id="REF22"><label>22</label><element-citation publication-type="journal"><article-title>Platelet concentrates impact on myringoplasty outcomes in chronic otitis media patients: systematic review and meta-analysis</article-title><source>Otolaryngol Head Neck Surg</source><person-group>
+<name name-style="western"><surname>Alahmadi</surname><given-names>RA</given-names></name>
+<name name-style="western"><surname>Lajdam</surname><given-names>GB</given-names></name>
+<name name-style="western"><surname>Aghashami</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Hamdan</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Almalki</surname><given-names>AH</given-names></name>
+<name name-style="western"><surname>Altalhi</surname><given-names>AA</given-names></name>
+<name name-style="western"><surname>Amoodi</surname><given-names>HA</given-names></name>
+</person-group><fpage>25</fpage><lpage>35</lpage><volume>172</volume><year>2025</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ohn.988</pub-id><pub-id pub-id-type="pmid">39342500</pub-id></element-citation></ref><ref id="REF23"><label>23</label><element-citation publication-type="journal"><article-title>Factors influencing successful reconstruction of tympanic membrane perforations: a systematic review and meta-analysis</article-title><source>Eur Arch Otorhinolaryngol</source><person-group>
+<name name-style="western"><surname>Illés</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Gergő</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Keresztély</surname><given-names>Z</given-names></name>
+<etal/>
+</person-group><fpage>2639</fpage><lpage>2652</lpage><volume>280</volume><year>2023</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00405-023-07831-2</pub-id><pub-id pub-id-type="pmcid">PMC10175362</pub-id><pub-id pub-id-type="pmid">36811654</pub-id></element-citation></ref><ref id="REF24"><label>24</label><element-citation publication-type="journal"><article-title>Myringoplasty: surgical outcomes and hearing improvement: is it worth performing to improve hearing?</article-title><source>Eur Arch Otorhinolaryngol</source><person-group>
+<name name-style="western"><surname>Karela</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Berry</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Watkins</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Phillipps</surname><given-names>JJ</given-names></name>
+</person-group><fpage>1039</fpage><lpage>1042</lpage><volume>265</volume><year>2008</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00405-007-0570-z</pub-id><pub-id pub-id-type="pmid">18196257</pub-id></element-citation></ref><ref id="REF25"><label>25</label><element-citation publication-type="journal"><article-title>Comparing myringoplasty to type I tympanoplasty in tympanic membrane repair: a systematic review and meta-analysis</article-title><source>Otolaryngol Head Neck Surg</source><person-group>
+<name name-style="western"><surname>Nicholas Jungbauer W</surname><given-names>Jr</given-names></name>
+<name name-style="western"><surname>Jeong</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Nguyen</surname><given-names>SA</given-names></name>
+<name name-style="western"><surname>Lambert</surname><given-names>PR</given-names></name>
+</person-group><fpage>922</fpage><lpage>934</lpage><volume>168</volume><year>2023</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/36939595/">https://pubmed.ncbi.nlm.nih.gov/36939595/</uri><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ohn.191</pub-id><pub-id pub-id-type="pmid">36939595</pub-id></element-citation></ref><ref id="REF26"><label>26</label><element-citation publication-type="journal"><article-title>A multi-center study of ossiculoplasty hearing outcomes and a grading scale of ear environment risk</article-title><source>Laryngoscope</source><person-group>
+<name name-style="western"><surname>Gluth</surname><given-names>MB</given-names></name>
+<name name-style="western"><surname>Judd</surname><given-names>RT</given-names></name>
+<name name-style="western"><surname>Gurgel</surname><given-names>RK</given-names></name>
+<etal/>
+</person-group><fpage>0</fpage><lpage>11</lpage><volume>135 Suppl 2</volume><year>2025</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/39714957/">https://pubmed.ncbi.nlm.nih.gov/39714957/</uri><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/lary.31965</pub-id><pub-id pub-id-type="pmcid">PMC11903935</pub-id><pub-id pub-id-type="pmid">39714957</pub-id></element-citation></ref><ref id="REF27"><label>27</label><element-citation publication-type="journal"><article-title>The role of platelet-rich plasma in the management of sensorineural hearing loss: current evidence and emerging trends</article-title><source>Cureus</source><person-group>
+<name name-style="western"><surname>Singh</surname><given-names>CV</given-names></name>
+<name name-style="western"><surname>Jain</surname><given-names>S</given-names></name>
+</person-group><fpage>0</fpage><volume>16</volume><year>2024</year><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubmed.ncbi.nlm.nih.gov/39371823/">https://pubmed.ncbi.nlm.nih.gov/39371823/</uri><pub-id pub-id-type="doi" assigning-authority="pmc">10.7759/cureus.68646</pub-id><pub-id pub-id-type="pmcid">PMC11451513</pub-id><pub-id pub-id-type="pmid">39371823</pub-id></element-citation></ref></ref-list></back></article></pmc-articleset>

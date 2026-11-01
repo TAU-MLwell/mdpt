@@ -1,0 +1,175 @@
+iteration,version,status,cell_f1,cell_precision,cell_recall,key_f1,value_accuracy,f1_test_paper,f1_PMC13651293,f1_PMC13652250,f1_PMC13652315,f1_PMC13651901,f1_PMC13652390,feedback_remaining,evaluations_remaining,is_best,run_dir,guidance
+0,baseline,completed,0.89561,0.898239,0.892996,0.905366,0.989224,0.755853,1.0,0.953488,1.0,1.0,0.5,1000000,1000000,True,/home/almogalfamon/mdpt/almog_work/evaluation/runs/loops/loop_llm-scorer_5iter/runs/v00,"Extract the whole table faithfully, including every row and every reported value, exactly as written."
+1,v01,completed,0.613569,0.620278,0.607004,0.645034,0.95122,0.659794,1.0,0.953488,0.0,1.0,0.5,1000000,1000000,False,/home/almogalfamon/mdpt/almog_work/evaluation/runs/loops/loop_llm-scorer_5iter/runs/v01,"Focus only on Table 1. Do not invent structure: follow the table as printed.
+
+1. Columns
+- Include every explicit column header from Table 1, including the leftmost label column header if it has a name.
+- If headers are nested (a top group with subcolumns under it), do NOT treat the group as a data column. Instead, combine group and subcolumn into one unique label, e.g. ""<group>: <subheader>"".
+- Every column_label you use in cells must appear exactly, character-for-character, in the columns list.
+
+2. Rows and row groups
+- Preserve the order and hierarchy of rows exactly as in the table.
+- row_label is the descriptive text of the row (the leftmost cell in the data area), copied verbatim.
+- row_group is the section heading that visually groups one or more subsequent rows (often bold or separate). Use the heading text exactly as written.
+- If a heading has its own statistic (i.e., a number appears in the same row as the heading, not under a separate row label), represent this as row_group = heading text and row_label = null.
+- If a row does not belong to any heading or section, set row_group = null.
+- Do not split or merge rows. If the table shows one logical row with multiple values across columns, represent it as that single row_label with multiple cells.
+
+3. Cells and values
+- Create one cell object per non-empty data entry in the body of the table: {row_group, row_label, column_label, value}.
+- value must be the cell content exactly as printed, including punctuation, symbols, superscript markers, footnote letters, units, parentheses, percentages, ranges, and spacing (except trivial leading/trailing spaces).
+- Record all numeric and textual values: counts, percentages, ratios, effect estimates, test statistics, N/A, dashes, and similar text are all legitimate values.
+- Do NOT create cells for visually empty cells. If a cell is blank in the table, omit it entirely; never use null, empty strings, or placeholders.
+- A reported zero is a real value and must be recorded.
+
+4. Uniqueness and consistency
+- Never duplicate a combination of row_group, row_label, and column_label. Each unique position in the table corresponds to at most one cell.
+- Be consistent when copying row_group and row_label: small text differences (missing symbols, different spacing, truncated words) will break matches. Always copy the heading or label text exactly as shown.
+- Similarly, copy column headers exactly. Do not simplify, abbreviate, or reformat them.
+
+5. Handling percentages and multi-part values
+- If a cell shows both a count and a percentage in one cell (e.g., a number followed by a percentage in parentheses), treat the entire content as one value string.
+- Do not split combined values across multiple cells or columns unless the table itself has separate columns.
+
+6. Scope
+- Ignore anything that is not part of Table 1: captions, notes, footnotes, or other tables are outside the extraction.
+- Use footnote markers (letters, symbols) in labels and values if they appear inside the table cells or headers, but do not create separate cells for the footnote text itself.
+
+Apply these rules systematically so that every visible data cell in Table 1 is represented once, with precisely matching row_group, row_label, column_label, and value."
+2,v02,completed,0.875855,0.880157,0.871595,0.928641,0.943158,0.686869,1.0,0.953488,1.0,1.0,0.5,1000000,1000000,False,/home/almogalfamon/mdpt/almog_work/evaluation/runs/loops/loop_llm-scorer_5iter/runs/v02,"Work directly from the visual structure of Table 1 and mirror it as closely as possible.
+
+1. Identify columns
+- Use every explicit header that appears over a data column, including the header of the leftmost label column when it has a name.
+- When headers are arranged in levels (a top grouping with subheaders beneath), treat only the lowest-level headers as data columns. Combine the group and subheader into a single column label like ""<group>: <subheader>"".
+- Copy column headers exactly as printed: same wording, symbols, footnote markers, and capitalization. Do not rephrase or shorten.
+- Every column_label used in cells must be present in the columns list, and each entry in columns must correspond to a real data column.
+
+2. Row labels and row groups
+- row_label is the text in the leftmost data column of a row. Copy it verbatim, including footnote markers, units, and any qualifiers.
+- A row_group is a visual section heading that applies to one or more subsequent rows (for example, a stand‑alone line above several related row_labels). Use the heading text exactly as shown.
+- If a section heading also has its own data values in that same row, represent that as row_group = heading text and row_label = null.
+- If a row is not visually under any heading, use row_group = null.
+- Keep the table’s row structure intact: do not split one printed row into multiple row_labels or merge distinct printed rows into one.
+
+3. Cells and values
+- Create one cell for each non-empty data entry in the table body.
+- Each cell must have exactly one value string, copied verbatim: preserve numbers, punctuation, units, ranges, percentages in parentheses, plus/minus notation, inequality signs, footnote markers, and any reported text such as ""N/A"" or dashes.
+- Do not invent values for blank cells; omit them entirely. Only record what is visibly printed.
+- A printed zero is a real value and must be included.
+
+4. Uniqueness and consistency
+- Never output more than one cell for the same (row_group, row_label, column_label) combination. Each intersection of a row and column appears at most once.
+- Be careful with text consistency: the same row_group, row_label, or column header must be written identically wherever used. Small differences (missing letters, altered spacing, or dropped symbols) produce mismatches.
+
+5. Handling complex cells
+- If a single cell contains multiple elements (e.g., count and percentage together), treat the entire content as one value string in one cell, unless the table clearly splits them into separate columns.
+- Do not create extra rows or columns to separate parts of a combined value.
+
+6. Scope and footnotes
+- Restrict extraction strictly to Table 1. Ignore captions, legends, and footnote text outside the data cells.
+- Include footnote markers that appear inside headers or data cells as part of the copied text, but do not create separate cells for the explanatory footnote content.
+
+Apply these rules so that Table 1 is fully captured: every visible data cell appears once, with accurately copied row_group, row_label, column_label, and value."
+3,v03,completed,0.560951,0.571717,0.550584,0.562934,0.996479,0.457143,1.0,0.988764,0.0,1.0,0.5,1000000,1000000,False,/home/almogalfamon/mdpt/almog_work/evaluation/runs/loops/loop_llm-scorer_5iter/runs/v03,"Follow the visible layout of Table 1 and reproduce its structure precisely.
+
+1. Columns
+- Use every explicit column header above data cells, including the header of the leftmost label column when it is named.
+- For multi-level headers, treat only the lowest-level headers as data columns. Combine the group and subheader into one label like ""<group>: <subheader>"" so that each data column has a single unique column_label.
+- Copy column headers exactly as printed (same wording, symbols, and markers). Do not edit, abbreviate, or standardize them.
+- Ensure that every column_label used in cells appears in the columns list, and that each entry in columns corresponds to a real data column.
+
+2. Row labels and row groups
+- row_label is the text in the leftmost data column for that row. Copy it literally, including punctuation, markers, and units.
+- row_group is a visual section heading that spans one or more subsequent rows (often a separate line that describes a category). Use the heading text exactly as shown.
+- If a section heading itself has data in that same row, represent it as row_group = heading text and row_label = null.
+- If a row is not clearly under any heading, set row_group = null.
+- Do not invent or remove headings. Use only those that are visibly printed and that actually group multiple rows.
+- Keep each printed row as a single logical row: do not split one row into multiple row_labels, and do not merge distinct rows.
+
+3. Cells and values
+- Create one cell object for every non-empty data entry in the table body: {row_group, row_label, column_label, value}.
+- value is the exact cell content, copied verbatim: keep numbers, punctuation, units, ranges, percentages (even when in parentheses), plus/minus signs, inequalities, markers, and textual entries such as N/A or dashes.
+- Treat combined content (e.g., count plus percentage, number plus range) as a single value string unless the table clearly separates them into different columns.
+- Do not output any cell for a blank source cell. Never invent values or placeholders.
+- A printed zero is still a real value and must be recorded.
+
+4. Uniqueness and consistency
+- Never output more than one cell for the same (row_group, row_label, column_label) triple. Each row–column intersection produces at most one cell.
+- Be consistent and precise when copying text for row_group, row_label, and column_label. Any change in wording, symbols, or spacing can turn a correct cell into an incorrect one.
+
+5. Scope and notes
+- Extract only the contents of Table 1: its title, column headers, row headings, row labels, and data cells.
+- Do not include captions, legends, or footnote explanations as separate cells. However, if footnote markers appear inside headers or data cells, keep them as part of the copied text.
+
+Apply these rules systematically so that Table 1 is fully represented: every visible non-empty data cell appears once, with accurate row_group, row_label, column_label, and value."
+4,v04,completed,0.888446,0.910204,0.867704,0.912351,0.973799,0.705455,1.0,0.988764,1.0,1.0,0.5,1000000,1000000,False,/home/almogalfamon/mdpt/almog_work/evaluation/runs/loops/loop_llm-scorer_5iter/runs/v04,"Work from the visual layout of Table 1 and reproduce its structure exactly, without inventing or omitting anything.
+
+1. Table scope and title
+- Use only the content of Table 1: its title, headers, row headings, row labels, and data cells.
+- table_title is the table’s own title text, copied verbatim.
+- Do not include captions, legends, or explanatory footnote text as cells.
+
+2. Columns and headers
+- Collect every explicit header above data columns, including the header above the leftmost label column when it has a name.
+- For multi-level headers, treat only the lowest-level headers (the ones directly over data cells) as data columns. Combine higher-level group text and the leaf header into a single string, e.g. ""<group>: <leaf>"".
+- Do not treat group headings alone as columns.
+- Copy each header exactly: keep wording, symbols, parentheses, units, sample sizes, and footnote markers.
+- The columns list must contain every column_label used in cells, and nothing extra.
+
+3. Row labels and row groups
+- row_label is the text in the leftmost data column for that row. Copy it exactly, including footnote markers, units, symbols, and qualifiers.
+- A row_group is a visual section heading that appears as a separate line above one or more subsequent rows. It usually does not have its own label cell.
+- Use row_group only when the heading clearly groups multiple rows. Do not turn ordinary row labels into row_group text.
+- If a section heading itself has data in the same row, represent that as row_group = heading text and row_label = null for that row.
+- If a row is not visibly under any heading, set row_group = null.
+- Preserve the printed row structure: each visible row corresponds to one row_label (or a heading row with row_label = null). Do not split one row into several, and do not merge distinct rows.
+
+4. Cells and values
+- Create one cell object per non-empty data cell in the table body: {row_group, row_label, column_label, value}.
+- value is the full content of the cell, copied verbatim: keep numbers, commas, decimal points, ranges, percentages, parentheses, plus/minus notation, inequality signs, units, and any text such as ""N/A"" or dashes.
+- If a cell shows multiple elements (e.g., count plus percentage, estimate plus interval) in a single printed cell, treat the whole string as one value in one cell unless the table provides separate columns.
+- Do not create cells for visually blank cells. Never invent placeholders.
+- A printed zero is a real value and must be included.
+
+5. Uniqueness and consistency
+- Never output more than one cell for the same (row_group, row_label, column_label) combination. Each intersection of a printed row and data column yields at most one cell.
+- Be consistent when reusing text: the same row_group, row_label, or column_label must match exactly wherever it appears. Do not drop markers, units, or parts of the text.
+- Ensure that every row_label and row_group corresponds to how the table is visually organized: avoid turning a section heading into a data row or vice versa.
+
+Apply these rules so that Table 1 is captured completely and faithfully: all non-empty data cells appear once, with correctly structured row_group, row_label, column_label, and value."
+5,v05,completed,0.598223,0.607214,0.589494,0.635735,0.940994,0.606272,1.0,0.953488,0.0,1.0,0.5,1000000,1000000,False,/home/almogalfamon/mdpt/almog_work/evaluation/runs/loops/loop_llm-scorer_5iter/runs/v05,"Read Table 1 as it is visually laid out and mirror that structure exactly.
+
+1. Overall scope and title
+- Work only with Table 1. Ignore other tables, text, and explanatory footnotes outside its grid.
+- table_title is the table’s own title line, copied exactly.
+
+2. Columns and headers
+- Treat every header that sits above data cells as a column header, including any header over the leftmost label column if it exists.
+- For multi-level headers, data columns are defined by the lowest-level headers (the ones directly above the data cells). If there is a higher-level grouping header above them, combine the texts into one unique label such as ""<group>: <leaf>"".
+- Do not create a separate column for a grouping header alone.
+- Copy each header exactly as printed, including wording, symbols, sample sizes, units, and footnote markers.
+- The columns list must contain each distinct column_label that appears in cells, and nothing that does not correspond to a real data column.
+
+3. Row labels vs. row groups
+- row_label is the content of the leftmost data cell in a row. Copy it literally, including markers, units, and qualifiers.
+- A row_group is a stand‑alone heading line that visually sits above one or more rows and describes a section (often bold or otherwise emphasized). Use row_group only when a heading clearly groups multiple subsequent rows.
+- Do not turn ordinary data rows into row_group text, and do not omit genuine section headings.
+- If a section heading itself has values in that same row, represent that row as row_group = heading text and row_label = null.
+- If a row is not clearly under any heading, set row_group = null.
+- Follow the printed row structure: each visible row becomes exactly one logical row in the output (either a heading row with row_label = null, or a data row with a non‑null row_label). Do not split or merge rows.
+
+4. Cells and values
+- Create one cell object for every non-empty data cell: {row_group, row_label, column_label, value}.
+- value is the full text of the source cell, copied verbatim. Preserve numbers, commas, decimal points, ranges, percentages (even in parentheses), plus/minus notation, inequality signs, units, symbols, and text such as N/A or dashes.
+- If a cell contains multiple pieces of information together (for example, count and percentage, or estimate and interval) but appears as a single printed cell, treat the entire string as one value.
+- Do not invent values for blank cells. If a cell is visually empty, omit it entirely rather than emitting null, empty strings, or placeholders.
+- A printed zero is a real value and must be included.
+
+5. Uniqueness and exact matching
+- Never produce more than one cell for the same combination of row_group, row_label, and column_label. Each intersection of a printed row and data column yields at most one cell.
+- Copy row_group and row_label text consistently wherever used. Small differences (missing markers, different spacing, altered wording) turn otherwise correct cells into mismatches.
+- Similarly, column_label in each cell must match exactly one entry from columns.
+
+6. Coverage
+- Ensure that every visible non-empty data cell in Table 1 is represented once by a cell object with correctly chosen row_group, row_label, and column_label, and the value copied exactly as printed.
+- Do not add extra cells or summary rows beyond what appears in the table."

@@ -1,0 +1,555 @@
+Introduction
+Hypertensive disorders of pregnancy (HDP), encompassing chronic hypertension, white coat hypertension, masked hypertension, gestational hypertension, and preeclampsia, are the leading causes of maternal morbidity and mortality worldwide, with an incidence ranging from 5% to 15%.
+1
+Currently, clinical management of HDP mainly focuses on symptomatic blood pressure control and complication prevention, while effective predictive and interventional strategies are still lacking. Therefore, accurate identification of high-risk individuals during pregnancy and early initiation of targeted monitoring and interventions are essential to reduce HDP-related risks.
+The placenta is essential for maternal-fetal oxygen and nutrient exchange, and placental dysfunction plays a central role in HDP.
+2
+Ultrasound assessment in HDP mainly focuses on fetal growth and Doppler-derived hemodynamic changes, whereas placental morphology is less frequently evaluated.
+3
+Placental size and thickness provide structural information on the placenta and may complement conventional assessments of fetal growth and blood flow. Notably, increased placental thickness has been associated with adverse perinatal outcomes even in the absence of significant differences in fetal or maternal blood flow Doppler findings.
+4
+Recent morphometric studies have also demonstrated distinct placental structural alterations in HDP and FGR (fetal growth restriction), supporting further investigation of placental morphology as a complementary dimension of placental assessment.
+5
+,
+6
+Recent studies have associated abnormal placental size, thickness, volume, and maturation with preeclampsia, FGR, preterm birth, and other adverse perinatal outcomes.
+7
+,
+8
+However, evidence specifically evaluating simple sonographic morphological abnormalities in women with HDP remains limited.
+9
+,
+10
+Moreover, whether these structural abnormalities are associated with clinically relevant outcomes beyond concurrent Doppler and fetal growth abnormalities remains unclear.
+To address these gaps, we conducted a retrospective, propensity score-matched cohort study in patients with HDP. We evaluated the associations of placental morphological abnormalities with maternal and neonatal outcomes, examined whether these associations persisted after additional adjustment for Doppler and fetal growth abnormalities, and further assessed differences among morphological subtypes and across predefined gestational landmarks.
+Methods
+Study Design and Population
+This single-center, retrospective, propensity score-matched cohort study consecutively enrolled singleton pregnancies complicated by HDP who delivered at Wuhan Union Hospital between May 1, 2020, and June 30, 2025. HDP was defined to include gestational hypertension, preeclampsia, eclampsia, chronic hypertension with superimposed preeclampsia, and chronic hypertension in pregnancy.
+Exposure Definition and Grouping
+Based on prenatal ultrasound findings, patients were classified as having abnormal or normal placental morphology. Abnormal morphology was defined as placental thickening (>4 cm in the second trimester
+11
+or >5 cm in the third trimester)
+12
+or a small placenta (maximum longitudinal diameter <10 cm
+13
+in the second trimester or <15 cm in the third trimester).
+13
+Placental assessment was performed transabdominally using GE Voluson E10 or Mindray Resona R9 systems. Placental thickness was measured perpendicular to the placental plane at the central portion or near the umbilical cord insertion, and placental length along the longest longitudinal axis; curved or fundal placentas were measured in segments.
+14
+Measurements were repeated after transient uterine contractions resolved, and focal bulging areas were avoided. Each examination was performed by an attending sonographer with prenatal diagnostic certification according to routine clinical protocols and reviewed by a senior physician, with discrepancies resolved by consensus. Transient abnormalities observed only once and not reproduced on subsequent scans were excluded. All participants underwent routine prenatal ultrasound at comparable gestational periods, including examinations at 20–24 weeks, 28–32 weeks, and near term, with placental measurements obtained; additional scans were performed when clinically indicated. Placental measurements were extracted from the original clinical ultrasound reports without remeasurement of stored images and were reviewed by researchers blinded to pregnancy outcomes.
+Propensity Score Matching
+To balance baseline characteristics while minimizing manual data extraction burden, we adopted a two-stage restricted matching strategy. Propensity-score covariates were selected a priori based on temporal precedence to placental morphology assessment and established associations with HDP and adverse pregnancy outcomes.
+15
+,
+16
+In stage 1, we performed a preliminary 1:5 matching using variables readily exportable from the database, including maternal age, chronic hypertension, chronic kidney disease, pregestational diabetes mellitus, autoimmune disease, and in vitro fertilization. In stage 2, parity, smoking status, and previous hypertensive disorders of pregnancy were manually extracted for all cases and candidate controls identified in stage 1. Propensity scores were then recalculated using all selected covariates, followed by final 1:2 nearest-neighbor matching with a caliper of 0.02. Covariate balance was assessed using standardized mean differences (SMDs), with an SMD <0.1 considered satisfactory.
+Outcome Definitions
+Outcomes were categorized into maternal and neonatal outcomes. Maternal outcomes included cesarean delivery, emergency cesarean delivery, preterm birth (subdivided into early and late preterm), abortion, placental abruption, intrauterine death, postpartum hemorrhage, and ICU admission. Neonatal outcomes included low birth weight infant (LBWI), very low birth weight infant (VLBWI), extremely low birth weight infant (ELBWI), macrosomia, Apgar scores <7 at 1 and 5 minutes, and neonatal intensive care unit (NICU) admission. Preterm birth was defined as delivery between 28 and less than 37 weeks of gestation, with early preterm defined as 28 to less than 34 weeks and late preterm as 34 to less than 37 weeks. Abortion was defined as pregnancy termination before 28 weeks or a fetal birth weight less than 1000 g. LBWI was defined as birth weight less than 2500 g, VLBWI as less than 1500 g, ELBWI as less than 1000 g, and macrosomia as over 4000 g. Neonatal outcomes were analyzed only for live births.
+Statistical Analysis
+Statistical analyses were performed using R software (version 4.5.2). Continuous variables are presented as mean ± standard deviation and categorical variables as frequency (percentage). For the matched-cohort analysis, conditional logistic regression stratified by matched pairs was used. Model 1 included placental morphology status (abnormal vs normal), and Model 2 additionally adjusted for abnormal umbilical artery (UA) or fetal middle cerebral artery (MCA) Doppler findings and ultrasound-estimated fetal growth lag. A
+P
+value <0.05 was considered statistically significant. Subgroup and sensitivity analyses included: (1) subgroup analysis by preeclampsia status for outcomes significant in Model 1; (2) comparison of three placental morphology subtypes (thickened placenta only, small placenta only, and both thickened and small placenta); (3) landmark analyses at 28 and 34 weeks of gestation; and (4) sensitivity analysis changing the PSM ratio from 1:2 to 1:1. Landmark analyses were performed using multivariable logistic regression adjusted for the baseline covariates included in the propensity-score model in Model 1, with Model 2 additionally adjusting for abnormal UA or MCA Doppler findings and ultrasound-estimated fetal growth lag. Attenuation of effect estimates from Model 1 to Model 2 was examined descriptively.
+Results
+Figure 1
+illustrates the patient selection flowchart. Among the initially identified 1928 patients, 111 (5.8%) had abnormal placental morphology (thickened or small placenta) and constituted the case group. After the two-stage restricted matching, 220 control patients were included in the final matched cohort. As shown in
+Table 1
+, the SMD for all baseline characteristics was below 0.1 after matching, indicating a good balance.
+Figure 1
+Flow chart of patient selection and propensity score matching.
+Flowchart sequence: Hypertensive disorders of pregnancy, Cases from branch hospitals data unavailable, No delivery outcome, Twin or multiple pregnancy, Study cohort, Thickened or small placenta, Neither thickened nor small placenta, Propensity score matching PSM, Stage 1 1:5 preliminary matching, Routinely extracted variables Age Chronic Hypertension Chronic Kidney Disease PGDM Autoimmune Disease IVF, Control pool restricted to 550 candidates, Manual extraction, Stage 2 1:2 final matching, Manually extracted variables added Parity Smoking Status Previous HDP, Propensity score re calculated with all covariates combined, Final match 111 cases 220 controls, Thickened or small placenta, Neither thickened nor small placenta.
+Flowchart summarizing cohort selection and two-stage propensity score matching with final 111 cases and 220 controls.
+Abbreviations
+: PSM, propensity score matching; PGDM, pregestational diabetes mellitus; IVF, in vitro fertilization; HDP, hypertensive disorders of pregnancy.
+Table 1. Baseline Characteristics Before and After Propensity Score Matching
+Variables
+Before Propensity Score Matching
+After Propensity Score Matching
+Abnormalmorphology (n=111)
+Normalmorphology (n=1817)
+SMD
+Abnormal morphology(n=111)
+Normalmorphology (n=220)
+SMD
+Age (y)
+31.3±4.2
+32.4±4.4
+0.263
+31.3±4.2
+31.4±4.4
+0.010
+Nulliparities
+86 (77.5%)
+/
+/
+86 (77.5%)
+168 (76.4%)
+0.021
+Smoking Status
+1 (0.9%)
+/
+/
+1 (0.9%)
+1 (0.5%)
+0
+Previous HDP
+5 (4.5%)
+/
+/
+5 (4.5%)
+9 (4.1%)
+0.022
+Chronic Hypertension
+16 (14.4%)
+291 (16.0%)
+0.046
+16 (14.4%)
+25 (11.4%)
+0.094
+Chronic Kidney Disease
+3 (2.7%)
+83 (4.6%)
+0.115
+3 (2.7%)
+5 (2.3%)
+0
+PGDM
+1 (0.9%)
+24 (1.3%)
+0.044
+1 (0.9%)
+1 (0.5%)
+0.055
+Autoimmune Disease
+7 (6.3%)
+82 (4.5%)
+0.073
+7 (6.3%)
+12 (5.5%)
+0.038
+IVF
+10 (9.0%)
+238 (13.1%)
+0.142
+10 (9.0%)
+20 (9.1%)
+0
+Notes: “/” indicates data were unavailable for the initial matching pool as they required manual extraction from electronic medical records. Abnormal morphology includes thickened or small placenta; normal morphology indicates neither.Abbreviations: HDP, hypertensive disorders of pregnancy; PGDM, pregestational diabetes mellitus; IVF, in vitro fertilization; SMD, standardized mean difference.
+Table 2
+shows the associations between abnormal placental morphology and pregnancy outcomes in the matched cohort. In Model 1, abnormal placental morphology was associated with higher odds of preterm birth, early preterm birth, LBWI, VLBWI, a 1-minute Apgar score <7, and NICU admission (
+Table 2
+). Abnormal UA or MCA Doppler findings and ultrasound-estimated growth lag were also more frequent in pregnancies with abnormal placental morphology than in those with normal morphology (37.3% vs 6.8% and 46.4% vs 11.4%, respectively). After additional adjustment for these two factors in Model 2, the associations between placental morphology and pregnancy outcomes were attenuated and no longer statistically significant.
+Table 2. Association of Abnormal Placental Morphology with Pregnancy Outcomes in the Matched Cohort
+Outcomes
+AbnormalMorphology (n=111)
+NormalMorphology (n=220)
+Model 1 †
+Model 2 ‡
+OR (95%CI)
+P value
+OR (95%CI)
+P value
+Maternal outcomes
+Cesarean delivery
+89 (80.2%)
+186 (84.5%)
+0.74 (0.41–1.33)
+0.309
+1.06 (0.49–2.26)
+0.887
+Emergency cesarean delivery
+38 (34.2%)
+74 (33.6%)
+1.03 (0.63–1.68)
+0.901
+0.97 (0.55–1.73)
+0.923
+Preterm birth
+50 (45.0%)
+66 (30.0%)
+2.05 (1.24–3.41)
+0.005**
+0.84 (0.42–1.67)
+0.618
+Early preterm birth
+24 (21.6%)
+22 (10.0%)
+2.57 (1.32–4.97)
+0.005**
+1.39 (0.61–3.15)
+0.435
+Late preterm birth
+26 (23.4%)
+44 (20.0%)
+1.25 (0.70–2.24)
+0.450
+0.58 (0.24–1.40)
+0.223
+Abortion
+11 (9.9%)
+13 (5.9%)
+1.92 (0.77–4.75)
+0.161
+0.75 (0.20–2.79)
+0.664
+Placental abruption
+5 (4.5%)
+6 (2.7%)
+1.56 (0.47–5.16)
+0.462
+1.55 (0.20–12.02)
+0.675
+Postpartum hemorrhage
+1 (0.9%)
+2(0.9%)
+1.00 (0.09–11.03)
+1.000
+/
+/
+ICU admission
+0 (0%)
+0 (0%)
+/
+/
+/
+/
+Intrauterine death
+2 (1.8%)
+1 (0.5%)
+4.00 (0.36–44.11)
+0.258
+/
+/
+Neonatal outcomes§
+LBWI
+47 (48.5%)
+60 (28.8%)
+2.25 (1.34–3.78)
+0.002**
+0.85 (0.42–1.74)
+0.665
+VLBWI
+23 (23.7%)
+17 (8.2%)
+3.95 (1.72–9.09)
+0.001**
+0.622 (0.13–3.03)
+0.556
+ELBWI
+5 (5.2%)
+1 (0.5%)
+/
+/
+/
+/
+Macrosomia
+2 (2.1%)
+5 (2.4%)
+0.80 (0.16–4.12)
+0.790
+1.33 (0.22–7.98)
+0.753
+1min Apgar score <7
+11 (11.3%)
+5 (2.4%)
+4.08 (1.41–11.79)
+0.009**
+2.87 (0.85–9.76)
+0.091
+5min Apgar score <7
+3 (3.1%)
+1 (0.5%)
+6.00 (0.62–57.68)
+0.121
+/
+/
+NICU admission
+40 (41.2%)
+63 (30.3%)
+1.80 (1.03–3.16)
+0.041*
+0.47 (0.20–1.09)
+0.078
+Notes: †Model 1: Conditional logistic regression stratified by matched sets, including placental morphology status only. ‡Model 2: Model 1 plus adjustment for abnormal UA or MCA Doppler findings and ultrasound-estimated growth lag. “/” Not estimated because of sparse events or insufficient within-matched-set variation. § Neonatal outcomes were analyzed only for live births (abnormal morphology group: n=97; normal morphology group: n=208). * P<0.05, ** P<0.01. Abnormal morphology includes thickened or small placenta; normal morphology indicates neither.Abbreviations: OR, odds ratio; CI, confidence interval; UA, umbilical artery; MCA, middle cerebral artery; ICU, intensive care unit; LBWI, low birth weight infant; VLBWI, very low birth weight infant; ELBWI, extremely low birth weight infant; NICU, neonatal intensive care unit.
+In subgroup analyses stratified by preeclampsia status, no significant interaction was observed for the evaluated outcomes, suggesting that preeclampsia did not significantly modify the association between placental morphology abnormalities and adverse pregnancy outcomes (
+Supplementary Table S1
+).
+The abnormal morphology group was further classified into isolated placental thickening (n=50), isolated small placenta (n=15), and combined thickening and small placenta (n=46) (
+Figure 2
+). Significant differences among the three subtypes were observed for preterm birth, early preterm birth, LBWI, VLBWI, and NICU admission (
+Table 3
+). Pairwise comparisons indicated generally less favorable neonatal outcomes in the small-placenta subgroups than in the isolated thickening group. Notably, abnormal Doppler findings and ultrasound-estimated growth lag were more frequent in the small-placenta subgroups than in the isolated thickening group (54.1% vs 16.0% and 62.3% vs 26.0%, respectively). After additional adjustment for these two factors, the differences among the three morphological subtypes were no longer statistically significant. Given the small subgroup sizes, particularly for the isolated small-placenta group, these subtype findings should be considered exploratory.
+Figure 2
+Ultrasound images of different placental morphologies.
+Four ultrasound images labeled a to d show placental morphology, including one color Doppler view.
+(
+a
+) Thickened placenta only (32 weeks); (
+b
+) small placenta only (31 weeks); (
+c
+) thickened and small placenta (23 weeks); and (
+d
+) neither thickened nor small (30 weeks). Images were obtained by transabdominal ultrasound. Panel (
+d
+) shows a color Doppler image, whereas the other panels show grayscale images. In panels (
+a
+) and (
+d
+), “1” indicates placental thickness. In panels (
+b
+) and (
+c
+), “1” indicates placental length and “2” indicates placental thickness. “+” marks the placental boundaries, and dashed lines indicate the measured distances between the corresponding boundary points.
+Table 3. Comparison of Pregnancy Outcomes Among Groups with Different Placental Abnormality Subtypes
+Outcomes
+ThickenedPlacenta (n=50)
+SmallPlacenta (n=15)
+Thickened andSmall Placenta (n=46)
+P value
+AdjustedP value†
+Maternal outcomes
+Cesarean delivery
+42 (84.0%)
+10 (66.7%)
+37 (80.4%)
+0.332
+0.657
+Emergency cesarean delivery
+13 (26.0%)
+9 (60.0%)
+16 (34.8%)
+0.051
+0.090
+Preterm birth
+16 (32.0%)
+8 (53.3%)
+26 (56.5%)
+0.043*
+0.861
+Early preterm birth
+6 (12.0%)
+6 (40.0%)
+12 (26.1%)
+0.037*
+0.431
+Late preterm birth
+10 (20.0%)
+2 (13.3%)
+14 (30.4%)
+0.320
+0.389
+Abortion
+3 (6.0%)
+4 (26.7%)
+4 (8.7%)
+0.064
+0.376
+Placental abruption
+3 (6.0%)
+0 (0.0%)
+2 (4.3%)
+1.000
+0.261
+Postpartum hemorrhage
+1 (2.0%)
+0 (0.0%)
+0 (0.0%)
+1.000
+0.677
+ICU admission
+0 (0.0%)
+0 (0.0%)
+0 (0.0%)
+/
+/
+Intrauterine death
+1 (2.0%)
+1 (6.7%)
+0 (0.0%)
+0.253
+0.174
+Neonatal outcomes‡
+LBWI
+14 (29.8%)
+8 (80.0%)§
+25 (62.5%)§
+0.001***
+0.197
+VLBWI
+6 (12.8%)
+5 (50.0%)§
+12 (30.0%)
+0.017*
+0.160
+ELBWI
+2 (4.3%)
+0 (0.0%)
+3 (7.5%)
+0.804
+0.293
+Macrosomia
+2 (4.3%)
+0 (0.0%)
+0 (0.0%)
+0.596
+0.454
+1min Apgar score <7
+4 (8.5%)
+1 (10.0%)
+6 (15.0%)
+0.729
+0.927
+5min Apgar score <7
+1 (2.1%)
+0 (0.0%)
+2 (5.0%)
+0.707
+0.536
+NICU admission
+11 (23.4%)
+6 (60.0%)
+23 (57.5%)§
+0.002**
+0.560
+Notes: † Adjusted for abnormal UA or MCA Doppler findings and ultrasound-estimated growth lag. “/” Statistical test not performed due to zero events in all groups. ‡ Neonatal outcomes were analyzed only for live births (thickened placenta group: n=47; small placenta group: n=10; thickened and small placenta group: n=40).§ Significantly different from the thickened placenta group in pairwise comparisons (Bonferroni adjusted P < 0.05). * P<0.05, ** P<0.01, *** P<0.001 for the overall comparisons across three groups.Abbreviations: UA, umbilical artery; MCA, middle cerebral artery; ICU, intensive care unit; LBWI, low birth weight infant; VLBWI, very low birth weight infant; ELBWI, extremely low birth weight infant; NICU, neonatal intensive care unit.
+Landmark analyses were then performed at 28 and 34 weeks of gestation. At the 28-week landmark, abnormal placental morphology was associated with higher odds of early preterm birth and VLBWI in Model 1. After additional adjustment for Doppler and fetal growth abnormalities in Model 2, the association with early preterm birth was attenuated, whereas the association with VLBWI remained significant. At the 34-week landmark, abnormal morphology was associated with LBWI, VLBWI, and NICU admission in Model 1, but these associations were attenuated and no longer statistically significant after additional adjustment (
+Table 4
+). A secondary 34-week landmark analysis restricted to pregnancies without abnormal placental morphology before 28 weeks showed associations with LBWI, VLBWI, and NICU admission in Model 1, which were attenuated after additional adjustment (
+Supplementary Table S2
+).
+Table 4. Landmark Analyses of Placental Morphological Abnormalities and Selected Subsequent Pregnancy Outcomes at 28 and 34 weeks of Gestation
+Panel A. 28-Week Landmark
+Outcomes
+AbnormalMorphology (n=16)
+NormalMorphology (n=291)
+Model 1†
+Model 2‡
+OR (95%CI)
+P value
+OR (95%CI)
+P value
+Preterm birth
+8 (50.0%)
+108 (37.1%)
+1.71 (0.58–5.10)
+0.333
+1.19 (0.31–4.52)
+0.801
+Early preterm birth
+6 (37.5%)
+40 (13.7%)
+5.34 (1.52–18.70)
+0.009**
+3.95 (0.98–16.01)
+0.054
+LBWI§
+7 (46.7%)
+96 (33.6%)
+1.81 (0.56–5.82)
+0.320
+1.38 (0.34–5.62)
+0.654
+VLBWI§
+5 (33.3%)
+31 (10.8%)
+5.39 (1.52–19.18)
+0.009**
+4.49 (1.70–11.88)
+0.002**
+NICU admission§
+6 (40.0%)
+93 (32.5%)
+1.45 (0.44–4.74)
+0.541
+0.86 (0.26–2.85)
+0.802
+Panel B. 34-week landmark
+Outcomes
+Abnormalmorphology (n=42)
+Normalmorphology (n=219)
+Model 1†
+Model 2‡
+OR (95%CI)
+P value
+OR (95%CI)
+P value
+Late preterm birth
+14 (33.3%)
+56 (25.6%)
+1.78 (0.79–4.02)
+0.167
+0.77 (0.31–1.92)
+0.571
+LBWI§
+16 (38.1%)
+46 (21.1%)
+2.61 (1.21–5.63)
+0.014*
+1.06 (0.44–2.55)
+0.892
+VLBWI§
+4 (9.5%)
+3 (1.4%)
+12.70 (1.95–82.74)
+0.008**
+3.06 (0.09–102.53)
+0.532
+NICU admission§
+14 (33.3%)
+45 (20.6%)
+2.11 (1.03–4.34)
+0.042*
+0.92 (0.42–2.05)
+0.844
+Notes: †Model 1 adjusted for the baseline covariates included in the propensity-score model. ‡Model 2 additionally adjusted for abnormal UA or MCA Doppler findings and ultrasound-estimated growth lag. § Neonatal outcomes were analyzed among live births only (28-week landmark: abnormal morphology, n=15; normal morphology, n=286; 34-week landmark: abnormal morphology, n=42; normal morphology, n=218). * P<0.05, ** P<0.01. Abnormal morphology was defined as placental thickening or small placental size; normal morphology indicated neither abnormality.Abbreviations: OR, odds ratio; CI, confidence interval; UA, umbilical artery; MCA, middle cerebral artery; LBWI, low birth weight infant; VLBWI, very low birth weight infant; NICU, neonatal intensive care unit.
+Sensitivity analysis using a 1:1 rather than 1:2 PSM ratio yielded results consistent with the primary analysis. In Model 1, abnormal placental morphology remained associated with higher odds of preterm birth, early preterm birth, LBWI, VLBWI, a 1-minute Apgar score <7, and NICU admission. After additional adjustment for Doppler abnormalities and ultrasound-estimated growth lag in Model 2, these associations were attenuated and no longer statistically significant (
+Supplementary Table S3
+).
+Discussion
+Our study found that, among patients with HDP, abnormal placental morphology was associated with higher odds of preterm birth, early preterm birth, LBWI, VLBWI, low 1-minute Apgar score, and NICU admission. These associations were substantially attenuated and no longer statistically significant after additional adjustment for concurrent Doppler and fetal growth abnormalities. Among the morphological subtypes, small placentas were more frequently accompanied by abnormal Doppler findings and suspected FGR and were associated with less favorable neonatal outcomes than isolated placental thickening, although these associations were also attenuated after additional adjustment. Landmark analyses further showed that the associations between placental morphology and pregnancy outcomes varied according to the gestational timing of detection. At the 28-week landmark, abnormal morphology was associated with early preterm birth and VLBWI, with the association with VLBWI persisting after adjustment for Doppler and fetal growth abnormalities. At the 34-week landmark, associations with LBWI, VLBWI, and NICU admission were attenuated after additional adjustment. These findings suggest that placental morphology may provide clinically relevant structural information, but its interpretation should take concurrent placental functional and fetal growth abnormalities into account.
+Prior studies have indicated that, in HDP patients, abnormal placental morphology may play a role in adverse pregnancy outcomes. Ratio et al
+17
+reported that a thickened placenta occurs more frequently in patients with HDP and is closely associated with preterm birth, perinatal death, placental abruption, and FGR. Another study in a Latino population also demonstrated that placental diameter, placental area, and neonatal birth weight were significantly lower in the HDP group than in the normal pregnancy group, with even more pronounced differences in the subgroup with chronic hypertension superimposed with preeclampsia.
+9
+Our Model 1 replicated these prior findings, showing significant associations between abnormal placental morphology and adverse outcomes. Unlike previous studies, Model 2 additionally accounted for concurrent hemodynamic and fetal growth abnormalities, after which the associations were markedly attenuated and became non-significant, suggesting limited prognostic value of placental morphology alone.
+Notably, fetal and maternal blood flow waveforms are crucial indicators of placental function. Miwa et al found that placental thickening often precedes hemodynamic abnormalities.
+4
+This temporal sequence suggests that a thickened placenta may represent a latent phase of placental dysfunction potentially progressing to hemodynamic impairment, or merely a passive morphological variation due to maternal blood leakage via disrupted uteroplacental veins that does not directly cause placental insufficiency.
+18
+These pathological mechanisms imply that placental morphology and hemodynamic changes may jointly influence pregnancy outcomes, making it difficult to accurately predict outcomes based on morphology alone. Similarly, first-trimester placental biochemical markers such as PAPP-A and free β-hCG have been associated with placenta-related adverse outcomes, including fetal growth impairment, preeclampsia, and preterm birth, but their predictive performance as isolated markers remains limited.
+19
+,
+20
+These observations support the concept that isolated structural or biochemical placental abnormalities may indicate an increased-risk phenotype but should be interpreted together with fetal growth and placental hemodynamic assessment. Our findings are consistent with this perspective, suggesting that placental morphological abnormalities may serve as early structural markers rather than stand-alone prognostic indicators.
+Previous studies have reported inconsistent associations between placental thickening and adverse pregnancy outcomes,
+4
+,
+17
+,
+21
+whereas small placentas have been more consistently associated with FGR, preterm birth before 32 weeks, and stillbirth.
+22–24
+In our cohort, small placentas were more often accompanied by abnormal Doppler findings and suspected FGR than isolated thickening. Although poorer neonatal outcomes in small placenta groups were attenuated after additional adjustment, the higher frequency of these concurrent abnormalities suggests that a small placenta may reflect a more functionally compromised placental phenotype rather than an independent prognostic factor. Pathophysiologically, reduced placental diameter may limit the number of spiral arteries available for trophoblast remodeling and decrease the surface area for oxygen and nutrient exchange.
+25
+Conversely, thickening may represent a compensatory response to inadequate placental perfusion, and adverse outcomes ensue when this compensation fails.
+4
+These different pathophysiological processes may partly account for the stronger association of small placentas with indicators of functional impairment.
+The landmark analyses further highlighted the clinical relevance of placental morphology at different stages of pregnancy. Previous studies have linked abnormal placental size or thickness with fetal growth abnormalities, preterm birth, and other adverse perinatal outcomes, although the reported associations vary across gestational periods.
+12
+,
+22
+,
+26–28
+In our study, abnormal placental morphology at 28 weeks was associated with early preterm birth and VLBWI, with the association with VLBWI persisting after adjustment for Doppler and fetal growth abnormalities. At 34 weeks, associations with LBWI, VLBWI, and NICU admission were attenuated after additional adjustment. A secondary analysis of pregnancies with normal morphology at 28 weeks showed a similar pattern for newly detected abnormalities by 34 weeks. The different patterns observed across the landmark analyses may reflect a changing degree of overlap between placental structural and functional abnormalities as pregnancy progresses. Earlier in pregnancy, morphological abnormalities may be present when concurrent Doppler or fetal growth abnormalities are not yet evident, whereas newly detected abnormalities later in pregnancy may increasingly coexist with these functional abnormalities. This may partly explain why the association with VLBWI persisted after adjustment at 28 weeks but was more substantially attenuated for abnormalities detected by 34 weeks. Experimental studies have shown that maternal inflammation can induce placental structural injury, including necrosis, mineralization, and basement membrane thickening, without necessarily altering placental blood flow.
+29
+,
+30
+Thus, earlier placental morphological abnormalities may provide a structural signal of placental pathology that is not fully captured by concurrent Doppler or fetal growth assessment, whereas later abnormalities may be more appropriately interpreted together with these findings.
+As a placental-origin disease, HDP warrants attention to placental morphology during prenatal ultrasound examinations.
+6
+Placental morphology may provide complementary structural information on placental status and, when considered together with fetal growth and Doppler findings, may contribute to a more comprehensive assessment of perinatal risk. Among the morphological patterns, particular attention may be given to a small placenta, which was more frequently accompanied by abnormal Doppler findings and suspected FGR and may represent a higher-risk placental phenotype. The timing of detection may also be clinically relevant. Earlier morphological abnormalities may merit attention even when concurrent functional abnormalities are not yet evident, whereas later abnormalities should be interpreted in conjunction with fetal growth and Doppler findings. Accordingly, detection of abnormal placental morphology should not be regarded as an isolated indication for intervention, but may prompt integrated evaluation that considers gestational timing and concurrent functional findings to guide subsequent surveillance and risk stratification.
+The current study has several limitations. First, its retrospective observational design precludes causal inference, and residual confounding may persist despite PSM. Although all participants, including controls, underwent routine placental ultrasound at comparable gestational windows, residual selection bias cannot be completely excluded given its retrospective nature. Second, women with severe HDP, suspected FGR, or abnormal Doppler findings may have undergone additional clinically indicated ultrasound examinations, which may have increased the likelihood of detecting placental abnormalities and introduced potential surveillance bias. Third, the relatively small case group limited statistical power in certain subgroup and adjusted analyses. Fourth, uterine artery Doppler, an important indicator of placental function,
+31
+could not be included due to missing data, and interobserver and intraobserver reliability of placental measurements could not be assessed retrospectively. Fifth, the absence of placental histopathological data limited our ability to explore the underlying pathophysiological mechanisms. Finally, as a single-center study, the generalizability of our findings remains to be confirmed in larger, multicenter cohorts.
+Conclusions
+Placental morphological abnormalities may serve as structural markers associated with adverse pregnancy outcomes in HDP. However, their prognostic value appears limited when Doppler and fetal growth abnormalities are considered simultaneously. Incorporating placental morphology with fetal growth and Doppler assessment may provide a more comprehensive approach for risk stratification in HDP pregnancies.

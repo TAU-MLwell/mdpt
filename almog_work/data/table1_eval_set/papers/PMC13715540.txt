@@ -1,0 +1,410 @@
+Introduction
+Hip fracture is a severe, life-altering fragility fracture in older adults, with its global burden set to rise dramatically due to an ageing population. Global hip fractures are projected to surge from 1.66 million in 1990 to 6.26 million by 2050, with the largest increases in Asia.
+1
+Asian projections also indicate a substantial rise in caseload and costs by mid-century.
+2
+Among survivors of hip fractures, approximately 35% of patients are unable to regain independent ambulation, and 25% require long-term home care. The one-year mortality rate after fracture is as high as 20–30%, and the six-month mortality rate is as high as 10–20%, with substantial medical costs incurred.
+3
+Surgical repair is generally recommended to achieve internal fixation or arthroplasty and to facilitate early mobilization. However, older patients with hip fractures commonly experience frailty and multiple comorbidities, making them particularly vulnerable to perioperative complications. Among these, postoperative delirium (POD) stands out as especially frequent and clinically significant. POD is associated with impaired cognitive function and recovery, prolonged hospital stays, higher readmission rates, and increased healthcare costs.
+4–6
+Despite its serious implications, delirium remains often overlooked in clinical practice; missed diagnoses align with data revealing inadequate screening and identification rates among elderly hospitalized patients.
+7
+Consequently, developing practical tools for early risk stratification may help facilitate targeted prevention strategies and enable closer, more effective monitoring.
+A growing body of evidence suggests that POD is driven by an interaction between baseline vulnerability (eg, frailty, cognitive impairment, comorbidity) and perioperative insults (eg, surgical stress, inflammation, metabolic derangements). In particular, systemic inflammation and subsequent neuroinflammation (including blood–brain barrier dysfunction and microglial activation) have emerged as key mechanistic pathways.
+8
+,
+9
+Building upon these insights, risk prediction has emerged as a prominent research focus. However, the generalizability of predictive models across diverse healthcare settings and populations continues to pose a significant challenge. Consequently, sustained interest exists in identifying low-cost biomarkers that accurately reflect underlying biological vulnerability and are amenable to widespread implementation.
+The systemic immune-inflammation index (SII), calculated as platelet count × neutrophil count / lymphocyte count, integrates innate immune activation and adaptive immune suppression and has been reported to predict POD in several surgical contexts.
+10–12
+In parallel, nutritional and immune reserve is increasingly recognized as a modifiable determinant of perioperative resilience. The prognostic nutritional index (PNI), calculated from serum albumin levels and lymphocyte counts, serves as a composite reflection of both nutritional and immunological status. It offers valuable predictive utility specifically for postoperative delirium (POD) in older adults undergoing hip-fracture surgery.
+9
+,
+13
+Accordingly, this study aimed to assess the associations between preoperative SII, PNI and POD in older patients receiving PFNA for intertrochanteric fractures, and to explore whether adding these two biomarkers to baseline clinical factors can provide incremental predictive information. Instead of developing a new general preoperative risk model from scratch, we primarily focused on quantifying the additional discriminative contribution of SII and PNI—when applied individually and in combination—beyond the routinely available clinical variables.
+Methods
+Patients’ Recruitment
+This study was conducted at the Third Affiliated Hospital of Wenzhou Medical University, a tertiary teaching hospital. Clinical data were retrospectively extracted from the hospital’s electronic medical record system, anesthesia information management system, and laboratory information system, which comprehensively capture perioperative demographic, clinical, anesthetic, and laboratory variables.
+This retrospective study included 346 consecutive patients aged ≥60 years who were admitted to our hospital for intertrochanteric hip fractures and underwent surgical treatment from January 2021 to April 2024. Inclusion criteria were: (1) age ≥60 years; (2) only intertrochanteric fracture confirmed clinically and radiographically and treated surgically; (3) American Society of Anesthesiologists (ASA) physical status I–III.
+Exclusion criteria were: (1) active infection at admission; (2) documented dementia or major psychiatric illness; (3) other surgery within the preceding 6 months; (4) use of antipsychotic medications; (5) preoperative delirium; (6) postoperative stroke; or (7) in-hospital death.
+Figure 1
+illustrates the patient selection flowchart.
+Figure 1
+The flow of patient selection.
+Flowchart of patient selection for intertrochanteric femoral fracture study, showing exclusions and groups.
+The present cohort substantially overlaps with that of a related manuscript currently under consideration elsewhere. The related manuscript included 310 patients treated between January 2021 and December 2023, whereas the present study extended the recruitment period to April 2024 and included 346 patients. The two cohorts included 310 overlapping patients, representing 100% of the cohort in the related manuscript and 89.6% of the cohort in the present study. Although both studies evaluated POD, the related manuscript developed a general preoperative prediction model, whereas the present study focuses on the associations of SII and PNI with POD and their exploratory incremental predictive contribution beyond baseline clinical factors.
+Surgical Procedure
+All included patients underwent closed reduction and internal fixation using proximal femoral nail antirotation (PFNA), a cephalomedullary intramedullary fixation device. No patients underwent dynamic hip screw fixation or arthroplasty. The procedures were performed by experienced orthopedic surgeons according to the institution’s standardized perioperative protocol.
+Perioperative Clinical Assessment
+Preoperative demographic and clinical characteristics, ASA physical status, and laboratory results were retrospectively extracted from records documented before surgery. All laboratory parameters were obtained from the first fasting blood samples collected after hospital admission, before surgery. Blood samples were routinely drawn in the early morning following admission, after an overnight fast, in accordance with standard clinical practice at our institution. Before data collection, all investigators received standardized training regarding the study protocol, operational definitions of the variables, and procedures for history taking, physical examination, and completion of the structured data-collection form. Data were collected according to predefined criteria, and ambiguous or inconsistent entries were checked against the original medical records and resolved through discussion. These procedures were intended to improve consistency among investigators and reduce information and observer bias. SII is calculated using the following formula: SII=platelet* neutrophil / lymphocyte. PNI = serum albumin (g/L) + 5 × lymphocyte count (×10
+9
+/L).
+POD Assessment
+The primary outcome was postoperative delirium (POD) occurring within the first 7 postoperative days or before discharge, whichever came first. Because of the retrospective study design, patients were not prospectively assessed for delirium at prespecified intervals using a standardized bedside instrument. For all 346 included patients, two trained orthopedic physicians independently reviewed all available physician, nursing, anesthesia, post-anesthesia care unit, consultation, medication, and discharge documentation for each postoperative day from the end of surgery until postoperative day 7 or discharge. Potential POD cases were identified using predefined clinical terms, including “mental status change”, “confusion”, “disorientation”, “agitation”, “delirium”, “inappropriate behavior”, “inattention”, “hallucinations”, “combative behavior”, “altered level of consciousness”, “lethargy”, and “acute congnitive fluctuation.”
+14
+Postoperative prescriptions for antipsychotic medications, including quetiapine, olanzapine, haloperidol, and risperidone, were reviewed as supportive screening information; however, medication use alone was not considered sufficient for the diagnosis of POD unless accompanied by clinical documentation consistent with delirium. Disagreements between the two orthopedic physicians during the screening process were resolved by discussion. All patients with suspected POD were subsequently reviewed and adjudicated by a neurologist according to the Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition (DSM-IV) criteria.
+15
+The neurologist was blinded to preoperative SII and PNI values and to the results of statistical analyses, but was not blinded to clinical information required for diagnostic adjudication. POD was diagnosed when the medical records documented an acute and fluctuating disturbance of consciousness, attention, cognition, or perception that developed after surgery and could not be better explained by pre-existing dementia, major psychiatric illness, postoperative stroke, or other clearly documented neurological events.
+Statistical Analysis
+Before conducting statistical analysis, we assessed data completeness after applying the eligibility criteria. Among the 346 eligible patients, no missing values were detected for the primary outcome, or any of the demographic, clinical, and laboratory variables included in the final analysis. Therefore, no patients were excluded due to incomplete laboratory or outcome data, and no statistical imputation was required.
+Statistical analyses were performed using IBM SPSS Statistics version 26.0 and R software version 4.1.3. Continuous variables were presented as mean ± standard deviation or median with interquartile range according to their distribution, and were compared using Student’s
+t
+-test or the Mann–Whitney
+U
+-test, as appropriate. Categorical variables were expressed as counts and percentages and compared using the
+χ
+2
+test or Fisher’s exact test.
+Variables were selected on the basis of clinical relevance, previous evidence, or significant between-group differences and were entered into the multivariable logistic regression model to identify factors independently associated with POD. For ease of interpretation, SII was divided by 100 before inclusion in the primary linear logistic regression model; accordingly, its OR represents the average change in the odds of POD per 100-unit increase in SII. Because all patients underwent PFNA fixation, surgical procedure type showed no within-cohort variability and was therefore not evaluated as a candidate predictor. Although albumin, lymphocyte count, platelet count, and neutrophil count differed between the POD and non-POD groups or were considered biologically relevant, they were not entered simultaneously with SII and PNI because they are components of these composite indices. Specifically, SII is calculated from platelet, neutrophil, and lymphocyte counts, whereas PNI is derived from serum albumin and lymphocyte count. To reduce mathematical overlap and avoid over adjustment, the final model included SII and PNI rather than their individual components. Potential multicollinearity among predictors included in the final model was assessed using variance inflation factors (VIFs). Because both SII and PNI include lymphocyte count, Spearman correlation analysis was also performed to assess the relationship between these two composite indices. A VIF < 5 was considered to indicate no substantial multicollinearity. Results are reported as ORs with corresponding 95% confidence intervals. In sensitivity analyses, potential departures from linearity in the logit for age, SII, and PNI were assessed using restricted cubic splines.
+To explore the incremental predictive contribution of SII and PNI, four logistic regression models were evaluated: a baseline clinical model including age, smoking, drinking, COPD, and previous stroke; the baseline model plus SII; the baseline model plus PNI; and the baseline model plus both SII and PNI. Discrimination was assessed using receiver operating characteristic curves and the corresponding AUCs with 95% confidence intervals. Pairwise AUC comparisons between each extended model and the baseline model were performed using DeLong’s test for correlated ROC curves.
+For graphical illustration of the combined model, an exploratory nomogram was constructed using the variables included in the model incorporating both SII and PNI. Its discrimination and calibration were assessed internally. The nomogram was constructed based on the independent predictors using the “rms” package in R. Model discrimination was assessed using the area under the curve, calibration was evaluated using calibration curves with 1000 bootstrap resamples, and decision curve analysis was conducted as an exploratory analysis of potential net benefit. Internal validation was performed using bootstrap resampling with 1000 repetitions. A two-sided P value < 0.05 was considered statistically significant.
+Results
+Baseline Characteristics of Patients with and without POD
+A total of 346 older patients with intertrochanteric fractures were included in this study (
+Figure 1
+) after applying inclusion and exclusion criteria.
+Table 1
+shows a comparison of the baseline features of POD and non-POD patients.
+Table 1. Baseline Characteristics of Patients with and without POD
+Variables
+Non-POD Group (n = 268)
+POD Group (n = 78)
+P value
+Sex, n (%)
+0.675
+Female
+182(67.9)
+51(65.4)
+Male
+86(32.1)
+27(34.6)
+Age (years), mean ± SD
+78.59 ± 8.37
+81.74 ± 6.89
+0.003
+BMI (kg/m2), mean ± SD
+22.24 ± 3.31
+21.39 ± 3.41
+0.055
+Smoking, n (%)
+31(11.6)
+28(35.9)
+<0.001
+Drinking, n (%)
+147(54.9)
+57(73.1)
+0.004
+Hypertension, n (%)
+120(44.8)
+35(44.9)
+0.988
+Diabetes, n (%)
+97(36.2)
+35(44.9)
+0.165
+CHD, n (%)
+83(31.0)
+28(35.9)
+0.412
+CKD, n (%)
+18(6.7)
+5(6.4)
+0.924
+COPD, n (%)
+12(4.5)
+12(15.4)
+0.001
+Stroke, n (%)
+21(7.8)
+14(17.9)
+0.009
+Educational level, n (%)
+0.163
+Illiteracy
+202 (75.4)
+68 (87.2)
+Elementary school
+50 (18.7)
+8 (10.3)
+Junior high school
+11 (4.1)
+1 (1.3)
+High school
+5 (1.9)
+1 (1.3)
+ASA grading, n (%)
+0.464
+I
+1(0.4)
+1(1.3)
+II
+244(91.0)
+68(87.2)
+III
+23(8.6)
+9(11.5)
+Postoperative pain pump use, n (%)
+135(50.4)
+47(60.3)
+0.124
+Anesthesia method, n (%)
+0.197
+Spinal anesthesia
+251(93.7)
+76(97.4)
+General anesthesia
+17(6.3)
+2(2.6)
+Surgery duration (min), M (Q25, Q75)
+75.00(65.00,85.00)
+75.00(65.00,90.00)
+0.446
+Blood loss (ml), M (Q25, Q75)
+200.00(150.00,300.00)
+250.00(200.00,300.00)
+0.751
+Time from injury to surgery (day), M (Q25, Q75)
+4.00(2.00,5.00)
+4.00(3.00,5.75)
+0.377
+ALT (U/L), M (Q25, Q75)
+14.00(11.00,19.00)
+12.00(9.00,17.75)
+0.035
+AST (U/L), M (Q25, Q75)
+20.00(16.00,26.00)
+19.00(16.00,23.25)
+0.205
+Albumin (g/L), M (Q25, Q75)
+35.30(33.00,37.28)
+33.90(31.70,36.43)
+0.006
+Blood glucose (mmol/L), M (Q25, Q75)
+6.12(5.42,7.29)
+6.09(5.09,8.14)
+0.841
+Creatinine (μmol/L), M (Q25, Q75)
+68.00(59.00,89.00)
+66.00(57.25,87.75)
+0.714
+Triglycerides (mmol/L), M (Q25, Q75)
+1.13(0.83,1.41)
+1.09(0.87,1.52)
+0.573
+Total cholesterol (mmol/L), M (Q25, Q75)
+4.07(3.47,4.73)
+4.02(3.53,4.51)
+0.995
+WBC (×109 /L), M (Q25, Q75)
+8.05(6.70,9.80)
+7.80(6.48,9.43)
+0.435
+Neutrophil count (×109 /L), M (Q25, Q75)
+6.20(4.40,7.10)
+6.15(4.90,7.38)
+0.240
+Lymphocyte count (×109 /L), M (Q25, Q75)
+1.20(0.90,1.60)
+1.10(0.90,1.30)
+0.010
+Platelet count (×109 /L), M (Q25, Q75)
+161.50(126.75,193.25)
+172.50(146.50,217.50)
+0.005
+Hb (g/L), mean ± SD
+103.67 ± 18.38
+100.28 ± 18.48
+0.154
+PT (second), M (Q25, Q75)
+12.60(11.80,13.60)
+12.70(12.10,13.50)
+0.208
+SII
+740.05(525.03,983.88)
+996.90(726.08,1376.32)
+<0.001
+PNI
+41.30(39.00,44.43)
+39.70(37.50,42.40)
+<0.001
+Notes: Smoking and drinking were defined according to documented medical history at admission. Data are presented as mean ± SD, median (Q1, Q3), or n (%), as appropriate. P values were calculated using Student’s t-test, Mann–Whitney U-test, χ2 test, or Fisher’s exact test, as appropriate. Bold text indicates P values less than 0.05.Abbreviations: POD, postoperative delirium; BMI, body mass index; COPD, chronic obstructive pulmonary disease; CKD, chronic kidney disease; CHD, coronary heart disease; ASA, American Society of Anesthesiologists; WBC, white blood cell; Hb, hemoglobin; ALT, alanine aminotransferase; AST, aspartate aminotransferase; PT, prothrombin time; PNI, prognostic nutritional index; SII, systemic immune-inflammation index.
+Compared with the non-POD group, patients in the POD group were older (P = 0.003) and had higher proportions of smoking (P < 0.001), drinking (P = 0.004), COPD (P = 0.001), and previous stroke (P = 0.009). Regarding laboratory parameters, the POD group had lower albumin levels (P = 0.006), lower lymphocyte counts (P = 0.010), and higher platelet counts (P = 0.005). In addition, SII was significantly higher in the POD group (P < 0.001), whereas PNI was significantly lower (P < 0.001). No significant differences were observed in sex, BMI, hypertension, diabetes, coronary heart disease, chronic kidney disease, ASA grade, anesthesia method, surgery duration, blood loss, or time from injury to surgery.
+Multivariable Logistic Regression Analysis of Risk Factors for POD
+Before multivariable logistic regression analysis, potential multicollinearity among the included predictors was assessed. Spearman correlation analysis showed a weak but statistically significant inverse correlation between SII and PNI (
+r
+= −0.181, P = 0.001). Although this finding indicates a degree of statistical association, the correlation coefficient was small. In addition, the VIF values of all variables included in the final model ranged from 1.015 to 1.068, suggesting no substantial multicollinearity in the multivariable regression model. Therefore, both SII and PNI were retained in the final model, while their shared lymphocyte component was considered when interpreting the results.
+Multivariable logistic regression analysis was performed to identify independent predictors of POD. As shown in
+Table 2
+, age was independently associated with an increased risk of POD (OR = 1.068, 95% CI: 1.027–1.111, P = 0.001). Smoking (OR = 4.600, 95% CI: 2.342–9.035, P < 0.001), drinking (OR = 2.237, 95% CI: 1.206–4.152, P = 0.011), COPD (OR = 2.783, 95% CI: 1.049–7.384, P = 0.040), and previous stroke (OR = 2.538, 95% CI: 1.124–5.733, P = 0.025) were also independently associated with POD.
+Table 2. Multivariable Logistic Regression Analysis of Risk Factors for POD
+Variables
+Adjusted OR
+95% CI
+P value
+Age
+1.068
+1.027–1.111
+0.001
+Smoking
+4.600
+2.342–9.035
+< 0.001
+Drinking
+2.237
+1.206–4.152
+0.011
+COPD
+2.783
+1.049–7.384
+0.040
+Stroke
+2.538
+1.124–5.733
+0.025
+PNI
+0.929
+0.869–0.994
+0.033
+SII, per 100-unit increase
+1.054
+1.011–1.100
+0.014
+Notes: The OR for SII represents the average change in the odds of POD per 100-unit increase in SII in the primary linear logistic regression model. Because the SII association was nonlinear, this OR is an average linear approximation. All variables included in the final model had VIF values < 5.Abbreviations: POD, postoperative delirium; OR, odds ratio; CI, confidence interval; COPD, chronic obstructive pulmonary disease; SII, systemic immune-inflammation index; PNI, prognostic nutritional index.
+In the primary linear logistic regression model, each 100-unit increase in SII was associated with an average 5.4% increase in the odds of POD (OR = 1.054, 95% CI: 1.011–1.100, P = 0.014). Higher PNI was associated with a lower risk of POD (OR = 0.929, 95% CI: 0.869–0.994, P = 0.033). These findings suggest that both systemic inflammation and poor nutritional-immunological status are independently related to the occurrence of POD in older patients with intertrochanteric fractures.
+Restricted cubic spline analyses showed no statistically significant evidence of nonlinearity for age or PNI (P for nonlinearity = 0.083 and 0.276, respectively). In contrast, a significant nonlinear association was observed for SII (P for nonlinearity = 0.001). Therefore, the coefficient for SII in the primary linear logistic regression model should be interpreted as an average association across the observed range rather than as a constant effect at all SII levels. The adjusted restricted cubic spline curve for SII is presented in
+Supplementary Figure S1
+.
+Incremental Predictive Contribution of SII and PNI Beyond Baseline Clinical Factors
+Four logistic regression models were compared (
+Figure 2
+and
+Table 3
+). The baseline clinical model yielded an AUC of 0.733 (95% CI, 0.666–0.799). Adding SII increased the AUC to 0.776 (ΔAUC, 0.043; 95% CI for ΔAUC, 0.015–0.071; DeLong P = 0.003), whereas adding PNI increased it to 0.763 (ΔAUC, 0.030; 95% CI for ΔAUC, 0.006–0.055; DeLong P = 0.016). The model incorporating both biomarkers had the highest AUC of 0.788 (95% CI, 0.732–0.843; ΔAUC, 0.055; 95% CI for ΔAUC, 0.023–0.087; DeLong P = 0.001).
+Figure 2
+Receiver operating characteristic curves of the baseline model and models incorporating SII and/or PNI for POD.
+A multi-line graph showing receiver operating characteristic curves for baseline and SII and PNI models.
+Table 3. ROC Curve Analysis of the Baseline Model and Models Incorporating SII and/or PNI for POD
+Model
+AUC
+95% CI
+ΔAUC vs Baseline
+DeLong P
+Baseline model
+0.733
+0.666–0.799
+Reference
+——
+Baseline + SII
+0.776
+0.716–0.836
+0.043
+0.003
+Baseline + PNI
+0.763
+0.704–0.822
+0.030
+0.016
+Baseline + SII + PNI
+0.788
+0.732–0.843
+0.055
+0.001
+Notes: The baseline model included age, smoking, drinking, COPD, and prior stroke. The combined models were constructed by adding SII, PNI, or both to the baseline model. AUCs are presented with corresponding 95% CIs. ΔAUC was calculated relative to the baseline clinical model. Pairwise comparisons of correlated ROC curves were performed using DeLong’s test. Positive ΔAUC values indicate higher discrimination than the baseline model.Abbreviations: ROC, receiver operating characteristic; AUC, area under the receiver operating characteristic curve; CI, confidence interval; POD, postoperative delirium; SII, systemic immune-inflammation index; PNI, prognostic nutritional index; COPD, chronic obstructive pulmonary disease.
+Exploratory Graphical Presentation of the Combined Model
+A nomogram was developed using the independent predictors from the multivariable logistic regression model, including age, smoking, drinking, COPD, stroke, SII, and PNI. As shown in
+Figure 3
+, each predictor was assigned a weighted score, and the total score was used to estimate the individualized risk of POD in older patients with intertrochanteric fractures.
+Figure 3
+Exploratory nomogram based on the combined model incorporating baseline clinical factors, SII, and PNI for estimating the probability of POD.
+The nomogram displays a series of horizontal scales used to estimate the risk of postoperative delirium. At the top, the ′Points′ scale ranges from 0 to 100. Below, the ′Age′ scale ranges from 60 to 100, with a mark for ′Yes′ at 95. The ′Smoking′ scale has options ′No′ and ′Yes′. The ′Drinking′ scale also has ′No′ and ′Yes′. The ′COPD′ scale includes ′No′ and ′Yes′. The ′Stroke′ scale shows ′No′. The ′SII′ scale ranges from 0 to 9000. The ′PNI′ scale ranges from 100 to 20. The ′Total Points′ scale ranges from 0 to 200. The ′Linear Predictor′ scale ranges from minus 7 to 3. Finally, the ′Risk of POD′ scale ranges from 0.05 to 0.9. Each scale is aligned vertically, allowing for the calculation of a total score to estimate the individualized risk of postoperative delirium.
+A nomogram for estimating postoperative delirium risk using clinical factors, SII and PNI.
+The calibration plot demonstrated the agreement between predicted and observed probabilities in this cohort (
+Figure 4
+). Decision curve analysis suggested possible net benefit at lower-to-moderate threshold probabilities, whereas the estimates were less stable at higher thresholds (
+Figure 5
+). Internal validation using 1000 bootstrap resamples yielded an optimism-corrected AUC of 0.768. The optimism-corrected calibration intercept was −0.111, the calibration slope was 0.878, and the Brier score was 0.130.
+Figure 4
+Calibration plot of the nomogram for POD (with 1000 bootstrap resamples).
+A line graph showing actual probability versus predicted probability with apparent, bias-corrected, ideal and C. L.
+Figure 5
+Decision curve analysis (DCA) of the nomogram for POD in older patients with intertrochanteric fractures.
+A line graph showing net benefit versus high risk threshold with nomogram, all and none curves.
+Discussion
+In this retrospective cohort study, postoperative delirium (POD) occurred in 78 of 346 older patients undergoing proximal femoral nail antirotation (PFNA) for intertrochanteric fractures, corresponding to an incidence of 22.54%. This incidence falls within the range reported after hip-fracture surgery
+16
+and is close to the 24.3% reported in a recent prospective cohort.
+17
+Higher preoperative systemic immune-inflammation index (SII) and lower prognostic nutritional index (PNI) remained associated with POD after adjustment for age, smoking, alcohol consumption, chronic obstructive pulmonary disease (COPD), and previous stroke. Although adding SII, PNI, or both biomarkers to the baseline clinical model produced statistically significant increases in the area under the receiver operating characteristic curve (AUC), the absolute improvements were modest, and the combined model retained only moderate discrimination. These findings suggest that SII and PNI may provide supplementary risk information but should be regarded as adjunctive and exploratory markers rather than stand-alone tools for clinical decision-making.
+Differences in POD incidence across studies may be attributable to variation in patient characteristics, diagnostic criteria, assessment methods, frequency of postoperative evaluation, and perioperative management.
+16
+Surgical modality may also influence perioperative stress through differences in operative duration, blood loss, transfusion requirements, postoperative pain, opioid exposure, and mobilization. Current guidelines indicate that either a sliding hip screw or a cephalomedullary device may be considered for stable intertrochanteric fractures, whereas cephalomedullary fixation is recommended for unstable fracture patterns.
+18
+Previous research in older patients with extracapsular hip fractures treated using cephalomedullary devices has also indicated that postoperative infection and reduction-related factors may affect fixation outcomes and fracture consolidation.
+19
+However, this evidence does not establish that the fixation method independently influences POD. Because all included patients underwent PFNA, this study could not compare POD risk across different surgical modalities. Future multicenter studies including different fixation methods and fracture-stability categories are therefore needed.
+The associations of age, COPD, and previous stroke with POD were broadly consistent with previous findings.
+20
+,
+21
+Advanced age may increase delirium susceptibility through reduced cerebral reserve, impaired homeostatic regulation, a greater burden of comorbidities, and increased sensitivity to anesthesia, pain, sleep disruption, and inflammatory stress.
+22
+,
+23
+COPD may contribute to vulnerability through chronic hypoxemia, systemic inflammation, sleep disturbance, and perioperative oxygenation instability.
+24
+,
+25
+Similarly, previous stroke may indicate structural brain vulnerability, impaired cerebrovascular autoregulation, and reduced tolerance to perioperative hemodynamic or inflammatory stress.
+26
+,
+27
+Hu et al reported a strong association between previous stroke and POD among older patients with intertrochanteric fractures.
+20
+Recent prospective evidence has also identified preoperative frailty as an important factor associated with POD,
+17
+further supporting the concept that delirium reflects an interaction between baseline vulnerability and perioperative stress.
+Smoking and alcohol consumption were also associated with POD in the present cohort. Previous evidence has linked smoking with POD in orthopedic patients,
+28
+potentially through systemic inflammation, vascular dysfunction, impaired oxygen delivery, and alterations in cholinergic signaling.
+29
+,
+30
+Alcohol consumption may be related to POD through nutritional deficiency, sleep disturbance, neurotransmitter imbalance, hepatic dysfunction, or withdrawal-related effects,
+31
+and alcohol-related variables have been incorporated into previous POD prediction models.
+32
+Nevertheless, these findings should be interpreted cautiously because smoking and alcohol consumption were recorded only as categorical history variables. Information regarding cumulative exposure, dose, duration, recent abstinence, and withdrawal symptoms was unavailable. These variables may therefore represent broader lifestyle-related or health-related vulnerability rather than direct causal effects.
+The observed association between higher SII and POD was supported by previous evidence linking systemic inflammatory indices to postoperative outcomes.
+33–35
+SII integrates platelet, neutrophil, and lymphocyte counts and may reflect aspects of innate immune activation, thromboinflammatory responses, and adaptive immune suppression. Previous research has associated higher SII with adverse outcomes after orthopedic and other surgical procedures.
+33–36
+Surgical and fracture-related stress may trigger systemic inflammation, endothelial dysfunction, increased blood–brain barrier permeability, microglial activation, and neurotransmitter disturbances, which have been implicated in delirium.
+37
+,
+38
+The nonlinear pattern observed in the spline analysis suggests that the association may vary across the SII range. Larger studies should therefore evaluate flexible nonlinear models and determine whether this pattern is reproducible in independent cohorts.
+Lower PNI was also associated with POD. PNI combines serum albumin and lymphocyte count and may reflect both nutritional reserve and inflammation-related immune alterations. Mi et al reported that lower preoperative PNI was associated with POD in a prospective cohort of 369 older patients with hip fractures and that PNI combined with clinical factors had greater discriminatory ability than PNI alone.
+9
+PNI has also been evaluated as a prognostic marker in patients with cancer
+39
+,
+40
+and has more recently been investigated in relation to POD and perioperative vulnerability.
+9
+,
+41
+Hypoalbuminemia may reflect malnutrition, frailty, systemic inflammation, or reduced physiological reserve, whereas lymphopenia may reflect stress-related immune suppression. Nevertheless, both components are influenced by multiple acute and chronic conditions. PNI should therefore be regarded as a nonspecific marker of nutritional-immunological vulnerability rather than evidence that nutritional impairment directly causes POD.
+The principal contribution of this study is the assessment of whether SII and PNI add discriminatory information beyond routinely available clinical factors. Each biomarker improved discrimination when added to the baseline model, and the model containing both had the highest AUC. However, the gains were small, and the combined model still showed only moderate discrimination. Thus, the statistically significant AUC differences should not be taken as evidence that measuring these biomarkers would meaningfully change clinical decisions. Their potential value alongside established preoperative assessments requires evaluation in external cohorts.
+A recent systematic review of 16 POD prediction models for older patients with fragility hip fractures reported AUCs ranging from 0.670 to 0.957 but judged all included models to be at high risk of bias, commonly because of limited sample sizes, inadequate handling of missing data, insufficient performance assessment, and model overfitting.
+42
+This evidence underscores the need for cautious interpretation and independent validation of newly developed models. Moreover, because SII and PNI both incorporate lymphocyte count, their combined contribution should not be interpreted as evidence of biologically independent effects. Their joint use represents a pragmatic approach based on routinely available laboratory data rather than proof that inflammatory and nutritional pathways contribute independently to POD.
+Decision curve analysis suggested possible net benefit at lower-to-moderate threshold probabilities within the present cohort. However, this finding was derived from the development dataset and does not establish clinical effectiveness. If externally validated, the model may provide supplementary information for preoperative risk stratification alongside established assessments of cognition, frailty, functional status, medication exposure, and perioperative vulnerability. Contemporary perioperative guidance sizes comprehensive assessment and multicomponent management of older surgical patients rather than reliance on an isolated biomarker or prediction score.
+43
+Accordingly, the nomogram should not replace comprehensive geriatric assessment or serve as the sole basis for preventive or therapeutic decisions.
+This study has several limitations. First, the retrospective, single-center design may have introduced selection and information bias and limited generalizability. Second, POD was identified through structured medical-record review and diagnostic adjudication rather than prospective repeated assessment using a standardized bedside instrument. A validated chart-based method previously showed a sensitivity of 74% and specificity of 83% compared with interviewer-based Confusion Assessment Method assessments.
+44
+Another consensus-based chart-abstraction study reported a sensitivity of 58% and specificity of 93% for probable delirium and a sensitivity of 89% and specificity of 75% when possible delirium was included.
+45
+However, diagnostic performance varies according to the abstraction method, diagnostic threshold, clinical setting, and completeness of documentation. Because the two-step procedure used in this study was not prospectively validated against standardized bedside assessments, these estimates may not be directly applicable to the present cohort. Transient, hypoactive, or incompletely documented episodes may therefore have been missed or misclassified. Third, substantial residual confounding remains possible because several established delirium-related factors—including baseline cognitive impairment, frailty, prefracture functional status, sensory impairment, depression, pain severity, sleep disturbance, and exposure to opioids, benzodiazepines, or other psychoactive medications—were not systematically recorded. Although patients with documented dementia or major psychiatric illness were excluded, mild cognitive impairment and less severe psychiatric or sensory disorders may not have been identified. Postoperative infections, intensive care unit admission, blood transfusion, electrolyte disturbances, perioperative hypotension, and other complications were also incompletely captured. Although these postoperative events were not appropriate candidate predictors for a preoperative model, they may have contributed to the development of POD. The observed associations should therefore not be interpreted as causal or as fully independent of unmeasured patient vulnerability and perioperative factors. Fourth, SII and PNI were assessed only before surgery, and their dynamic perioperative changes were not evaluated. Fifth, the nonlinear association between SII and POD may not have been fully represented by the primary linear model. Sixth, SII and PNI share lymphocyte count as a component, and mathematical interdependence between the two indices cannot be completely excluded despite the absence of substantial multicollinearity. Finally, the combined model demonstrated only moderate discrimination and has not undergone external validation. Prospective multicenter studies incorporating standardized cognitive and frailty assessments, detailed medication and perioperative data, flexible modeling of nonlinear associations, different surgical modalities are needed to further validate the findings and determine their generalizability.
+Conclusion
+In this single-center retrospective cohort, higher SII and lower PNI remained associated with POD after adjustment for the measured clinical factors. Adding these biomarkers to the baseline model provided only a modest improvement in discrimination, and the combined model retained moderate discriminative performance. These findings support further investigation of SII and PNI as exploratory risk markers. However, the generalizability and potential clinical relevance of these findings remain to be determined, and prospective multicenter validation in independent cohorts is required before potential clinical application.

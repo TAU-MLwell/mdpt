@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "papers_scored": 6,
+    "cells": {
+      "tp_exact": 437,
+      "fp_exact": 77,
+      "fn_exact": 77,
+      "precision": 0.850195,
+      "recall": 0.850195,
+      "f1": 0.850195
+    },
+    "keys_only": {
+      "tp": 451,
+      "fp": 63,
+      "fn": 63,
+      "precision": 0.877432,
+      "recall": 0.877432,
+      "f1": 0.877432,
+      "value_accuracy_on_matched_keys": 0.968958
+    },
+    "missing_prediction_files": []
+  },
+  "per_paper": [
+    {
+      "paper": "test_paper",
+      "gold_cells": 150,
+      "pred_cells": 151,
+      "missing_prediction_file": false,
+      "cell_precision": 0.503311,
+      "cell_recall": 0.506667,
+      "cell_f1": 0.504983,
+      "key_precision": 0.596026,
+      "key_recall": 0.6,
+      "value_accuracy_on_matched_keys": 0.844444
+    },
+    {
+      "paper": "PMC13651293",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652250",
+      "gold_cells": 44,
+      "pred_cells": 42,
+      "missing_prediction_file": false,
+      "cell_precision": 0.97619,
+      "cell_recall": 0.931818,
+      "cell_f1": 0.953488,
+      "key_precision": 0.97619,
+      "key_recall": 0.931818,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652315",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13651901",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652390",
+      "gold_cells": 30,
+      "pred_cells": 31,
+      "missing_prediction_file": false,
+      "cell_precision": 0.967742,
+      "cell_recall": 1.0,
+      "cell_f1": 0.983607,
+      "key_precision": 0.967742,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    }
+  ],
+  "error_examples": [
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "",
+      "row_label": "Gestational age, mean±SD, weeks",
+      "column_label": "Total (n = 370,298)",
+      "predicted_value": null
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "wrong_value",
+      "row_group": "Number of older siblingsa, n (%)",
+      "row_label": "1",
+      "column_label": "Total (n = 370,298)",
+      "predicted_value": "109,502"
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "Socioeconomic scorea, n (%)",
+      "row_label": "3",
+      "column_label": "Nonallergic infants (n = 363,387)",
+      "predicted_value": null
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "Socioeconomic scorea, n (%)",
+      "row_label": "1",
+      "column_label": "Allergic infants (n = 6,911)",
+      "predicted_value": null
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "Number of older siblingsa, n (%)",
+      "row_label": "1",
+      "column_label": "SMD",
+      "predicted_value": null
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "",
+      "row_label": "Sex (female), n (%)",
+      "column_label": "Allergic infants (n = 6,911)",
+      "predicted_value": null
+    }
+  ],
+  "feedback_remaining": 1000000,
+  "evaluations_remaining": 1000000
+}

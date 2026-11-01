@@ -1,0 +1,304 @@
+{
+  "paper_id": "PMC13714016",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline Demographic Characteristics Stratified by Presence of Obstructive CAD",
+  "columns": [
+    "Characteristic",
+    "Overall (N = 52)",
+    "No Obstructive CAD (n = 28)",
+    "Obstructive CAD (n = 24)",
+    "P Value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "63.1 ± 10.9"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "61.8 ± 11.2"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "64.7 ± 10.5"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.34"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "34 (65.4)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "17 (60.7)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "17 (70.8)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.57"
+    },
+    {
+      "row_label": "Body mass index, kg/m²",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "31.8 ± 6.8"
+    },
+    {
+      "row_label": "Body mass index, kg/m²",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "32.5 ± 7.2"
+    },
+    {
+      "row_label": "Body mass index, kg/m²",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "31.0 ± 6.3"
+    },
+    {
+      "row_label": "Body mass index, kg/m²",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.45"
+    },
+    {
+      "row_label": "Social Vulnerability Index",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "0.61 ± 0.23"
+    },
+    {
+      "row_label": "Social Vulnerability Index",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "0.63 ± 0.23"
+    },
+    {
+      "row_label": "Social Vulnerability Index",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "0.59 ± 0.22"
+    },
+    {
+      "row_label": "Social Vulnerability Index",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.53"
+    },
+    {
+      "row_label": "Creatinine, mg/dL",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "3.8 ± 3.6"
+    },
+    {
+      "row_label": "Creatinine, mg/dL",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "3.4 ± 3.3"
+    },
+    {
+      "row_label": "Creatinine, mg/dL",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "4.2 ± 3.9"
+    },
+    {
+      "row_label": "Creatinine, mg/dL",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.46"
+    },
+    {
+      "row_label": "Heart failure with reduced ejection fraction (HFrEF), n (%)",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "12 (23.1)"
+    },
+    {
+      "row_label": "Heart failure with reduced ejection fraction (HFrEF), n (%)",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "5 (17.9)"
+    },
+    {
+      "row_label": "Heart failure with reduced ejection fraction (HFrEF), n (%)",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "7 (29.2)"
+    },
+    {
+      "row_label": "Heart failure with reduced ejection fraction (HFrEF), n (%)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.34"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "47 (90.4)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "25 (89.3)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "22 (91.7)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "29 (55.8)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "13 (46.4)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "16 (66.7)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.17"
+    },
+    {
+      "row_label": "Tobacco use, n (%)",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "30 (57.7)"
+    },
+    {
+      "row_label": "Tobacco use, n (%)",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "15 (53.6)"
+    },
+    {
+      "row_label": "Tobacco use, n (%)",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "15 (62.5)"
+    },
+    {
+      "row_label": "Tobacco use, n (%)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.58"
+    },
+    {
+      "row_label": "Dialysis dependence, n (%)",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "20 (38.5)"
+    },
+    {
+      "row_label": "Dialysis dependence, n (%)",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "9 (32.1)"
+    },
+    {
+      "row_label": "Dialysis dependence, n (%)",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "11 (45.8)"
+    },
+    {
+      "row_label": "Dialysis dependence, n (%)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.31"
+    },
+    {
+      "row_label": "Prior stroke, n (%)",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "10 (19.2)"
+    },
+    {
+      "row_label": "Prior stroke, n (%)",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "4 (14.3)"
+    },
+    {
+      "row_label": "Prior stroke, n (%)",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "6 (25.0)"
+    },
+    {
+      "row_label": "Prior stroke, n (%)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.34"
+    },
+    {
+      "row_label": "Cancer history, n (%)",
+      "row_group": null,
+      "column_label": "Overall (N = 52)",
+      "value": "8 (15.4)"
+    },
+    {
+      "row_label": "Cancer history, n (%)",
+      "row_group": null,
+      "column_label": "No Obstructive CAD (n = 28)",
+      "value": "3 (10.7)"
+    },
+    {
+      "row_label": "Cancer history, n (%)",
+      "row_group": null,
+      "column_label": "Obstructive CAD (n = 24)",
+      "value": "5 (20.8)"
+    },
+    {
+      "row_label": "Cancer history, n (%)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": "0.29"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Characteristic</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Overall (<italic toggle=\"yes\">N</italic> = 52)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">No Obstructive CAD (<italic toggle=\"yes\">n</italic> = 28)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Obstructive CAD (<italic toggle=\"yes\">n</italic> = 24)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">P</italic> Value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age, years</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">63.1 ± 10.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">61.8 ± 11.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64.7 ± 10.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.34</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Male sex, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">34 (65.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">17 (60.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">17 (70.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.57</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Body mass index, kg/m²</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31.8 ± 6.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">32.5 ± 7.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31.0 ± 6.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.45</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Social Vulnerability Index</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.61 ± 0.23</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.63 ± 0.23</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.59 ± 0.22</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.53</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Creatinine, mg/dL</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.8 ± 3.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.4 ± 3.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.2 ± 3.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.46</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Heart failure with reduced ejection fraction (HFrEF), n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12 (23.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (17.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7 (29.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.34</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hypertension, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">47 (90.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25 (89.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22 (91.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.00</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Diabetes mellitus, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">29 (55.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">13 (46.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16 (66.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.17</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Tobacco use, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">30 (57.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15 (53.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15 (62.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.58</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Dialysis dependence, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">20 (38.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9 (32.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (45.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.31</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Prior stroke, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (19.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (14.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6 (25.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.34</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Cancer history, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8 (15.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (10.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (20.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.29</td></tr></tbody></table>"
+}

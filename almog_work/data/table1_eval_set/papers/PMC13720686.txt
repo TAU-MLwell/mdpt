@@ -1,0 +1,478 @@
+Introduction
+Osimertinib is the established first-line treatment for advanced or recurrent NSCLC harboring
+EGFR
+mutations. Osimertinib demonstrated superior efficacy compared with earlier generation EGFR tyrosine kinase inhibitors (TKIs) in the FLAURA trial,
+1
+,
+2
+with a post hoc analysis reporting similar progression-free survival (PFS) between patients with more than or equal to 1% and less than 1% expression of tumor programmed death-ligand 1 (PD-L1). Nevertheless, only five of 106 patients (4.7%) had more than or equal to 50% PD-L1 expression, making the analysis underpowered to draw valid conclusions in this subgroup.
+3
+In the OSI-FACT multicenter retrospective study (20 institutions,
+n
+= 538), PD-L1 expression was not prespecified as a prognostic factor. Although patients with a PD-L1 tumor proportion score (TPS) more than or equal to 50% (11.9%) demonstrated significantly shorter PFS than those with a TPS less than 1% (hazard ratio [HR] = 2.24, 95% confidence interval [CI]: 1.17–4.30,
+p
+= 0.015), this result was derived on the basis of a post hoc analysis.
+4
+Several other observational studies have raised similar concerns about the efficacy of first-line osimertinib in tumors with high PD-L1 expression
+5
+,
+6
+,
+7
+,
+8
+,
+9
+,
+10
+,
+11
+,
+12
+; nonetheless, the number of patients with such tumors was small in these studies.
+Meanwhile, combination therapies that incorporate
+EGFR
+TKIs, such as osimertinib, with other agents are being explored as potential first-line options for
+EGFR
+-mutated (
+EGFR
+m+) NSCLC.
+13
+,
+14
+,
+15
+Clarifying the efficacy of osimertinib in treating patients with high PD-L1 expression is critical for informing the rationale and design of these emerging treatment strategies.
+The REAL-WIND (WJOG15121L) registry collected real-world data on 6751 patients with advanced NSCLC from 16 Japanese institutions to evaluate clinical characteristics, treatment patterns, and prognosis.
+16
+Using this large data set, this study sought to evaluate the association between high PD-L1 expression (TPS ≥ 50%) and the clinical outcomes of first-line osimertinib in patients with
+EGFR
+m+ NSCLC.
+Material and Methods
+Methods
+The REAL-WIND study was a large, multicenter, retrospective cohort study that used a centralized application linked to electronic health records to collect clinical data on patients with advanced lung cancer treated in routine practice in Japan.
+16
+The study exclusively included patients with de novo stage IV lung cancer; those with recurrent disease after curative-intent treatment were excluded. A total of 6751 patients diagnosed between January 1, 2016, and December 31, 2020 (according to the eighth edition TNM classification), were enrolled from 16 participating institutions. For the analysis of this study, patients with
+EGFR
+m+ NSCLC who received first-line osimertinib were identified from the REAL-WIND registry, and those with unknown PD-L1 status were excluded. Two analytic cohorts were constructed. The full cohort (cohort B) included all eligible patients with known PD-L1 status. To ensure independence from the previously published OSI-FACT study, patients who overlapped with OSI-FACT were excluded from cohort B, yielding the non-overlapping validation cohort (cohort A). Both cohorts were stratified by PD-L1 TPS (≥50% versus <50%). The primary end point was real-world PFS (rwPFS), and secondary end points were overall survival (OS) and time to treatment failure (TTF); the latter was included as an exploratory analysis.
+This study was conducted in accordance with the principles of the Declaration of Helsinki and was approved by the Institutional Review Board of Saiseikai Kumamoto Hospital (approval number: 1313). The requirement for written informed consent was waived because of the retrospective nature of the study, and patients were provided with the opportunity to opt out through each institution’s website.
+Efficacy Assessment
+Tumor response and disease progression were assessed by the treating physicians on the basis of routine clinical records and radiology reports without central independent RECIST review. Therefore, PFS and objective response rate are referred to as rwPFS and real-world objective response rate (rwORR), respectively. rwPFS was defined as the time from osimertinib initiation to disease progression or death, with censoring at last follow-up or at the start of subsequent therapy if treatment was discontinued without progression. OS was defined as the time from osimertinib initiation to death from any cause, with censoring at the last known survival date. TTF was defined as the time from osimertinib initiation to treatment discontinuation for any reason. rwORR was defined as the proportion of patients achieving a complete or partial response. The disease control rate (DCR) was defined as the proportion of patients achieving a complete response, a partial response, or stable disease.
+Statistical Analysis
+The data collection cutoff date was December 31, 2023. The sample size calculation was based on an assumed effect size informed by exploratory PD-L1 subgroup findings from the OSI-FACT study. In OSI-FACT, the median PFS was 11.1 months among patients with PD-L1 TPS more than or equal to 50%. Because a combined TPS less than 50% group was not directly reported, a median PFS of 20 months for the TPS less than 50% group was assumed to be a clinically plausible estimate based on the OSI-FACT results, including the overall median PFS of 20.5 months and the more favorable outcomes observed in patients with low PD-L1 expression. Under these assumptions, a sample size of 222 patients was estimated to provide 80% power at a two-sided α level of 0.05.
+The analytical approach comprised unadjusted analyses, propensity score matching, and supplementary analyses using inverse probability of treatment weighting with average treatment effect on the treated weights (IPTW-ATT). Propensity scores were calculated using a logistic regression model that included the following 11 covariates: age, sex, Eastern Cooperative Oncology Group performance status (ECOG PS), smoking status, histologic type, mutation subtype, brain metastasis, liver metastasis, pleural effusion, pericardial effusion, and body mass index. Patients with missing values in covariates used for propensity score estimation were excluded from propensity score–based analyses because propensity scores could not be calculated for these patients. Thus, the apparent reduction in patient numbers in the IPTW-ATT analyses reflected the exclusion of patients with missing covariate data before propensity score estimation, rather than exclusion caused by IPTW itself. Survival curves were estimated using the Kaplan–Meier method, and the median survival time with corresponding 95% CIs was calculated. HRs with 95% CIs for the TPS more than or equal to 50% group versus the TPS less than 50% group were estimated using Cox proportional hazards models. To evaluate the potential impact of unmeasured confounders beyond the adjusted covariates, E-values were calculated as part of a quantitative sensitivity analysis. The E-value, proposed by VanderWeele and Ding in 2017, represents the minimum strength of association that an unmeasured confounder would need to have with both the outcome and exposure to sufficiently account for the observed association.
+17
+In this context, it represents the extent to which unmeasured factors would need to increase event occurrence and bias comparisons between the TPS more than or equal to 50% and less than 50% groups. This metric was developed to facilitate quantitative sensitivity analysis of unmeasured confounding. Statistical significance was set at
+p
+less than 0.05, and all statistical analyses were performed using SAS version 9.4 (SAS Institute Inc., Cary, NC). To explore baseline factors associated with high PD-L1 expression, logistic regression analyses were performed in cohort B using PD-L1 TPS more than or equal to 50% as the dependent variable. Candidate explanatory variables included age, sex, smoking status, ECOG PS, and
+EGFR
+mutation subtype. Univariable and multivariable logistic regression models were fitted, and the results are presented as odds ratios (ORs) with 95% CIs.
+Results
+Patient Characteristics
+The patient selection process is found in
+Figure 1
+. Among 6751 patients in REAL-WIND, 486 had
+EGFR
+m+ NSCLC and received first-line osimertinib. After excluding 101 patients with an unknown PD-L1 status, 385 formed the full cohort (cohort B). Excluding 185 patients overlapping with OSI-FACT yielded the non-overlapping validation cohort (cohort A;
+n
+= 200).
+Figure 1
+Patient flow diagram. Among 6751 patients registered in REAL-WIND, 486 had
+EGFR
+-mutated NSCLC and received first-line osimertinib. After excluding 101 patients with an unknown PD-L1 status, 385 patients formed the full cohort (cohort B). Excluding 185 patients overlapping with OSI-FACT yielded the non-overlapping validation cohort (cohort A;
+n
+= 200). PD-L1, programmed death-ligand 1.
+The patients’ baseline characteristics are summarized in
+Table 1
+. The median age was 71 years in both cohorts. A TPS of more than or equal to 50% was observed in 48 (24.0%) and 83 patients (21.6%) in cohorts A and B, respectively. In cohorts A and B, the TPS more than or equal to 50% group included a higher proportion of male patients (56.3% versus 42.8% in cohort A; 48.2% versus 36.1% in cohort B) and current or former smokers (62.5% versus 43.4%; 53.0% versus 39.4%, respectively) than the TPS less than 50% group did. Patients with an ECOG PS of 0 were less frequent in the TPS more than or equal to 50% group than in the TPS less than 50% group (31.3% versus 42.1% in cohort A; 25.3% versus 34.1% in cohort B). Uncommon
+EGFR
+mutations were slightly more prevalent in the TPS more than or equal to 50% group than in the TPS less than 50% group (14.6% versus 5.9% in cohort A; 15.7% versus 9.9% in cohort B). The distribution of major mutation subtypes (exon 19 deletion and L858R) was similar between the PD-L1 strata. The difference in smoking status between the TPS more than or equal to 50% and TPS less than 50% groups reached statistical significance in both cohorts, whereas other baseline characteristics did not reveal statistically significant differences. In additional logistic regression analyses in cohort B, current or former smoking was associated with high PD-L1 expression in the univariable analysis (OR = 1.96, 95% CI: 1.18–3.27,
+p
+= 0.010), although this association was attenuated after multivariable adjustment (adjusted OR = 1.79, 95% CI: 0.97–3.30,
+p
+= 0.062). ECOG PS more than or equal to 2 had a not significant trend toward association with high PD-L1 expression in the multivariable analysis (adjusted OR = 1.99, 95% CI: 0.91–4.35,
+p
+= 0.083). Age, sex, and EGFR mutation subtype were not significantly associated with high PD-L1 expression (
+Supplementary Table 1
+).
+Table 1. Patient Characteristics According to PD-L1 TPS in Cohorts A and B
+Characteristics
+Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200)
+p Value
+PD-L1 TPS ≥ 50% (n = 48)
+PD-L1 TPS < 50% (n = 152)
+Age (y)
+Median (range)
+71 (40-87)
+72 (40-93)
+0.209
+Sex
+Male
+27 (56.3)
+65 (42.8)
+0.142
+Female
+21 (43.8)
+87 (57.2)
+ECOG PS
+0
+15 (31.3)
+64 (42.1)
+0.396
+1
+22 (45.8)
+58 (38.2)
+2
+5 (10.4)
+8 (5.3)
+3
+1 (2.1)
+2 (1.3)
+4
+0
+0
+Unknown
+5 (10.4)
+20 (13.2)
+Smoking status
+Never
+18 (37.5)
+86 (56.6)
+0.032
+Current or former
+30 (62.5)
+66 (43.4)
+Mutation type
+19 deletion
+25 (52.1)
+75 (49.3)
+0.869
+L858R
+19 (39.6)
+68 (44.7)
+0.645
+Uncommon mutations
+4 (8.3)
+9 (5.9)
+0.799
+PD-L1 TPS
+≥50%
+48 (100)
+0
+1%–49%
+0
+63 (41.4)
+<1%
+0
+89 (58.6)
+ECOG PS, Eastern Cooperative Oncology Group performance status; PD-L1 TPS, programmed death-ligand 1 tumor proportion score.
+Treatment Efficacy
+Cohort A
+The median follow-up period was 24.0 months. Data maturity was sufficient for rwPFS and TTF, whereas OS data remained immature at the data collection cutoff (57%, 60%, and 28%, respectively). In the unadjusted analyses, patients with a TPS more than or equal to 50% consistently had poorer outcomes across all end points than those with a TPS less than 50%. Regarding the primary end point, the median rwPFS was 10.8 and 20.1 months in the TPS more than or equal to 50% and less than 50% groups, respectively (HR = 1.95, 95% CI: 1.30–2.92,
+p
+= 0.001) (
+Fig. 2
+A
+); similar differences were observed for TTF (10.8 versus 20.1 mo, HR = 1.87, 95% CI: 1.26–2.76,
+p
+= 0.002) and OS (26.7 versus 32.8 mo, HR = 1.72, 95% CI: 1.02–3.09,
+p
+= 0.044) (
+Fig. 2
+B
+and
+C
+). The rwORR and DCR were 64.6% and 85.4% in the more than or equal to 50% group and 65.1% and 92.1% in the less than 50% group, respectively (
+Supplementary Table 2
+).
+Figure 2
+Kaplan–Meier curves in cohort A. Kaplan–Meier curves for real-world progression-free survival (rwPFS) (
+A
+), time to treatment failure (
+B
+), and overall survival (
+C
+) according to PD-L1 TPS in cohort A. Patients with a TPS of more than or equal to 50% had poorer outcomes across all end points compared with those with a TPS of less than 50%. mOS; median overall survival; mPFS, median progression-free survival; PD-L1, programmed cell death-ligand 1; TPS, tumor proportion score; mTTF, median time to treatment failure.
+In the propensity score–matched analysis (
+n
+= 76; 38 per group), the HRs were 1.74 for rwPFS (95% CI: 0.97–3.11,
+p
+= 0.061; median: 10.5 versus 19.7 mo), 1.97 for TTF (95% CI: 1.12–3.46,
+p
+= 0.018; median: 9.0 versus 19.7 mo), and 1.68 for OS (95% CI: 0.81–3.52,
+p
+= 0.17; median: 23.7 versus 32.8 mo) when comparing the TPS more than or equal to 50% group with the TPS less than 50% group (
+Supplementary Fig. 1A
+,
+B
+, and
+C
+).
+The IPTW-ATT analysis (
+n
+= 175; TPS <50%,
+n
+= 127; TPS ≥50%,
+n
+= 48) confirmed these findings, yielding HRs of 1.91 for rwPFS (95% CI: 1.13–3.23,
+p
+= 0.016), 1.88 for TTF (95% CI: 1.13–3.11,
+p
+= 0.015), and 1.69 for OS (95% CI: 0.82–3.48,
+p
+= 0.15) (
+Supplementary Fig. 2A
+,
+B
+, and
+C
+). Both propensity score matching and IPTW-ATT analyses consistently supported the unadjusted results.
+The E-values were 2.29, 2.57, and 2.22 for rwPFS, TTF, and OS, respectively, in the propensity score–matched analysis, and 2.50, 2.46, and 2.23, respectively, in the IPTW-ATT analysis (
+Supplementary Table 3
+). For example, the E-value for rwPFS in the propensity score–matched analysis was 2.29. Considering that 11 clinically relevant covariates were adjusted for, substantial unmeasured confounding would be required to fully explain the observed associations.
+Cohort B
+In unadjusted analyses, patients with a TPS more than or equal to 50% exhibited consistently poorer outcomes than those with a TPS less than 50%. Regarding the primary end point, the median rwPFS was 11.9 months and 19.1 months in the TPS more than or equal to 50% and less than 50% groups, respectively (HR = 1.76, 95% CI: 1.30–2.37,
+p
+< 0.001) (
+Fig. 3
+A
+). TTF demonstrated a similar pattern (11.0 versus 18.1 mo; HR = 1.68, 95% CI: 1.25–2.24,
+p
+< 0.001), and OS had a consistent trend (25.6 mo versus not reached; HR = 1.92, 95% CI: 1.28–2.87,
+p
+= 0.002) (
+Fig. 3
+B
+and
+C
+). The rwORR and DCR were 62.7% and 81.9% in the TPS more than or equal to 50% group and 65.6% and 88.4% in the TPS less than 50% group, respectively (
+Supplementary Table 2
+).
+Figure 3
+Kaplan–Meier curves in cohort B. Kaplan–Meier curves for real-world progression-free survival (rwPFS) (
+A
+), time to treatment failure (
+B
+), and overall survival (
+C
+) according to PD-L1 TPS in cohort B. Consistent with cohort A, patients with a TPS of more than or equal to 50% had poorer outcomes across all end points compared with those with a TPS of less than 50%. mPFS, median progression-free survival; NE, not estimable; PD-L1, programmed cell death-ligand 1; TPS, tumor proportion score; mTTF, median time to treatment failure.
+The propensity score–matched analysis (
+n
+= 148; 74 per group) yielded HRs of 1.48 for rwPFS (95% CI: 0.98–2.22,
+p
+= 0.061; median: 11.9 versus 18.6 mo), 1.51 for TTF (95% CI: 1.02–2.25,
+p
+= 0.042), and 1.61 for OS (95% CI: 0.90–2.86,
+p
+= 0.11; median: 25.6 versus 32.8 mo) when comparing the TPS more than or equal to 50% group with the TPS less than 50% group (
+Supplementary Fig. 3A, B
+, and
+C
+).
+The IPTW-ATT analysis (
+n
+= 358; TPS <50%,
+n
+= 275; TPS ≥50%,
+n
+= 83) confirmed these findings, revealing HRs of 1.65 for rwPFS (95% CI: 1.11–2.44;
+p
+= 0.013), 1.61 for TTF (95% CI: 1.10–2.35;
+p
+= 0.014), and 1.78 for OS (95% CI: 1.04–3.05;
+p
+= 0.037) (
+Supplementary Fig. 4A, B
+, and
+C
+). Across all analyses, cohorts A and B demonstrated consistent trends.
+The E-values were 1.95, 2.00, and 2.12 for rwPFS, TTF, and OS, respectively, in the PS-matched analysis and 2.17, 2.13, and 2.34, respectively, in the IPTW-ATT analysis (
+Supplementary Table 3
+). Similar to cohort A, substantial unmeasured confounding would be required to fully explain the observed associations.
+Discussion
+This study found that high PD-L1 expression was consistently associated with reduced first-line osimertinib efficacy across all analytical approaches and end points, including rwPFS, TTF, and OS. A key strength of this analysis is the prespecified TPS more than or equal to 50% cutoff and hypothesis-driven design with an a priori sample size calculation, which enabled robust validation of the association between high PD-L1 expression and osimertinib efficacy. Rather than proposing PD-L1 expression as a definitive predictive biomarker, this study was designed to validate the consistency and clinical relevance of this association in a large, real-world population treated uniformly with first-line osimertinib. The study was conducted using a large, multicenter, retrospectively assembled cohort with adequate follow-up, including both a non-overlapping cohort (cohort A) and a broader cohort (cohort B). The consistency of results across unadjusted, propensity score–matched, and IPTW-ATT analyses supports the robustness of the findings.
+In the previous OSI-FACT study, the median PFS in patients with more than or equal to 50% PD-L1 expression was 11.1 months.
+4
+In this study, the corresponding median rwPFS values were 10.8 and 11.9 months in cohorts A and B, respectively, which were comparable to those found in previous reports demonstrating a median PFS or rwPFS of 5.0 to 14.8 months in populations with high PD-L1 expression.
+5
+,
+6
+,
+7
+,
+8
+,
+9
+,
+10
+,
+11
+,
+12
+These consistent data indicate a reproducible negative association between high PD-L1 expression and osimertinib efficacy. Nevertheless, this observation should be interpreted primarily as an association rather than a direct causal relationship. Furthermore, it remains unclear whether PD-L1 expression functions as a predictive biomarker of
+EGFR
+TKI response or reflects underlying tumor biology associated with a poorer prognosis. A recent Australian real-world study, AURORA25, also evaluated the association between PD-L1 expression and outcomes of first-line osimertinib in
+EGFR
+-mutated NSCLC. In that study, a PD-L1 TPS more than or equal to 50% was associated with shorter rwPFS than TPS 0% to 49% in an adjusted analysis (median rwPFS, 14.8 versus 29.5 mo; HR = 3.03, 95% CI: 1.85–4.96,
+p
+< 0.001). Although the adjusted OS association for TPS more than or equal to 50% was not statistically significant, the accompanying meta-analysis revealed worse PFS (rwPFS) and OS among patients with TPS more than or equal to 50%.
+12
+This study extends these findings by using a Japanese multicenter registry, a prespecified TPS more than or equal to 50% cutoff with an a priori sample size calculation, and a non-overlapping validation cohort excluding patients included in OSI-FACT. Together, these findings reinforce the reproducibility of this association across different regions and ethnic populations.
+Although the association between PD-L1 expression and
+EGFR
+TKI efficacy has been repeatedly reported, the underlying biological basis remains incompletely understood. Several preclinical studies indicate that
+EGFR
+activation can induce PD-L1 expression, thereby promoting immune evasion and a suppressive tumor microenvironment.
+18
+Downstream signaling pathways, including Janus kinase–signal transducer and activator of transcription and extracellular signal-regulated protein kinase 1/2–c-Jun, have been implicated in this regulation.
+19
+,
+20
+,
+21
+,
+22
+These findings suggest that PD-L1 expression may reflect broader tumor-intrinsic and microenvironmental characteristics rather than acting as a direct mediator of
+EGFR
+TKI resistance. Therefore, the observed association between high PD-L1 expression and inferior osimertinib outcomes may represent the influence of underlying tumor biology that is not fully captured by currently available clinical variables. A similar adverse association between high PD-L1 expression and treatment outcomes has also been reported in
+BRAF
+-mutated NSCLC, suggesting that high PD-L1 expression may reflect unfavorable tumor biology in some oncogene-driven NSCLC subsets.
+23
+Given the suboptimal osimertinib outcomes in
+EGFR
+m+ NSCLC with high PD-L1 expression, several biological pathways may provide a rationale for future combination strategies. Previous reports have found that concurrent
+TP53
+mutations are associated with inferior outcomes and early resistance to
+EGFR
+TKIs.
+24
+,
+25
+,
+26
+Interestingly, Lei et al. reported that PD-L1 expression influenced PFS only in patients with
+TP53
+mutations, and not in those with wild-type
+TP53
+,
+27
+suggesting that the prognostic impact of PD-L1 expression may be context dependent. Nevertheless, because
+TP53
+mutation status was unavailable in this data set, these observations should be considered hypothesis generating rather than confirmatory. In addition,
+TP53
+mutations have been linked to vascular endothelial growth factor (VEGF) A up-regulation.
+28
+,
+29
+In the RELAY trial, combining the VEGF inhibitor ramucirumab with erlotinib improved survival in patients with
+EGFR
+m+ NSCLC despite having TP53 mutations.
+30
+Furthermore, a correlation between PD-L1 and VEGF expression has been reported.
+31
+On the basis of this rationale, the SPIRAL-3D study was designed to evaluate dual inhibition with ramucirumab and erlotinib in EGFR exon 19 deletion–positive, treatment-naive NSCLC with high PD-L1 expression.
+32
+These findings provide a potential biological rationale for further investigation of VEGF-targeted combination approaches, although this study does not establish a causal link between PD-L1 expression and response to VEGF-targeted therapies.
+Moreover, PD-L1 expression has been associated with mesenchymal–epithelial transition factor (MET) activation,
+33
+suggesting that dual
+EGFR
+/MET inhibition—such as with lazertinib plus amivantamab—may be relevant for selected patients.
+14
+Nevertheless, the relationship between PD-L1 expression and MET pathway activation remains indirect, and the current data do not support the use of PD-L1 expression alone as a biomarker to guide MET-targeted therapy. Furthermore, Ding et al. reported that
+EGFR
+m+ tumors with high PD-L1 expression exhibit a significantly higher tumor mutation burden (TMB) and a greater frequency of PI3K signaling pathway alterations—particularly involving PIK3CA and PTEN—compared with tumors with low PD-L1 or low TMB, suggesting that these features may contribute to primary resistance to
+EGFR
+TKIs in this patient subgroup.
+34
+In addition, Li et al. reported that PD-L1 can promote autophagy via mitogen-activated protein kinase signaling and that combining gefitinib with pemetrexed enhances antitumor activity in PD-L1-overexpressing models.
+35
+Taken together, these findings suggest that high PD-L1 expression may serve as a surrogate marker of complex tumor biology involving multiple resistance-related pathways, rather than a single actionable mechanism.
+These biological observations may have implications for future treatment strategies. The recently reported FLAURA2 trial found improved outcomes with osimertinib plus chemotherapy compared with osimertinib monotherapy in treatment-naive patients with advanced
+EGFRm
++ NSCLC.
+13
+Although PD-L1–specific subgroup data were not reported, chemotherapy-containing combinations may be worth exploring in patients with high PD-L1 expression, particularly if this subgroup reflects multiple resistance-related pathways rather than a single actionable mechanism. In addition,
+EGFR
+/MET-directed approaches, such as amivantamab plus lazertinib, and VEGF-targeted combinations may also warrant further investigation based on the potential links between PD-L1 expression, MET activation,
+TP53
+alterations, and VEGF signaling.
+14
+,
+15
+,
+27
+,
+28
+,
+29
+,
+30
+,
+31
+,
+32
+,
+33
+Overall, high PD-L1 expression may help identify a subgroup for whom intensified first-line strategies should be prospectively evaluated.
+This study has some limitations. Data on
+TP53
+mutation status and TMB were unavailable; therefore, these variables could not be adjusted for in the analysis. Although residual confounding cannot be excluded, the derived E-values indicate that unmeasured factors would need to have very strong effects to fully account for the observed associations. Additional unmeasured confounders, including co-mutations, tumor burden, and smoking-related biological differences, may also have influenced the observed outcomes. In clinical practice in Japan,
+TP53
+and TMB assessments are not routinely performed, whereas PD-L1 testing is nearly universal before initiating systemic therapy. Accordingly, PD-L1 expression may remain a practical clinical indicator associated with treatment outcomes in real-world settings, even though its biological and predictive roles require further clarification.
+In conclusion, high PD-L1 expression was confirmed to be associated with reduced efficacy of osimertinib as a first-line treatment in patients with
+EGFR
+m
++
+NSCLC. This finding should be interpreted as evidence of a consistent clinical association rather than definitive proof of a predictive biomarker; further prospective and mechanistic studies are warranted to clarify its clinical implications.
+CRediT Authorship Contribution Statement
+Yoshihiko Sakata:
+Conceptualization, Methodology, Investigation, Formal analysis, Writing - original draft, Writing - review & editing, Project administration, Supervision.
+Kenta Murotani:
+Formal analysis, Methodology, Validation, Writing - review & editing.
+Daichi Fujimoto:
+Investigation, Data curation, Writing - review & editing.
+Yukihiro Toi
+: Investigation, Data curation.
+Toshihide Yokoyama
+: Investigation, Data curation.
+Seigo Katakura
+: Investigation, Data curation.
+Teppei Yamaguchi
+: Investigation, Data curation.
+Kaoru Tanaka
+: Investigation, Data curation.
+Satoru Miura
+: Investigation, Data curation.
+Motohiro Tamiya
+: Investigation, Data curation.
+Motoko Tachihara
+: Investigation, Data curation.
+Takehito Shukuya
+: Investigation, Data curation.
+Yuko Tsuchiya
+: Investigation, Data curation.
+Yuki Sato
+: Investigation, Data curation.
+Satoshi Ikeda
+: Investigation, Data curation.
+Shinya Sakata:
+Data curation, Project administration.
+Takeshi Masuda:
+Data curation, Project administration.
+Shinnosuke Takemoto:
+Data curation.
+Hirotsugu Kenmotsu:
+Resources, Supervision, Writing - review & editing.
+Isamu Okamoto:
+Supervision, Writing - review & editing.
+Nobuyuki Yamamoto:
+Conceptualization, Supervision, Writing - review & editing.
+Disclosure
+Dr. Y. Sakata reports receiving personal fees from Amgen, AstraZeneca, Boehringer Ingelheim, Bristol Myers Squibb, Chugai Pharmaceutical, Daiichi Sankyo, Eli Lilly, Kyowa Kirin, MSD, Nippon Kayaku, Novartis Pharma, Ono Pharmaceutical, Pfizer, Takeda Pharmaceutical, and Taiho Pharmaceutical, all outside the submitted work. Dr. Murotani reports receiving honoraria from AstraZeneca, Chugai Pharmaceutical, Kyowa Kirin, and Taiho Pharmaceutical, all outside the submitted work. Dr. Fujimoto reports receiving honoraria from Asahi Kasei Pharma, AstraZeneca K.K., Boehringer Ingelheim Japan Inc., Bristol Myers Squibb Co., Ltd., Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., Eli Lilly Japan K.K., Janssen Pharmaceutical K.K., Kyowa Kirin Co., Ltd., MSD K.K., Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., Taiho Pharmaceutical Co., Ltd., and Takeda Pharmaceutical Co., Ltd.; receiving support for attending meetings or travel from AstraZeneca K.K.; and having participation on an advisory board for AstraZeneca K.K., Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., and Janssen Pharmaceutical K.K., all outside the submitted work. Dr. Toi reports receiving personal fees from Bristol Myers Squibb Company, Ono Pharmaceutical Co., Ltd., MSD K.K., AstraZeneca K.K., Chugai Pharmaceutical Co., Ltd., Taiho Pharmaceutical Co., Ltd., Pfizer, Inc., and Kyowa Kirin Co., Ltd., outside the submitted work. Dr. Yokoyama reports receiving research funding from AbbVie GK, AstraZeneca K.K., Boehringer Ingelheim, Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., Delta-Fly Pharma Inc., Janssen Pharmaceutical K.K., MSD K.K., Parexel International, and Takeda Pharmaceutical Co., Ltd.; and honoraria from AstraZeneca K.K., Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Eli Lilly Japan K.K., Merck Biopharma Co., Ltd., MSD K.K., Nippon Kayaku Co., Ltd., Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., Pfizer Inc., and Takeda Pharmaceutical Co., Ltd., all outside the submitted work. Dr. Katakura reports receiving honoraria from AstraZeneca, Bristol Myers Squibb, Chugai Pharmaceutical, Eli Lilly, MSD, Taiho Pharmaceutical, and Takeda Pharmaceutical, all outside the submitted work. Dr. Yamaguchi reports receiving honoraria from AstraZeneca K.K., Boehringer Ingelheim, Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., MSD K.K., Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., Pfizer Inc., Taiho Pharmaceutical Co., Ltd., and Takeda Pharmaceutical Co., Ltd.; and having advisory board participation from Daiichi Sankyo Co., Ltd., all outside the submitted work. Dr. Kaoru Tanaka reports receiving honoraria from AstraZeneca K.K., Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Eisai Co., Ltd., Merck Biopharma Co., Ltd., MSD K.K., Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., Taiho Pharmaceutical Co., Ltd., and Takeda Pharmaceutical Co., Ltd., all outside the submitted work. Dr. Miura reports receiving honoraria from Amgen Inc., AstraZeneca K.K., Boehringer Ingelheim Japan Inc., Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., Eisai Co., Ltd., Eli Lilly Japan K.K., GSL Co., Ltd., Janssen Pharmaceutical K.K., Kyowa Kirin Co., Ltd., Merck Biopharma Co., Ltd., MSD K.K., Nippon Kayaku Co., Ltd., Novartis Pharma K.K., Novocure K.K., Ono Pharmaceutical Co., Ltd., Pfizer Inc., Shionogi & Co., Ltd., Taiho Pharmaceutical Co., Ltd., and Takeda Pharmaceutical Co., Ltd., all outside the submitted work.
+Dr. Tamiya reports receiving consulting fees from Pfizer Inc. and honoraria from Amgen Inc., AstraZeneca K.K., Boehringer Ingelheim, Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Eli Lilly Japan K.K., MSD K.K., Ono Pharmaceutical Co., Ltd., Pfizer Inc., and Takeda Pharmaceutical Co., Ltd., all outside the submitted work. Dr. Tachihara reports receiving grants from AstraZeneca K.K., Chugai Pharmaceutical Co., Ltd., and Eli Lilly Japan K.K. and honoraria from AstraZeneca K.K., Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., Eli Lilly Japan K.K., Janssen Pharmaceutical K.K., MSD K.K., Nippon Boehringer Ingelheim Co., Ltd., Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., Pfizer Japan Inc., Taiho Pharmaceutical Co., Ltd., and Takeda Pharmaceutical Co., Ltd., all outside the submitted work. Dr. Shukuya reports receiving grants or contracts from AstraZeneca, Boehringer Ingelheim, Chugai Pharmaceutical, MSD, Novartis, Novocure, Pfizer, and Takeda Pharmaceuticals; and honoraria from Amgen, AstraZeneca, Boehringer Ingelheim, Bristol Myers Squibb, Chugai Pharmaceutical, Daiichi Sankyo, Eisai, Eli Lilly and Company, Merck Biopharma, MSD, Nippon Kayaku, Novartis, Ono Pharmaceutical, Pfizer, Taiho Pharma, and Takeda Pharmaceuticals, all outside the submitted work. Dr. Tsuchiya reported receiving personal fees from Bristol Myers Squibb, Taiho Pharmaceutical, Chugai Pharmaceutical, AstraZeneca, Kyowa Hakko Kirin, MSD, and Ono Pharmaceutical outside the submitted work. Dr. Sato reports receiving consulting fees from Novocure; honoraria from AstraZeneca, Boehringer Ingelheim, Bristol Myers Squibb, Chugai Pharmaceutical, Daiichi Sankyo, Eli Lilly, Janssen Pharmaceutical K.K., Kyowa Kirin, MSD, Nippon Kayaku, Novartis, Ono Pharmaceutical, Pfizer, Regeneron Pharmaceuticals, Taiho Pharmaceutical, and Takeda Pharmaceutical Co., Ltd.; and travel expenses from Regeneron Pharmaceuticals, all outside the submitted work. Dr. Ikeda reported receiving grants from AstraZeneca and Chugai Pharmaceutical; receiving personal fees from Amgen, AstraZeneca, Boehringer Ingelheim, Bristol Myers Squibb, Chugai Pharmaceutical, Daiichi Sankyo, Eli Lilly, MSD, Novartis, Ono Pharmaceutical, Pfizer, Taiho Pharmaceutical, and Takeda Pharmaceutical Co., Ltd.; and having participation on an advisory board for AstraZeneca, Chugai Pharmaceutical, and Daiichi Sankyo, all outside the submitted work. Dr. Sakata reports receiving honoraria from AstraZeneca K.K., Chugai Pharmaceutical Co., Ltd., and Takeda Pharmaceutical Co., Ltd., all outside the submitted work. Dr. Masuda reports receiving honoraria from AstraZeneca K.K., Bristol Myers Squibb Co., Ltd., Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., Eli Lilly Japan K.K., Janssen Pharmaceutical K.K., Kyowa Kirin Co., Ltd., MSD K.K., Nippon Kayaku Co., Ltd., Nippon Boehringer Ingelheim Co., Ltd., Ono Pharmaceutical Co., Ltd., Otsuka Pharmaceutical Co., Ltd., Shionogi & Co., Ltd., and Taiho Pharmaceutical Co., Ltd., all outside the submitted work. Dr. Takemoto reports receiving honoraria for lectures from AstraZeneca, Boehringer Ingelheim, Bristol Myers Squibb, Chugai Pharmaceutical, Eli Lilly Japan, Janssen Pharmaceutical, MSD, Nippon Kayaku, Novartis, Ono Pharmaceutical, Pfizer, and Taiho Pharmaceutical, all outside the submitted work. Dr. Kenmotsu reports receiving grants (to his institution) from AstraZeneca K.K., Eli Lilly K.K., Loxo Oncology, Novartis Pharma K.K., and Ono Pharmaceutical Co., Ltd.; and personal fees from Amgen Inc., AstraZeneca K.K., Bayer, Boehringer Ingelheim, Bristol Myers Squibb, Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., Eli Lilly K.K., Guardant Health, Janssen Pharmaceutical K.K., Kyowa Kirin Co., Ltd., Merck, MSD, Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., Pfizer, Takeda Pharmaceutical Co., Ltd., Taiho Pharmaceutical Co., Ltd., and Thermo Fisher Scientific Inc., all outside the submitted work. Dr. Okamoto reports receiving grants from AbbVie Inc., Amgen Inc., AstraZeneca K.K., Boehringer Ingelheim, Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., EPS Corporation, GlaxoSmithKline K.K., MSD K.K., Parexel International, PPD-SNBL K.K., Syneos Health Clinical K.K., Taiho Pharmaceutical Co., Ltd., and Nippon Boehringer Ingelheim Co., Ltd.; and honoraria from Amgen Inc., AstraZeneca K.K., Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., Eli Lilly Japan K.K., MSD K.K., Nippon Boehringer Ingelheim Co., Ltd., Nippon Kayaku Co., Ltd., Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., Pfizer Inc., Taiho Pharmaceutical Co., Ltd., Takeda Pharmaceutical Co., Ltd., and Thermo Fisher Scientific, all outside the submitted work. Dr. Yamamoto reports receiving grants from A2 Healthcare Corp., AbbVie GK, Amgen K.K., AstraZeneca K.K., Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Eli Lilly Japan K.K., EPS Corporation, IQVIA Solutions Japan K.K., Janssen Pharmaceutical K.K., Mebix Inc., Medpace Japan K.K., MSD K.K., Nippon Boehringer Ingelheim Co., Ltd., Novartis Pharma K.K., Parexel International, Pfizer R&D Japan G.K., Prime-R Inc., RPM Co., Ltd., Syneos Health Clinical K.K., and A2 Healthcare Corp.; honoraria from A2 Healthcare Corp., AbbVie GK, Amgen K.K., AstraZeneca K.K., Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Eli Lilly Japan K.K., EPS Corporation, IQVIA Solutions Japan K.K., Janssen Pharmaceutical K.K., Mebix Inc., Medpace Japan K.K., MSD K.K., Nippon Boehringer Ingelheim Co., Ltd., Novartis Pharma K.K., Pfizer R&D Japan G.K., Prime-R Inc., RPM Co., Ltd., and Syneos Health Clinical K.K.; additional honoraria from AbbVie GK, Accuray Japan K.K., Amgen K.K., AstraZeneca K.K., Bristol Myers Squibb Company, Chugai Pharmaceutical Co., Ltd., Daiichi Sankyo Co., Ltd., Eli Lilly Japan K.K., Guardant Health Japan Corp., Janssen Pharmaceutical K.K., Kowa Company Ltd., Kyowa Kirin Co., Ltd., Medical Review Co., Ltd., Merck Biopharma Co., Ltd., Miyarisan Pharmaceutical Co., Ltd., MSD K.K., Nippon Boehringer Ingelheim Co., Ltd., Nippon Kayaku Co., Ltd., Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., Otsuka Pharmaceutical Co., Ltd., Pfizer Japan Inc., Taiho Oncology Inc., Takeda Pharmaceutical Co., Ltd., Terumo Corp., Tsumura & Co., Ltd., USACO Corp., and Kyorin Pharmaceutical Co., Ltd.; and having advisory board participation from Amgen K.K., AstraZeneca K.K., Daiichi Sankyo Co., Ltd., MSD K.K., Novartis Pharma K.K., Ono Pharmaceutical Co., Ltd., and USACO Corp., all outside the submitted work.
+Ethics Statement
+This study was approved by the institutional review board of Saiseikai Kumamoto Hospital (approval number: 1313).
+The requirement for written informed consent was waived; patients were provided with the opportunity to opt out through each institution’s website.
+Data Statement
+The data supporting the findings of this study are available from the corresponding author on reasonable request.

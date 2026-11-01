@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "papers_scored": 6,
+    "cells": {
+      "tp_exact": 312,
+      "fp_exact": 191,
+      "fn_exact": 202,
+      "precision": 0.620278,
+      "recall": 0.607004,
+      "f1": 0.613569
+    },
+    "keys_only": {
+      "tp": 328,
+      "fp": 175,
+      "fn": 186,
+      "precision": 0.652087,
+      "recall": 0.638132,
+      "f1": 0.645034,
+      "value_accuracy_on_matched_keys": 0.95122
+    },
+    "missing_prediction_files": []
+  },
+  "per_paper": [
+    {
+      "paper": "test_paper",
+      "gold_cells": 150,
+      "pred_cells": 141,
+      "missing_prediction_file": false,
+      "cell_precision": 0.680851,
+      "cell_recall": 0.64,
+      "cell_f1": 0.659794,
+      "key_precision": 0.794326,
+      "key_recall": 0.746667,
+      "value_accuracy_on_matched_keys": 0.857143
+    },
+    {
+      "paper": "PMC13651293",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652250",
+      "gold_cells": 44,
+      "pred_cells": 42,
+      "missing_prediction_file": false,
+      "cell_precision": 0.97619,
+      "cell_recall": 0.931818,
+      "cell_f1": 0.953488,
+      "key_precision": 0.97619,
+      "key_recall": 0.931818,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652315",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 0.0,
+      "cell_recall": 0.0,
+      "cell_f1": 0.0,
+      "key_precision": 0.0,
+      "key_recall": 0.0,
+      "value_accuracy_on_matched_keys": 0.0
+    },
+    {
+      "paper": "PMC13651901",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652390",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 0.5,
+      "cell_recall": 0.5,
+      "cell_f1": 0.5,
+      "key_precision": 0.5,
+      "key_recall": 0.5,
+      "value_accuracy_on_matched_keys": 1.0
+    }
+  ],
+  "error_examples": [
+    {
+      "paper": "PMC13652315",
+      "error_type": "extra_cell",
+      "row_group": "Medication",
+      "row_label": "Any anti-hypertensive (%)",
+      "column_label": "NOCTET (n = 75)",
+      "predicted_value": "76"
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "extra_cell",
+      "row_group": "Epidural anesthesia during labora, n (%)",
+      "row_label": "Epidural anesthesia during labora, n (%)",
+      "column_label": "Total (n = 370,298)",
+      "predicted_value": "124,754"
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "wrong_value",
+      "row_group": "Socioeconomic scorea, n (%)",
+      "row_label": "4",
+      "column_label": "Relative risk",
+      "predicted_value": "(23.39)"
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Echocardiography",
+      "row_label": "E' septal (cm/s)",
+      "column_label": "NOCTET: Cyclosporine (n = 38)",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Demographics",
+      "row_label": "Hypertension (%)",
+      "column_label": "SCHEDULE: Cyclosporine (n = 45)",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Demographics",
+      "row_label": "Diastolic blood pressure (mmHg)",
+      "column_label": "NOCTET: Cyclosporine (n = 38)",
+      "predicted_value": null
+    }
+  ],
+  "feedback_remaining": 1000000,
+  "evaluations_remaining": 1000000
+}

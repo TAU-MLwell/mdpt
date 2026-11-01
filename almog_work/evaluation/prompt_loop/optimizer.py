@@ -180,7 +180,7 @@ def run_loop(papers: dict, loop_dir: Path, *, prompt_path=DEFAULT_PROMPT_PATH,
              extract_chat_fn=None, optimizer_chat_fn=None, score_fn=None,
              scorer_url=DEFAULT_SCORER_URL, token=None,
              max_new_tokens=DEFAULT_MAX_NEW_TOKENS, timeout=30,
-             reuse_baseline=None, progress=None) -> dict:
+             reuse_baseline=None, progress=None, scorer_label=None) -> dict:
     """Baseline (or reused baseline run) plus up to max_iterations improved prompts."""
     loop_dir, prompt_path = Path(loop_dir), Path(prompt_path)
     _check_path(loop_dir)
@@ -205,6 +205,8 @@ def run_loop(papers: dict, loop_dir: Path, *, prompt_path=DEFAULT_PROMPT_PATH,
              "status": "running", "max_iterations": max_iterations,
              "min_improvement": min_improvement, "patience": patience,
              "baseline_version": baseline["version"], "baseline_reused": reuse_baseline is not None}
+    if scorer_label is not None:
+        state["scorer"] = scorer_label
     _write_json(loop_dir / "loop.json", state)
     run_kwargs = dict(chat_fn=extract_chat_fn, score_fn=score_fn, scorer_url=scorer_url,
                       token=token, max_new_tokens=max_new_tokens, timeout=timeout,
@@ -305,7 +307,14 @@ def main():
                         help="Completed run folder that used exactly the baseline prompt (saves an evaluation)")
     parser.add_argument("--max-new-tokens", type=int, default=DEFAULT_MAX_NEW_TOKENS)
     parser.add_argument("--timeout", type=float, default=30)
+    parser.add_argument("--max-iterations", type=int, help="Overrides loop.max_iterations from the config")
+    parser.add_argument("--scorer", choices=("strict", "llm"), default="strict",
+                        help="strict = the scoring service; llm = the LLM scorer run in this process")
+    parser.add_argument("--judge", default="gpt-5.1",
+                        help="Judge model of the LLM scorer (see JUDGES in llm_scorer.py); only with --scorer llm")
     args = parser.parse_args()
+    if args.judge != "gpt-5.1" and args.scorer != "llm":
+        parser.error("--judge needs --scorer llm")
     try:
         papers, scorer_url = load_split("dev", args.config)
         loop_config = json.loads(args.config.read_text(encoding="utf-8"))["loop"]
@@ -315,13 +324,18 @@ def main():
         "loop_" + datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
     try:
         print(f"Loop folder: {loop_dir}", flush=True)
+        score_options = {"scorer_label": "strict"}
+        if args.scorer == "llm":
+            from almog_work.evaluation.llm_scorer.llm_scorer import llm_score_fn_for
+            score_options = {"score_fn": llm_score_fn_for(papers, judge=args.judge),
+                             "scorer_label": f"llm:{args.judge}"}
         state = run_loop(papers, loop_dir, prompt_path=args.prompt_config,
-                         max_iterations=loop_config["max_iterations"],
+                         max_iterations=args.max_iterations or loop_config["max_iterations"],
                          min_improvement=loop_config["min_improvement"],
                          patience=loop_config["patience"], scorer_url=scorer_url,
                          max_new_tokens=args.max_new_tokens, timeout=args.timeout,
                          reuse_baseline=args.reuse_baseline,
-                         progress=lambda message: print(message, flush=True))
+                         progress=lambda message: print(message, flush=True), **score_options)
     except Exception:
         parser.exit(1, "Loop failed. See loop.json and the run logs in the loop folder. No retry was made.\n")
     print(f"Loop finished: {loop_dir}")

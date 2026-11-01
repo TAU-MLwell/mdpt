@@ -1,0 +1,38 @@
+{
+  "started_at": "2026-10-29T14:04:26.264812+00:00",
+  "judge": "decision-1",
+  "deployment": "Almog-Decision-1",
+  "prompt_version": "p1",
+  "loop_dir": "evaluation/runs/loops/loop_20261018T115610Z_3e75ae0c",
+  "split": "dev",
+  "versions": [
+    "v00",
+    "v01",
+    "v02",
+    "v03",
+    "v04",
+    "v05",
+    "v06",
+    "v07",
+    "v08",
+    "v09",
+    "v10"
+  ],
+  "papers": [
+    "test_paper",
+    "PMC13651293",
+    "PMC13652250",
+    "PMC13652315",
+    "PMC13651901",
+    "PMC13652390"
+  ],
+  "fresh_cache": true,
+  "cache": "evaluation/runs/llm_scorer/20261029T140426Z_cells_Almog-Decision-1__loop_20261018T115610Z_3e75ae0c_fresh/judgments.json",
+  "completed_at": "2026-10-29T14:23:34.539253+00:00",
+  "usage": {
+    "input": 0,
+    "output": 0,
+    "calls": 3827,
+    "rate_limited": 0
+  }
+}

@@ -1,0 +1,402 @@
+Introduction
+Hepatocellular carcinoma (HCC), the predominant form of primary liver cancer, is a major cause of cancer mortality worldwide. In 2022, liver cancer was the sixth most commonly diagnosed cancer and the third leading cause of cancer-related death.
+1
+Despite advances in surveillance and treatment, many patients are diagnosed with disease that is not amenable to curative-intent resection, liver transplantation, or local ablation. Treatment selection in HCC is guided by tumor burden, liver function, and performance status, as incorporated in the Barcelona Clinic Liver Cancer (BCLC) staging system.
+2
+Immune checkpoint inhibitor–based combinations are preferred first-line options for many patients with advanced HCC, while tyrosine kinase inhibitors remain alternatives for selected patients.
+2–4
+However, only a subset of patients achieve sufficient disease control to permit subsequent curative-intent resection. Hepatic arterial infusion chemotherapy (HAIC), which delivers high concentrations of cytotoxic agents directly to hepatic tumors, has demonstrated improved tumor control compared with systemic therapy alone in selected patients with unresectable HCC, particularly those with portal vein invasion.
+5
+Conversion surgery refers to resection with curative intent after nonsurgical treatment has transformed disease initially considered unresectable into a technically and oncologically resectable state.
+6
+,
+7
+With the emergence of immune checkpoint inhibitors and targeted agents, HAIC-based combination strategies integrating locoregional chemotherapy with systemic therapy have increasingly been explored for unresectable HCC, demonstrating promising tumor control and providing opportunities for subsequent surgical conversion in selected patients.
+8
+,
+9
+These combination approaches are applied in real-world practice with regimen selection influenced by patient characteristics, clinical context, and treatment availability. Beyond tumor shrinkage, treatment response may provide biological selection by identifying patients with favorable tumor behavior.
+7
+Conversion surgery after locoregional, systemic, or combined treatment has increasingly been investigated in HCC, but reported conversion rates vary because of differences in treatment strategies, resectability criteria, baseline disease extent, and study denominators.
+7
+Existing evidence is derived mainly from heterogeneous retrospective cohorts and is vulnerable to treatment-selection bias.
+7
+The criteria for surgical reassessment and the prognostic relevance of pathological response therefore remain uncertain. In addition, evidence guiding systemic treatment after successful conversion surgery remains limited, and the optimal duration, regimen, and patient selection for postoperative therapy have not been established. Whether systemic therapy should be continued, modified, or discontinued after curative-intent resection therefore remains an important unresolved clinical question.
+Observational comparisons of conversion surgery are vulnerable to immortal time bias because patients must survive from treatment initiation to surgery before they can be classified as surgically treated.
+10
+Classifying these patients as exposed from treatment initiation may artificially favor the surgical group.
+10
+Time-dependent Cox models address this bias by changing surgical status from unexposed to exposed at the date of surgery,
+11
+whereas landmark analyses compare groups from a prespecified time point among patients who remain eligible for analysis.
+12
+These approaches are particularly relevant in HCC because surgical eligibility evolves with tumor response, liver function, and multidisciplinary reassessment.
+Pathological examination can yield information that is not captured by imaging response alone. Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST 1.1) measures changes in overall tumor size, whereas modified Response Evaluation Criteria in Solid Tumors (mRECIST) evaluates the arterially enhancing viable component of HCC lesions.
+13
+,
+14
+Radiological response, however, does not always correspond precisely to residual viable tumor on pathological examination.
+15
+,
+16
+Pathological complete response (pCR), defined as the absence of viable tumor cells in the resected specimen, has been associated with favorable postoperative outcomes after HCC conversion surgery in retrospective cohorts.
+16
+However, detailed pathological characterization and the prognostic relevance of pCR remain insufficiently established.
+The primary objective of this study was to estimate the conversion surgery rate after HAIC-based combination therapy in patients with initially unresectable HCC. Secondary objectives were to identify baseline factors associated with conversion surgery, characterize pathological response, and evaluate the associations of conversion surgery with overall survival (OS) and progression-free survival (PFS) using methods designed to address immortal time bias. Among patients who underwent resection, we also explored the association between pCR and postoperative survival.
+Materials and Methods
+Study Design and Participants
+This single-center retrospective cohort study was conducted at Taihe Hospital, Hubei University of Medicine. The study protocol was approved by the Institutional Review Board (approval No. 2026KS26). The study was conducted in accordance with the Declaration of Helsinki and is reported in accordance with the Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement.
+17
+Eligible patients met the following criteria: (1) HCC confirmed histologically or by characteristic imaging findings according to prespecified diagnostic criteria;
+18
+(2) initially unresectable disease, as determined by multidisciplinary assessment throughout the study period based on technical and/or oncological considerations, including insufficient future liver remnant, unfavorable tumor location or vascular involvement, extensive intrahepatic tumor burden, or extrahepatic disease that precluded curative-intent resection;
+19
+(3) received at least one cycle of HAIC with folinic acid, fluorouracil, and oxaliplatin (HAIC-FOLFOX), combined with targeted therapy and immune checkpoint inhibitors between September 2020 and June 2023; (4) available baseline clinical and laboratory data within 30 days prior to treatment initiation; and (5) minimum follow-up duration of 6 months or documented date of death. Patients were excluded for another active primary malignancy, Child–Pugh class C liver function, previous antitumor treatment for HCC before initiation of the study regimen, an autoimmune disorder requiring chronic immunosuppression, or absence of information required to determine treatment exposure or study outcomes. The enrollment period was defined by treatment initiation between September 2020 and June 2023, whereas December 31, 2025 was the prespecified administrative cutoff for outcome follow-up. Patients continued to be followed after enrollment until death, loss to follow-up, or this administrative cutoff.
+Treatment Protocols
+HAIC-Based Combination Therapy
+All patients received HAIC-FOLFOX every 3 weeks through a hepatic arterial infusion catheter. Oxaliplatin 85 mg/m
+2
+was infused over 2 hours on day 1, followed by leucovorin 400 mg/m
+2
+over 1 hour and a bolus infusion of fluorouracil 400 mg/m
+2
+. Thereafter, fluorouracil 2400 mg/m
+2
+was administered as a continuous infusion over 46 hours.
+5
+Dose modifications and treatment delays were based on clinical assessment and the Common Terminology Criteria for Adverse Events, version 5.0. All patients received HAIC-FOLFOX, while the accompanying targeted therapy and immune checkpoint inhibitor regimens varied according to contemporaneous clinical practice, patient characteristics, drug availability, and multidisciplinary assessment. The initial regimen was most commonly lenvatinib plus tislelizumab (40.3%), followed by lenvatinib plus sintilimab (19.9%), lenvatinib plus camrelizumab (16.2%), and lenvatinib plus pembrolizumab (6.5%); other or incompletely specified regimens accounted for 37 patients (17.1%) (
+Supplementary Table S1
+).
+Conversion Surgery Criteria
+Eligibility for conversion surgery underwent serial multidisciplinary reassessment every 2 treatment cycles (approximately 6–8 weeks). Criteria for surgical exploration included: (1) radiological response per mRECIST demonstrating ≥ 30% decrease in sum of diameters of viable target lesions; (2) technical resectability with adequate future liver remnant volume (> 25% normal liver, > 30% steatotic liver, > 40% chemotherapy-injured liver) confirmed by volumetric computed tomography (CT) analysis; (3) absence of new extrahepatic metastases; and (4) acceptable performance status, defined as an Eastern Cooperative Oncology Group (ECOG) performance status score ≤ 2. These criteria were applied consistently throughout the study period during multidisciplinary reassessment. The final decision regarding surgical approach was individualized based on tumor location, liver parenchymal quality, and surgeon expertise.
+Surgical Procedures and Pathological Assessment
+Hepatectomy was performed according to standard oncologic principles, with the aim of achieving complete macroscopic tumor removal and microscopically negative resection margins (R0 resection). R0 resection was defined as the absence of tumor cells at the microscopic resection margin. Resected specimens were fixed in formalin and processed according to routine histopathological procedures. Paraffin-embedded sections of 4 μm thickness were stained with hematoxylin and eosin and independently reviewed by two hepatopathologists who were blinded to clinical outcomes. Disagreements were resolved by joint review and consensus.
+Pathological complete response (pCR) was defined as the complete absence of viable tumor cells in all resected tumor specimens, with the tumor beds replaced by fibrosis, hemorrhage, necrosis, or inflammatory tissue.
+16
+Residual viable tumor was assessed as the percentage of viable tumor area relative to the total tumor-bed area. Microvascular invasion was defined according to internationally accepted histopathological criteria as the presence of tumor cell clusters within a vascular space lined by endothelial cells on microscopic examination.
+20
+Outcome Definitions
+The primary endpoint was the conversion surgery rate, defined as the proportion of patients who underwent potentially curative liver resection after HAIC-based combination therapy among all patients who initiated treatment. Secondary endpoints included the pCR rate, overall survival (OS), progression-free survival (PFS), baseline factors associated with conversion surgery, and the prognostic value of pathological response. The pCR rate was defined as the proportion of patients with pCR among those who underwent conversion surgery. OS was measured from the date of treatment initiation to death from any cause or the last date of follow-up. PFS was defined as the time from treatment initiation to radiologically confirmed disease progression or death from any cause, whichever occurred first, according to mRECIST criteria.
+14
+Among patients who underwent conversion surgery, postoperative OS was calculated from the date of surgery to death from any cause, with surviving patients censored at the date last known alive. Postoperative PFS was calculated from the date of surgery to radiologically documented disease recurrence or progression or death from any cause, whichever occurred first; patients without an event were censored at the date of the last evaluable radiological assessment. Radiological response was categorized as complete response, partial response, stable disease, or progressive disease according to mRECIST criteria.
+14
+Statistical Analysis
+Continuous data are presented as medians with interquartile ranges (IQRs), whereas categorical data are reported as counts and percentages. Baseline differences according to conversion-surgery status were described using absolute standardized mean differences (SMDs) without null-hypothesis significance testing. Baseline factors associated with conversion surgery were evaluated using multivariable logistic regression including albumin ≥ 35 g/L, BCLC stage B/C, multifocal tumors, portal vein tumor thrombus, and extrahepatic metastasis. Results are reported as odds ratios (ORs) with 95% confidence intervals (CIs).
+Survival distributions were estimated using the Kaplan–Meier method and compared using two-sided log-rank tests. Associations of conversion surgery with OS and PFS were evaluated using time-dependent Cox models and 180-day landmark analyses. The 180-day landmark was selected to approximate a 6-month treatment and reassessment period. Sensitivity analyses used 90- and 270-day landmarks. In the time-dependent models, conversion-surgery status changed from 0 to 1 on the date of surgery; patients who did not undergo surgery remained unexposed. The landmark OS analysis included patients who were alive at day 180, whereas the landmark PFS analysis included patients who were alive and progression-free at day 180. Patients who had undergone surgery by day 180 were classified as exposed, and survival time was recalculated from the landmark date.
+Adjusted survival models included age per 10-year increase, sex, maximum tumor diameter > 5 cm, portal vein tumor thrombus, extrahepatic metastasis, BCLC stage B/C, alpha-fetoprotein (AFP) ≥ 400 ng/mL, and albumin ≥ 35 g/L. Proportional hazards assumptions were assessed using Schoenfeld residuals. Postoperative survival according to pCR status was explored using log-rank tests and univariable Cox models without multivariable adjustment because of the limited number of events. Sensitivity analyses evaluated the influence of the adjudicated surgical record, individual patients, and alternative model specifications. All tests were two-sided, with
+P
+< 0.05 considered statistically significant. Analyses were performed using R version 4.6.1.
+Results
+Patient Population and Treatment Response
+Between September 2020 and June 2023, 216 patients with initially unresectable HCC who received HAIC-FOLFOX combined with targeted therapy and immune checkpoint inhibitors were included. Of these, 47 underwent conversion liver resection (21.8%; 95% CI, 16.4%–27.9%), whereas 169 did not undergo conversion surgery (78.2%) (
+Figure 1
+). Among the 47 patients who underwent conversion surgery, the median interval from the first HAIC session to surgery was 142.0 days (IQR, 112.5–193.0; range, 68–1285).
+Figure 1
+Study population and analysis flow. Flow diagram of patient selection, conversion surgery status, pathological response, and analytical framework. The arrow indicates the flow from patients assessed for eligibility to the final included cohort after exclusions.
+The flowchart illustrates the selection and outcomes of patients with HCC assessed for eligibility between September 2020 and June 2023. Initially, 329 patients were assessed. Exclusions included 37 with previous HCC treatment, 20 with Child-Pugh class C, 19 with another primary malignancy, 8 with autoimmune disorders and 29 with incomplete data, totaling 113 exclusions. This left 216 patients included in the study. Of these, 47 underwent conversion surgery, while 169 did not. The 47 patients who had conversion surgery underwent pathological assessment, resulting in 16 achieving pCR and 31 not achieving pCR.
+A flowchart of patient selection and outcomes in an HCC study.
+Abbreviations
+: HAIC, hepatic arterial infusion chemotherapy; mRECIST, modified Response Evaluation Criteria in Solid Tumors; non-pCR, absence of pathological complete response; pCR, pathological complete response; uHCC, unresectable hepatocellular carcinoma.
+Baseline characteristics according to conversion-surgery status are summarized in
+Table 1
+. The largest between-group imbalances were observed for multifocal tumors (21.3% in the surgery group vs 66.9% in the no-surgery group; absolute SMD, 1.03), albumin ≥ 35 g/L (91.5% vs 66.3%; SMD, 0.65), and Child–Pugh class B (2.1% vs 18.9%; SMD, 0.57). Additional imbalances were observed for BCLC stage B/C, portal vein tumor thrombus, and maximum tumor diameter > 5 cm (absolute SMDs, 0.36, 0.31, and 0.29, respectively).
+Table 1. Baseline Characteristics of the Study Population According to Conversion Surgery Status
+Characteristic
+Overall (n = 216)
+Conversion Surgery (n = 47)
+No Conversion Surgery (n = 169)
+Absolute SMD
+Age, y
+54.0 (44.8–61.0)
+52.0 (41.0–59.5)
+54.0 (45.0–61.0)
+0.21
+Age ≥ 60 y
+62 (28.7)
+12 (25.5)
+50 (29.6)
+0.09
+Female sex
+24 (11.1)
+6 (12.8)
+18 (10.7)
+0.07
+Maximum tumor diameter, cm
+9.4 (6.9–12.5)
+9.0 (7.1–11.3)
+9.9 (6.5–13.1)
+0.25
+Maximum tumor diameter > 5 cm
+181 (83.8)
+43 (91.5)
+138 (81.7)
+0.29
+Multifocal tumor
+123 (56.9)
+10 (21.3)
+113 (66.9)
+1.03
+AFP ≥ 400 ng/mL
+116 (53.7)
+29 (61.7)
+87 (51.5)
+0.21
+Albumin ≥ 35 g/L
+155 (71.8)
+43 (91.5)
+112 (66.3)
+0.65
+Child–Pugh class B
+33 (15.3)
+1 (2.1)
+32 (18.9)
+0.57
+Cirrhosis
+189 (87.5)
+43 (91.5)
+146 (86.4)
+0.16
+BCLC stage B/C
+195 (90.3)
+38 (80.9)
+157 (92.9)
+0.36
+Portal vein tumor thrombus
+136 (63.0)
+24 (51.1)
+112 (66.3)
+0.31
+Extrahepatic metastasis
+42 (19.4)
+6 (12.8)
+36 (21.3)
+0.23
+Notes: Data are presented as median (IQR) or n (%). All variables were assessed before treatment initiation.Abbreviations: AFP, alpha-fetoprotein; BCLC, Barcelona Clinic Liver Cancer; IQR, interquartile range; SMD, standardized mean difference.
+Patients received a median of 3.0 HAIC sessions (IQR, 2.0–4.0), and detailed treatment exposure and regimen distribution are presented in
+Supplementary Table S1
+. Best radiological response according to mRECIST was complete response in 29 patients (13.4%), partial response in 97 (44.9%), stable disease in 64 (29.6%), and progressive disease in 26 (12.0%). The objective response rate was 58.3% (126/216; 95% CI, 51.5%–65.0%), and the disease control rate was 88.0% (190/216; 95% CI, 82.9%–92.0%) (
+Table 2
+).
+Table 2. Treatment Response, Conversion Surgery, and Key Pathological Outcomes
+Characteristic
+Result
+Treatment exposure
+HAIC sessions, median (IQR)
+3.0 (2.0–4.0)
+Best response according to mRECIST
+CR
+29/216 (13.4%)
+PR
+97/216 (44.9%)
+SD
+64/216 (29.6%)
+PD
+26/216 (12.0%)
+ORR
+126/216 (58.3%; 95% CI, 51.5%–65.0%)
+DCR
+190/216 (88.0%; 95% CI, 82.9%–92.0%)
+Conversion surgery
+Underwent conversion surgery
+47/216 (21.8%; 95% CI, 16.4%–27.9%)
+Time from first HAIC to surgery, days, median (IQR)
+142.0 (112.5–193.0)
+Key pathological outcomes among operated patients
+R0 resection
+45/47 (95.7%)
+pCR
+16/47 (34.0%)
+Microvascular invasion
+10/47 (21.3%)
+Notes: HAIC sessions and time from first HAIC to surgery are presented as median (IQR); all other outcomes are presented as n/N (%), with 95% CIs where shown.Abbreviations: CI, confidence interval; CR, complete response; DCR, disease control rate; HAIC, hepatic arterial infusion chemotherapy; IQR, interquartile range; mRECIST, modified Response Evaluation Criteria in Solid Tumors; ORR, objective response rate; pCR, pathological complete response; PD, progressive disease; PR, partial response; R0, microscopically margin-negative resection; SD, stable disease.
+Survival Outcomes
+Full Cohort Analysis
+At the administrative data cutoff, 149 deaths and 160 progression-or-death events had occurred among the 216 patients. The median follow-up duration estimated using the reverse Kaplan–Meier method was 44.5 months (95% CI, 41.4–47.1). Median OS was 22.7 months (95% CI, 21.1–25.8), and median PFS was 13.7 months (95% CI, 10.9–16.2). The 1-, 2-, and 3-year OS rates were 86.6%, 48.5%, and 32.6%, respectively, and the corresponding PFS rates were 53.7%, 33.2%, and 26.5% (
+Figure 2A
+and
+B
+;
+Supplementary Table S2
+).
+Figure 2
+Kaplan–Meier curves for OS (
+A
+) and PFS (
+B
+) in the full cohort (n = 216), and 180-day landmark analyses for OS (
+C
+) and PFS (
+D
+). The OS landmark population comprised 211 patients after excluding 5 who died before day 180; the PFS landmark population comprised 166 patients after excluding 50 who experienced progression or death before day 180. Surgery status was defined at day 180: 31 vs 180 patients in (
+C
+) and 29 vs 137 in (
+D
+) had vs had not undergone surgery. Follow-up in (
+C
+and
+D
+) began at the landmark. Cross marks (+) on the Kaplan–Meier curves indicate censored observations.
+The image A showing a Kaplan Meier curve. The x-axis label is, Time (months), from 0 to 60 with ticks at 0, 12, 24, 36, 48, 60. The y-axis label is, Survival probability, from 0.00 to 1.00 with ticks at 0.00, 0.25, 0.50, 0.75, 1.00. A dashed horizontal line is at 0.50. One step curve starts at 1.00 at 0 months and declines to about 0.90 near 12 months, about 0.50 near 24 months and about 0.30 by about 36 months, then stays near 0.28 to 0.30 through 60 months. Plus marks appear along the curve after about 24 months. A text box reads, Median 22.7 months (95 percent CI, 21.1 to 25.8). Numbers at risk labeled, All patients, are 216 at 0, 187 at 12, 104 at 24, 53 at 36, 21 at 48 and 2 at 60. The image B showing a Kaplan Meier curve. The x-axis label is, Time (months), from 0 to 60 with ticks at 0, 12, 24, 36, 48, 60. The y-axis label is, Survival probability, from 0.00 to 1.00 with ticks at 0.00, 0.25, 0.50, 0.75, 1.00. A dashed horizontal line is at 0.50. One step curve starts at 1.00 at 0 months and drops to about 0.55 near 12 months, about 0.35 near 24 months and about 0.25 by about 36 months, then stays near 0.24 to 0.26 through 60 months. Plus marks appear along the curve after about 24 months. A text box reads, Median 13.7 months (95 percent CI, 10.9 to 16.2). Numbers at risk labeled, All patients, are 216 at 0, 116 at 12, 71 at 24, 45 at 36, 17 at 48 and 2 at 60. The image C showing two Kaplan Meier curves after a landmark. The x-axis label is, Months after 180-day landmark, from 0 to 60 with ticks at 0, 12, 24, 36, 48, 60. The y-axis label is, Survival probability, from 0.00 to 1.00 with ticks at 0.00, 0.25, 0.50, 0.75, 1.00. One curve labeled, Conversion surgery, starts at 1.00 at 0 months, remains near 1.00 until about 12 months, then steps down to about 0.70 by about 24 months and stays near 0.68 to 0.70 through 60 months, with plus marks mainly after about 24 months. The other curve labeled, No surgery, starts at 1.00 at 0 months, declines to about 0.55 near 12 months, about 0.30 near 24 months and about 0.23 to 0.25 by about 36 months, then stays near 0.23 to 0.25 through 60 months, with plus marks mainly after about 24 months. A text box reads, Adjusted HR 0.30, 95 percent CI 0.16 to 0.59, P less than 0.001. Numbers at risk are shown as two rows: Conversion surgery 31 at 0, 30 at 12, 22 at 24, 14 at 36, 1 at 48, 0 at 60; No surgery 180 at 0, 114 at 12, 61 at 24, 26 at 36, 10 at 48, 0 at 60. The image D showing two Kaplan Meier curves after a landmark. The x-axis label is, Months after 180-day landmark, from 0 to 60 with ticks at 0, 12, 24, 36, 48, 60. The y-axis label is, Survival probability, from 0.00 to 1.00 with ticks at 0.00, 0.25, 0.50, 0.75, 1.00. One curve labeled, Conversion surgery, starts at 1.00 at 0 months, declines to about 0.85 near 12 months, about 0.70 near 24 months and stays near 0.68 to 0.70 through 60 months, with plus marks mainly after about 24 months. The other curve labeled, No surgery, starts at 1.00 at 0 months, declines to about 0.50 near 12 months, about 0.30 near 24 months and about 0.24 to 0.26 by about 36 months, then stays near 0.24 to 0.26 through 60 months, with plus marks mainly after about 24 months. A text box reads, Adjusted HR 0.32, 95 percent CI 0.16 to 0.64, P equals 0.001. Numbers at risk are shown as two rows: Conversion surgery 29 at 0, 24 at 12, 19 at 24, 13 at 36, 1 at 48, 0 at 60; No surgery 137 at 0, 66 at 12, 41 at 24, 23 at 36, 8 at 48, 0 at 60.
+Four Kaplan Meier plots of survival probability over time, including landmark comparisons by surgery status.
+Abbreviations
+: CI, confidence interval; HR, hazard ratio; OS, overall survival; PFS, progression-free survival.
+Analyses Addressing Immortal Time Bias
+The 180-day landmark OS analysis included 211 patients who were alive at the landmark, of whom 31 had undergone conversion surgery by day 180 and 180 had not. There were 10 and 134 deaths, respectively. Conversion surgery was associated with a lower hazard of death (adjusted hazard ratio [HR], 0.30; 95% CI, 0.16–0.59;
+P
+< 0.001). The landmark PFS analysis included 166 patients who were alive and progression-free at day 180, of whom 29 had undergone conversion surgery and 137 had not. There were 9 and 101 progression-or-death events, respectively, corresponding to an adjusted HR of 0.32 (95% CI, 0.16–0.64;
+P
+= 0.001) (
+Figure 2C
+and
+D
+;
+Table 3
+;
+Supplementary Table S3
+).
+Table 3. Association of Conversion Surgery with Overall and Progression-Free Survival
+Analysis
+Outcome
+Patients/Events
+Unadjusted HR (95% CI); P value
+Adjusted HR (95% CI); P value
+Time-dependent Cox model
+OS
+216/149
+0.22 (0.13–0.38); P < 0.001
+0.24 (0.13–0.42); P < 0.001
+Time-dependent Cox model
+PFS
+216/160
+0.36 (0.22–0.59); P < 0.001
+0.38 (0.23–0.62); P < 0.001
+180-day landmark analysis
+OS
+211/144
+0.27 (0.14–0.52); P < 0.001
+0.30 (0.16–0.59); P < 0.001
+180-day landmark analysis
+PFS
+166/110
+0.29 (0.14–0.57); P < 0.001
+0.32 (0.16–0.64); P = 0.001
+Note: HRs compare conversion surgery with no conversion surgery.Abbreviations: AFP, alpha-fetoprotein; BCLC, Barcelona Clinic Liver Cancer; CI, confidence interval; HR, hazard ratio; OS, overall survival; PFS, progression-free survival.
+Time-dependent Cox models treating conversion surgery as a time-varying exposure yielded consistent associations. Conversion surgery was associated with lower hazards of death (adjusted HR, 0.24; 95% CI, 0.13–0.42;
+P
+< 0.001) and progression or death (adjusted HR, 0.38; 95% CI, 0.23–0.62;
+P
+< 0.001) (
+Table 3
+;
+Supplementary Table S4
+).
+Exclusion of the manually adjudicated surgery record, leave-one-out influence analyses, and alternative specifications of the time-dependent Cox models did not materially alter the estimated survival associations (
+Supplementary Table S5
+). Alternative landmark analyses supported the primary findings at 270 days, whereas the 90-day estimates were directionally similar but imprecise because only five patients had undergone surgery (
+Supplementary Table S6
+). The survival associations also remained consistent across sensitivity analyses incorporating Child–Pugh class.
+Baseline Factors Associated with Conversion Surgery
+In the prespecified multivariable logistic regression model, albumin ≥ 35 g/L was associated with higher odds of conversion surgery (OR, 5.47; 95% CI, 1.75–17.06;
+P
+= 0.003), whereas multifocal tumors were associated with lower odds of conversion surgery (OR, 0.13; 95% CI, 0.06–0.29;
+P
+< 0.001). BCLC stage B/C, portal vein tumor thrombus, and extrahepatic metastasis were not significantly associated with conversion surgery (
+Figure 3A
+and
+Supplementary Table S7
+).
+Figure 3
+Baseline factors associated with receipt of conversion surgery and surgical and pathological outcomes. (
+A
+) shows adjusted odds ratios for baseline factors associated with receipt of conversion surgery. (
+B
+and
+C
+) summarize pathological response, resection margin status, and microvascular invasion among patients who underwent conversion surgery. In (
+A
+), green points and 95% confidence intervals indicate
+P
+< 0.05; gray points and intervals indicate
+P
+≥ 0.05.
+Image A displays a forest plot of adjusted odds ratios with 95 percent confidence intervals. The x-axis is labeled ′Adjusted odds ratio (95 percent CI)′ with ticks at 0.05, 0.10, 0.20, 0.50, 1, 2, 5, 10, 20. The y-axis lists: Albumin greater than or equal to 35 g/L; BCLC stage B/C; Multifocal tumor; Portal vein tumor thrombus; Extrahepatic metastasis. A reference line is at 1. Values: Albumin greater than or equal to 35 g/L, 5.47 (1.75-17.06), P equal 0.003; BCLC stage B/C, 0.67 (0.21-2.12), P equal 0.501; Multifocal tumor, 0.13 (0.06-0.29), P less than 0.001; Portal vein tumor thrombus, 0.52 (0.23-1.17), P equal 0.113; Extrahepatic metastasis, 0.95 (0.33-2.73), P equal 0.923. Image B shows a stacked bar chart of pathological response. The x-axis is ′Patients (percent)′ from 0 to 100. Bar segments: pCR 16/47, 34.0 percent; Non-pCR 31/47, 66.0 percent. Image C has two horizontal stacked bar charts. Both x-axes are ′Patients (percent)′ from 0 to 100. Y-axis labels: Resection margin and MVI. Resection margin: R0 45/47, 95.7 percent; R1 2/47, 4.3 percent. MVI: MVI absent 37/47, 78.7 percent; MVI present 10/47, 21.3 percent.
+A forest plot and two stacked bar charts showing conversion surgery factors and outcomes.
+Abbreviations
+: BCLC, Barcelona Clinic Liver Cancer; CI, confidence interval; MVI, microvascular invasion; non-pCR, absence of pathological complete response; pCR, pathological complete response; R0, microscopically margin-negative resection; R1, microscopically margin-positive resection.
+Surgical and Pathological Outcomes
+Among the 47 patients who underwent conversion surgery, R0 resection was achieved in 45 patients (95.7%) and microscopically margin-positive (R1) resection in 2 patients (4.3%). Pathological assessment of the resected specimens was available for all 47 patients. Sixteen patients (34.0%) achieved pCR, whereas 31 (66.0%) had residual viable tumor. Microvascular invasion was present in 10 patients (21.3%) and absent in 37 (78.7%). Lymph node or distant metastasis was pathologically identified in 3 patients (6.4%) (
+Figure 3B
+and
+C
+;
+Table 2
+;
+Supplementary Table S8
+). Treatment exposure and regimen distribution by pathological response are summarized in
+Supplementary Table S9
+. Regimen-specific comparisons were not performed because of the small sample size.
+Postoperative Survival According to Pathological Complete Response Status
+Among the 47 patients who underwent conversion surgery, postoperative survival was explored according to pathological response status. The pCR group included 16 patients, with 1 death and 1 progression-or-death event, whereas the group without pathological complete response (non-pCR) included 31 patients, with 13 deaths and 18 progression-or-death events. Compared with non-pCR, pCR was associated with longer postoperative OS (unadjusted HR, 0.10; 95% CI, 0.01–0.76;
+P
+= 0.027) and PFS (unadjusted HR, 0.07; 95% CI, 0.01–0.51;
+P
+= 0.009). Because of the small surgical cohort and limited number of events, particularly in the pCR group, multivariable survival models were not fitted, and these findings should be considered exploratory (
+Figure 4
+and
+Supplementary Table S10
+).
+Figure 4
+Exploratory unadjusted postoperative survival analysis according to pathological complete response status. Kaplan–Meier curves for postoperative OS (
+A
+) and PFS (
+B
+) according to pathological complete response status among patients who underwent conversion surgery. Analyses were exploratory, and HRs were estimated using unadjusted Cox models. Only one event occurred for each endpoint in the pCR group. Cross marks (+) on the Kaplan–Meier curves indicate censored observations.
+Image A and B depict Kaplan Meier survival plots with curves labeled pCR and Non pCR. Both images have a Y-axis labeled ′Survival probability′ ranging from 0.00 to 1.00 and an X-axis labeled ′Months after surgery′ ranging from 0 to 60. A dotted line marks survival probability at 0.50. Curves show censored observations with shaded bands. Image A: HR 0.10; 95 percent CI 0.01-0.76; P equal 0.027. Risk table: pCR 16, 16, 16, 11, 2, 0; Non pCR 31, 28, 17, 8, 2, 0. pCR curve stays near 1.00 until 36 months, then slightly drops, remaining above 0.90 until 60 months. Non pCR curve drops from near 1.00 to 0.55 by 24 months, staying near 0.55 until 60 months. Image B: HR 0.07; 95 percent CI 0.01-0.51; P equal 0.009. Risk table: pCR 16, 16, 15, 11, 2, 0; Non pCR 31, 20, 12, 6, 1, 0. pCR curve stays at 1.00 until 18-24 months, then drops to 0.95, remaining there until 60 months. Non pCR curve declines from near 1.00 to below 0.50 by 24 months, reaching 0.40 by 30 months and stays near 0.40 until 60 months.
+A multi-line Kaplan Meier graph comparing pCR and Non pCR survival after surgery in two plots.
+Abbreviations
+: CI, confidence interval; HR, hazard ratio; non-pCR, absence of pathological complete response; OS, overall survival; pCR, pathological complete response; PFS, progression-free survival.
+Discussion
+In this single-center retrospective cohort study, 47 of 216 patients (21.8%) with initially unresectable HCC underwent conversion surgery after HAIC-based combination therapy. Conversion surgery was associated with favorable OS and PFS in both time-dependent Cox models and 180-day landmark analyses. Among patients who underwent surgery, pCR was associated with more favorable postoperative outcomes in exploratory unadjusted analyses; however, these estimates were imprecise because only one death and one progression-or-death event occurred in the pCR group.
+The landmark analysis and time-dependent Cox models provided complementary approaches to reduce immortal time bias in this observational study.
+10–12
+,
+21
+In the adjusted 180-day landmark analysis, conversion surgery was associated with lower hazards of death (HR, 0.30) and progression or death (HR, 0.32). The corresponding adjusted hazard ratios from the time-dependent Cox models were 0.24 and 0.38, respectively. These analyses address immortal-time bias but do not eliminate confounding by indication or treatment selection. Despite adjustment for measured baseline covariates, evolving tumor response, liver function, performance status, and resectability may have influenced both surgical selection and survival. The observed associations therefore do not establish a causal benefit of conversion surgery.
+Approximately one-fifth of patients in this cohort underwent conversion surgery after HAIC-based combination therapy. Reported conversion rates vary substantially across studies because of differences in treatment regimens, tumor burden, definitions of unresectability and resectability, multidisciplinary selection, and the denominator used to calculate the conversion rate.
+7
+,
+22
+Zhang et al reported a low conversion surgery rate in a real-world cohort of patients with unresectable HCC, whereas our analysis was restricted to patients who initiated a specific HAIC-based combination strategy.
+22
+These estimates are therefore not directly comparable and should not be interpreted as evidence that one conversion strategy is more effective than another.
+The pCR rate in the present surgical cohort was 34.0%, similar to the rates of 39.1% reported in a small heterogeneous real-world conversion cohort
+22
+and 32.9% reported in a multicenter cohort treated with transarterial chemoembolization, lenvatinib, and a programmed cell death protein 1 (PD-1) inhibitor.
+16
+The latter study also found that major pathological response and pCR were associated with favorable postoperative survival, broadly consistent with our findings.
+16
+Nevertheless, our postoperative analysis was based on only 47 patients, and the pCR group had only one event for each survival endpoint. The magnitude and durability of the observed associations therefore remain uncertain. Larger prospective cohorts with longer follow-up and sufficient numbers of outcome events are needed to confirm the association between pCR and postoperative survival.
+Albumin ≥ 35 g/L was associated with higher odds of conversion surgery, whereas multifocal tumors were associated with lower odds. A preserved albumin level may reflect better hepatic synthetic function, nutritional status, and ability to tolerate intensive combination therapy and subsequent resection. Conversely, multifocal disease may indicate a greater intrahepatic tumor burden and a distribution less amenable to complete resection while preserving an adequate future liver remnant. No statistically significant associations were detected for portal vein tumor thrombus, BCLC stage B/C, or extrahepatic metastasis, but the corresponding estimates were imprecise and should not be interpreted as evidence of no association. Thus, these baseline characteristics should be interpreted as correlates of multidisciplinary treatment selection, not as causal determinants or validated eligibility prediction tools.
+The association between pCR and postoperative survival may indicate that pCR is a marker of treatment-sensitive tumor biology rather than a direct mediator of improved survival. HCC exhibits substantial heterogeneity in immune-cell infiltration and immune-contexture patterns, and tumor-infiltrating lymphocytes, tumor antigenicity, and Wnt/β-catenin-related immune exclusion have been proposed as potential correlates of response to immune checkpoint blockade.
+23
+,
+24
+Residual viable tumor after combination therapy may conversely reflect tumor-intrinsic resistance and an immunosuppressive microenvironment involving impaired immune-cell infiltration and angiogenic signaling.
+23
+,
+24
+These explanations remain hypothetical in the present cohort because molecular and spatial immune profiling was not performed. Future studies integrating pathological response assessment with molecular and immune profiling are needed to clarify the biological determinants of treatment sensitivity and postoperative recurrence.
+The results support repeated multidisciplinary reassessment when selected patients are receiving HAIC-based combination treatment.
+6
+Baseline albumin concentration and tumor focality may inform, but should not determine, reassessment for conversion surgery. Treatment response, technical resectability, liver function, performance status, vascular involvement, extrahepatic disease, tumor distribution, and the anticipated future liver remnant should be considered jointly.
+18
+When resection is pursued, surgical planning should aim to achieve an R0 resection while preserving an adequate functional future liver remnant.
+6
+,
+25
+Because the postoperative analyses according to pCR status were exploratory and based on few outcome events, postoperative treatment decisions should not be based on pCR status alone. The optimal postoperative treatment strategy after conversion surgery remains uncertain and requires prospective evaluation.
+6
+This study has several strengths, including complementary time-dependent Cox and landmark analyses to address immortal time bias, independent blinded review of all resected lesions by two hepatopathologists, and sensitivity analyses supporting the consistency of the survival associations. Several limitations should also be acknowledged. The single-center retrospective design limits generalizability and remains susceptible to residual confounding and treatment-selection bias, which cannot be eliminated by time-dependent or landmark analyses. Although sensitivity analyses incorporating Child–Pugh class yielded similar results, only one surgical patient had class B disease, limiting inference in this subgroup. Landmark estimates were sensitive to the available surgical exposure at each time point, particularly at 90 days when only five patients had undergone surgery. The surgical cohort was small, and only one event for each survival endpoint occurred in the pCR group, precluding reliable multivariable adjustment and limiting the precision of these estimates. Although the median follow-up was 44.5 months, few patients remained at risk at later time points. Heterogeneity and incomplete documentation of some targeted and immunotherapy regimens prevented reliable regimen-specific comparisons. Because these regimens may differ in antitumor activity, treatment heterogeneity may have influenced both the likelihood of conversion surgery and subsequent survival and therefore represents a potential source of residual confounding. Finally, comprehensive perioperative data were unavailable; therefore, the operative safety of conversion surgery could not be adequately evaluated.
+Future multicenter prospective studies should establish standardized eligibility criteria and timing for conversion surgery, define the role of postoperative systemic therapy, and validate pathological and molecular markers of treatment response. Such studies should use standardized response and resectability assessments, prospectively specified treatment strategies, and analytical methods that appropriately account for treatment timing and selection. Incorporating molecular profiling and patient-reported outcomes may further improve patient selection and characterize the broader clinical value of HAIC-based conversion strategies.
+Conclusion
+Among patients with initially unresectable HCC treated with HAIC-based combination therapy, 47 of 216 patients (21.8%) underwent conversion surgery. Conversion surgery was associated with longer OS and PFS after accounting for treatment timing; however, these findings should not be interpreted as evidence of a causal treatment effect because of the observational study design. The pCR findings are exploratory and hypothesis-generating and require validation in larger prospective cohorts.

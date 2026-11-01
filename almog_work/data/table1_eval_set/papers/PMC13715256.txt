@@ -1,0 +1,670 @@
+Introduction
+Heart disease remains one of the leading causes of morbidity and mortality worldwide. According to statistics, in 2021, 108.4 per 100,000 people died from ischemic heart disease [
+1
+]. Meanwhile, particulate air pollution continued to be a significant contributor to the global burden of disease in 2021, accounting for 8.0% of total global DALYs [
+2
+]. These factors pose major challenges and economic burdens to public health and healthcare systems. Although numerous epidemiological studies have reported associations between air pollutant exposure and heart disease, the specific impacts of different inorganic chemical components in PM
+2.5
+on heart disease risk have not been fully elucidated.
+PM
+2.5
+is a complex mixture composed of various chemical components, primarily including sulfate (SO₄²⁻), nitrate (NO₃⁻), ammonium (NH₄⁺), organic matter (OM), and black carbon (BC) [
+3
+]. These components originate from different emission sources and undergo various atmospheric transformation processes, potentially affecting cardiac health through different pathophysiological mechanisms. Growing evidence suggests that the toxicity of PM
+2.5
+may largely depend on its chemical composition rather than just particle concentration [
+4
+,
+5
+]. In recent years, multiple studies have explored the association between PM
+2.5
+components and heart disease [
+6
+–
+8
+]. A study covering 184 cities in China found that acute exposure to PM
+2.5
+chemical components was associated with increased same-day hospitalization rates for cardiovascular disease, with each 1 µg/m³ increase in BC, SO₄²⁻, NH₄⁺, NO₃⁻, and OM concentrations increasing hospitalization risk by 1.76%, 1.07%, 1.04%, 0.99%, and 0.83%, respectively [
+8
+]. Studies in Sweden and the United States have also found that PM
+2.5
+components were associated with increased risk of IHD and stroke [
+8
+,
+9
+]. Regarding physiological mechanisms, experimental studies have identified associations between PM
+2.5
+components, particularly BC, and inflammatory markers and endothelial dysfunction, which may represent potential mechanisms underlying the association between PM
+2.5
+exposure and heart disease risk [
+10
+].
+However, most existing studies have employed single-pollutant models, failing to adequately consider the complex mixed effects of PM
+2.5
+components. For example, a study in Beijing, although using generalized additive models to analyze various components of PM
+2.5
+, did not explore the effects of mixed exposure to these components [
+7
+]. Additionally, the dose-response relationship between PM
+2.5
+components and heart disease has not been fully described, and evidence regarding potential non-linear associations remains limited. Meanwhile, large-scale tracking studies are relatively scarce.
+Based on these considerations, we conducted a large-scale prospective study involving 8,172 participants to evaluate the association between long-term exposure to PM
+2.5
+and its major chemical components (SO₄²⁻, NO₃⁻, NH₄⁺, OM, and BC) and heart disease risk. We used weighted quantile sum regression to assess the composite effect of PM
+2.5
+component mixtures on heart disease risk and calculated the Population Attributable Fraction (PAF) to quantify the contribution of these exposures to heart disease incidence.
+Materials and methods
+Study population
+This research is based on the China Health and Retirement Longitudinal Study (CHARLS) database. The survey began in 2011, covering 125 cities across 28 provinces in China, with a total of 17,707 respondents at baseline, and collected tracking information on health and socioeconomic status every 2–3 years until 2020. As a dynamic open cohort, CHARLS also enrolled refreshment samples and newly age-eligible participants in subsequent waves, so our analytical sample was built from the pooled person-wave dataset across all waves. The detailed methodology of this national longitudinal survey has been described in previous literature [
+11
+]. The study was approved by the Ethics Committee of Peking University (IRB00001052-11015), with all participants providing informed consent, and research procedures complying with the ethical standards of the Declaration of Helsinki.
+We extracted key information from five survey cycles (2011–2020), including respondents’ basic characteristics (such as age, gender, BMI, marital status, employment status), lifestyle habits (such as smoking and alcohol consumption), and health status indicators. Follow-up began at each participant’s first observed wave. Incident heart disease was dated to the interview year of the wave at which it was first self-reported. Person-observations from subsequent waves were excluded from the analysis. Participants who remained free of heart disease were censored at their last completed wave. We excluded participants aged under 45 years (
+n
+= 475), those with heart disease at entry (
+n
+= 3,854), those completing fewer than three waves (
+n
+= 5,723), those without environmental data (
+n
+= 586), and those lacking key covariates (
+n
+= 6,978). The three-wave criterion was based on each participant’s actual survey participation rather than on the observations retained after this step. This left 8,172 unique participants contributing 27,934 person-wave observations (Figure
+S1
+).
+Exposure assessment of PM
+2.5
+and its components
+The PM
+2.5
+and its five major components data in this study were derived from the CHAP (China High-resolution Air Pollutants) database [
+12
+–
+14
+]. This database integrates data from a dense network of ground monitoring stations, satellite observations, atmospheric reanalysis, and multi-model simulations, constructed using AI technology, effectively capturing the spatial and temporal heterogeneity of atmospheric pollutants. All pollutant data are presented with high spatial precision of 1 km × 1 km. Through ten-fold cross-validation, the coefficient of determination for PM
+2.5
+concentration reached 0.92, with a root mean square error of 10.76 µg/m³; the coefficients of determination for various PM
+2.5
+components ranged from 0.66 to 0.78. The exposure levels of subjects during 2011–2020 were calculated based on their residence, which was updated at each follow-up year to reflect any relocation, with results representing the average values for the year prior to the outcome occurrence or the end of the study. In other words, exposure was operationalized as the one-year mean concentration immediately preceding each event or censoring time, corresponding to a one-year temporal lag. Because the predictive performance of the CHAP product has been formally validated by ten-fold cross-validation in the original methodological reports [
+12
+–
+14
+], these estimates provide a reliable basis for exposure assignment at the city level.
+Definition of heart disease
+Physician-diagnosed heart disease was determined through self-reported health status. The question asked was: “Have you ever been diagnosed by a doctor with heart disease, such as myocardial infarction, coronary heart disease, angina, congestive heart failure, or other heart-related diseases?”
+Covariates
+Based on previous evidences [
+15
+,
+16
+], we included the following covariates: age (years), gender (female or male), body mass index (BMI, kg/m²), education level (illiterate, elementary school, middle school, or above), marital status (married or others), residence (rural or urban), retirement status (yes or no), geographic location (south or north), smoking and drinking status (yes or no), and history of chronic diseases (hypertension, diabetes, and stroke). All covariates were updated at each follow-up wave and evaluated using each participant’s status at the wave immediately preceding the outcome or censoring, consistent with the exposure assignment. History of heart disease is no longer included as a covariate, because participants with prevalent heart disease at baseline were excluded by design. BMI was categorized as underweight (< 18.5 kg/m²), normal weight (18.5–24.9 kg/m²), and overweight (≥ 25 kg/m²). Age was modelled as a continuous variable and was additionally dichotomized at 65 years (< 65 versus ≥ 65 years) for the stratified analyses. Missing BMI values were imputed using last-observation-carried-forward (LOCF) within each participant across waves [
+17
+]. Participants with BMI or other covariates still missing thereafter were excluded via complete-case analysis.
+Statistical analysis
+We first conducted descriptive statistical analysis on the collected data, with continuous variables presented as mean ± standard deviation, and categorical variables as frequencies and percentages. T-tests or Mann-Whitney U tests were used to compare differences in continuous variables between groups, and chi-square tests were used to analyze differences in categorical variables.
+To assess the association between PM
+2.5
+and its chemical components with the risk of heart disease, we employed Cox proportional hazards regression models. The underlying time scale was time since entry, with each participant’s first observed wave as the time origin. As the PM
+2.5
+components showed very high pairwise correlations (Table
+S1
+), indicating pronounced collinearity, they could not be simultaneously included in a single multi-pollutant Cox model. Single-pollutant models were therefore used for component-specific estimates, together with Weighted Quantile Sum (WQS) regression for the mixture analysis. Three progressively adjusted models were constructed: Model 1 was a crude model without adjustment for any confounding factors; Model 2 adjusted for age, gender; Model 3 further adjusted for BMI, marital status, retirement status, residence type, geographic location, education level, smoking status, drinking habits, and sleep duration. Results are reported as hazard ratios (HR) with their 95% confidence intervals (CI). To evaluate potential effect modifiers, we conducted subgroup analyses by age (< 65 years/≥65 years), BMI categories, gender (male/female), region (south/north), residence (urban/rural), marital status, smoking status, and drinking status. The statistical significance of interaction effects was tested by adding interaction terms to the Cox models (P for interaction).
+Additionally, to assess the composite effects of pollutant mixtures on heart disease risk, we employed WQS regression analysis [
+18
+,
+19
+]. Unlike a multi-pollutant Cox model, in which entering several correlated exposures simultaneously inflates standard errors and can reverse the sign of individual coefficients, WQS collapses the components into a single weighted index constrained to a common direction, attenuating multicollinearity while still estimating each component’s relative contribution [
+18
+,
+20
+]. In the WQS model, a WQS index (ranging from 0 to 1) was generated by calculating the quartiles of PM
+2.5
+component concentrations to evaluate the weight of each component in the mixture effect. During model fitting, data were randomly divided into training (40%) and validation (60%) sets, and a bootstrapping method with 5,000 bootstrap iterations was used to estimate weights, avoiding the reversal paradox. A directional constraint was imposed across all bootstrap samples to stabilize the weight estimates, and a component was considered a meaningful contributor when its averaged weight exceeded the reciprocal of the number of components (1/5 = 0.20). To explore the dose-response relationship between exposure and heart disease risk, we used restricted cubic splines (RCS), setting knots at the 10th, 50th, and 90th percentiles. This three-knot configuration follows Harrell’s recommendation, balancing sensitivity to potential curvature against parsimony and overfitting risk given the available sample size [
+21
+]. The significance of the overall association (P for overall) and nonlinear relationship (P for nonlinear) was assessed using likelihood ratio tests.
+Based on previous research [
+22
+,
+23
+], we calculated the population attributable fraction (PAF) of heart disease due to exposure to PM
+2.5
+and its components, using the formula:
+\documentclass[12pt]{minimal}
+                                                  \usepackage{amsmath}
+                                                  \usepackage{wasysym}
+                                                  \usepackage{amsfonts}
+                                                  \usepackage{amssymb}
+                                                  \usepackage{amsbsy}
+                                                  \usepackage{mathrsfs}
+                                                  \usepackage{upgreek}
+                                                  \setlength{\oddsidemargin}{-69pt}
+                                                  \begin{document}$$\:PAF=\left[{\Sigma\:}\:\right(({P}_{i}\:\times\:\:{RR}_{i})\:-\:1]/\:[{\Sigma\:}\:({P}_{i}\:\times\:\:{RR}_{i})]\:\:$$\end{document}
+Where P
+i
+represents the percentage of population with exposure to concentration
+i
+of PM
+2.5
+or its chemical components, and RR
+i
+is the HR associated with PM
+2.5
+or its components at concentration
+i
+. Fully adjusted hazard ratios were used to approximate RR
+i
+, a common practice in cohort-based PAF analyses that is reasonable given the low cumulative incidence of heart disease in this cohort. This calculation also assumes that the observed exposure distribution reflects the true population distribution, that the exposure-outcome associations are causal and free of residual confounding, and that hazard ratios are transportable across strata. Because PAF also depends on each pollutant’s exposure distribution, per-unit hazard ratios and PAFs are not directly comparable across pollutants.
+Sensitivity analysis
+We conducted several sensitivity analyses to test the robustness of our models. First, we assessed the sensitivity of the associations between PM
+2.5
+and its inorganic chemical components and heart disease to alternative covariate specifications: we separately added hypertension, diabetes, stroke, and physical activity as additional covariates to the fully adjusted model, and separately removed geographic region and drinking status from the covariates, re-estimating the associations in each case. Second, we conducted a nested case-control study where participants with heart disease were assigned to the case group, while the control group was selected using propensity score matching with a caliper value of 0.02 and a matching ratio of 1:3, considering factors such as age, gender, BMI, marital status, retirement status, residence, education level, region, sleep duration, smoking, and drinking. Additionally, we reassessed the association between PM
+2.5
+and its components with the risk of heart disease incidence using multivariate logistic regression models. Third, we examined the sensitivity of our findings to the handling of missing covariate data. Missing values in time-varying covariates were alternatively imputed using LOCF instead of complete-case exclusion. We additionally re-estimated the associations after restricting the analysis to participants with complete data on all covariates, and after omitting BMI from the covariate set and applying the same complete-case restriction to the remaining covariates. In addition, missing covariate data were handled by multiple imputation (m = 20), and estimates were pooled using Rubin’s rules [
+24
+]. Associations were re-estimated using the same modeling approach as the main analysis in each case.
+All statistical analyses were performed using R software (version 4.0.2), with two-sided P values < 0.05 considered statistically significant.
+Results
+We included 8,172 participants, contributing 27,934 person-wave observations, among whom 1,373 (16.8%) developed incident heart disease during follow-up (Table
+1
+). The 27,934 person-wave observations used in the Cox models are described in Table S2. Over a mean follow-up of 6.91 years (total 56,447 person-years), 1,373 incident heart-disease events were ascertained. Among cases, the mean time from entry to diagnosis was 5.63 years (median 5.0 years). Participants who remained free of heart disease were followed for a mean of 7.16 years. At baseline, the mean age was 58.25 years (SD = 8.98) and the mean BMI was 23.98 kg/m² (SD = 3.57), with 61.9% in the normal weight range. Regarding demographic characteristics, males accounted for 47.6% of the total, married individuals represented 89.9%, 64.4% resided in rural areas, and 42.2% were from northern regions. Health behavior analysis showed that 70.3% were non-smokers, and 65.2% did not consume alcohol. In comparing disease characteristics, participants who developed heart disease were significantly older than those who did not (59.97 vs. 57.90 years,
+p
+< 0.001), with 36.1% aged ≥ 65 years. The mean BMI in the heart disease group (24.46 ± 3.67 kg/m²) was higher than in the non-heart disease group, with a lower proportion of normal-weight individuals (56.7%). Males had a lower representation in the heart disease group (41.2%), while northern residents had a significantly higher proportion (55.6%). Additionally, non-smokers and non-drinkers had higher proportions in the heart disease group, at 75.4% and 70.4%, respectively. Environmental exposure analysis showed that the annual average PM
+2.5
+concentration at entry was 53.62 µg/m³ (SD = 18.20), with annual average concentrations of SO₄²⁻, NO₃⁻, NH₄⁺, OM, and BC at 10.59, 11.62, 8.28, 13.35, and 2.76 µg/m³, respectively. Table S1 showed strong positive correlations among all pollutant components (
+p
+< 0.01), with the strongest correlation between NH₄⁺ and NO₃⁻ (
+r
+= 0.988). The spatial distributions of the annual mean concentrations of PM
+2.5
+and its components across the 123 study cities are mapped in Fig.
+1
+.
+Table 1. Baseline characteristics of participants
+Characteristic
+Overall (n = 8172)
+Heart disease
+p-value
+No (n = 6799)
+Yes (n = 1373)
+Demographic factors
+Age (years)
+58.25 (8.98)
+57.90 (8.99)
+59.97 (8.75)
+< 0.001
+Age group
+< 0.001
+< 65
+5870 (71.8)
+4993 ( 73.4)
+877 ( 63.9)
+≥ 65
+2302 (28.2)
+1806 ( 26.6)
+496 ( 36.1)
+BMI (kg/m2)
+23.98 (3.57)
+23.88 (3.55)
+24.46 (3.67)
+< 0.001
+BMI group
+< 0.001
+Under weight
+563(6.9)
+477(7.0)
+86(6.3)
+Normal weight
+5056(61.9)
+4277(62.9)
+779(56.7)
+Over weight
+2553(31.2)
+2045(30.1)
+508(37.0)
+Gender (Male)
+3892 (47.6)
+3327 (48.9)
+565 (41.2)
+< 0.001
+Marital status (Married)
+7348 (89.9)
+6129 (90.1)
+1219 (88.8)
+0.139
+Residence (Rural)
+5266 (64.4)
+4414 (64.9)
+852 (62.1)
+0.046
+Region (North)
+3449 (42.2)
+2686 (39.5)
+763 (55.6)
+< 0.001
+Health status
+Smoking (No)
+5744 (70.3)
+4709 (69.3)
+1035 (75.4)
+< 0.001
+Drinking (No)
+5330 (65.2)
+4363 (64.2)
+967 (70.4)
+< 0.001
+Environmental factors
+PM2.5 (µg/m3)
+53.62 (18.20)
+52.99 (17.90)
+56.76 (19.32)
+< 0.001
+SO42− (µg/m3)
+10.59 (4.11)
+10.53 (4.04)
+10.88 (4.42)
+0.004
+NO3− (µg/m3)
+11.62 (5.74)
+11.49 (5.68)
+12.27 (6.00)
+< 0.001
+NH4+ (µg/m3)
+8.28 (3.61)
+8.21 (3.57)
+8.62 (3.80)
+< 0.001
+OM (µg/m3)
+13.35 (4.93)
+13.24 (4.82)
+13.87 (5.40)
+< 0.001
+BC (µg/m3)
+2.76 (0.91)
+2.75 (0.89)
+2.83 (0.98)
+0.002
+PM 2.5 atmospheric particulate matter with a kinetic diameter less than or equal to 2.5 micrometers, SO 4 2− sulfate, NO 3 −nitrate, NH 4 + ammonium, OM organic matter, BC black carbonAge, BMI and environmental factors are presented as mean ± standard deviation; other variables are presented as numbers (percentages)
+Fig. 1
+Spatial distribution of annual mean concentrations of PM
+2.5
+and its chemical components.
+A
+PM
+2.5
+.
+B
+SO
+4
+2−
+.
+C
+NO
+3
+−
+.
+D
+NH
+4
++
+.
+E
+OM.
+F
+BC
+Table
+2
+presents the associations between air pollutants and heart disease risk. Through three progressively adjusted Cox proportional hazards models, all studied air pollutants were significantly associated with heart disease risk (
+p
+< 0.001). In Model 3, each 1 µg/m³ increase in PM
+2.5
+concentration was associated with a 2.7% increase in heart disease risk (HR = 1.027, 95% CI: 1.022–1.032). Other pollutants showed more pronounced risk effects: SO₄²⁻ (HR = 1.121, 95% CI: 1.095–1.147), NO₃⁻ (HR = 1.058, 95% CI: 1.043–1.074), NH₄⁺ (HR = 1.121, 95% CI: 1.093–1.149), and OM (HR = 1.127, 95% CI: 1.106–1.148) were all associated with increased heart disease risk. BC exposure had the largest impact on heart disease risk, with each 1 µg/m³ increase associated with 38.1% increase in risk (HR = 1.381, 95% CI: 1.266–1.506). Results based on the WQS model indicated a positive correlation between environmental exposure mixtures and heart disease risk (HR = 1.055, 95% CI: 1.019–1.092,
+p
+= 0.003). Among all exposures, NO₃⁻ contributed the largest weight (79.9%), while others contributed less (Fig.
+2
+A). Figure
+2
+B further illustrates the dose-response relationship between the WQS index and heart disease risk. As the WQS index increased, heart disease risk showed a significant linear increasing trend.
+Table 2. Associations between PM2.5, SO42−, NO3−, NH4+, OM, BC and Heart disease
+Exposure
+Model 1
+Model 2
+Model 3
+HR (95% CI)
+p-value
+HR (95% CI)
+p-value
+HR (95% CI)
+p-value
+PM2.5
+1.032 (1.028, 1.036)
+< 0.001
+1.033 (1.029, 1.037)
+< 0.001
+1.027 (1.022, 1.032)
+< 0.001
+SO42−
+1.155 (1.131, 1.180)
+< 0.001
+1.162 (1.138, 1.186)
+< 0.001
+1.121 (1.095, 1.147)
+< 0.001
+NO3−
+1.084 (1.069, 1.098)
+< 0.001
+1.087 (1.073, 1.101)
+< 0.001
+1.058 (1.043, 1.074)
+< 0.001
+NH4+
+1.160 (1.135, 1.186)
+< 0.001
+1.167 (1.141, 1.193)
+< 0.001
+1.121 (1.093, 1.149)
+< 0.001
+OM
+1.151 (1.131, 1.170)
+< 0.001
+1.157 (1.137, 1.177)
+< 0.001
+1.127 (1.106, 1.148)
+< 0.001
+BC
+1.557 (1.432, 1.693)
+< 0.001
+1.591 (1.463, 1.732)
+< 0.001
+1.381 (1.266, 1.506)
+< 0.001
+PM2.5atmospheric particulate matter with a kinetic diameter less than or equal to 2.5 micrometers, SO42− sulfate, NO3− nitrate, NH4+ ammonium, OM organic matter, BC black carbon, HR hazard ratio, CI confidence interval. All hazard ratios are expressed per 1 µg/m³ increase in pollutant concentrationModel 1, crude model;Model 2, adjusted for age, gender;Model 3, adjusted for age, gender, BMl, marital status, Retirement status, residence, education level, geographic location, sleep duration, smoking and drinking
+Fig. 2
+Results from weighted quantile sum (WQS) regression analysis for heart disease risk.
+A
+Mean weights of PM
+2.5
+chemical components in the WQS index.
+B
+Dose-response relationship between WQS index and heart disease risk. Models were adjusted for age, gender, BMI, marital status, retirement status, residence, education level, geographic location, sleep duration, smoking status, and alcohol consumption
+Figure
+3
+illustrates the dose-response relationships between PM
+2.5
+and its chemical components and heart disease risk. All 6 pollutants showed overall associations (P for overall < 0.001), with heart-disease hazard ratios increasing monotonically with concentration. All 5 components also showed nonlinear associations (P for nonlinear < 0.001). For every pollutant the hazard ratio rose increasingly steeply, with the risk becoming statistically significant above approximately 40.48 µg/m³ for PM
+2.5
+and 1.88 µg/m³ for BC.
+Fig. 3
+Dose-response relationships between PM
+2.5
+and its chemical components and heart disease incidence. Models were adjusted for age, gender, BMI, marital status, retirement status, residence, education level, geographic location, sleep duration, smoking status, and alcohol consumption
+Table
+3
+and Table S3 present the results of subgroup analyses for PM
+2.5
+and its chemical components with heart disease risk. Geographic location was the most consistent effect modifier, with significant interactions observed for PM
+2.5
+components (p for interaction < 0.001) and higher risk estimates among southern than northern residents (for PM
+2.5
+, HR = 1.054, 95% CI: 1.046–1.062 vs. HR = 1.017, 95% CI: 1.011–1.022). BMI also modified the associations with SO₄²⁻, NH₄⁺, OM and BC (p for interaction < 0.05). Associations were strongest among overweight individuals, with the largest estimate observed for BC (HR = 1.872, 95% CI: 1.374–2.371). In addition, residence (
+p
+= 0.002) and smoking status (
+p
+= 0.045) modified the BC association only, which was stronger among rural residents and among smokers. In contrast, age, gender, marital status, and drinking status did not show statistically significant interactions for any pollutant (p for interaction > 0.05).
+Table 3. Stratification analysis for the associations between PM2.5, SO42−, NO3− and Heart disease
+Subgroup
+PM2.5
+SO42−
+NO3−
+HR (95%CI)
+p-int
+HR (95%CI)
+p-int
+HR (95%CI)
+p-int
+Age, years
+0.242
+0.692
+0.447
+< 65
+1.025 (1.018, 1.031)
+1.101 (1.068, 1.136)
+1.051 (1.030, 1.073)
+≥ 65
+1.028 (1.021, 1.035)
+1.137 (1.099, 1.176)
+1.063 (1.041, 1.086)
+BMI (kg/m2)
+0.119
+0.041
+0.050
+Under
+1.021 (1.014, 1.028)
+1.083 (1.048, 1.121)
+1.037 (1.014, 1.060)
+Normal
+1.032 (1.025, 1.039)
+1.149 (1.112, 1.187)
+1.074 (1.051, 1.097)
+Over
+1.046 (1.023, 1.069)
+1.250 (1.124, 1.389)
+1.140 (1.064, 1.222)
+Gender
+0.312
+0.566
+0.337
+Female
+1.028 (1.022, 1.034)
+1.124 (1.092, 1.158)
+1.064 (1.043, 1.085)
+Male
+1.025 (1.018, 1.033)
+1.118 (1.078, 1.159)
+1.052 (1.028, 1.077)
+Marital status
+0.422
+0.704
+0.746
+Others
+1.033 (1.022, 1.045)
+1.135 (1.073, 1.200)
+1.069 (1.031, 1.108)
+Married
+1.026 (1.020, 1.031)
+1.118 (1.090, 1.146)
+1.056 (1.039, 1.073)
+Residence
+0.248
+0.586
+0.770
+Urban
+1.026 (1.018, 1.033)
+1.117 (1.077, 1.158)
+1.050 (1.025, 1.075)
+Rural
+1.030 (1.024, 1.036)
+1.134 (1.101, 1.168)
+1.070 (1.050, 1.091)
+Geographic location
+< 0.001
+< 0.001
+< 0.001
+South
+1.054 (1.046, 1.062)
+1.306 (1.256, 1.358)
+1.138 (1.112, 1.165)
+North
+1.017 (1.011, 1.022)
+1.051 (1.022, 1.080)
+1.015 (0.996, 1.034)
+Smoking
+0.904
+0.807
+0.995
+No
+1.029 (1.024, 1.034)
+1.127 (1.098, 1.156)
+1.063 (1.046, 1.081)
+Yes
+1.020 (1.010, 1.031)
+1.109 (1.055, 1.166)
+1.048 (1.013, 1.083)
+Drinking
+0.136
+0.101
+0.170
+No
+1.025 (1.020, 1.031)
+1.109 (1.079, 1.139)
+1.053 (1.034, 1.071)
+Yes
+1.031 (1.022, 1.040)
+1.149 (1.101, 1.199)
+1.072 (1.042, 1.102)
+PM2.5 atmospheric particulate matter with a kinetic diameter less than or equal to 2.5 micrometers, SO42− sulfate, NO3− nitrate, HR hazard ratio, CI confidence interval, p-int, p for interaction. All hazard ratios are expressed per 1 µg/m³ increase in pollutant concentration; each estimate is from a separate model adjusted as in Model 3
+Figure
+4
+and Table S4 show the PAF of heart disease attributable to PM
+2.5
+and its chemical components. The overall attributable fraction for PM
+2.5
+was 2.63% (95% CI: 2.18%-3.08%). Among the individual components, BC had the highest attributable fraction (27.57%, 95% CI: 21.01%-33.59%), the other components (SO₄²⁻, OM, NH₄⁺) had broadly similar attributable fractions of around 11%, and NO₃⁻ was relatively lower (5.51%, 95% CI: 4.10%-6.91%) (Table S4). Consistent with the interaction analyses, attributable fractions for PM
+2.5
+and its components were generally higher among southern residents, overweight individuals, and rural residents than their respective counterparts, with this pattern most pronounced for BC.
+Fig. 4
+The Population Attributable Fraction (PAF) of heart disease attributable to PM
+2.5
+and its chemical components
+Sensitivity analysis showed that the associations between PM
+2.5
+and its inorganic chemical components and heart disease incidence risk remained largely stable across alternative covariate specifications, whether four covariates for chronic diseases and physical activity were additionally included, or geographic region or drinking status were separately excluded from the fully adjusted model (Table S5). Furthermore, we conducted a nested case-control study including 1,373 incident heart disease cases and matched 4,107 participants without heart disease as controls at a ratio of 1:3. Of these, 1,369 cases (99.7%) were successfully matched, while 4 cases with high-risk propensity scores (older age, retirement, and severe obesity) could not be matched within the caliper and were excluded from this analysis. Results were generally consistent with those of the main model (Table S6). Meanwhile, multivariate logistic regression model analysis results were smaller but still showed positive correlations (Table S6). Associations of all 6 exposures with incident heart disease remained consistent in direction with the main model and statistically significant across LOCF imputation (
+n
+= 8,811; 1,516 cases), complete-case analysis (
+n
+= 4,993; 319 cases), exclusion of BMI (
+n
+= 13,026; 1,908 cases), and multiple imputation (
+n
+= 14,084; 2,646 cases), supporting the robustness of our findings (Table S7).
+Discussion
+This study explored the association between PM
+2.5
+, its major chemical components, and heart disease risk through a large-scale epidemiological investigation. Our findings revealed significant associations between PM
+2.5
+and its major chemical components with heart disease risk, with the strongest association observed for BC. Geographic region and BMI were identified as significant effect modifiers, with southern residents and overweight individuals showing increased susceptibility to air pollution-related heart disease risks.
+Previous studies from the UK and China have established associations between PM
+2.5
+, its chemical components, and heart disease [
+25
+–
+27
+]. A study of 386,937 UK Biobank participants found that PM
+2.5
+increased coronary heart disease mortality by 108% (HR = 2.08, 95%CI: 1.16–3.75) [
+25
+]. Another study covering four Chinese cohorts observed positive correlations between PM
+2.5
+components and cardiometabolic disease incidence risks. Specifically, the HRs for NO₃⁻, SO₄²⁻, NH₄⁺, OM, and BC were 1.047 (95%CI: 1.033 − 1.062), 1.092 (95%CI: 1.071 − 1.113), 1.089 (95%CI: 1.065 − 1.113), 1.088 (95%CI: 1.071 − 1.104), and 1.054 (95%CI: 1.045 − 1.062), respectively [
+26
+]. Another Chinese study found similar results but did not investigate the effects of PM
+2.5
+component mixtures [
+27
+]. Our study confirms existing literature on PM
+2.5
+associations with heart disease risk while further quantifying the differential impacts of various chemical components. Differences in results may be related to study regions, demographics, pollutant concentrations, and methodologies. We observed the strongest association for BC. BC, primarily originating from incomplete combustion processes such as diesel engine emissions and biomass burning, may adversely affect cardiac health due to its unique physicochemical properties [
+28
+]. This may be relevant to sources such as biomass burning and diesel emissions, although the present design cannot evaluate the effect of interventions on these sources. Additionally, we observed that the PAF of heart disease due to PM
+2.5
+exposure was 2.63%. Under the assumptions required for the PAF, this corresponds to the proportion of cases statistically attributable to PM
+2.5
+in this cohort, and should not be read as the burden reduction achievable through intervention.
+PM
+2.5
+and its chemical components may damage the heart through multiple physiological mechanisms. Fine particles can penetrate the alveolar-capillary barrier, directly entering the blood circulation system and triggering systemic inflammatory responses [
+29
+,
+30
+]. Current consensus suggests that PM
+2.5
+exposure exacerbates oxidative stress and inflammatory responses, increases reactive oxygen species (ROS) generation, leads to endothelial dysfunction and vasoconstriction, subsequently causing blood pressure elevation and accelerating atherosclerosis progression [
+31
+–
+33
+]. Additionally, PM
+2.5
+may activate the autonomic nervous system, altering heart rate variability and increasing arrhythmia risk [
+34
+,
+35
+]. Black carbon, as the most significant exposure factor, with its special carbon-based structure, may more easily penetrate biological barriers, exerting direct toxic effects on cardiomyocytes while altering DNA methylation, thereby increasing the risk of heart attacks [
+36
+,
+37
+]. Consistent with this, in vitro studies show that carbon black and diesel exhaust particles generate reactive oxygen species, up-regulate endothelial cell-adhesion molecules, and promote endothelial dysfunction (an early step in atherogenesis), thereby providing a coherent toxicological basis for the particularly strong association observed for BC in the present study. These mechanisms collectively explain why exposure to PM
+2.5
+and its components exhibits significant dose-response relationships with heart disease risk.
+In our subgroup analyses, geographic location and BMI were the principal effect modifiers in the relationship between PM
+2.5
+exposure and heart disease risk. Although age was not a statistically significant effect modifier, associations were numerically stronger among individuals aged ≥ 65 years for PM2.5 and its components, consistent with the greater cardiovascular vulnerability and declining immune function of older adults [
+38
+–
+40
+]. Regarding geographic location, southern residents generally had higher heart disease risks from PM
+2.5
+exposure compared to northern residents, possibly due to higher PM
+2.5
+penetration rates in southern residences and more frequent window ventilation in hot, humid weather, increasing indoor pollutant concentrations and exposure rates [
+41
+,
+42
+]. BMI also modified the associations for most components, with overweight individuals showing the greatest sensitivity, consistent with previous evidence reporting stronger PM
+2.5
+–cardiovascular associations among individuals with higher BMI [
+43
+]. Excess adiposity is accompanied by chronic low-grade systemic inflammation, oxidative stress, and endothelial dysfunction, which may amplify the cardiovascular response to particulate exposure [
+44
+]. Rural residents exhibited stronger associations for BC specifically, consistent with greater BC exposure from residential biomass and coal combustion in rural China [
+45
+,
+46
+]. Stronger associations among smokers are consistent with some previous reports of PM
+2.5
+–smoking interaction for cardiovascular outcomes [
+47
+].These explanations remain speculative, however, as residual confounding by unmeasured socioeconomic or dietary factors that may co-vary with region, and body weight cannot be ruled out.
+This study has several limitations. First, PM
+2.5
+and its component exposures were derived from fixed monitoring stations and model predictions, which may not fully capture individual-level exposure. Moreover, address-based assignments reflect ambient outdoor concentrations rather than actual inhaled dose. Residential relocation, indoor/outdoor time and ventilation, household solid fuel use, occupational exposure, and air conditioning use could contribute to exposure misclassification [
+48
+,
+49
+]. Consistent with prior CHARLS-based research reporting limited residential mobility among Chinese older adults [
+50
+], such misclassification is likely non-differential and would tend to attenuate rather than exaggerate the observed associations. Additionally, exposure was characterized as a one-year average preceding each event; cumulative or multi-year lag structures were not examined and may yield different effect estimates in future work. Second, because outcomes were based on self-reported physician diagnoses rather than medical records, some misclassification is unavoidable. However, this approach is widely used in large cohorts including CHARLS and the UK Biobank [
+51
+,
+52
+], and any misclassification is likely non-differential with respect to pollution exposure, biasing hazard ratios toward the null. Future studies with linked clinical records would strengthen causal inference. Third, although this study considered multiple effect modifiers, other unidentified factors may exist, such as information related to indoor air pollution. Residual confounding by socioeconomic position, health behaviors, clinical characteristics, and lifestyle factors in particular cannot be excluded. Fourth, exposure assessment in this study was limited to five major inorganic PM
+2.5
+constituents. Other chemical species, such as trace metals and additional organic components, were not available from the data source used for exposure assessment and could therefore not be obtained for individual evaluation or incorporation into the WQS mixture index, which may limit the extent to which our findings characterize the full chemical composition of PM
+2.5
+. Fifth, the heart disease outcome in this study was a single, self-reported composite measure that does not distinguish among myocardial infarction, coronary heart disease, angina, congestive heart failure, and other cardiac conditions, which may differ in etiology and their relationship with air pollution exposure. CHARLS does not collect disease-subtype-specific diagnostic information, precluding disaggregated analysis. Pooling these conditions may have attenuated or masked component-specific associations, and future studies with cause-specific diagnostic data are warranted. Sixth, the analytical sample required complete data on covariates. Effect estimates were attenuated when no imputation was applied, and selection bias cannot be excluded if missingness is related to the outcome. Given the observational design and the exposure misclassification, outcome heterogeneity, and residual confounding discussed above, causality cannot be established. Our findings should be interpreted as associations rather than causal effects.
+Nevertheless, this study provides important evidence for understanding the association between PM
+2.5
+chemical components and heart disease risk, and further evaluates the effects of PM
+2.5
+chemical component mixtures using the WQS model. Furthermore, this study is based on a nationwide cohort covering multiple cities, although the analytical sample retained approximately one third of the individuals ever surveyed, which may limit generalizability. The estimated 2.63% population attributable fraction should be interpreted as an association-based projection rather than a causal estimate of achievable disease burden reduction. Future research should explore the health effect mechanisms of PM
+2.5
+components and their impacts on physiological mechanisms in greater depth.
+Conclusion
+Our large-scale epidemiological investigation found that PM
+2.5
+and all its major chemical components were significantly associated with heart disease incidence risk, though the magnitude of impact varied markedly across components. BC showed the strongest association with heart disease risk, while NO₃⁻ had the greatest contribution weight in pollutant mixtures. Additionally, PM
+2.5
+and all its chemical components exhibited significant non-linear dose-response relationships with heart disease risk. Geographic region and BMI were identified as important effect modifiers, with southern residents and overweight individuals showing increased stronger associations to air pollution-related heart disease risks. These findings suggest that the chemical composition of PM
+2.5
+, and not only its total mass concentration, may warrant attention in air quality management, rather than solely focusing on total PM
+2.5
+mass concentration. Furthermore, personalized health protection strategies for high-risk populations warrant greater attention. As an observational study, these associations should not be interpreted as causal, given potential residual confounding, non-differential exposure misclassification, and the composite nature of the heart disease outcome.
+Supplementary Information
+Supplementary Material 1.

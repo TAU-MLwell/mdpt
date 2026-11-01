@@ -1,0 +1,403 @@
+Introduction
+Cognitive impairment is a common clinical manifestation of cerebral small vessel disease (SVD), yet it is not fully explained by conventional MRI markers, including white matter hyperintensities (WMH), lacunes, enlarged perivascular spaces (EPVS), and cerebral microbleeds (CMBs) [
+1
+,
+2
+]. This discrepancy has prompted increasing interest in more subtle forms of vascular brain injury that may be ignored on routine imaging but remain clinically relevant [
+2
+,
+3
+]. Cortical cerebral microinfarcts (CMIs) are small ischemic lesions restricted to the cerebral cortex and have emerged as important imaging markers of SVD [
+4
+,
+5
+]. Although often subtle and challenging to detect in vivo, CMIs have been associated with worse cognitive performance and increased dementia risk in different populations [
+4
+,
+[6]
+,
+[7]
+,
+[8]
+]. However, the mechanisms linking CMIs to cognitive impairment remain incompletely understood.
+One hypothesis is that CMI-related tissue damage is not confined to the small lesion core, but may extend to perilesional tissue and more widely distributed brain regions [
+4
+,
+5
+]. Supporting this, our recent study showed that CMIs were associated with subcortical microstructural injury along connected white matter tracts [
+9
+]. Other studies have also linked CMIs to perilesional cortical thinning, white matter injury, and disrupted structural connectivity, suggesting that CMIs may induce network-level injury across the brain and thereby contribute to cognitive impairment [
+[10]
+,
+[11]
+,
+[12]
+,
+[13]
+].
+The thalamus may be a critical structure in this process. As a central hub with extensive fiber connections to cortical regions, it supports cognitive processing and could be vulnerable to CMI-related tissue damage [
+14
+]. In SVD, thalamic structural alterations have been associated with cognitive performance, with distinct thalamic subregions showing domain-specific relevance to cognitive impairment [
+15
+]. Experimental work in mice further supports the biological plausibility of this pathway by showing that cortical infarction can induce secondary neuroinflammatory and apoptotic changes in the thalamus, accompanied by cognitive decline [
+16
+]. Yet, in vivo evidence linking CMIs to thalamic structural alterations and cognitive impairment in patients with SVD remains limited.
+Therefore, we aimed to examine the associations among CMI burden, thalamic structure, and cognitive impairment in patients with SVD. We hypothesized that higher CMI count would be associated with thalamic atrophy and worse cognitive performance, independently of conventional SVD imaging markers. We further hypothesized that CMI burden would show a statistical indirect association with cognitive impairment through thalamic volume.
+Methods
+Study population
+Participants with SVD were consecutively recruited from among inpatients admitted to the Department of Neurology, the First Affiliated Hospital of Sun Yat-sen University, between December 2018 and July 2023. Detailed study procedures have been described previously [
+17
+,
+18
+]. Inclusion criteria were as follows: (1) age between 50 and 80 years; and (2) presence of at least two of the following MRI markers of SVD: WMH with Fazekas score≥2; at least one lacune; at least one CMB; or ≥10 EPVS in the basal ganglia or centrum semiovale [
+19
+]. The study was approved by the institutional ethics committee (Approval No. 2018109), and written informed consent was obtained from all participants.
+Clinical assessment
+Demographic characteristics and vascular risk factors, including hypertension, diabetes mellitus, hyperlipidemia, and smoking status, were collected using standardized questionnaires. A cumulative vascular risk factor score (range 0–4) was calculated to reflect overall vascular burden [
+20
+]. Global cognitive function was assessed using the Mini-Mental State Examination (MMSE) [
+21
+]. All assessments were performed by a trained examiner who was blinded to neuroimaging findings to minimize assessment bias.
+MRI acquisition
+All participants underwent MRI scanning on a 3.0-T scanner (GE Healthcare) using a standard head coil. The imaging protocol included T1-weighted (T1W) imaging (0.5 mm isotropic resolution), T2-weighted (T2W) imaging (0.5 × 0.5 × 5.5 mm), fluid-attenuated inversion recovery (FLAIR) imaging (0.5 × 0.5 × 5.5 mm), and susceptibility-weighted imaging (SWI) (0.5 × 0.5 × 1.0 mm). Detailed acquisition parameters have been reported previously [
+17
+,
+18
+].
+Identification of cortical cerebral microinfarcts
+CMIs were identified and rated according to the STRIVE-2 (Standards for Reporting Vascular Changes on Neuroimaging 2) criteria [
+1
+,
+4
+]. CMIs were visually rated primarily on T1-weighted images by a trained primary rater blinded to clinical information and other imaging assessments. Uncertain lesions were reviewed in consensus with an experienced neurologist (Supplementary Fig. S1). Candidate lesions were defined as small cortical hypointense lesions <4 mm in diameter that were strictly confined to the cortical ribbon. T2-weighted and FLAIR images were used as complementary references, on which candidate CMIs appeared hyperintense or isointense [
+9
+,
+22
+]. Lesions were required to be distinct from perivascular spaces, cortical microbleeds, and imaging artifacts. For each participant, both CMI presence (any vs none) and total CMI count were recorded. Inter-rater reliability was assessed in a subset of 20 participants (15.0% of the cohort) independently rated by a second trained rater, whose ratings were compared with the corresponding ratings of the primary rater; the second rater was blinded to the primary rater’s ratings. Intra-rater reliability was assessed in a separate subset of 20 participants (15.0% of the cohort) that was re-rated by the primary rater approximately 5 months after the initial rating, while blinded to the initial ratings.
+Assessment of SVD MRI markers
+WMH were segmented from FLAIR and T1-weighted images using LST-AI (
+https://github.com/CompImg/LST-AI
+), a deep learning-based toolbox [
+23
+,
+24
+]. WMH volumes were adjusted for intracranial volume (ICV) using proportional scaling (raw volume/individual ICV×mean ICV). In addition, WMH severity was visually rated using the Fazekas scale [
+25
+]. Lacunes and CMBs were identified visually on T1-weighted/FLAIR images and SWI, respectively. EPVS were visually rated and defined as ≥10 enlarged perivascular spaces on a single slice in the basal ganglia or centrum semiovale. Thalamic lacunes were distinguished from enlarged perivascular spaces according to the STRIVE-2 criteria, with classification based primarily on the high-resolution T1-weighted images and consideration of lesion size, shape, and anatomical characteristics. T2-weighted and FLAIR images were used as complementary references. All participants classified as having thalamic lacunes were reviewed by an experienced senior investigator during the original rating process, and any discrepancies were resolved by consensus.
+Thalamic segmentation
+T1-weighted images were processed with FreeSurfer v8.2.0 to obtain volumes of the total thalamus and thalamic subregions [
+26
+]. Thalamic subregions were segmented using the “mri_histo_atlas_segment_fireants” function implemented in FreeSurfer, which applies the NextBrain histology-informed probabilistic atlas for high-resolution Bayesian brain segmentation. This method segments approximately 300 regions of interest per hemisphere and provides regional volume estimates. A total of 54 thalamic subregions were extracted. Considering the established anatomical organization of the thalamus, these subregions were further reorganized into seven thalamic nuclear groups: anterior, lateral, ventral, intralaminar, medial, posterior, and reticular nuclei (Supplementary Table S1) [
+27
+]. The volumes of the total thalamus and the seven thalamic nuclear groups were adjusted for ICV using proportional scaling (raw volume/individual ICV × mean ICV).
+Statistical analysis
+Continuous variables are presented as mean ± standard deviation or median (interquartile range), and categorical variables as counts (percentages). Baseline characteristics were compared between the CMI-present and CMI-absent groups using Wilcoxon rank-sum tests or Fisher’s exact tests, as appropriate. The exposure of interest in subsequent analyses was CMI burden, assessed using both CMI presence and CMI count. CMI count was used as the primary measure, whereas CMI presence was examined as a complementary binary measure. The two measures were analyzed separately. Inter- and intra-rater reliabilities for CMI presence were assessed using percentage agreement and Cohen’s κ, whereas those for CMI count were assessed using exact agreement and an absolute-agreement, single-measure intraclass correlation coefficient (ICC).
+Prior to analysis, covariate selection was guided by a directed acyclic graph (DAG; Supplementary Fig. S2). In the DAG, CMI burden was specified as the exposure, whereas conventional SVD MRI markers, thalamic volumes, and cognitive scores were specified as outcomes in separate analytic settings. The conventional SVD MRI markers included WMH volume, lacunes, CMBs, and EPVS. Age, sex, vascular risk factor score, educational level, and conventional SVD MRI markers were considered potential confounders because they may influence both CMI burden and the outcomes. Accordingly, primary models were adjusted for the minimally sufficient set of covariates identified from the DAG. WMH volumes were additionally log-transformed to reduce skewness and better satisfy model assumptions.
+We first examined the associations between CMI burden and conventional SVD MRI markers. Linear regression was used for WMH volume, whereas logistic regression was used for binary MRI markers, including CMBs, EPVS, and lacunes. Models were adjusted for age, sex, and vascular risk factor score.
+We then examined the association between CMI burden and cognitive function, with MMSE score as the outcome. Model 1 was adjusted for age, sex, vascular risk factor score, and educational level; Model 2 was additionally adjusted for conventional SVD MRI markers.
+Next, we examined the associations between CMI burden and thalamic volumes using linear regression. Outcomes included total thalamic volume and volumes of seven thalamic nuclear groups. Model 1 was adjusted for age, sex, and vascular risk factor score, and Model 2 was additionally adjusted for conventional SVD MRI markers.
+Exploratory statistical mediation analysis was performed to examine the indirect association between CMI count and cognitive performance through intralaminar thalamic volume. Intralaminar thalamic volume was selected as the candidate mediator because it showed significant associations with CMI count in the preceding analyses. The mediation model was adjusted for age, sex, educational level, vascular risk factor score, and conventional SVD MRI markers, consistent with the fully adjusted cognitive model. The mediation model was implemented using the “mediation” package in R, with 5000 nonparametric bootstrap resamples used to estimate statistical significance.
+For all regression models, multicollinearity was assessed using variance inflation factors (VIFs), with VIF>10 indicating strong multicollinearity. In addition, the outliers with a Cook’s distance four times greater than the group mean were excluded to prevent potential outlier bias [
+28
+].
+All statistical analyses were conducted using R (version 4.1.0). All tests were two-sided, and p<0.05 was considered statistically significant. Multiple comparisons were corrected using the Benjamini-Hochberg false discovery rate (FDR) method.
+Sensitivity analysis
+First, to examine potential non-linearity in the associations identified in the primary analyses, we used generalized additive models to assess the relationships between CMI count and WMH volume, MMSE score, and intralaminar thalamic volume. Models included the same covariates as the corresponding linear regression models. An effective degree of freedom (EDF) close to 1 was interpreted as indicating an approximately linear association.
+Second, to assess whether the observed findings were driven by SVD lesions located in the thalamus, particularly thalamic lacunes, we repeated the regression analyses examining the associations of CMI count with WMH volume, MMSE score, and intralaminar thalamic volume, as well as the exploratory statistical mediation analysis, after excluding participants with such lesions.
+Results
+A total of 133 SVD patients (median age, 64 years [IQR, 55–69]; 66% male) were included, of whom 65 (48.9%) had CMIs and 28 (21%) had multiple CMIs (Table S2). The spatial distribution of MRI-visible CMIs was presented in
+Fig. 1
+. Compared with patients without CMIs, those with CMIs were significantly older (median age, 66 vs. 63 years) and had lower MMSE scores (median, 26 vs. 27) (
+Table 1
+). Total and subregional thalamic volumes stratified by CMI presence are shown in Table S2. Inter-rater agreement for CMI presence was 90% (κ=0.80), while exact agreement for CMI count was 75% with an ICC of 0.93. Intra-rater agreement for CMI presence was 90% (κ=0.79), while exact agreement for CMI count was 90% with an ICC of 0.90.
+Fig. 1
+Spatial distribution of MRI-visible cortical microinfarcts.
+For visualization, lesion masks delineated in native T1 space were transformed into MNI152 space using a combination of linear and nonlinear registration. Lesion centroids were then calculated in MNI152 space and projected onto the ICBM152 surface by assigning each centroid to the nearest surface mesh vertex.
+Table 1. Baseline characteristics according to CMI presence.
+CMI absent (n=68)
+CMI present (n=65)
+p value
+Baseline demographics
+Age, years, median (IQR)
+63 (54, 67)
+66 (56, 72)
+0.044*
+Male sex, n (%)
+44 (64.7%)
+44 (67.7%)
+0.716
+Educational level, median (IQR)
+4 (3, 5)
+3 (3, 5)
+0.781
+Vascular risk factors
+Hypertension, n (%)
+50 (73.5%)
+43 (66.2%)
+0.350
+Hyperlipidemia, n (%)
+6 (8.8%)
+4 (6.3%)
+0.757
+Diabetes mellitus, n (%)
+24 (35.8%)
+19 (29.2%)
+0.419
+Smoking, n (%)
+56 (82.4%)
+51 (78.5%)
+0.572
+Vascular risk factor score, median (IQR)
+2 (1, 3)
+2 (1, 2)
+0.459
+SVD MRI markers
+WMH Fazekas score≥2, n (%)
+35 (51.5%)
+33 (50.8%)
+0.936
+Lacunes≥1, n (%)
+62 (91.2%)
+57 (87.7%)
+0.543
+CMBs≥1, n (%)
+36 (52.9%)
+40 (62.5%)
+0.267
+EPVS≥10, n (%)
+22 (32.4%)
+25 (38.5%)
+0.359
+ICV-adjusted WMH volume, mL,median (IQR)
+6.87 (1.37, 25.37)
+12.67 (2.44, 32.50)
+0.082
+Cognitive function
+MMSE score, median (IQR)
+27 (26, 29)
+26 (23, 28)
+<0.001*
+Educational level was assessed using a 7-point rating scale, with higher scores indicating higher educational attainment. CMI indicates cortical cerebral microinfarct; SVD, cerebral small vessel disease; WMH, white matter hyperintensity; CMBs, cerebral microbleeds; EPVS, enlarged perivascular spaces; and MMSE, Mini-Mental State Examination. *p < 0.05.
+Associations between CMI burden and conventional SVD imaging markers
+After adjustment for age, sex, and vascular risk factor score, higher CMI count was associated with greater WMH volume (standardized β=0.307, p=0.011), but not with CMBs (OR=1.53, p=0.068), EPVS (OR=0.77, p=0.295), or lacunes (OR=0.36, p=0.520) (
+Fig. 2
+; Table S3). CMI presence was not significantly associated with any conventional SVD MRI marker using the same covariate adjustment (Table S3).
+Fig. 2
+Associations of CMI count with WMH volume.
+CMI count was standardized per SD. Lines indicate adjusted estimates, and shaded areas indicate 95% CIs. Models were adjusted for age, sex, and vascular risk factor score. CMI indicates cortical cerebral microinfarct; and WMH, white matter hyperintensity.
+Associations between CMI burden and cognitive performance
+Higher CMI count was associated with lower MMSE scores after adjustment for age, sex, vascular risk factor score, and educational level in Model 1 (standardized β=−1.174, 95% CI −1.600 to −0.748;
+p
+< 0.001) and remained significant after additional adjustment for conventional SVD MRI markers in Model 2 (standardized β=−1.190, 95% CI −1.607 to −0.774;
+p
+< 0.001) (
+Fig. 3
+; Table S4). CMI presence showed similar associations with lower MMSE scores in both models (Table S4).
+Fig. 3
+Associations of CMI count with MMSE scores.
+Model 1 was adjusted for age, sex, educational level, and vascular risk factor score; Model 2 was additionally adjusted for the conventional SVD MRI markers. Lines indicate adjusted estimates, and shaded areas indicate 95% CIs. CMI indicates cortical cerebral microinfarct; SVD, cerebral small vessel disease; and MMSE, Mini-Mental State Examination.
+Associations between CMI burden and thalamic subregion volumes
+Higher CMI count was associated with lower intralaminar thalamic volume after adjustment for age, sex, and vascular risk factor score in Model 1 (standardized β=−0.030, 95% CI −0.048 to −0.011; FDR-adjusted p=0.015), and this association remained significant after additional adjustment for conventional SVD MRI markers in Model 2 (standardized β=−0.027, 95% CI −0.046 to −0.008; FDR-adjusted
+p
+= 0.045). No significant associations were observed for total thalamic volume or the volumes of other thalamic subregions after correction for multiple comparisons (
+Table 2
+;
+Fig. 4
+). Analyses using CMI presence showed a similar pattern, with CMI presence associated with lower intralaminar thalamic volume (standardized β=−0.057, 95% CI −0.094 to −0.019; FDR-adjusted p=0.024), but not with total thalamic volume or the volumes of other thalamic subregions (Table S5).
+Table 2. Associations of CMI count with thalamic volumes.
+β (95% CI)
+p value
+FDR-adjustedp value
+Total thalamic volume
+-0.021 (-0.163, 0.121)
+0.771
+Seven thalamic subregion volumes
+Anterior
+-0.001 (-0.012, 0.010)
+0.881
+0.881
+Lateral
+-0.004 (-0.010, 0.002)
+0.216
+0.754
+Ventral
+-0.027 (-0.101, 0.047)
+0.471
+0.824
+Intralaminar
+-0.030 (-0.048, -0.011)
+0.002*
+0.015*
+Medial
+-0.020 (-0.096, 0.057)
+0.618
+0.866
+Posterior
+0.009 (-0.069, 0.086)
+0.824
+0.881
+Reticular
+-0.005 (-0.017, 0.007)
+0.378
+0.824
+Models were adjusted for age, sex, and vascular risk factor score. CMI count was standardized per SD. FDR correction was applied across the 7 thalamic subregions. CMI indicates cortical cerebral microinfarct; and FDR, false discovery rate. *p < 0.05.
+Fig. 4
+Associations of CMI count with thalamic subregional volumes.
+A, Forest plots for thalamic subregion volumes in Model 1 and Model 2. B and C, Scatter plots for intralaminar thalamic volume in Model 1 and Model 2, respectively. Model 1 was adjusted for age, sex, and vascular risk factor score; Model 2 was additionally adjusted for the conventional SVD MRI markers. Corrected p values indicate FDR-adjusted p values. CMI indicates cortical cerebral microinfarct; ICV, intracranial volume; and FDR, false discovery rate.
+Exploratory statistical mediation analysis linking CMI count, intralaminar thalamic volume, and MMSE scores
+Given the associations of higher CMI count with both lower MMSE scores and lower intralaminar thalamic volume, we performed an exploratory statistical mediation analysis with intralaminar thalamic volume as the mediator and MMSE score as the outcome, adjusting for age, sex, educational level, vascular risk factor score, and conventional SVD MRI markers. The estimated indirect effect was statistically significant (ACME=−0.092, 95% CI −0.216 to −0.006; p=0.038), whereas the estimated direct effect remained significant (ADE=−1.127, 95% CI −1.634 to −0.565;
+p
+< 0.001). Although the b path from intralaminar thalamic volume to MMSE did not reach nominal statistical significance (b=3.753, p=0.066), the 95% bootstrap CI for the indirect effect excluded zero. The estimated indirect effect corresponded to 7.5% of the total statistical association between CMI count and MMSE score (
+Fig. 5
+; Table S6).
+Fig. 5
+Exploratory statistical mediation analysis linking CMI count, intralaminar thalamic volume, and MMSE scores.
+The model was adjusted for age, sex, educational level, vascular risk factor score, and the conventional SVD MRI markers. ACME indicates average causal mediation effect; given the cross-sectional design, it was interpreted as a statistical indirect effect rather than a causal effect. CMI indicates cortical cerebral microinfarct; and MMSE, Mini-Mental State Examination.
+Sensitivity analyses
+Given that CMI count was significantly associated with WMH volume, MMSE score, and intralaminar thalamic volume in the preceding analyses, we further examined potential nonlinear associations between CMI count and these outcomes using generalized additive models. The analyses supported approximately linear associations between standardized CMI count and WMH volume (edf=1.00,
+p
+= 0.011), MMSE score (edf=1.00,
+p
+< 0.001), and intralaminar thalamic volume (edf=1.00,
+p
+= 0.006), with no evidence of non-linearity (
+Fig. 6
+; Table S7).
+Fig. 6
+Generalized additive model checks for non-linearity across primary outcomes.
+WMH volume was adjusted for age, sex, and vascular risk factor score. MMSE score was adjusted for age, sex, educational level, vascular risk factor score, and conventional SVD MRI markers. Intralaminar thalamic volume was adjusted for age, sex, vascular risk factor score, and conventional SVD MRI markers. Effective degrees of freedom were 1 for all models, supporting approximately linear associations. Shaded areas indicate 95% CIs. CMI indicates cortical cerebral microinfarct; WMH, white matter hyperintensity; SVD, cerebral small vessel disease; and MMSE, Mini-Mental State Examination.
+We identified 25 participants with thalamic lacunes. After excluding these participants, a total of 108 patients with SVD were included in the analysis. In this restricted sample, CMI count remained significantly associated with lower MMSE scores after adjustment for age, sex, educational level, and vascular risk factor score (standardized β=−1.144, 95% CI −1.629 to −0.659;
+p
+< 0.001), and this association remained significant after additional adjustment for conventional SVD MRI markers (standardized β=−1.260, 95% CI −1.735 to −0.784;
+p
+< 0.001). In addition, CMI count was nominally associated with lower intralaminar thalamic volume after adjustment for age, sex, and vascular risk factor score (standardized β=−0.023, 95% CI −0.043 to −0.002;
+p
+= 0.032), and this association remained nominally significant after additional adjustment for conventional SVD MRI markers (standardized β=−0.025, 95% CI −0.046 to −0.003;
+p
+= 0.027). By contrast, CMI count was no longer significantly associated with WMH volume after adjustment for age, sex, and vascular risk factor score (standardized β=0.163, 95% CI −0.099 to 0.424;
+p
+= 0.226). The exploratory statistical mediation analysis showed that the estimated indirect association through intralaminar thalamic volume was no longer statistically significant (ACME=−0.054, 95% CI −0.209 to 0.026;
+p
+= 0.210), whereas the estimated direct effect remained significant (ADE=−1.212;
+p
+< 0.001) (Fig. S3).
+Discussion
+In the present study, we found that higher CMI count was associated with (1) greater WMH volume, (2) lower MMSE performance, and (3) selectively lower intralaminar thalamic volume. In addition, (4) an exploratory statistical mediation analysis identified an indirect association between CMI count and MMSE performance through intralaminar thalamic volume in the full sample; however, this indirect association was no longer statistically significant after excluding participants with thalamic lacunes. Collectively, these findings suggest that CMIs, although often considered clinically silent, may reflect a broader microvascular injury process beyond isolated cortical lesions alone, with the thalamus emerging as a vulnerable network hub associated with both CMI burden and cognitive performance in SVD. The observed indirect association should therefore be considered preliminary and hypothesis-generating.
+Our finding that higher CMI count was associated with lower MMSE scores is consistent with previous pathological and neuroimaging studies showing that CMIs are clinically relevant lesions despite their small size. Autopsy-based studies have linked CMIs to dementia and cognitive decline, and in vivo MRI studies have shown that prevalent and incident CMIs are associated with subsequent cognitive deterioration and dementia risk in clinical cohorts [
+4
+,
+[6]
+,
+[7]
+,
+[8]
+]. Note that our data suggested a relatively high prevalence of MRI-visible CMIs compared with prior reports (23.2% in a memory clinic cohort [
+29
+] and 40.7% in the SVD population of RUN DMC-intense cohort) [
+9
+]. This may reflect the SVD-enriched study population and the use of high-resolution T1-weighted imaging. We also found that CMI count was associated with greater WMH volume, but not with CMBs, EPVS, or lacunes. This finding should be interpreted cautiously. Methodological differences in marker assessment may also have contributed to this pattern, as WMH was analyzed as a continuous volumetric measure, whereas CMBs, EPVS, and lacunes were analyzed as binary markers. Nevertheless, recent longitudinal evidence has linked CMIs to loss of white matter integrity and cognitive dysfunction [
+13
+]. In our cohort, the association between CMI count and MMSE remained significant after additional adjustment for the conventional SVD MRI markers, suggesting that CMI count may provide information complementary to conventional SVD MRI markers, although methodological differences in marker assessment should also be considered.
+Beyond this overlap with WMH burden, the mechanisms linking CMIs to cognition remain incompletely understood. The presence of an MRI-visible CMI may also indicate a broader burden of microscopic cortical infarcts that remain undetected on clinical MRI, which could partly contribute to cortical atrophy and cognitive decline [
+30
+]. Several mechanisms may contribute to the association between CMIs and cognition. CMIs have been linked to perilesional cortical atrophy and broader functional consequences beyond the visible lesion core [
+5
+,
+10
+,
+31
+] as well as to white matter microstructural damage and altered structural network organization [
+[11]
+,
+[12]
+,
+[13]
+]. Recent multimodal MRI evidence further suggests that chronic CMIs may be accompanied by subcortical microstructural abnormalities along connected white matter tracts, supporting the plausibility that CMI-related injury may extend beyond the cortical lesion core [
+9
+]. Accordingly, MRI-visible CMIs may reflect a broader burden of cortical microvascular injury rather than solely the focal effects of individual visible lesions, with cognitive consequences potentially arising from both local cortical injury and broader cortico-subcortical network alterations.
+A key finding of this study was that CMI count was associated with intralaminar thalamic volume, but not with total thalamic volume or other thalamic subregions. This finding suggests that the intralaminar thalamic nuclei may be preferentially involved in CMI-related thalamic structural alterations, rather than reflecting diffuse thalamic volume loss. One possible explanation relates to the spatial distribution of CMIs. As illustrated in
+Fig. 1
+, CMIs were distributed across multiple cortical regions, with relatively greater involvement of frontal, parietal, and temporal areas. The intralaminar thalamic nuclei have broad connections with cortical association networks, particularly fronto-parietal regions, whereas other thalamic subregions may be more closely linked to specific cortical territories through relatively specialized thalamocortical pathways [
+14
+,
+[32]
+,
+[33]
+,
+[34]
+]. On this basis, the intralaminar thalamic nuclei may be more sensitive to distributed cortical injury and reduced cortical input, potentially reflecting CMI-related cortico-thalamic network-level structural alterations. This connectivity-based interpretation is consistent with prior evidence showing that CMIs may be associated with subcortical tissue damage along fibers connected to the lesion [
+9
+], and that focal vascular injury outside the thalamus may be followed by remote thalamic structural changes related to the connectivity patterns between thalamic nuclei and cortical or deep brain regions [
+35
+]. Nevertheless, because we did not formally include thalamocortical connectivity in the present analysis and lacked longitudinal data, this interpretation should be regarded as hypothesis-generating rather than as a conclusion supporting a strictly one-way pathway from CMIs to thalamic atrophy. Shared vascular pathology may contribute to both cortical CMIs and thalamic structural changes, and thalamic volume reduction may also be related to cortical atrophy or reduced afferent input from connected cortical regions. In addition, the absence of significant associations in other thalamic subregions should not be interpreted as evidence that these regions are unaffected, because smaller effect sizes, limited statistical power, or greater measurement variability in small subregional volumes may also have contributed to the null findings.
+Our findings also highlight the value of anatomically refined thalamic segmentation. Total thalamic volume was not significantly associated with CMI count, whereas the intralaminar nuclear group showed a consistent association across the primary adjusted models. This discrepancy suggests that global volumetric measures may dilute regionally specific associations, particularly when relevant structures are small and functionally specialized. By using a histology-informed thalamic atlas and reorganizing fine-grained labels into anatomically defined nuclear groups, our analysis may have improved sensitivity to detect subregional thalamic alterations [
+26
+,
+27
+].
+Exploratory statistical mediation analysis identified an indirect association between CMI count and MMSE performance through intralaminar thalamic volume in the full sample. In the primary analysis, the estimated indirect effect through intralaminar thalamic volume was statistically significant after adjustment for demographic factors, vascular risk factor score, and conventional SVD MRI markers. However, after excluding the 25 participants with thalamic lacunes, this indirect association was no longer statistically significant. The persistent direct association suggests that other mechanisms may also contribute, including local cortical injury and perilesional cortical atrophy [
+5
+,
+10
+], white matter microstructural damage and structural network alterations [
+[11]
+,
+[12]
+,
+[13]
+], and broader brain atrophy or remote cortico-subcortical microstructural alterations [
+9
+,
+29
+]. Accordingly, the observed indirect association should be regarded as preliminary and hypothesis-generating rather than evidence of a causal mediating pathway.
+Sensitivity analyses provided additional context. First, we examined potential non-linear associations between CMI count and WMH volume, MMSE score, and intralaminar thalamic volume. The results supported approximately linear associations between higher CMI count and greater WMH volume, lower MMSE score, and lower intralaminar thalamic volume within the observed data range. These findings are compatible with a dose-response pattern, suggesting that the impact associated with CMIs may accumulate with increasing CMI burden rather than being explained solely by the presence or absence of CMIs. Notably, 21.1% of patients in our cohort had multiple CMIs (28/133 participants with ≥2 CMIs), supporting the clinical relevance of assessing CMI count rather than using a binary CMI marker. However, because participants with very high CMI counts were relatively uncommon, estimates at the upper end of the CMI distribution should be interpreted with caution.
+Second, to account for the potential confounding effects of thalamic lacunes, we repeated the main analysis while excluding participants with such lesions. In this restricted sample, the association of CMI count with MMSE score remained significant and that with intralaminar thalamic volume remained nominally significant, whereas the corresponding estimated indirect association was no longer statistically significant. These results further support the association between CMI burden and cognitive impairment in SVD. They are also compatible with a connectivity-based interpretation of the association between CMI burden and intralaminar thalamic volume loss, whereby cortical CMIs may be associated with remote intralaminar thalamic atrophy through disruption of cortico-thalamic connections, even in the absence of overt lacunar lesions within the thalamus. This attenuation may partly reflect reduced statistical power after excluding participants with thalamic lacunes. In addition, because thalamic lacunes are part of the broader SVD spectrum, this exclusion may have removed a subset of individuals with relatively greater vascular injury burden. In our cohort, participants with thalamic lacunes showed a tendency toward higher CMI burden, with a higher median CMI count than those without thalamic lacunes [1 (IQR,0–1) vs. 0 (IQR,0–1)]. Excluding these participants may have narrowed the range of CMI severity and thereby attenuated the observed CMI-related effects. Therefore, the present data cannot determine whether the loss of statistical significance primarily reflects reduced statistical power or the influence of co-occurring thalamic lacunar injury. Future studies with larger sample sizes and longitudinal follow-up are required to validate our findings.
+The main strengths of this study include the focus on MRI-visible CMIs in an SVD cohort, the use of high-resolution T1-weighted imaging combined with histology-informed thalamic subregional segmentation, and the integration of conventional SVD MRI markers, exploratory statistical mediation analysis, and non-linearity checks using generalized additive models. The 0.5-mm isotropic T1-weighted images may have improved the reliability of both CMI detection and thalamic subregional volume estimation, which is particularly important for small cortical lesions and anatomically complex thalamic nuclei. The high-resolution T1-weighted acquisition may also partly explain the relatively high prevalence of MRI-visible CMIs in our cohort. Analyzing both CMI count and CMI presence allowed us to evaluate lesion burden and lesion presence in parallel.
+Several limitations should be acknowledged. First, the cross-sectional design precludes causal inference regarding the temporal relationships among CMIs, intralaminar thalamic volume reduction, and cognitive performance. Longitudinal studies are needed to determine whether higher baseline CMI burden or incident CMIs precede progressive thalamic subregional volume loss and cognitive deterioration. Second, MRI-visible CMIs likely underestimate the true pathological burden of cortical microinfarction, particularly for lesions below the resolution of clinical MRI [
+30
+]. A single MRI-detectable CMI may therefore represent a broader burden of microscopic infarcts that remain invisible on routine imaging, and the relationship between MRI-visible CMI count and radiological or clinical injury should be interpreted cautiously. Third, although CMI identification followed STRIVE-2 criteria and was primarily based on 0.5-mm isotropic T1-weighted images, the T2-weighted and FLAIR sequences used relatively thick 5.5-mm slices. This sequence anisotropy may have introduced partial-volume effects and reduced confidence in confirming the signal characteristics of very small candidate CMIs or distinguishing them from small lesion mimics on complementary sequences. Therefore, some degree of CMI misclassification cannot be excluded. Fourth, the etiology of individual CMIs cannot be determined based on MRI appearance alone; CMIs may arise from heterogeneous vascular mechanisms with potentially distinct clinical implications [
+36
+,
+37
+]. Fifth, cognitive function was assessed only using the MMSE, and additional domain-specific neuropsychological measures were not systematically available. The MMSE provides a measure of global cognitive performance but is relatively insensitive to executive dysfunction, slowed processing speed, and attentional deficits that are particularly relevant to SVD and thalamocortical network dysfunction. Reliance on the MMSE may therefore underestimate the extent of CMI-related cognitive dysfunction and does not establish its domain specificity. Future studies should incorporate comprehensive neuropsychological batteries. Sixth, although the NextBrain atlas enabled refined thalamic parcellation, segmentation of small thalamic subregions remains susceptible to image resolution, atlas-based segmentation uncertainty, and partial-volume effects.
+Conclusions
+In conclusion, we found that higher CMI count was associated with lower MMSE performance and lower intralaminar thalamic volume in patients with SVD. Exploratory statistical mediation analysis identified an indirect association between CMI count and MMSE performance through intralaminar thalamic volume in the full sample, but this association was no longer statistically significant after excluding participants with thalamic lacunes and should therefore be considered preliminary and hypothesis-generating. These findings highlight the potential relevance of thalamic subregional structure in CMI-related cognitive dysfunction and support further longitudinal and multimodal imaging studies of cortico-thalamic network-related alterations in SVD.
+Funding
+This work was supported by the
+Guangzhou Science and Technology Program Key Project
+(
+202007030010
+to Yuhua Fan), the
+National Natural Science Foundation of China
+(
+82071294
+to Yuhua Fan), and the
+GDPH Supporting Fund of China
+(
+KY012026097
+to Mengshi Liao).
+CRediT authorship contribution statement
+Mengshi Liao:
+Writing – review & editing, Writing – original draft, Visualization, Project administration, Methodology, Investigation, Formal analysis, Data curation, Conceptualization.
+Wenli Zhou:
+Methodology, Investigation, Conceptualization.
+Meng Wang:
+Methodology, Formal analysis.
+Xuewen Huang:
+Investigation, Conceptualization.
+Yuntao Lao:
+Investigation, Conceptualization.
+Zhefeng Xie:
+Investigation, Conceptualization.
+Yuhu Zhang:
+Writing – review & editing.
+Gemma Solé-Guardia:
+Writing – review & editing.
+Anil M Tuladhar:
+Writing – review & editing.
+Hao Li:
+Writing – review & editing, Supervision, Data curation, Conceptualization.
+Yuhua Fan:
+Writing – review & editing, Supervision, Funding acquisition, Data curation, Conceptualization.
+Declaration of competing interest
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.

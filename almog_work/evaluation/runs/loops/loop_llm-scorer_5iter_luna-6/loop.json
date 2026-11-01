@@ -1,0 +1,18 @@
+{
+  "loop_id": "loop_llm-scorer_5iter_luna-6",
+  "started_at": "2026-10-29T13:24:26.435905+00:00",
+  "status": "completed",
+  "max_iterations": 5,
+  "min_improvement": 0.005,
+  "patience": null,
+  "baseline_version": "baseline",
+  "baseline_reused": false,
+  "scorer": "llm:luna-6",
+  "completed_at": "2026-10-29T13:43:07.874054+00:00",
+  "stop_reason": "max_iterations",
+  "iterations_run": 5,
+  "best_version": "v01",
+  "best_prompt_sha256": "14490a17b0200194d69c0b74f65984be577bbfd0e5e11ab2222516fbd3f6ed6d",
+  "baseline_cell_f1": 0.885115,
+  "best_cell_f1": 0.88563
+}

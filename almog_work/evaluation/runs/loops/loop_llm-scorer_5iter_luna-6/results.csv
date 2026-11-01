@@ -1,0 +1,177 @@
+iteration,version,status,cell_f1,cell_precision,cell_recall,key_f1,value_accuracy,f1_test_paper,f1_PMC13651293,f1_PMC13652250,f1_PMC13652315,f1_PMC13651901,f1_PMC13652390,feedback_remaining,evaluations_remaining,is_best,run_dir,guidance
+0,baseline,completed,0.885115,0.909651,0.861868,0.909091,0.973626,0.637681,1.0,0.823529,1.0,1.0,1.0,1000000,1000000,False,almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6/runs/v00,"Extract the whole table faithfully, including every row and every reported value, exactly as written."
+1,v01,completed,0.88563,0.88998,0.881323,0.920821,0.961783,0.619529,1.0,0.953488,1.0,1.0,1.0,1000000,1000000,True,almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6/runs/v01,"Focus on reproducing Table 1 exactly as a structured grid.
+
+Rows and row groups
+- Treat every distinct horizontal entry (except the header row) as a row.
+- A row_group is the section heading that visually or typographically groups several subsequent rows (often bold/italic, left-aligned, and usually not indented). Use the heading text itself as row_group.
+- For ordinary data rows under a heading, set row_group to that heading and row_label to the row’s descriptor.
+- If the table reports a statistic directly on a section heading (e.g., a line that looks like a data value for the category name itself and not for a separate sub-label), represent it with row_group = the heading text and row_label = null.
+- If a row is not under any explicit section heading, use row_group = null.
+- Do not invent row groups: only use text that is clearly presented as a category heading.
+- Preserve row_label exactly as written, including superscript markers, footnote symbols, units, and punctuation.
+
+Columns and headers
+- Include every explicit header cell from the header row(s) as column labels, including the leftmost label column header if it has a name.
+- Do not create any data cells for the label column; its content is captured in row_label.
+- When headers are nested, only the leaf headers represent data columns. Combine any parent group text with the leaf text into a single unique column_label in the form ""<group>: <leaf>"".
+- If a leaf header has no parent group, use the leaf text itself as the column_label.
+- Ensure that every column_label used in cells appears in the columns list exactly once, and that columns contains no extras.
+
+Cells and values
+- Create one cell object for each non-empty data entry at the intersection of a data row and a data column.
+- Never generate multiple cells with the same combination of row_group, row_label, and column_label.
+- Copy each value string exactly as it appears, including numbers, symbols, units, plus/minus signs, parentheses, inequalities, percentage signs, and textual entries like N/A or dashes.
+- Do not trim, reformat, or interpret values. Do not split combined values; if the table presents a mean and SD in one cell, keep them together as one string.
+- Skip truly empty data cells (blank or absent in the source). Do not emit null, empty, or whitespace-only values.
+- A reported zero is a real value and must be recorded.
+- Record all p-values and other statistics exactly once when they appear in the data region of the table. Do not infer or add p-values for rows that lack them.
+
+General consistency
+- Work strictly from the visual table structure: identify headers, section headings, and data cells as they are laid out.
+- Do not add, remove, or merge rows or columns compared to the source.
+- Keep all text as printed, including footnote markers and abbreviations, and avoid any normalization or interpretation.
+- Ensure that the final output is a faithful structured representation of Table 1 only, adhering to the specified format."
+2,v02,completed,0.623506,0.638776,0.608949,0.641434,0.97205,0.589928,1.0,0.953488,0.0,1.0,1.0,1000000,1000000,False,almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6/runs/v02,"Treat Table 1 as a grid of headers, section headings, and data cells, and map that grid directly into the required JSON structure.
+
+Table scope and title
+- Use only content that clearly belongs to “Table 1”. Ignore any other tables or surrounding text.
+- table_title must be the exact title of Table 1, including any subtitle text shown with it.
+
+Row groups vs rows
+- Read the leftmost data region vertically: entries that look like category titles (often visually distinct and followed by several indented or sub-labeled lines) are row_group values.
+- For rows under a category heading, set row_group to that heading text and row_label to the descriptor of the specific row.
+- If a descriptive line appears on its own without an obvious category heading above it, treat it as a simple row with row_group=null.
+- When the table reports a data value for a category heading itself (not for a separate sub-label), represent that as row_group = the heading text and row_label = null.
+- Do not create row_group values that are not explicitly printed. Do not reuse a row label as a row_group unless it clearly functions as a section heading.
+- Preserve row_label exactly as printed, including symbols, superscripts, footnote markers, units, and punctuation.
+
+Columns and headers
+- Identify all header cells forming the column headings, including any header above the leftmost label column. Every distinct header that represents a data column must appear in the columns list.
+- Never create cells for the label column itself; its entries go only into row_label.
+- For multi-level headers, the actual data columns are the bottom (leaf) headers. If there is text above them that groups several columns, combine group and leaf into one label: ""<group>: <leaf>"".
+- If a leaf header is not visually grouped under a parent header, use only its own text.
+- Each column_label used in cells must match exactly one entry in columns. Do not invent columns that do not appear in the header area.
+
+Cells and values
+- For every non-empty intersection of a data row and a data column, create one cell object with row_group, row_label, column_label, and value.
+- Never emit more than one cell with the same (row_group, row_label, column_label). Avoid adding extra cells based on inferred patterns or calculations.
+- Copy each value as a single string exactly as printed: keep all numbers, units, symbols, plus/minus signs, parentheses, percentage signs, inequalities, decimal places, and textual entries such as N/A or dashes.
+- Do not split or reformat composite values (e.g., mean and standard deviation in one cell stay as one string).
+- Do not output cells for blanks. Only recorded content in the table counts as data; if a cell is visually empty, omit it completely.
+- A printed zero is a real value and must be included.
+
+Consistency checks before finishing
+- Confirm that every data-like entry in the table body appears once in cells and that no cell is created for positions that are blank in the source.
+- Verify that each cell’s row_group and row_label correctly reflect the leftmost text of its row and that category headings are not mistaken for ordinary rows or vice versa.
+- Make sure that every column used by any cell is present exactly once in columns, and that column labels are consistent between cells and the header.
+- Ensure the output describes Table 1 only, with no rows, columns, or values added, removed, or altered from the original layout."
+3,v03,completed,0.884729,0.896208,0.873541,0.914286,0.967672,0.608997,1.0,0.953488,1.0,1.0,1.0,1000000,1000000,False,almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6/runs/v03,"Read Table 1 as a grid: headers at the top, possible section headings down the left, and data values in the body. Map that layout directly into title, columns, and cells.
+
+Scope and title
+- Use only content that clearly belongs to “Table 1”. Ignore other tables, figures, or inline text.
+- table_title is the full printed title of Table 1, including any subtitle attached to it.
+
+Row groups and row labels
+- Scan the leftmost column(s) top to bottom. Distinguish section headings from ordinary data rows:
+  - A section heading usually groups several subsequent rows and is visually set apart (e.g., different style, no leading bullet, often followed by more specific items).
+  - Under a heading, use row_group = that heading text and row_label = the specific descriptor for each row.
+  - If a table reports a value directly for the heading itself (not for a more specific sub-item), represent this as row_group = heading text and row_label = null.
+- Rows that are not clearly under a section heading must have row_group = null and row_label equal to their descriptor.
+- Do not invent section headings or reuse normal row labels as row_group unless the table clearly presents them as group titles.
+- Preserve row_label exactly: keep spelling, capitalization, symbols, units, superscripts, and footnote markers.
+
+Columns and headers
+- Identify all column headers in the top part of the table, including any header above the leftmost label column. Every actual data column must appear once in the columns list.
+- Do not create data cells for the label column; its contents are captured via row_label and row_group only.
+- For multi-level headers, the true data columns are the bottom (leaf) headers. If there is a grouping header above them, combine the texts as ""<group>: <leaf>"" to form a unique column_label.
+- If a leaf header has no parent, use its own text as column_label.
+- Every column_label used in cells must match exactly one entry in columns; do not add or omit columns compared with the table.
+
+Cells and values
+- Create one cell object for each non-empty intersection of a data row and a data column.
+- Never output more than one cell with the same (row_group, row_label, column_label).
+- Copy each value exactly as printed, as a single string: keep all numbers, units, punctuation, plus/minus signs, inequality signs, parentheses, percentage signs, and textual entries such as N/A or dashes.
+- Do not split multi-part values (e.g., mean and standard deviation) even if they contain multiple numbers; keep them together.
+- Do not reformat, round, interpret, or normalize values. Preserve spacing and symbols as far as the source allows.
+- Omit cells that are truly blank. Do not emit null, empty, or whitespace-only values. A printed zero is a real value and must be included.
+
+Consistency checks
+- For each row, ensure that row_group and row_label correctly reflect how the table presents that line (section heading versus data row).
+- Confirm that every visible data entry in the body of Table 1 appears once in cells, and that no cell is created where the table shows no value.
+- Check that every column_label appearing in any cell is listed in columns and that columns has no extra labels.
+- Ensure the final JSON represents Table 1 only, with no added, removed, or altered rows, columns, or values."
+4,v04,completed,0.850195,0.850195,0.850195,0.877432,0.968958,0.504983,1.0,0.953488,1.0,1.0,0.983607,1000000,1000000,False,almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6/runs/v04,"Treat Table 1 as a grid with three key elements: the title, the header row(s), and the body rows. Your job is to mirror that grid in JSON without adding, rearranging, or interpreting anything.
+
+Scope and title
+- Use only content that clearly belongs to ""Table 1""; ignore other tables and surrounding text.
+- table_title is the full printed title of Table 1, including any subtitle or descriptor attached to it.
+
+Row groups and row labels
+- Read down the leftmost data column(s) to distinguish section headings from ordinary data rows.
+- A section heading visually groups several subsequent rows (often different style or alignment, with more specific items below it). Use its text as row_group.
+- For each ordinary data row under a heading, set row_group to that heading text and row_label to the specific descriptor for that row.
+- If a row has no obvious heading above it, use row_group = null and row_label as the text describing that row.
+- If the table reports a value for the heading itself (not for a separate sub-item), represent this as a row with row_group = heading text and row_label = null.
+- Do not invent row_group values or reuse normal row labels as row_group unless the layout clearly presents them as section titles.
+- Copy row_label exactly as printed, including capitalization, footnote markers, units, and other symbols.
+
+Columns and headers
+- Identify every column header in the header region, including any header over the leftmost label column. Add each distinct header that represents a data column to columns.
+- Do not create data cells for the label column; its entries are represented only via row_label (and row_group when applicable).
+- For multi-level headers, the true data columns are the lowest-level (leaf) headers. If a leaf is under a parent header, combine them as ""<parent>: <leaf>"" to form a unique column_label.
+- If a leaf header has no parent, use its own text as the column_label.
+- Ensure that every column_label used in cells appears exactly once in columns, and that columns contains no labels that are never used in cells.
+
+Cells and values
+- Create one cell object for each non-empty intersection of a data row and a data column.
+- Never output more than one cell with the same (row_group, row_label, column_label).
+- Copy each value exactly as printed as a single string: preserve all numbers, punctuation, units, plus/minus signs, inequality signs, parentheses, percentage signs, and textual entries such as N/A or dashes.
+- Do not split multi-part values into separate cells; keep combined statistics together when they appear in one table cell.
+- Do not reformat or interpret values, and do not change spacing or symbols beyond what is needed to represent them as a string.
+- Omit cells where the table is truly blank. Do not output null, empty, or whitespace-only values.
+- A printed zero is data and must be included.
+- Only record p-values or similar statistics when they explicitly appear as data in a cell. Do not add p-values for rows that do not show them.
+
+Consistency checks
+- Before finishing, scan each row to confirm that its role is captured correctly: heading versus data row, and that row_group/row_label match the leftmost text.
+- Verify that every visible data entry in the body of Table 1 appears exactly once in cells, and that you do not create cells where the grid shows no value.
+- Check that each column_label in cells matches one entry in columns, and that columns aligns with the header structure of Table 1.
+- Ensure that the JSON describes Table 1 only, with no extra rows, columns, or values added or omitted compared with the original layout."
+5,v05,completed,0.652941,0.658103,0.64786,0.686275,0.951429,0.693878,1.0,0.953488,0.0,1.0,1.0,1000000,1000000,False,almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6/runs/v05,"Treat Table 1 as a fixed grid and map that grid directly into JSON: one title, a set of column headers, and body rows with values.
+
+Scope and title
+- Use only the material clearly belonging to ""Table 1"".
+- table_title is the full printed title of Table 1, including any subtitle shown with it.
+
+Row_group vs row_label
+- Read the leftmost column(s) top to bottom to distinguish section headings from data rows.
+- A section heading visually groups subsequent rows (often different style/alignment and followed by more specific items). Use its text as row_group.
+- For each ordinary data row under a heading, set row_group to that heading and row_label to the specific descriptor of the row.
+- If the table gives a value directly for the heading itself (with no separate sub-label), represent that row with row_group = heading text and row_label = null.
+- Rows not clearly under any heading must have row_group = null and row_label equal to their descriptor.
+- Do not invent row_group values or promote normal row labels into row_group unless the layout clearly marks them as section headings.
+- Copy row_label exactly as printed, preserving capitalization, symbols, superscripts, footnote markers, and units.
+
+Columns and headers
+- Identify all column headers in the header region. Include every explicit header that corresponds to a data column in the columns list.
+- If the leftmost label column has a header, include that header in columns but do not create data cells for it; its entries go into row_label (and row_group where applicable).
+- For multi-level headers, treat the bottom-level (leaf) headers as the data columns. If there is a grouping header above them, combine texts as ""<group>: <leaf>"" for the column_label.
+- If a leaf header stands alone (no parent text above it), use its own text as the column_label.
+- Every column_label used in any cell must appear exactly once in columns, and columns must not contain labels that never appear in cells.
+
+Cells and values
+- Create one cell object for every non-empty intersection of a data row and a data column.
+- Never create more than one cell with the same (row_group, row_label, column_label) combination.
+- Copy each value exactly as printed, as a single string: keep all digits, punctuation, units, plus/minus signs, inequality signs, parentheses, percentage signs, and textual entries such as N/A or dashes.
+- Do not split composite values (e.g., multiple statistics in one printed cell) into separate cells, and do not reformat or interpret them.
+- Do not output cells for blanks. Omit positions where the table shows no value; never emit null, empty, or whitespace-only values.
+- A printed zero is a real value and must be included.
+- Record p-values or similar statistics only when they appear as actual entries in the body of the table or in clearly labeled statistic columns; do not infer or add p-values where none are shown.
+
+Systematic checks
+- For each row, confirm that row_group and row_label match the leftmost text: headings must be row_group; items under them must be row_label.
+- Pay close attention to rows with summary statistics or mean±SD: these often have row_group = null and should not be forced under another heading.
+- Ensure that you capture every visible value exactly once, especially in rows with many levels or percentage breakdowns.
+- Verify that no extra cells are created: only output cells for positions where the printed grid shows a value.
+- Confirm that every column_label used in cells is listed in columns and that the overall JSON mirrors the structure of Table 1 without adding, removing, or altering any rows, columns, or values."

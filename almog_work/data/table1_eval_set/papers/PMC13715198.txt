@@ -1,0 +1,767 @@
+Introduction
+Metabolic syndrome (MetS) is a complex clinical disorder characterized by the clustering of interrelated metabolic abnormalities, including central adiposity, insulin resistance, hyperglycemia, dyslipidemia, and elevated blood pressure [
+1
+,
+2
+]. Globally, the prevalence of MetS has reached alarming levels, with nearly one-quarter of the adult population affected, underscoring its significance as a major non-communicable health challenge [
+3
+]. The burden is particularly high in developing nations, where rapid socioeconomic transitions, urbanization, and changes in dietary patterns contribute to its rising incidence [
+1
+]. In Iran, recent estimates suggest that the prevalence of MetS may be as high as 40%, corresponding to approximately 20 million affected individuals [
+1
+]. This escalating public health concern is further compounded by evidence linking MetS to non-alcoholic fatty liver disease (NAFLD), increased cardiovascular morbidity, and elevated all-cause mortality [
+4
+,
+5
+]. Given the magnitude of its health and economic impact, there is an urgent need to identify modifiable risk factors that could serve as targets for preventive strategies and effective clinical interventions.
+The gut microbiota, which plays a pivotal role in maintaining host metabolic, immune, and endocrine homeostasis, has emerged as a critical contributor to the pathogenesis and progression of MetS [
+6
+,
+7
+]. A growing body of evidence indicates that dysbiosis, characterized by altered microbial composition and function, can promote metabolic dysfunction through the production of deleterious metabolites such as trimethylamine, hydrogen sulfide, and imidazole propionate, all of which have been implicated in the development of MetS [
+8
+–
+10
+]. Dietary factors are among the primary modulators of gut microbial diversity and composition, with specific nutrients and food groups exerting differential effects on metabolic health [
+11
+,
+12
+]. Given its capacity to shape the gut microbial ecosystem, diet represents a key modifiable determinant of metabolic risk, offering a promising avenue for interventions aimed at improving gut health and reducing the burden of MetS.
+The Dietary Index for Gut Microbiota (DI-GM) is a novel, evidence-based tool that quantifies the relationship between dietary intake and gut microbial diversity, incorporating food components identified as beneficial or detrimental to gut health [
+13
+]. As a standardized metric, it enables the systematic evaluation of diet–microbiota interactions, bridging the disciplines of nutrition science and microbial ecology. Recent population-based analyses have provided important preliminary evidence of its relevance to metabolic health [
+14
+,
+15
+]. In a large cross-sectional study using data from over 339,000 participants in the U.S. National Health and Nutrition Examination Survey (NHANES), higher DI-GM scores were associated with a significantly lower prevalence of MetS, with the relationship partially mediated by inflammatory biomarkers such as the systemic immune-inflammation index (SII) and neutrophil-to-lymphocyte ratio (NLR) [
+14
+]. Complementary findings from another NHANES-based investigation involving 30,372 adults further demonstrated an inverse relationship between DI-GM scores and MetS prevalence, as well as a reduction in cardiovascular mortality among individuals with MetS who adhered to diets with higher DI-GM scores [
+15
+]. These studies collectively highlight the potential of DI-GM as both a dietary quality measure and a predictor of cardiometabolic outcomes. However, despite these promising associations, existing research is limited by its reliance on cross-sectional study designs. Moreover, evidence from populations outside the U.S. remains scarce, underscoring the need for large-scale, longitudinal research in diverse settings to clarify the causal role of DI-GM in the development of MetS and related outcomes.
+To address this gap, the present study leverages a large Iranian cohort to evaluate the association between DI-GM and the risk of MetS. Given the substantial prevalence of MetS in Iran and the observed protective associations of higher DI-GM scores in NHANES analyses, we hypothesize that greater adherence to a diet favorable to gut microbiota will be associated with a lower risk of MetS. This investigation aims to expand the evidence base for DI-GM by testing its applicability in a Middle Eastern context that could inform dietary interventions targeting MetS prevention.
+Method
+Study population
+This prospective cohort study draws on data from the Monitoring of Metabolic Diseases Risk Factors in Tehran (MMRT) study, an ongoing research initiative aimed at investigating the risk factors for non-communicable diseases among adults residing in Tehran, Iran [
+16
+–
+18
+]. Participants were recruited through a convenience sampling method from individuals aged 20 to 70 years who presented themselves at a comprehensive urban health center.
+Between January 2017 and December 2018, a total of 8,760 individuals were invited to participate in the study. Out of this group, 7,836 participants provided written informed consent and successfully completed the enrollment process for the baseline phase, achieving a response rate of 89.4%. In order to uphold confidentiality, each participant was assigned a unique identification code that was anonymized.
+The baseline data collection comprised structured face-to-face interviews, clinical examinations, and laboratory assessments. The data collected comprised sociodemographic characteristics, lifestyle behaviors, medical history, dietary intake, and anthropometric measurements. A follow-up assessment was carried out five years later, encompassing the period from January 2022 to December 2023. During this time, all baseline participants were invited to participate in a reassessment, utilizing the same standardized protocols as were employed in the initial assessment. The follow-up phase demonstrated a commendable retention rate of 95%, with 7,600 participants successfully completing the reassessment.
+The participant selection process is comprehensively outlined in Fig.
+1
+, which illustrates the sequence of exclusions leading to the derivation of the final analytical sample. To establish the final cohort, we excluded individuals with a baseline history of significant chronic conditions. The conditions considered for exclusion included cancer (
+n
+= 36), renal failure (
+n
+= 63), gallstones (
+n
+= 175), rheumatoid arthritis (
+n
+= 341), thyroid disorders (
+n
+= 583), and MetS (
+n
+= 1,895). A total of 4,503 individuals with complete data at both time points were included in the final population. The study protocol has been granted ethical approval from the ethics committee of the National Nutrition and Food Technology Research Institute (Ethics code: IR.SBMU.NNFTRI.REC.1404.003) and was implemented following the principles outlined in the Declaration of Helsinki.
+Fig. 1
+Flow chart of the study
+Dietary assessment and DI-GM calculation
+The evaluation of dietary intake was performed using a validated 125-item Food Frequency Questionnaire (FFQ), which is based on the Willett format and is specifically designed to reflect the typical dietary habits of the Iranian population [
+19
+]. Participants provided Information regarding their frequency of consumption for each food item over the past year by selecting from daily, weekly, monthly, or yearly options. Standard serving sizes have been established in accordance with the U.S. Department of Agriculture (USDA) food database. When applicable, household measures have been converted to gram equivalents to maintain accuracy and consistency. The nutrient and food composition data were primarily sourced from the USDA Food Composition Table. For locally produced items, we also obtained supplementary information from the Iranian Food Composition Table to ensure comprehensive coverage.
+The original DI-GM includes ten components considered beneficial for gut microbiota (avocados, broccoli, chickpeas, coffee, cranberries, fermented dairy products, dietary fiber, green tea, soybean products, and whole grains) and four components considered unfavorable (high-fat diet, processed meat, red meat, and refined grains). DI-GM components were derived from corresponding FFQ food groups and nutrient variables (Supplementary Table
+S1
+). Fermented dairy products included yogurt, cheese, doogh, and kashk. Whole grains were represented by whole-grain bread and whole grains (e.g., oats and barley), whereas refined grains included refined breads, white rice, and pasta. Dietary fiber intake and the percentage of total energy derived from fat were calculated using food composition data.
+For each beneficial component, participants received a score of 1 if intake was at or above the sex-specific median and 0 otherwise. For unfavorable components (processed meat, red meat, and refined grains), participants received a score of 1 if intake was below the sex-specific median and 0 otherwise. For the high-fat diet component, participants received a score of 1 if less than 40% of total energy intake was derived from fat and 0 otherwise, consistent with the original DI-GM methodology. Individual component scores were summed to obtain the total DI-GM score, with higher scores indicating greater adherence to a gut microbiota-friendly dietary pattern.
+For each item, a score of 1 was assigned if intake (for beneficial items) was above the sex‑specific median, or (for detrimental items) below the sex‑specific median; otherwise, a score of 0 was given. Sex‑specific medians were used because dietary intake differs substantially between men and women, a standard approach in the original DI‑GM and similar indices. The total DI‑GM score could range from 0 to 14.
+Because green tea and avocado are not commonly consumed in Iran and were not captured by our FFQ, the primary analysis used a 12‑item score (range 0–12) excluding these two components. To evaluate the impact of this adaptation, we performed a sensitivity analysis in which missing values for green tea and avocado were imputed using multivariate imputation by chained equations (MICE) in R software, generating a full 14‑item DI‑GM score. The mapping of each FFQ variable to the DI‑GM components is detailed in Supplementary Table S1.
+The score was then divided into quartiles based on the distribution in the study population.
+Calculation of other dietary indices
+To evaluate whether the association between the DI‑GM and MetS was independent of overall diet quality, we computed four established dietary indices as comparators: The Mediterranean Diet Score, the Healthy Eating Index 2015 (HEI‑2015), the Energy-Adjusted Dietary Inflammatory Index (E-DII), and the Dietary Approaches to Stop Hypertension (DASH) Diet Score. All indices were derived from the same FFQ data using published algorithms adapted to the Iranian food composition database. The Mediterranean Diet Score assessed adherence to a traditional Mediterranean pattern (range 0–14) [
+20
+]. The HEI‑2015 evaluated alignment with the 2015–2020 Dietary Guidelines for Americans [
+21
+]. The E-DII was calculated as a literature‑derived, energy‑adjusted inflammatory potential score, based on food parameters previously linked to inflammatory biomarkers, and is an adapted version of the Dietary Inflammatory Index [
+22
+]. The DASH Diet Score emphasized foods known to lower blood pressure [
+23
+]. Detailed scoring methods, cut‑offs, and references are provided in Supplementary Table S4. All four indices were modelled as continuous variables in sensitivity analyses (Supplementary Table S3).
+Non-dietary assessment
+Data regarding sociodemographics, health behaviors, and medical histories were systematically collected through a standardized questionnaire, which was administered by a trained interviewer.
+Socioeconomic status was assessed through a wealth score index (WSI), developed using Multiple Correspondence Analysis (MCA) [
+24
+]. This index considers various factors, including ownership of household appliances, digital devices, means of transportation, types of television, and the history of international travel.
+Physical activity (PA) was assessed through the use of the Modifiable Activity Questionnaire (MAQ), which calculates the number of weekly metabolic equivalent task (MET) hours. The MAQ has demonstrated validity for application within Iranian populations [
+25
+].
+Anthropometric and biochemical measurements
+Weight, height, and waist circumference were measured by qualified staff using standardized procedures to ensure accuracy and reliability. Body mass index (BMI) was computed as weight (kg) divided by height squared (m²). Body composition was assessed through dual-energy X-ray absorptiometry (DXA; Lunar iDXA, GE Healthcare, USA). Fat mass index (FMI) was subsequently calculated as the ratio of total fat mass (kg) to height squared (m²) [
+26
+].
+Blood pressure was recorded using an automated sphygmomanometer after a rest period of five minutes in the seated position. Two readings were obtained, and the mean value was considered for analysis.
+Fasting venous blood samples were drawn after 8–12 h of overnight fasting. Serum concentrations of fasting blood sugar (FBS), triglycerides (TG), total cholesterol (TC), and high-density lipoprotein cholesterol (HDL-C) were determined by enzymatic colorimetric methods on an automated analyzer (Selectra E, Vitalab, Holliston, the Netherlands) using Pars Azmoon diagnostic kits. Low-density lipoprotein cholesterol (LDL-C) was estimated according to the Friedewald formula [
+27
+]. Insulin levels were quantified via electrochemiluminescence immunoassay, and insulin resistance was computed using the homeostasis model assessment (HOMA-IR) equation: (Fasting blood sugar(mg/dl)*Fasting insulin (µU/mL))/405. Serum liver enzymes, including alanine aminotransferase (ALT), aspartate aminotransferase (AST), and gamma‑glutamyl transferase (GGT), were determined by established enzymatic assay protocols.
+Hepatic steatosis was assessed using transient elastography (FibroScan™, Echosens, Paris, France). The XL probe was employed for overweight individuals to ensure optimal measurement accuracy. The Controlled Attenuation Parameter (CAP), expressed in decibels per meter (dB/m), served as a quantitative index of liver fat content, and it was assessed at the baseline examination (2017–2018) using transient elastography.
+MetS definition
+The diagnosis of MetS followed the Adult Treatment Panel III (ATP III) criteria, which specify MetS as the presence of at least three of the following five risk factors: abdominal obesity (waist circumference exceeding sex-specific thresholds), hypertriglyceridemia (≥ 150 mg/dL or treatment), reduced HDL-C (< 40 mg/dL in men or < 50 mg/dL in women or treatment), elevated blood pressure (≥ 130/85 mmHg or antihypertensive therapy), and impaired fasting glucose (≥ 100 mg/dL or treatment for hyperglycemia) [
+2
+].
+Statistical analysis
+Logistic regression was used to estimate odds ratios (ORs) and 95% confidence intervals (CIs). Because follow-up status was assessed at a fixed 5-year interval and exact time-to-event data were not available, logistic regression was considered appropriate for evaluating the association between DI-GM and incident MetS. Given the relatively common incidence of MetS in this cohort, ORs were interpreted strictly as odds ratios rather than risk ratios.
+Three sequential models were constructed: Model 1 adjusted for age and sex; Model 2 (main model) additionally adjusted for physical activity, wealth score index, dietary energy intake, smoking status, and educational level, without CAP to avoid over-adjustment for a potential mediator; Model 3 further included CAP score as a sensitivity analysis to explore attenuation by hepatic steatosis, consistent with its hypothesized mediating role.
+Linear trend tests modeled median quartile values as continuous variables. Subgroup analyses were stratified by age, sex, BMI, smoking status, and physical activity level (above vs. below median); these analyses are exploratory, and P‑values for interaction are reported without correction for multiple comparisons. Non-linear dose–response relationships between DI-GM and MetS were assessed using restricted cubic spline regression with knots positioned at the 5th, 35th, 65th, and 95th percentiles of DI-GM [
+28
+].
+Mediation analysis was conducted using the mediation package in R, with bootstrapped standard errors (10,000 replications). All pathways were adjusted for age, sex, physical activity, wealth score index, dietary energy intake, smoking status, and educational level. CAP score measured at baseline was examined as a mediator. Because the exposure (DI‑GM) and mediator (CAP) were assessed concurrently, causal interpretation is limited; we therefore interpret the indirect effect as the proportion of the association accounted for by hepatic steatosis under the assumptions of no unmeasured confounding and correct temporal ordering, which cannot be fully verified.
+All statistical procedures were carried out using Stata version 17 (StataCorp, College Station, TX, USA) and R software version 4.5.0 (R Foundation for Statistical Computing, Vienna, Austria). A two-tailed p-value < 0.05 was considered statistically significant.
+Results
+Baseline characteristics of study participants
+In the total study population, the mean age was 41.9 ± 9.9 years, and 56.6% were men. The cohort had a mean BMI of 27.4 ± 4.5 kg/m², a WC of 83.0 ± 13.2 cm, and a prevalence of hypertension, T2DM, and NAFLD of 14.9%, 6.9%, and 13.0%, respectively.
+Table
+1
+represents the baseline characteristics of participants across quartiles of the DI-GM. Participants in the highest quartile were younger (40.6 ± 9.5 years) than those in the lowest quartile (43.6 ± 10.2 years; P-value < 0.001). The proportion of men progressively decreased across quartiles, from 60.2% in Q1 to 53.1% in Q4 (P-value). With increasing quartiles of the DI-GM, participants exhibited significantly higher levels of PA (Q4: 24.6 ± 2.8 vs. Q1: 23.0 ± 2.3 MET-h/week; P-value < 0.001) and greater socioeconomic status, as reflected by a WSI (Q4: 72.7 ± 13.8 vs. Q1: 68.2 ± 13.7; P-value < 0.001). In contrast, there were no statistically significant differences across DI-GM quartiles with respect to smoking status (P-value = 0.06) or educational level (P-value = 0.43).
+Table 1. Baseline characteristics of participants across quartiles of the dietary index for gut microbiota.a
+Characteristics
+Total population (N = 4503)
+Q1 (N = 1167)
+Q2 (N = 690)
+Q3 (N = 1643)
+Q4 (N = 1003)
+P-value b
+Age
+41.9 ± 9.9
+43.6 ± 10.2
+42.6 ± 10.0
+41.4 ± 9.8
+40.6 ± 9.5
+< 0.001
+Men, n (%)
+2548 (56.6)
+702 (60.2)
+397 (57.5)
+916 (55.8)
+533 (53.1)
+< 0.001
+Smoker, n (%)
+554 (12.3)
+166 (14.2)
+77 (11.2)
+204 (12.4)
+107 (10.7)
+0.06
+Education, n (%)
+Low
+825 (18.3)
+202 (17.3)
+136 (19.7)
+314 (19.1)
+173 (17.2)
+0.43
+Middle
+2673 (59.4)
+714 (61.2)
+388 (56.2)
+967 (58.9)
+604 (60.2)
+High
+1005 (22.3)
+251 (21.5)
+166 (24.1)
+362 (22.0)
+226 (22.5)
+WSI
+71.3 ± 14.1
+68.2 ± 13.7
+71.2 ± 14.1
+72.7 ± 14.2
+72.7 ± 13.8
+< 0.001
+Physical activity (MET/H/week)
+24.0 ± 2.8
+23.0 ± 2.3
+23.8 ± 2.7
+24.4 ± 2.9
+24.6 ± 2.8
+< 0.001
+Weight (kg)
+85.3 ± 13.6
+91.6 ± 13.7
+86.1 ± 14.0
+83.1 ± 12.8
+81.2 ± 11.8
+< 0.001
+Height (cm)
+166.9 ± 6.2
+167.2 ± 6.2
+166.8 ± 6.3
+167.0 ± 6.2
+166.6 ± 6.1
+0.10
+Waist circumference (cm)
+83.0 ± 13.2
+88.2 ± 15.0
+84.0 ± 14.1
+80.8 ± 11.8
+79.8 ± 10.1
+< 0.001
+Body mass index (Kg/m2)
+27.37 ± 4.5
+29.0 ± 4.4
+27.6 ± 4.6
+26.8 ± 4.4
+26.4 ± 4.3
+< 0.001
+Fat mass index (Kg/m2)
+7.5 ± 3.6
+9.7 ± 4.0
+7.9 ± 3.8
+6.7 ± 3.0
+6.0 ± 2.4
+< 0.001
+SBP (mmHg)
+117.6 ± 7.1
+118.5 ± 7.1
+117.8 ± 7.3
+117.4 ± 7.3
+116.7 ± 6.6
+< 0.001
+DBP (mmHg)
+71.9 ± 8.8
+72.7 ± 8.7
+72.2 ± 8.9
+71.5 ± 8.8
+71.4 ± 8.8
+< 0.001
+Fasting blood sugar (mg/dl)
+95.8 ± 14.0
+97.4 ± 13.7
+95.9 ± 14.0
+95.2 ± 14.1
+94.7 ± 14.1
+< 0.001
+Fasting Insulin (µU/mL)
+8.5 ± 2.9
+10.4 ± 3.1
+8.8 ± 2.9
+7.8 ± 2.4
+7.3 ± 2.0
+< 0.001
+HOMA-IR
+1.3 ± 0.6
+1.7 ± 0.6
+1.4 ± 0.6
+1.1 ± 0.5
+1.0 ± 0.3
+< 0.001
+Triglyceride (mg/dl)
+135.3 ± 14.4
+139.1 ± 15.6
+136.8 ± 15.7
+133.7 ± 13.6
+132.8 ± 12.1
+< 0.001
+Total cholesterol (mg/dl)
+170.6 ± 26.5
+178.7 ± 30.1
+171.6 ± 27.5
+167.8 ± 24.1
+165.2 ± 22.6
+< 0.001
+LDL-C (mg/dl)
+94.8 ± 15.1
+98.6 ± 15.2
+95.7 ± 15.1
+93.3 ± 15.0
+92.2 ± 14.3
+< 0.001
+HDL-C (mg/dl)
+45.1 ± 7.0
+42.0 ± 6.2
+44.4 ± 6.7
+46.3 ± 6.9
+47.1 ± 6.9
+< 0.001
+ALT (U/L)
+27.2 ± 4.8
+29.3 ± 4.8
+27.7 ± 4.8
+26.5 ± 4.5
+25.7 ± 4.3
+< 0.001
+AST (U/L)
+24.7 ± 5.0
+26.9 ± 4.9
+25.3 ± 4.7
+24.0 ± 4.9
+23.0 ± 4.6
+< 0.001
+GGT (U/L)
+25.0 ± 9.0
+32.3 ± 8.3
+26.5 ± 9.0
+22.2 ± 7.4
+19.9 ± 5.9
+< 0.001
+CAP score (dB/m)
+179.2 ± 43.4
+213.5 ± 41.0
+185.5 ± 43.9
+166.0 ± 36.2
+156.4 ± 29.0
+< 0.001
+Hypertension, n (%)
+670 (14.9)
+230 (19.7)
+103 (14.9)
+208 (12.7)
+129 (12.9)
+< 0.001
+Type 2 diabetes mellitus, n (%)
+312 (6.9)
+148 (12.7)
+64 (9.3)
+69 (4.2)
+31 (3.1)
+< 0.001
+NAFLD, n (%)
+585 (13.0)
+384 (32.9)
+113 (16.4)
+80 (4.9)
+8 (0.8)
+< 0.001
+a Data are presented as mean ± standard deviation for continuous variables and number (percent) for non-continuous variablesb P-value was obtained from linear regression analysis for continuous variable, and χ2 test for categorical variables, respectively, according to the category of dietary index for gut microbiota score.Abbreviations: WSI: Wealth Score Index; SBP, systolic blood pressure; DBP, diastolic blood pressure; HOMA-IR, Homeostatic Model Assessment for Insulin Resistance; LDL, Low Density Lipoprotein cholesterol; HDL, High Density Lipoprotein cholesterol; ALT, Alanine Amino transferase; AST, Aspartate Amino transferase; GGT, Gamma-glutamyl transferase; CAP, controlled attenuation parameter (CAP); NAFLD, Non-alcoholic fatty liver disease
+Participants in Q4 had markedly lower mean BMI compared to those in Q1 (26.4 ± 4.3 vs. 29.0 ± 4.4 kg/m²; P-value < 0.001). Similarly, WC decreased progressively across quartiles (Q4: 79.8 ± 10.1 vs. Q1: 88.2 ± 15.0 cm; P-value < 0.001), as did FMI (Q4: 6.0 ± 2.4 vs. Q1: 9.7 ± 4.0 kg/m²; P-value < 0.001).
+With increasing quartiles of the DI-GM, both systolic blood pressure (SBP) and diastolic blood pressure (DBP) demonstrated small but statistically significant declines (SBP: Q4: 116.7 ± 6.6 vs. Q1: 118.5 ± 7.1 mmHg; DBP: Q4: 71.4 ± 8.8 vs. Q1: 72.7 ± 8.7 mmHg; P-value < 0.001 for both). Metabolic biomarkers exhibited a consistent improvement across quartiles. FBS showed a modest reduction (Q4: 94.7 ± 14.1 vs. Q1: 97.4 ± 13.7 mg/dL; P-value < 0.001), while fasting insulin and HOMA-IR decreased substantially (insulin: Q4: 7.3 ± 2.0 vs. Q1: 10.4 ± 3.1 µU/mL; HOMA-IR: Q4: 1.0 ± 0.3 vs. Q1: 1.7 ± 0.6; P-value < 0.001). With increasing quartiles of the DI-GM, the prevalence of hypertension, T2DM, and NAFLD declined markedly (Q1 vs. Q4: 19.7% vs. 12.9%, 12.7% vs. 3.1%, and 32.9% vs. 0.8%, respectively; P-value < 0.001 for all).
+Lipid profiles improved with higher DI-GM scores. HDL-C increased progressively (Q4: 47.1 ± 6.9 vs. Q1: 42.0 ± 6.2 mg/dL;
+P
+< 0.001), whereas serum triglycerides, total cholesterol, and LDL-C declined significantly across quartiles (
+P
+< 0.001 for all).
+Markers of liver function and steatosis also showed favorable trends. ALT, AST, and GGT levels were consistently lower in Q4 compared to Q1, with GGT showing the most pronounced difference (Q4: 19.9 ± 5.9 vs. Q1: 32.3 ± 8.3 U/L;
+P
+< 0.001). CAP score, an indicator of hepatic fat accumulation, decreased from 213.5 ± 41.0 dB/m in Q1 to 156.4 ± 29.0 dB/m in Q4 (
+P
+< 0.001).
+Dietary intake across DI-GM quartiles
+Table
+2
+shows the dietary intake of participants across quartiles of DI-GM. Total energy intake decreased significantly across quartiles (Q1: 2372.4 ± 377.4 vs. Q4: 2139.6 ± 300.0 kcal/day; P-value < 0.001). Macronutrient composition shifted toward a higher relative contribution from protein (Q4: 13.9 ± 1.1% vs. Q1: 12.6 ± 1.3% of energy;
+P
+< 0.001) and carbohydrates (Q4: 61.1 ± 3.5% vs. Q1: 60.0 ± 3.6% of energy; p-value < 0.001), accompanied by a lower proportion of energy from fat (Q4: 27.3 ± 3.7% vs. Q1: 28.6 ± 3.9%; P-value < 0.001). Marked differences were observed in food group consumption. Participants in higher quartiles consumed significantly more whole grains (Q4: 25.6 ± 9.7 vs. Q1: 15.3 ± 8.8 g/day; P-value < 0.001), legumes (Q4: 77.1 ± 15.9 vs. Q1: 49.5 ± 15.6 g/day; P-value < 0.001), fruits (Q4: 385.5 ± 55.6 vs. Q1: 330.8 ± 58.7 g/day; P-value < 0.001), and vegetables (Q4: 563.9 ± 93.4 vs. Q1: 456.2 ± 86.8 g/day; P-value < 0.001). Conversely, refined grain, red meat, sugar, and salt intakes were significantly lower in Q4 compared with Q1 (all P-values < 0.001). White meat and dairy intake showed modest increases across quartiles, while nut intake remained similar (P-value = 0.67). Total dietary fiber increased progressively from 24.1 ± 2.9 g/day in Q1 to 28.2 ± 2.7 g/day in Q4 (P-value < 0.001), consistent with the observed differences in whole grain, fruit, and vegetable consumption.
+Table 2. Dietary intake of participants across quartiles of dietary index for gut microbiota
+Q1 (N = 1167)
+Q2 (N = 690)
+Q3 (N = 1643)
+Q4 (N = 1003)
+P-valueb
+Total energy intake (Kcal)
+2372.4 ± 377.4
+2263.2 ± 359.0
+2181.5 ± 323.2
+2139.6 ± 300.0
+< 0.001
+Carbohydrate intake (% of energy)
+60.0 ± 3.6
+60.5 ± 3.6
+61.0 ± 3.5
+61.1 ± 3.5
+< 0.001
+Fat intake (% of energy)
+28.6 ± 3.9
+28.3 ± 4.0
+27.5 ± 3.7
+27.3 ± 3.7
+< 0.001
+Protein intake (% of energy)
+12.6 ± 1.3
+13.3 ± 1.4
+13.7 ± 1.2
+13.9 ± 1.1
+< 0.001
+Whole grain (gram/day)
+15.3 ± 8.8
+18.4 ± 9.7
+22.1 ± 10.2
+25.6 ± 9.7
+< 0.001
+Refined grain (gram/day)
+425.3 ± 77.9
+390.2 ± 74.2
+368.2 ± 66.3
+350.1 ± 58.8
+< 0.001
+Legumes (gram/day)
+49.5 ± 15.6
+62.0 ± 18.4
+70.8 ± 17.8
+77.1 ± 15.9
+< 0.001
+Red meat (gram/day)
+25.0 ± 9.2
+21.9 ± 9.0
+19.2 ± 8.9
+16.9 ± 8.2
+< 0.001
+White meat (gram/day)
+39.3 ± 14.4
+43.7 ± 14.8
+45.8 ± 15.1
+46.0 ± 14.7
+< 0.001
+Dairy (gram/day)
+163.1 ± 32.1
+163.2 ± 32.4
+164.1 ± 32.9
+166.5 ± 34.2
+0.02
+Fruits (gram/day)
+330.8 ± 58.7
+358.7 ± 65.0
+374.4 ± 58.7
+385.5 ± 55.6
+< 0.001
+Vegetables (gram/day)
+456.2 ± 86.8
+505.9 ± 101.8
+536.1 ± 93.8
+563.9 ± 93.4
+< 0.001
+Nuts (gram/day)
+6.5 ± 3.8
+6.6 ± 3.9
+6.8 ± 4.1
+6.4 ± 3.8
+0.67
+Sugar (gram/day)
+56.4 ± 23.5
+48.3 ± 23.0
+42.6 ± 21.1
+39.8 ± 19.8
+< 0.001
+Salt (gram/day)
+3.8 ± 2.1
+3.1 ± 2.1
+2.6 ± 1.7
+2.4 ± 1.6
+< 0.001
+Total fiber (gram/day)
+24.1 ± 2.9
+25.9 ± 3.2
+27.2 ± 3.0
+28.2 ± 2.7
+< 0.001
+Saturated fatty acid (% of energy)
+10.3 ± 1.8
+10.4 ± 1.8
+10.1 ± 1.6
+10.1 ± 1.6
+< 0.001
+a Data are presented as mean ± standard deviationb P-value was obtained from linear regression analysis according to the category of dietary index for gut microbiota score
+Association between DI-GM and risk of MetS
+Table
+3
+shows the odds ratios and 95% CIs for incident MetS across DI‑GM quartiles and per one‑unit increment. In the crude model, participants in the highest quartile had a 77% lower odds of MetS compared with the lowest quartile (OR = 0.23; 95% CI: 0.19–0.28; P‑trend < 0.001). After adjustment for age and sex (Model 1), the inverse association remained strong (Q4 vs. Q1: OR = 0.21; 95% CI: 0.17–0.25; P‑trend < 0.001). In the main multivariable‑adjusted model (Model 2), which excluded CAP score, the highest quartile was associated with a 66% lower odds of MetS (OR = 0.34; 95% CI: 0.27–0.43; P‑trend < 0.001). Each one‑unit increase in the DI‑GM score corresponded to an 18% reduction in the odds of MetS (OR = 0.82; 95% CI: 0.78–0.85;
+P
+< 0.001). When CAP score was added in Model 3 (sensitivity analysis), the association was substantially attenuated, but remained significant (Q4 vs. Q1: OR = 0.68; 95% CI: 0.53–0.87; P‑trend < 0.001; continuous OR per one‑unit increment = 0.93; 95% CI: 0.89–0.97;
+P
+= 0.002). This pattern of attenuation is consistent with hepatic steatosis acting as a partial mediator.
+Table 3. Odds ratios (95% confidence intervals) for metabolic syndrome incidence according to the proportion of dietary index for gut microbiota score
+Q1
+Q2
+Q3
+Q4
+P-trend
+Continues(Per one unit increment
+P-value
+Cases/populations
+527/1167
+201/690
+311/1643
+158/1003
+Median Score (IQR)
+4.00 (1.00)
+6.00 (0.00)
+7.00 (1.00)
+9.00 (1.00)
+Crude model
+1 (Ref)
+0.50 (0.41‑0.61)
+0.28 (0.24‑0.34)
+0.23 (0.19‑0.28)
+< 0.001
+0.75 (0.72‑0.78)
+< 0.001
+Model 1a
+1 (Ref)
+0.47 (0.38‑0.58)
+0.26 (0.22‑0.31)
+0.21 (0.17‑0.25)
+< 0.001
+0.73 (0.71‑0.76)
+< 0.001
+Model 2b
+1 (Ref)
+0.60 (0.49‑0.75)
+0.41 (0.34‑0.49)
+0.34 (0.27‑0.43)
+< 0.001
+0.82 (0.78‑0.85)
+< 0.001
+Model 3c
+1 (Ref)
+0.78 (0.62‑0.98)
+0.69 (0.56‑0.85)
+0.68 (0.53‑0.87)
+< 0.001
+0.93 (0.89‑0.97)
+0.002
+Significant p-values are highlighted in bolda Model 1 adjusted for age and sexb Model 2 additionally adjusted for Model 1 and physical activity, wealth score index, dietary energy intake, smoking status, and educational level.C Model 3 additionally adjusted for model 2 and CAP score (Sensitivity analysis)
+Sensitivity and supplementary analyses confirmed these findings. The 14‑item DI‑GM score with imputed avocado and green tea yielded comparable results (Supplementary Table S2). In the main model (Model 2), the highest quartile had a 65% lower odds of MetS (OR = 0.35; 95% CI: 0.28–0.43; P‑trend < 0.001), and each one‑unit increase was associated with a 17% reduction (OR = 0.83; 95% CI: 0.80–0.86). After further adjustment for CAP score (Model 3), the association remained significant, albeit attenuated (Q4 vs. Q1: OR = 0.70; 95% CI: 0.55–0.89; continuous OR = 0.94; 95% CI: 0.90–0.98). Moreover, the inverse association persisted after additional adjustment for established healthy dietary patterns, including the Mediterranean Diet Score, HEI-2015, the E‑DII, and the DASH Diet Score (Supplementary Table S3). Across all sensitivity models, the quartile‑based trends remained statistically significant (all P‑trend < 0.001), and the continuous per‑unit ORs ranged from 0.82 to 0.90, indicating that the protective association was independent of overall diet quality.
+Figure
+2
+illustrates the multivariable-adjusted spline curve describing the dose–response association between the DI-GM score and the odds of MetS. The curve demonstrates a consistent, nonlinear inverse association, with odds declining sharply from lower to moderate DI-GM scores and continuing to decrease gradually at higher scores. The overall association between DI-GM and MetS odds was statistically significant (P for overall association < 0.0001), and evidence of nonlinearity was observed (P for nonlinearity = 0.001).
+Fig. 2
+Multivariable adjusted spline curve for the association between dietary index for gut microbiota score and the odds of metabolic syndrome Caption: Restricted cubic spline model with four knots (placed at the 5th, 35th, 65th, and 95th percentiles of the dietary index for gut microbiota distribution) depicting the adjusted odds ratio of metabolic syndrome over 5 years. The solid line represents the point estimate, and the shaded area denotes the 95% confidence interval derived from robust standard errors. The model was adjusted for age, sex, physical activity, wealth score index, dietary energy intake, smoking status, and educational level. Histogram bars on the x‑axis show the frequency distribution of the dietary index for gut microbiota in the analytical sample. Test for overall association,
+P
+< 0.0001; test for non‑linearity,
+P
+= 0.001
+Association between DI-GM and risk of MetS components
+The adjusted associations between the DI‑GM score and the individual components of MetS are presented in Table
+4
+. The fully adjusted model revealed significant inverse relationships for all five components. For high blood pressure, participants in Q4 had a 34% lower risk compared with Q1 (OR = 0.66; 95% CI: 0.53–0.83; P‑trend < 0.001). Similarly, the risk of high fasting blood sugar was reduced by 28% in the top quartile (OR = 0.72; 95% CI: 0.60–0.87; P‑trend < 0.001). Dyslipidemia components showed even stronger inverse associations. Hypertriglyceridemia risk was 58% lower in Q4 (OR = 0.42; 95% CI: 0.34–0.53; P‑trend < 0.001), and low HDL‑C risk decreased by 52% (OR = 0.48; 95% CI: 0.39–0.58; P‑trend < 0.001). The strongest association was observed for abdominal obesity; the odds of elevated waist circumference in Q4 were 64% lower than in Q1 (OR = 0.36; 95% CI: 0.29–0.44; P‑trend < 0.001). Continuous analyses supported these findings, with each one‑unit increment in the DI‑GM score associated with reductions in risk ranging from 5% (high fasting blood sugar) to 17% (high waist circumference) (all
+P
+≤ 0.001).
+Table 4. Odds ratios (95% confidence intervals) for metabolic syndrome components incidence according to the proportion of dietary index for gut microbiota score
+Q1
+Q2
+Q3
+Q4
+P-trend
+Continues(Per one unit increment
+P-value
+High blood pressure
+Cases/populations
+326/1167
+141/690
+303/1643
+161/1003
+Adjusted modela
+1.00 (Ref)
+0.76 (0.60–0.96)
+0.74 (0.61–0.90)
+0.66 (0.53–0.83)
+< 0.001
+0.93 (0.89–0.97)
+< 0.001
+High fasting blood sugar
+Cases/populations
+638/1167
+346/690
+748/1643
+433/1003
+Adjusted modela
+1.00 (Ref)
+0.90 (0.74–1.09)
+0.79 (0.67–0.92)
+0.72 (0.60–0.87)
+< 0.001
+0.95 (0.92–0.98)
+0.001
+High triglyceride
+Cases/populations
+459/1167
+192/690
+317/1643
+155/1003
+Adjusted modela
+1.00 (Ref)
+0.72 (0.59–0.90)
+0.53 (0.44–0.63)
+0.42 (0.34–0.53)
+< 0.001
+0.86 (0.83–0.90)
+< 0.001
+Low high-density lipoprotein
+Cases/populations
+721/1167
+321/690
+622/1643
+378/1003
+Adjusted modela
+1.00 (Ref)
+0.61 (0.50–0.75)
+0.47 (0.40–0.56)
+0.48 (0.39–0.58)
+< 0.001
+0.87 (0.84–0.90)
+< 0.001
+High waist circumference
+Cases/populations
+573/1167
+245/690
+473/1643
+238/1003
+Adjusted modela
+1.00 (Ref)
+0.61 (0.49–0.75)
+0.47 (0.40–0.57)
+0.36 (0.29–0.44)
+< 0.001
+0.83 (0.80–0.86)
+< 0.001
+Significant p-values are highlighted in bolda Adjusted for age, sex, physical activity, wealth score index, dietary energy intake, smoking status, and educational level
+Subgroup analysis of the association between DI-GM and risk of MetS
+Table
+5
+displays the results of subgroup analyses stratified by age, sex, BMI, smoking status, and physical activity. The inverse association between DI‑GM and MetS was consistently observed across all strata, although the magnitude varied modestly. The association was significant in both age groups, with a slightly stronger effect in participants aged ≥ 45 years (Q4 vs. Q1: OR = 0.30; 95% CI: 0.21–0.43) compared with those < 45 years (OR = 0.35; 95% CI: 0.27–0.47); however, the interaction did not reach statistical significance (P for interaction = 0.057). Sex‑stratified analyses showed a stronger protective estimate in men (OR = 0.25; 95% CI: 0.17–0.37) than in women (OR = 0.39; 95% CI: 0.29–0.52), with a significant interaction (
+P
+< 0.001). By BMI categories, the risk reduction was more pronounced in normal‑weight individuals (OR = 0.39; 95% CI: 0.25–0.61) than in those with overweight/obesity (OR = 0.35; 95% CI: 0.26–0.46), although the confidence intervals overlapped; the interaction was statistically significant (
+P
+< 0.001). No meaningful effect modification was found for smoking status (non‑smokers: OR = 0.35; 95% CI: 0.27–0.44; smokers: OR = 0.29; 95% CI: 0.14–0.61; P for interaction = 0.828). When stratified by physical activity, the inverse association remained significant in both groups, with a stronger effect in those with lower activity (Q4 vs. Q1: OR = 0.27; 95% CI: 0.19–0.38) compared with the high‑activity group (OR = 0.37; 95% CI: 0.27–0.50; P for interaction < 0.001).
+Table 5. Subgroup analysis of the association between the dietary index for gut microbiota score and the odds of metabolic syndrome
+Age
+Q1
+Q2
+Q3
+Q4
+P-trend
+P for interaction
+0.057
+< 45 years
+1.00 (Ref)
+0.51 (0.38‑0.69)
+0.39 (0.31‑0.50)
+0.35 (0.27‑0.47)
+< 0.001
+≥ 45 years
+1.00 (Ref)
+0.72 (0.52‑0.99)
+0.41 (0.31‑0.55)
+0.30 (0.21‑0.43)
+< 0.001
+Sex
+< 0.001
+Women
+1.00 (Ref)
+0.55 (0.40‑0.75)
+0.38 (0.30‑0.50)
+0.39 (0.29‑0.52)
+< 0.001
+Men
+1.00 (Ref)
+0.68 (0.50‑0.91)
+0.45 (0.34‑0.58)
+0.25 (0.17‑0.37)
+< 0.001
+Body mass index
+< 0.001
+< 25 kg/m²
+1.00 (Ref)
+0.62 (0.38‑1.01)
+0.45 (0.30‑0.67)
+0.39 (0.25‑0.61)
+< 0.001
+≥ 25 kg/m²
+1.00 (Ref)
+0.62 (0.48‑0.79)
+0.42 (0.34‑0.52)
+0.35 (0.26‑0.46)
+< 0.001
+Smoking
+0.828
+No
+1.00 (Ref)
+0.61 (0.48‑0.77)
+0.44 (0.36‑0.53)
+0.35 (0.27‑0.44)
+< 0.001
+Yes
+1.00 (Ref)
+0.60 (0.32‑1.13)
+0.21 (0.12‑0.39)
+0.29 (0.14‑0.61)
+< 0.001
+Physical activity
+< 0.001
+High (higher than median)
+1.00 (Ref)
+0.54 (0.39‑0.76)
+0.37 (0.28‑0.49)
+0.37 (0.27‑0.50)
+< 0.001
+Low (lower than median)
+1.00 (Ref)
+0.61 (0.46‑0.81)
+0.41 (0.31‑0.52)
+0.27 (0.19‑0.38)
+< 0.001
+Significant p-values are highlighted in bold.Models are adjusted for age, sex, physical activity, wealth score index, dietary energy intake, smoking status, and educational level.
+Mediation analysis of hepatic steatosis in the association between DI-GM and MetS
+Figure
+3
+illustrates the results of the mediation analysis evaluating hepatic steatosis, measured via controlled attenuation parameter (CAP) score, as a potential mediator in the association between DI-GM and the odds of MetS. The total effect of DI‑GM on MetS was significant (− 0.0410; 95% CI: −0.0484, − 0.0312). The indirect effect through baseline CAP was − 0.0263 (95% CI: −0.0297, − 0.0228), accounting for approximately 65% of the total association. The direct effect, independent of CAP, was also significant but attenuated (− 0.0138; 95% CI: −0.0224, − 0.0047). These estimates rely on the assumptions of no unmeasured confounding and correct temporal ordering; because exposure and mediator were measured concurrently, the true causal proportion may differ.
+Fig. 3
+Mediating role of hepatic steatosis in the association between dietary index for gut microbiota score and the odds of metabolic syndrome
+Discussion
+In this prospective cohort of Iranian adults, higher adherence to a gut microbiota‑supportive diet, as measured by the DI‑GM, was associated with substantially lower odds of developing MetS over five years. In the main multivariable model (without hepatic steatosis), participants in the highest DI‑GM quartile had a 66% lower odds of MetS compared with the lowest quartile (OR = 0.34; 95% CI: 0.27–0.43), and each one‑unit increment in the score was associated with an 18% reduction in the odds (OR = 0.82; 95% CI: 0.78–0.85). All five MetS components were significantly inversely associated with the DI‑GM, with the strongest effects observed for abdominal obesity, hypertriglyceridemia, and low HDL‑C. These associations were independent of overall diet quality, as they persisted, although with some attenuation after adjustment for four established dietary indices (Mediterranean Diet Score, HEI‑2015, E‑DII, and DASH score. Mediation analysis suggested that hepatic steatosis accounted for a substantial portion of the total association, although causal interpretation is constrained by the observational design. The beneficial association was consistent across subgroups defined by age, sex, BMI, smoking status, and physical activity, with significant effect modification observed for sex, BMI, and physical activity.
+Previous studies, all cross‑sectional and based on NHANES data, have reported inverse associations between DI‑GM and MetS prevalence. Niu et al. observed a 2.5% reduction in MetS odds per unit increase in a large U.S. sample, mediated in part by inflammatory markers [
+14
+]. Zheng et al. found an 8.2% reduction in prevalence per unit increase, with individuals scoring ≥ 6 having 29% lower odds [
+15
+]. Liu et al. reported 8% per‑unit reductions and 26% lower odds in the top quartile, mediated by BMI [
+29
+]. A further NHANES analysis found 8% per‑unit decreases and 20% lower odds in the highest quartile, with the dietary inflammatory index as a mediator [
+30
+]. The present study extends this evidence in several important ways. First, it is, to our knowledge, the first longitudinal investigation of DI‑GM and incident MetS, strengthening the temporal inference. Second, the observed effect sizes (66% lower odds in the top quartile and 18% per‑unit reduction) are larger than those reported in cross‑sectional analyses. This may reflect the cumulative benefit of a gut‑healthy diet over time, the prospective design, and possibly differences in baseline dietary patterns between populations. Third, the study demonstrates the applicability of the DI‑GM in a Middle Eastern context, where dietary habits differ substantially from those in Western populations.
+The DI-GM score used in this study was adapted from the original 14-item index by excluding green tea and avocado, which are infrequently consumed in Iran and were not assessed by the FFQ. In sensitivity analyses, the full 14-item score generated using imputed values produced findings that were highly consistent with those of the adapted score, indicating that the observed associations were robust to this modification. This adaptation remains aligned with the original conceptual framework of the DI-GM, which emphasizes major dietary components associated with gut microbial health, including whole grains, legumes, fruits, vegetables, fermented dairy products, fish, and olive oil, and is therefore applicable across diverse cultural and dietary settings.
+Importantly, the inverse association between DI‑GM and MetS remained significant after further adjustment for the Mediterranean Diet Score, HEI‑2015, E-DII, and DASH Diet Score (Supplementary Table S3). The continuous per‑unit ORs across these sensitivity models ranged from 0.82 to 0.84, and the quartile trends remained highly significant. This suggests that DI‑GM captures a microbiota‑specific dimension of diet that extends beyond general healthy eating, consistent with the biological premise that specific food components (e.g., fiber‑rich foods, fermented products, polyphenol sources) exert direct effects on gut microbial composition and function.
+The analysis of MetS components revealed significant inverse associations for all five criteria, a finding that differs from some earlier cross‑sectional reports. This finding is more consistent than those from some previous cross‑sectional studies. For instance, one NHANES analysis found significant associations for all components except hypertriglyceridemia [
+30
+], while other studies did not report component‑specific analyses or reported mixed results [
+14
+,
+29
+]. The discrepancy may reflect the prospective design of our study, differences in population characteristics, or the particular dietary components captured by the adapted index. In our data, the strongest associations were seen for abdominal obesity, hypertriglyceridemia, and low HDL‑C, consistent with known pathways linking gut microbiota to lipid metabolism and fat storage. The more modest effects on blood pressure and fasting glucose are biologically plausible, as these outcomes are influenced by multiple factors beyond diet and may require longer follow‑up or larger sample sizes to detect significant differences. Additionally, a previous study indicated that the inverse association between DI‑GM and diabetes risk plateaued at higher scores [
+31
+], which may partly explain the weaker continuous association observed for fasting glucose in our cohort.
+Dietary patterns across DI‑GM quartiles showed that higher scores were accompanied by greater intakes of whole grains, legumes, fruits, vegetables, and dietary fiber, and lower intakes of refined grains, red meat, added sugars, and total energy. Although carbohydrate intake as a percentage of energy was slightly higher in the top quartile (61.1% vs. 60.0%), the difference was small and driven by higher‑quality carbohydrate sources, as evidenced by the marked increase in whole grains and legumes and decrease in refined grains and sugar. This shift in carbohydrate quality, rather than quantity, is likely responsible for the observed metabolic benefits. Whole grain consumption has been shown to enhance microbial diversity and promote short‑chain fatty acid production [
+32
+], and a meta‑analysis found that whole grains reduced MetS risk by 20% while refined grains increased it by 37% [
+33
+].
+Subgroup analyses, which were exploratory for multiple comparisons, showed that the inverse association was generally consistent across strata but tended to be more pronounced among participants aged ≥ 45 years, men, those with BMI ≥ 25 kg/m², and those with lower physical activity. However, the interaction by age did not reach statistical significance. These patterns may be explained by differences in baseline gut microbiota composition and metabolic susceptibility. Older adults often exhibit diminished microbial diversity and a greater capacity to benefit from dietary improvements [
+33
+]. Overweight and obese individuals are more likely to have gut dysbiosis, rendering them potentially more responsive to a microbiota‑targeted diet [
+34
+]. Physically active individuals typically harbour a healthier microbiota [
+35
+], which may reduce their dependence on dietary changes, whereas inactive individuals may rely more heavily on diet for gut health. The stronger association in men is consistent with some, but not all, previous studies and may reflect sex‑specific differences in gut microbiome responses to diet [
+36
+]. Given the exploratory nature of these analyses, these interactions should be interpreted cautiously and require confirmation in future studies.
+The mediation analysis suggested that baseline hepatic steatosis, measured by CAP, accounted for approximately 65% of the total association between DI‑GM and MetS. This finding aligns with experimental evidence that diet‑induced gut dysbiosis increases intestinal permeability, allowing translocation of lipopolysaccharide and other bacterial products into the portal circulation, which triggers hepatic inflammation and de novo lipogenesis [
+11
+,
+37
+–
+39
+]. Hepatic fat accumulation, in turn, impairs insulin signalling, promotes dyslipidemia, and contributes to the development of MetS [
+40
+,
+41
+]. A diet rich in fibre, polyphenols, and fermented foods may counteract these processes by promoting beneficial microbiota, enhancing SCFA production, and strengthening the gut barrier [
+11
+,
+42
+]. However, the causal interpretation of the mediation analysis is limited by the observational nature of the study and the concurrent measurement of diet and CAP at baseline. While the outcome (MetS) was assessed prospectively, the temporal sequence from exposure to mediator cannot be firmly established. The proportion mediated should therefore be viewed as the share of the association statistically explained by hepatic steatosis under the assumptions of no unmeasured confounding and correct temporal ordering, which may not fully hold. Future studies with repeated assessments of diet, liver fat, and metabolic outcomes are needed to validate these mechanistic pathways.
+Strengths and limitations
+The present study has several strengths. It is the first longitudinal cohort to examine the DI‑GM–MetS association, the first to do so in a non‑U.S. population, and the first to incorporate mediation by hepatic steatosis quantified by transient elastography. The five‑year follow‑up, high retention rate, comprehensive covariate adjustment, and sensitivity analyses addressing missing food components and alternative dietary indices enhance the internal validity of the findings.
+Our study has several limitations. First, dietary intake was assessed by FFQ, which is subject to recall bias and cannot capture day‑to‑day variability. Second, the sample was recruited by convenience sampling from an urban health center, potentially limiting generalizability and introducing healthy volunteer bias. Third, the strict temporal sequence for mediation (exposure → mediator → outcome) cannot be fully established because baseline CAP and diet were measured at the same visit; however, the outcome was assessed prospectively, which is a strength. Fourth, we used logistic regression rather than time‑to‑event analysis; given the fixed follow‑up period and minimal loss to follow‑up, this is unlikely to materially bias results. Fifth, the exclusion of green tea and avocado from the primary score, although addressed by sensitivity analysis, may slightly underestimate the association. Sixth, subgroup analyses were exploratory, so findings should be interpreted cautiously. Seventh, although we adjusted for a comprehensive set of confounders and further controlled for other diet quality indices, the possibility of residual confounding remains. Furthermore, while DI-GM is a promising dietary index based on microbiome research, it does not incorporate direct microbiota sequencing data. Instead, its development relies on surrogate biomarkers like enterodiol and enterolactone, which limit its accuracy in capturing microbial diversity and function [
+13
+]. This suggests that further studies with randomized clinical trial designs are necessary to determine the exact effects of DI-GM in patients with metabolic syndrome.
+Conclusion
+In this prospective cohort of Iranian adults, greater adherence to a gut microbiota‑supportive diet, as assessed by DI‑GM, was associated with substantially lower odds of developing MetS over five years. The association was independent of overall diet quality and was particularly strong for abdominal obesity and dyslipidemia components. Hepatic steatosis appeared to play a substantial mediating role, although causal interpretation is limited by the observational design. These findings support the potential of microbiome‑targeted dietary strategies for MetS prevention and underscore the need for future interventional studies and repeated‑measures designs to confirm these pathways.
+Supplementary Information
+Supplementary Material 1

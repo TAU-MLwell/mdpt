@@ -218,7 +218,15 @@ def main():
     parser.add_argument("--scorer-url", default=DEFAULT_SCORER_URL)
     parser.add_argument("--max-new-tokens", type=int, default=DEFAULT_MAX_NEW_TOKENS)
     parser.add_argument("--timeout", type=float, default=30)
+    parser.add_argument("--model", choices=("azure", "granite"), default="azure",
+                        help="azure = the Azure OpenAI deployment; granite = local model from MDPT_LOCAL_MODEL")
+    parser.add_argument("--scorer", choices=("strict", "llm"), default="strict",
+                        help="strict = the scoring service; llm = the LLM scorer run in this process")
+    parser.add_argument("--judge", default="gpt-5.1",
+                        help="Judge model of the LLM scorer (see JUDGES in llm_scorer.py); only with --scorer llm")
     args = parser.parse_args()
+    if args.judge != "gpt-5.1" and args.scorer != "llm":
+        parser.error("--judge needs --scorer llm")
     if bool(args.split) == bool(args.paper):
         parser.error("Use exactly one of --split or --paper")
     if args.split == "holdout" and not args.final:
@@ -236,10 +244,17 @@ def main():
         papers[key] = Path(path)
     run_dir = args.run_dir or RUNS_DIR / "single" / (
         datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "_" + uuid4().hex[:8])
+    chat_options = {}
+    if args.model == "granite":
+        from almog_work.common.local_granite_client import MODEL_PATH, run_granite_chat
+        chat_options = {"chat_fn": run_granite_chat, "model_label": MODEL_PATH}
+    if args.scorer == "llm":
+        from almog_work.evaluation.llm_scorer.llm_scorer import llm_score_fn_for
+        chat_options["score_fn"] = llm_score_fn_for(papers, judge=args.judge)
     try:
         report = run_experiment(papers, run_dir, prompt_path=args.prompt_config,
                                 scorer_url=args.scorer_url, max_new_tokens=args.max_new_tokens,
-                                timeout=args.timeout)
+                                timeout=args.timeout, **chat_options)
     except Exception:
         parser.exit(1, "Experiment failed. Check configuration/service and the sanitized run log if created. No retry was made.\n")
     print(f"Completed run: {run_dir}")

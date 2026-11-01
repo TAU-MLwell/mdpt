@@ -1,0 +1,701 @@
+Introduction
+Total hip arthroplasty (THA) is used to alleviate pain and improve function in patients with end-stage osteoarthritis, hip degenerative diseases, and traumatic joint diseases. However, THA often leads to significant bleeding.
+Postoperative hyperfibrinolysis is one of the primary causes of perioperative blood loss in THA [
+1
+]. Tranexamic acid (TXA), an antifibrinolytic drug, achieves hemostatic effects by inhibiting the activity of plasmin and plasminogen. TXA has demonstrated efficacy in controlling perioperative bleeding and reducing transfusion rates [
+2
+], and it is recommended by the American Association of Hip and Knee Surgeons as one of the key agents for perioperative management in THA [
+3
+].
+Although the clinical efficacy of TXA in reducing blood loss among patients undergoing THA has been well demonstrated, the optimal protocol and effectiveness of TXA remain controversial. There is no consensus regarding the best administration method, dosage, or timing of application. Various TXA administration methods have been extensively studied and shown satisfactory efficacy and safety [
+4
+]. However, focusing solely on comparisons between different administration methods provides limited clinical guidance, as both the timing and dosage of TXA are also critical concerns. Moreover, excessive use of antifibrinolytic agents may increase the risk of adverse clinical outcomes, such as pulmonary embolism (PE) and deep vein thrombosis (DVT) [
+5
+].
+This study aims to primarily compare the hemostatic effect and safety of different application timings and dosages of TXA during the perioperative period of primary THA, investigate the independent influencing factors and interaction effects on perioperative blood loss in THA, and perform subgroup analyses to explore the impact of closed suction drainage on postoperative blood loss following THA.
+Methods
+Patients
+This is a retrospective cohort study using data from patients who underwent primary THA at our institution between January 2016 and August 2025.
+Inclusion criteria were as follows: (1) Unilateral primary cementless total hip arthroplasty; (2) Surgical approach via the posterolateral method; (3) TXA as the sole antifibrinolytic agent used during the perioperative period.
+Exclusion criteria included: (1) Bilateral total hip arthroplasty; (2) Incomplete clinical data; (3) Follow-up duration of less than one month; (4) Revision hip arthroplasty.
+This study was approved by the Ethics Committee of Yuyao Hospital of Traditional Chinese Medicine (Approval No. 2025-09-001). The study protocol was registered with the Chinese Clinical Trial Registry (ChiCTR2500110397) on October 13, 2025, which was after the completion of data collection (retrospective registration). The primary outcomes and analytical methods reported in this manuscript were pre‑specified in the registered protocol; no post‑hoc changes to the primary outcomes were made. Given the retrospective design of this study, the need for written informed consent was exempted.
+Perioperative protocol
+All surgical patients received routine intravenous antibiotic prophylaxis, venous thromboembolism prevention, and standardized pain management. Spinal anesthesia was administered intraoperatively to all patients. Intraoperative cell salvage (ICS) using a standardized autologous blood recovery system (Cell Saver) was routinely performed for all patients during the procedure. Salvaged blood was collected, washed, and processed into packed red blood cells, which were then reinfused before wound closure. This protocol was applied uniformly across all study groups as part of our institutional standard of care for primary THA. THA was conducted uniformly via a posterolateral surgical approach. If closed suction drainage was applied postoperatively, the drain was removed no later than 48 h based on drainage volume.
+Complete blood count was reexamined on postoperative day 3. All patients underwent lower extremity venous Doppler ultrasound within two weeks after surgery and completed at least one month of outpatient follow-up.
+Grouping and transfusion criteria
+To standardize TXA dosage classification, we calculated the weight‑adjusted dose (mg/kg) for each patient based on their total administered TXA (in grams) and body weight. Low‑dose TXA was defined as < 20 mg/kg, medium‑dose as ≥ 20 mg/kg to < 40 mg/kg, and high‑dose as ≥ 40 mg/kg. As shown in Table
+1
+, baseline body weight did not differ significantly among the four groups. Therefore, in our cohort these thresholds corresponded to total doses of < 1.5 g, ≥ 1.5 g to < 3.0 g, and ≥ 3.0 g, respectively. Patients were categorized into four groups (no‑TXA, low‑dose, medium‑dose, and high‑dose) based on this mg/kg classification. All intra-articular (IA) TXA administrations were completed during the surgery, while intravenous (IV) TXA was administered either preoperatively or postoperatively.
+Table 1. Patient demographics and baseline characteristics
+Variable
+No TXA(n = 29)
+Low-dose TXA (n = 24)
+Medium-dose TXA (n = 147)
+High-doseTXA (n = 97)
+P-values
+Age, y
+72. 3 ± 6.5
+69. 3 ± 8.4
+74.0 (69.0,78.0)
+74.0 (67.5,77.0)
+H = 4.135P = 0.247
+Sex, n (%)
+χ²= 4.191,P = 0.242
+Male
+7 (24.1%)
+8 (33.3%)
+50 (34.0%)
+22 (22.7%)
+Female
+22 (75.9%)
+16 (66.7%)
+97 (66.0%)
+75 (77.3%)
+Height, m
+160.5 ± 6.4
+161.4 ± 5.5
+160.0 (157.0,167.0)
+160.0 (155.0,167.5)
+H = 1.459P = 0.692
+Weight, kg
+57.5 (46.0,60.0)
+57.6 ± 9.5
+56.0 (50.0,64.0)
+55.0 (50.0,68.0)
+H = 1.193P = 0.755
+BMI, kg/m2
+21. 3 ± 2.6
+22.0 ± 2.8
+21.5 (19.6,24.0)
+21.8 (19.5,24.4)
+H = 1.611P = 0.657
+Preoperative Hb, g/L
+121.1 ± 13.2
+127.0 ± 15.0
+123.0 (115.0,131.0)
+124.0 (115.0,131.0)
+H = 3.000P = 0.392
+Preoperative Hct, %
+36.2 ± 3.8
+38.3 ± 4.4
+37.4 (34.7,39.8)
+37.2 (34.7,39.2)
+H = 5.472P = 0.140
+BMI Body mass index, Hb Hemoglobin, Hct Hematocrit
+Subgroup analysis was conducted based on the use of closed suction drainage after THA. Multivariate analysis and simple effects analysis were performed to investigate the impact of specific TXA regimens—incorporating different application timings, administration methods, and dosages—on total postoperative blood loss.
+Transfusion was administered to most patients when hemoglobin (Hb) levels fell below 7 g/dL. However, some patients with hemoglobin levels between 6 and 7 g/dL did not receive transfusion therapy but were managed pharmacologically. These patients underwent re-examination prior to discharge, and their hemoglobin values had increased to above 7 g/dL.
+Data collection and outcomes
+Patient demographics and clinical indicators, including sex, age, height, weight, body mass index (BMI), preoperative hemoglobin, and preoperative hematocrit (Hct), were collected. Postoperative Hb and Hct levels were rechecked on day 3 after surgery.
+The primary outcomes of this study were total blood loss, visible blood loss, hidden blood loss, hemoglobin decline within 3 days after surgery, and transfusion rates. Total blood loss and patient blood volume (PBV) were calculated using the adjusted Gross and Nadler equation. Secondary outcomes included the incidence of PE/DVT recorded within 2 weeks and 30 days after surgery.
+PBV = k1 × height
+3
+(meters) + k2 × weight (kilograms) + k3. k1 = 0.3669, k2 = 0.03219, and k3 = 0.6041 for men; and k1 = 0.3561, k2 = 0.03308, and k3 = 0.1833 for women.
+Total red blood cell volume loss = PBV × (Hct
+preoperative
+− Hct
+postoperative
+) + number of packed red blood cell units transfused × 150.
+Total blood loss = 1000 × total red blood cell volume loss/(average of Hct
+preoperative
+and Hct
+postoperative
+).
+Visible blood loss = intraoperative blood loss + postoperative drainage volume(if a drain was placed).
+Hidden blood loss = total blood loss − visible blood loss.
+The Gross-Nadler equation estimates net blood loss based on the decline in hematocrit from preoperative to postoperative day 3. This calculation inherently reflects the net change in circulating hemoglobin rather than the gross volume of blood lost intraoperatively. Autologous blood reinfused via cell salvage contributes to maintaining postoperative hemoglobin levels; therefore, the calculated loss represents the blood volume that was lost and not sufficiently replaced by either autologous or allogeneic transfusion. We did not subtract reinfused cell salvage volume from the calculated loss, as this would be inconsistent with the physiological basis of the equation.
+Data analyses
+Normally distributed continuous variables are presented as mean and standard deviation, while skewed data are expressed as median and interquartile range. Categorical variables are summarized as counts and percentages. For intergroup comparisons, the Mann-Whitney U test or Kruskal-Wallis H test was employed. Post-hoc pairwise comparisons were conducted using the Least Significant Difference (LSD) method or Bonferroni correction. For pairwise post‑hoc comparisons, we report adjusted
+P
+‑values rather than test statistics, as these directly convey the statistical significance of each comparison after Bonferroni correction. These adjusted
+P
+‑values are not numerically linked to the global H‑statistic and should be interpreted independently. Comparisons of proportions between groups were performed using the Chi-square test or Fisher’s exact test. A generalized linear model was constructed to control for confounding factors and identify independent predictors of postoperative blood loss. To specifically evaluate the dose–response relationship among TXA users, this multivariable model was restricted to patients who received TXA (i.e., the low‑, medium‑, and high‑dose groups); the 29 patients in the no‑TXA group were intentionally excluded from this analysis, as they did not represent any active dosage strategy. This resulted in a final analytic sample of 268 patients. Finally, to decompose the significant interaction between preoperative intravenous administration and TXA dosage group, simple effects analysis was performed using independent nonparametric pairwise comparisons (Mann-Whitney
+U
+tests) stratified by each level of the interacting factor. This approach evaluated the effect of preoperative administration within each dosage group, as well as the effect of dosage within each administration status. The resulting
+P
+‑values were adjusted using Bonferroni correction to account for multiple comparisons. Given the exploratory nature of the subgroup analyses and the multiple outcome variables examined, all subgroup findings are presented with explicit adjustment for multiple comparisons and interpreted with caution. These analyses should be considered hypothesis‑generating rather than hypothesis‑confirming. All data analyses were conducted using R software version 4.4.2 (R Core Team, 2024), and a
+P
+-value < 0.05 was considered statistically significant.
+Results
+Patients were categorized into four groups based on TXA dosage: no-TXA, low-dose, medium-dose, and high-dose group (Fig.
+1
+). Comparisons of age, gender, height, weight, body mass index (BMI), preoperative Hb, and preoperative Hct levels among the four groups showed no statistically significant differences (
+P
+> 0.05), as detailed in Table
+1
+.
+Fig. 1
+Flowchart of patient selection
+Outcomes and multivariable linear regression analysis
+Comparison of postoperative day 3 outcomes among the four TXA dosage groups revealed statistically significant differences in total blood loss (
+H =
+16.0,
+P
+= 0.01), visible blood loss (
+H =
+8.5,
+P
+= 0.036), hidden blood loss (
+H =
+14.5,
+P
+= 0.002), and hemoglobin reduction (
+H =
+20.7,
+P
+< 0.001). However, no statistically significant differences were observed in transfusion rates (
+χ²
+= 7.5,
+P
+= 0.059), incidence of DVT/PE within 2 weeks (
+χ²
+= 4.1,
+P
+= 0.186) and 1 month postoperatively(
+χ²
+= 3.7,
+P
+= 0.290), as detailed in Table
+2
+.
+Table 2. Comparison of perioperative outcomes among different TXA dosage regimens
+Total blood loss (H = 16.0 P = 0.01)
+Visible blood loss (H = 8.5 P = 0.036)
+Hidden blood loss (H = 14.5 P = 0.002)
+Hemoglobin reduction (H = 20.7 P ＜ 0.001)
+Transfusion rate
+DVT/PE within 2 weeks
+DVT/PE within 1 month
+3 vs 2
+P = 0.256
+P= 0.026
+P= 0.276
+P = 0.101
+χ²= 7.5,P = 0.059
+χ²= 4.1,P = 0.186
+χ²= 3.7,P = 0.290
+3 vs 1
+P = 0.181
+P= 0.222
+P= 0.470
+P = 0.109
+3 vs 0
+P < 0.001
+P= 0.571
+P= 0.001
+P < 0.001
+2 vs 1
+P = 0.856
+P= 0.665
+P= 0.920
+P = 0.810
+2 vs 0
+P= 0.031
+P= 0.212
+P= 0.007
+P = 0.002
+1 vs 0
+P = 0.333
+P= 0.566
+P= 0.021
+P = 0.219
+Data are presented as P‑values from pairwise comparisons following Kruskal‑Wallis H tests. Bold values indicate statistical significance (P < 0.05). Group 0, no TXA; Group 1, low‑dose TXA; Group 2, medium‑dose TXA; Group 3, high‑dose TXA. Transfusion rate, DVT/PE within 2 weeks, and DVT/PE within 1 month were compared using the Chi‑square test
+Pairwise comparisons revealed that, compared with the no‑TXA group (Group 0), both the medium‑dose (Group 2) and high‑dose (Group 3) TXA groups had significantly lower total blood loss (
+P
+= 0.031 and
+P
+< 0.001, respectively), lower hidden blood loss (
+P
+= 0.007 and
+P
+= 0.001), and less hemoglobin reduction (
+P
+= 0.002 and
+P
+< 0.001). For visible blood loss, a significant difference was observed between the high‑dose and medium‑dose groups (
+P
+= 0.026).
+A multivariate linear regression equation was successfully constructed by incorporating age, gender, height, weight, BMI, preoperative Hb, preoperative Hct, drainage usage, and TXA dosage (
+F
+= 8.2,
+P
+< 0.001, Table
+3
+). The results showed that age (years) (
+b
+= 13.1,
+t
+= 3.9,
+P
+< 0.001) and TXA dosage (grams) (
+b
+= -65.7,
+t
+= -2.7,
+P
+= 0.008) were statistically significant predictors of total blood loss.
+Table 3. Multivariable linear regression analysis of factors associated with total blood loss
+b
+t
+P-values
+Malea
+139.6
+1.7
+0.094
+Age
+13.1
+3.9
+< 0.001
+Height
+-1105.2
+-0.5
+0.599
+Weight
+24.1
+0.8
+0.407
+BMI
+-52.4
+-0.7
+0.487
+Preoperative Hb
+-4.7
+-0.5
+0.625
+Preoperative Hct
+28.5
+0.9
+0.383
+Drainageb
+92.2
+1.6
+0.107
+TXA dosagec
+-65.7
+-2.7
+0.008
+This model serves as the primary analysis for evaluating the overall linear association between TXA dosage and total blood loss across the full cohort, including patients who did not receive TXA (coded as 0 g)Hb Hemoglobin, Hct Hematocrit, TXA Tranexamic acidaSex was dichotomized with female as the reference groupb he group without drainage served as the control groupcHere as a continuous variable
+Subgroup analysis of TXA dosage and drain usage
+Patients were categorized into seven groups based on TXA dosage (no‑TXA, low‑dose, medium‑dose, high‑dose) and drainage use (no drainage vs. drainage), designated as Group 1, 2, 4, 5, 6, 7, and 8 (
+n
+= 11, 18, 21, 51, 96, 64, and 33, respectively). Group 3 (low‑dose TXA without drainage,
+n
+= 3) was excluded from formal statistical comparisons due to insufficient sample size and is reported only descriptively.
+No statistically significant differences were observed in the baseline characteristics among the seven groups (
+P
+> 0.05). The Kruskal‑Wallis H test revealed overall significant differences among the seven groups in total blood loss (
+H
+= 30.4,
+P
+< 0.001), visible blood loss (
+H
+= 155.4,
+P
+< 0.001), hidden blood loss (
+H
+= 16.7,
+P
+= 0.010), and hemoglobin reduction (
+H
+= 35.8,
+P
+< 0.001) (Table
+4
+).
+Table 4. Subgroup analysis of perioperative blood loss by tranexamic acid dose and drain usage
+Comparison
+Total blood lossH = 30.4P < 0.001
+Visible blood lossH = 155.4P < 0.001
+Hidden blood lossH = 16.7P = 0.010
+Hemoglobin reductionH = 35.8P < 0.001
+1 vs. 2
+1.000
+0.001
+1.000
+1.000
+1 vs. 4
+1.000
+0.021
+0.304
+1.000
+1 vs. 5
+0.417
+1.000
+0.615
+0.344
+1 vs. 6
+1.000
+< 0.001
+0.075
+1.000
+1 vs. 7
+0.022
+1.000
+0.052
+0.029
+1 vs. 8
+1.000
+< 0.001
+0.071
+1.000
+2 vs. 4
+1.000
+1.000
+1.000
+0.704
+2 vs. 5
+0.088
+< 0.001
+1.000
+0.007
+2 vs. 6
+1.000
+1.000
+0.357
+< 0.001
+2 vs. 7
+0.001
+< 0.001
+0.244
+< 0.001
+2 vs. 8
+1.000
+1.000
+0.335
+0.917
+4 vs. 5
+1.000
+0.007
+1.000
+1.000
+4 vs. 6
+1.000
+1.000
+1.000
+1.000
+4 vs. 7
+0.845
+0.002
+1.000
+0.642
+4 vs. 8
+1.000
+0.153
+1.000
+1.000
+5 vs. 6
+1.000
+< 0.001
+1.000
+0.256
+5 vs. 7
+1.000
+1.000
+1.000
+1.000
+5 vs. 8
+1.000
+< 0.001
+1.000
+1.000
+6 vs. 7
+0.003
+< 0.001
+1.000
+0.001
+6 vs. 8
+1.000
+1.000
+1.000
+1.000
+7 vs. 8
+0.020
+< 0.001
+1.000
+0.064
+Data are presented as adjusted P-values (adj.P) after Bonferroni correction for 21 comparisons. Statistical significance was defined as adj.P < 0.05 (equivalent to a raw P-value threshold of α = 0.05/21 = 0.0024). Bold values indicate statistical significance (adj.P < 0.05). Group 3 (low‑dose TXA without drainage, n = 3) was excluded from statistical testing due to insufficient sample size and is reported only descriptively. Results from subgroups with limited sample sizes (e.g., Group 1, n = 11; Group 4, n = 21) should be interpreted with caution, as small cell sizes may affect the stability of pairwise comparisons. Group assignments: 1 = no TXA + no drainage; 2 = no TXA + drainage; 4 = low‑dose + drainage; 5 = medium‑dose + no drainage; 6 = medium‑dose + drainage; 7 = high‑dose + no drainage; 8 = high‑dose + drainage
+Post‑hoc pairwise comparisons with Bonferroni correction for 21 comparisons showed the following significant differences (
+adj.P
+< 0.05, Table
+4
+). For total blood loss, higher TXA doses were associated with reduced blood loss, with Group 7 (high‑dose TXA without drainage) showing significantly lower blood loss than Groups 1 (no TXA without drainage), 2 (no TXA with drainage), 6 (medium‑dose TXA with drainage), and 8 (high‑dose TXA with drainage) (
+adj.P
+= 0.022, 0.001, 0.003, and 0.020, respectively). For visible blood loss, the presence of drainage consistently increased visible blood loss across nearly all TXA dosage levels, and lower TXA doses were associated with greater visible loss (all
+adj.P
+< 0.05). For hemoglobin reduction, similar patterns were observed (all
+adj.P
+< 0.05). Hidden blood loss showed no statistically significant pairwise differences after Bonferroni correction (all
+adj.P
+≥ 0.052). Given the limited sample sizes in several subgroups (particularly Groups 1, 4, and the excluded Group 3), these subgroup findings should be interpreted with caution and considered hypothesis‑generating rather than definitive.
+Multivariable regression analysis
+Correlation analysis revealed a strong correlation between preoperative Hb and Hct (
+r =
+0.981,
+P
+< 0.001), as well as weight (
+r =
+0.865,
+P
+< 0.001) and BMI. Thus, only preoperative Hb and BMI were included in the model to avoid multicollinearity issues.
+To further evaluate the dose–response relationship specifically among TXA recipients, we performed a secondary multivariable linear regression analysis restricted to the 268 patients who received TXA (Table
+5
+). To isolate the effect of coding choice from the effect of sample restriction, TXA dosage was entered in two ways within the same sample: first as a continuous variable (grams), and second as a categorical variable (low‑, medium‑, and high‑dose groups). This model, incorporating age, sex, height, BMI, preoperative Hb, drainage use, TXA administration method, total dosage, and timing, identified age (F = 14.4,
+P
+< 0.001) and drainage use (F = 5.0,
+P
+= 0.03) as significant independent predictors of total blood loss. When TXA dosage was entered as a continuous variable, it was not significantly associated with total blood loss (F = 0.1,
+P
+= 0.78). Similarly, when entered as a categorical variable, the joint F‑test for the three dose groups was also non‑significant (F = 0.8,
+P
+= 0.44). A significant interaction was observed between preoperative IV administration and TXA dosage (
+P
+= 0.004).
+Table 5. Results of multivariable analysis of factors affecting total blood loss in patients receiving TXA (N = 268)
+a
+TXA as Continuous Variable
+Main effects (independent influencing factors)
+Age
+F = 13.6 P < 0.001
+Malea
+F = 2.5 P = 0.12
+Height
+F = 1.7 P = 0.20
+BMI
+F = 2.1 P = 0.15
+Preoperative Hb
+F = 3.0 P = 0.09
+Drainageb
+F = 5.6 P = 0.02
+Main effect of TXA
+Administration methodc
+F = 0.4 P = 0.52
+Total dosaged
+F = 0.1 P = 0.78
+Preoperative IV administratione
+F = 0.2 P = 0.64
+Postoperative IV administratione
+F = 1.5 P = 0.22
+Multiple postoperative IV administratione
+F = 1.7 P = 0.19
+This model serves as a secondary analysis to evaluate dose–response differences among TXA recipients, complementing the primary full-cohort model (Table 3). Multivariable linear regression model restricted to TXA recipients (n = 268). TXA dosage was entered as a continuous variable (grams) in the Table 5a and as a categorical variable (low, medium, high) in the Table 5b ; both models adjusted for the same set of covariates. The F‑values for categorical TXA dosage were derived from the joint test of the two dummy variables (medium vs low and high vs low). Bold values indicate statistical significance (P < 0.05).THA Total hip arthroplasty, Hb Hemoglobin, TXA Tranexamic acid, IV Intravenousa Sex was dichotomized with female as the reference groupb The group without drainage served as the control groupc Here as a categorical variable (IV TXA, IA TXA, combined IA/IV TXA) , with the IV TXA group as the control groupd Here as a continuous variable (grams)e The group without intravenous administration served as the control groupf Here as a categorical variable (Low-dose TXA, Medium-dose TXA, High-dose TXA) , with the Low-dose TXA group as the control group
+Simple effects analysis
+Simple effects analysis revealed a statistically significant interaction (F = 8.6,
+P
+= 0.004, Table
+6
+) between preoperative intravenous administration and TXA dosage group. However, none of the individual simple effects reached statistical significance (all
+P
+> 0.05). In the medium‑dose group, preoperative intravenous administration was associated with a numerically lower blood loss compared with non‑preoperative administration (mean difference − 519.9 mL), but this difference was not statistically significant (95% CI − 1161.0 to 121.2,
+P
+= 0.111). Similarly, in the high‑dose group, no significant difference was observed between preoperative and non‑preoperative administration (mean difference − 357.9 mL; 95% CI − 767.4 to 51.6;
+P
+= 0.086). Among patients who received preoperative administration, high‑dose TXA was associated with a non‑significant numerical difference compared with medium‑dose TXA (mean difference + 10.6 mL; 95% CI − 550.3 to 571.5;
+P
+= 0.970). The wide confidence intervals for these estimates indicate considerable statistical uncertainty, and these findings should therefore be interpreted as exploratory rather than confirmatory. The low‑dose group was excluded from this analysis due to insufficient data on preoperative administration.
+Table 6. Simple effects analysis of interplay between TXA timing and dosage
+Interaction effect
+Total blood loss, 95%CI
+P-values
+Preoperative IV administration × Dosage group interaction
+F = 8.6P = 0.004
+Medium-dose TXA: Preoperative IV administration vs. No preoperative administration
+-519.995%CI(-1161.0 to 121.2)
+P = 0.111
+High-dose TXA: Preoperative IV administration vs. No preoperative IV administration
+-357.995%CI(-767.4 to 51.6)
+P = 0.086
+Preoperative IV administration: High-dose TXA vs. Medium-dose TXA
+10.695%CI(-550.3 to 571.5)
+P = 0.970
+No preoperative IV administration: High-dose TXA vs. Low-dose TXA
+-74.495%CI(-629.1 to 480.3)
+P = 0.792
+No preoperative IV administration: High-dose TXA vs. Medium-dose TXA
+-172.695%CI(-632.6 to 287.4)
+P = 0.461
+No preoperative IV administration: Medium-dose TXA vs. Low-dose TXA
+-98.295%CI(-601.6 to 405.3)
+P = 0.701
+Postoperative IV administration × Dosage group interaction
+F = 0.1P = 0.831
+Multiple postoperative IV administration × Dosage group interaction
+F = 0.5P = 0.610
+TXA Tranexamic acid, IV Intravenous
+Discussion
+TXA has improved perioperative blood management in joint arthroplasty, showing efficacy in hip surgery. However, optimal protocols remain uncertain due to limited evidence and confounders. Using six years of institutional data, this study assesses specific TXA timing and dosage protocols in THA patients with or without drainage to inform clinical practice. Importantly, given the retrospective, non-randomized design of this study, all observed associations should be interpreted as correlational rather than causal. Causal inferences regarding the effects of TXA or drainage on blood loss cannot be drawn from these data alone.
+First, in the primary full‑cohort model (Table
+3
+), advanced age was identified as a significant predictor of greater blood loss (
+P
+< 0.001), while drainage did not reach statistical significance (
+P
+= 0.107). In the secondary model restricted to TXA recipients (Table
+5
+), both advanced age (
+P
+< 0.001) and drainage (
+P
+= 0.03) were significant independent predictors, suggesting that the association between drainage and greater blood loss is more apparent among patients receiving TXA. Preoperative hemoglobin showed only a non‑significant trend toward an association with blood loss across all models (Table
+3
+:
+P
+= 0.625; Table
+5
+a:
+P
+= 0.09; Table
+5
+b:
+P
+= 0.07). Second, both high- and medium-dose TXA groups were associated with better hemostatic outcomes compared to the no-TXA group, without increasing perioperative DVT/PE incidence. Subgroup analysis further showed that drainage use was consistently associated with greater visible blood loss across all TXA dosage levels, and that higher TXA doses were associated with reduced total and visible blood loss. These findings suggest that TXA’s hemostatic efficacy is robust regardless of drainage placement. Third, a significant interaction effect was observed between TXA timing and dosage. Although a significant interaction was observed between preoperative administration and TXA dosage, all simple effect comparisons failed to reach statistical significance (all
+P
+> 0.05), and the confidence intervals were wide. The comparison between medium- and high-dose TXA showed no statistically significant difference, with wide confidence intervals indicating substantial uncertainty. This observation should therefore be regarded as exploratory and hypothesis‑generating rather than confirmatory. Adequately powered prospective studies are needed to determine whether medium‑dose TXA is truly non‑inferior to high‑dose regimens. Adequately powered prospective studies are needed to determine whether medium‑dose TXA is truly non‑inferior to high‑dose regimens.
+Regardless of the administration method—whether oral [
+6
+], topical [
+7
+], intravenous [
+8
+], or combined [
+9
+]—TXA significantly reduces perioperative blood loss and transfusion rates in THA [
+10
+], without increasing adverse events. A meta-analysis of 80 RCTs (
+n
+= 13,969) confirmed comparable efficacy among administration methods [
+4
+].
+However, optimal route selection remains debated. While some studies report superior inflammatory reduction [
+7
+,
+11
+] and transfusion avoidance [
+12
+] with topical TXA, a meta-analysis of 59 RCTs (
+n
+= 6,791) found no significant difference in total blood loss between topical and systemic administration [
+13
+], a conclusion consistent with that of Liu et al. [
+14
+].
+Combined IA/IV administration demonstrates additional benefit, showing significantly lower blood loss versus single-dose regimens (308.7 ± 121.1 vs. 363.5 ± 137.2 mL;
+p
+< 0.001) [
+8
+], with recent meta-analyses corroborating its advantages [
+15
+–
+17
+].
+No oral TXA was administered in this study. Multivariate analysis indicated that the TXA route did not significantly affect total blood loss. While various TXA dosing and timing regimens demonstrate consistent safety [
+18
+,
+19
+], efficacy remains controversial.
+Masaru et al. reported comparable hemoglobin reduction across IA TXA doses with or without preoperative IV TXA [
+8
+], and Yang et al.‘s meta-analysis (5 studies,
+n
+= 5,542) showed equivalent blood conservation between single- and double-dose 1 g IV TXA [
+19
+]. Conversely, Jin et al. found multiple perioperative IV doses provided superior blood-sparing effect versus single pre-incision dosing [
+20
+], together with better anti-inflammatory effect [
+21
+].
+Zheng et al.‘s Bayesian network meta-analysis of 56 RCTs (
+n
+= 6,812) found medium-dose TXA (20–40 mg/kg or 1.5–3.0 g) via combined IV/IA administration achieved comparable hemostatic efficacy to high-dose regimens, with timing and frequency showing minimal impact [
+22
+]. Our results align with these findings. Zheng et al. suggested that combined TXA offers dual benefits: IA reduces surgical site blood loss, while IV addresses systemic hidden loss.
+In our cohort, both medium- (≥ 1.5–<3 g) and high-dose (≥ 3 g) TXA improved blood conservation versus no TXA without elevated thrombosis risk. However, high-dose regimens showed no significant advantage over medium-dose (mean difference + 10.6 mL; 95% CI − 550.3 to 571.5;
+P
+= 0.970). Although a trend favored high-dose TXA in multivariate analysis and interaction analysis, the observed numerical difference between high- and medium-dose TXA was not statistically significant (mean difference + 10.6 mL; 95% CI − 550.3 to 571.5;
+P
+= 0.970).
+To clarify the apparent differences between the primary model (Table
+3
+) and the secondary model (Table
+5
+), these two analyses address distinct analytical questions. Table
+3
+, which serves as the primary model, evaluates the overall linear association between TXA dosage and total blood loss across the full cohort of 297 patients, including those who did not receive TXA (coded as 0 g). This model captures the contrast between “no TXA” and “any TXA use,” explaining the significant negative coefficient for TXA (
+b
+= − 65.7,
+P
+= 0.008), while drainage was not significant (
+P
+= 0.107). In contrast, Table
+5
+, which serves as the secondary model, focuses specifically on the 268 TXA recipients to detect dose-response differences among active regimens; in this analysis, drainage emerged as a significant predictor (
+P
+= 0.03). Within this same sample, TXA dosage was analyzed both as a continuous variable (grams) and as a categorical variable (low, medium, high). Both coding strategies yielded consistent results: TXA dosage was not significantly associated with total blood loss among TXA users (continuous:
+F
+= 0.1,
+P
+= 0.78; categorical:
+F
+= 0.8,
+P
+= 0.44). The comparison between high- and medium-dose TXA showed no statistically significant difference (
+P
+= 0.970), with wide confidence intervals spanning approximately 1121 mL (− 550.3 to 571.5), indicating substantial uncertainty. Regarding drainage use, the P-value shifted from 0.107 in the full-cohort model to 0.03 in the TXA-only model, which may reflect reduced collinearity or improved precision after excluding the no-TXA group; the direction of the effect remained positive across all models. We interpret these results as complementary rather than contradictory, reflecting different analytical perspectives on the same dataset.
+Surgical drainage is sometimes used after THA to prevent hematoma-related complications, though evidence lacks for its benefits on hip recovery or function [
+23
+]. Lychagin et al. found that drainage is associated with greater Hb/Hct reductions and higher transfusion rates [
+24
+], while increased drainage volume may also be a risk factor for transfusion [
+25
+].
+While combined IA/IV TXA with closed suction drainage reduces postoperative blood loss [
+4
+,
+10
+,
+26
+,
+27
+], recent evidence discourages routine drainage in primary THA [
+28
+–
+31
+], despite potential biases in some studies.
+In our cohort, 56.6% of patients still received drainage. We suggest that drainage may be omitted when surgical techniques and blood management are optimized, but when utilized, it should be combined with TXA, considering moderate dose escalation to mitigate associated blood loss.
+However, given the non-randomized nature of drainage allocation in this retrospective cohort, the observed association between drainage and increased blood loss should be interpreted with caution. Although we adjusted for measurable confounders, unmeasured factors related to surgical complexity or bleeding risk may have influenced both the decision to place a drain and the subsequent blood loss outcomes.
+The 2018 TXA guidelines for joint arthroplasty found no superior TXA strategy, as dosage, route, and timing showed no significant impact on bleeding or transfusion. However, drainage influence was not addressed, and only “moderate” recommendations were given for high thrombotic-risk patients [
+3
+]. Thus, TXA use in such cases requires careful benefit-risk assessment. Our study observed no major complications, supporting its relative safety in elderly patients, though those with renal impairment, prior thrombosis, or cardiovascular disease remain at risk for seizures, myocardial infarction, or thrombotic events [
+4
+,
+32
+,
+33
+].
+ICS was uniformly applied in all patients in our cohort. This standardization ensures that its effect on perioperative hemoglobin dynamics and transfusion requirements was equally distributed across TXA dosage groups, thereby minimizing its potential as a confounder in between‑group comparisons. Nevertheless, the routine use of ICS may have influenced the absolute values of visible blood loss and hemoglobin decline observed in this study. While some meta‑analyses support the blood‑sparing benefit of ICS [
+34
+], others have questioned its additional value when TXA is already administered, particularly regarding total blood loss [
+35
+,
+36
+]. In our practice, the mean total blood loss (1,043.3 mL) exceeded the 500‑mL threshold recommended by the American Society of Anesthesiologists guidelines for considering ICS [
+37
+], justifying its routine application. The reported total and hidden blood loss values may be systematically underestimated, as the Gross-Nadler formula does not separately account for reinfused cell salvage volume; rather, it calculates net blood loss based on perioperative hemoglobin changes. Importantly, our calculation of total blood loss using the Gross and Nadler formula inherently incorporates perioperative hemoglobin changes, meaning that reinfused autologous blood is physiologically accounted for as preserved circulating volume. Additionally, we used the average of preoperative and postoperative Hct to partially correct for hemodilution, and added 150 mL per unit for allogeneic transfusions, though our method does not fully capture individual variations in perioperative fluid shifts beyond these two time points. Therefore, we believe the uniform use of ICS does not compromise the internal validity of our TXA comparisons, though its interaction with TXA regimens warrants further investigation in future prospective studies.
+This study’s strengths include detailed TXA dosing and timing classification, rigorous statistical analysis, and cautious interpretation, collectively minimizing potential biases. Furthermore, we evaluated the combined impact of TXA and closed suction drainage on perioperative blood loss, supplementing current guidelines with clinically relevant insights.
+Limitation
+This study has several limitations. First, the retrospective, single‑center design carries inherent risks of selection bias and unmeasured confounding, despite adjustment for known covariates. Second, the approximate 10‑year study period may have introduced historical bias due to temporal changes in surgical techniques, perioperative protocols, or surgeon experience, although all patients were managed under standardized institutional pathways. Third, the exclusion of revision surgeries, bilateral procedures, and anterior approach cases may limit generalizability to broader THA populations.
+Fourth, the routine use of ICS may influence absolute blood loss values. Although uniform application across groups preserves internal validity for between‑group comparisons, the study design cannot isolate the independent contribution of ICS from that of TXA. Moreover, the Gross‑Nadler equation estimates blood loss based on hematocrit changes and does not separately account for reinfused cell salvage volume; therefore, total and hidden blood loss may be systematically underestimated in all patients. This underestimation is equally distributed across groups and does not compromise internal validity, but it does limit generalizability to settings without routine ICS.
+Fifth, TXA safety and efficacy in high‑risk subgroups—such as patients with renal impairment, prior thromboembolic events, or significant cardiovascular comorbidities—were not specifically evaluated. Sixth, although the transfusion protocol was standardized, clinical discretion was allowed for patients with hemoglobin levels between 6 and 7 g/dL, which may have introduced variability in transfusion rate reporting.
+Seventh, several subgroup analyses had limited sample sizes (e.g., Group 1,
+n
+= 11; Group 4,
+n
+= 21; and the excluded Group 3,
+n
+= 3). These small cells increase vulnerability to individual data points and limit estimate stability. Consequently, subgroup findings should be considered hypothesis‑generating rather than confirmatory, and power calculations were not performed given their exploratory nature. Eighth, the comparison between medium‑ and high‑dose TXA was not statistically significant (
+P
+= 0.970), with a 95% confidence interval spanning approximately 1121 mL (− 550.3 to 571.5). This wide interval renders the point estimate uninformative; the data are compatible with both a meaningful benefit of high‑dose TXA and no meaningful difference. Thus, this finding should not be interpreted as evidence of equivalence, but rather as an inconclusive trend requiring confirmation in larger studies. Ninth, given the multiple outcome variables and subgroup comparisons, the risk of type I error cannot be fully excluded despite Bonferroni correction; these findings remain exploratory.
+Tenth, both TXA dosage and drainage allocation were determined by the attending surgeon based on intraoperative findings and clinical judgment, not by randomization. Patients receiving high‑dose TXA or drainage may have differed systematically in surgical complexity, bleeding tendency, or era of practice—factors that could substantially confound the reported associations. Although we adjusted for measurable covariates and confirmed baseline comparability, residual confounding by unmeasured factors cannot be excluded. Propensity score‑based methods were not performed due to limited subgroup sample sizes, which would have resulted in substantial power loss and potential overfitting. Accordingly, all reported associations should be interpreted as correlational rather than causal, and findings require prospective validation.
+Finally, although this study was retrospectively registered, the primary and secondary outcomes were pre‑specified in the registry protocol prior to statistical analysis. Nevertheless, retrospective registration cannot fully preclude the possibility of outcome reporting bias, and this limitation should be considered when interpreting the results.
+Conclusion
+Although we observed a significant interaction between preoperative intravenous administration and TXA dosage, none of the simple effect comparisons reached statistical significance, and the confidence intervals were wide. Thus, we cannot conclude that medium‑dose TXA (1.5–3 g) is equivalent to high‑dose regimens based on the current data. The observed numerical trend should be interpreted as hypothesis‑generating only, and adequately powered prospective studies are needed to determine the optimal TXA dosing strategy. Meanwhile, given that drainage use was associated with greater visible blood loss in our cohort, surgeons should carefully weigh the potential benefits and risks of routine drainage placement rather than considering it a default strategy.
+Supplementary Information
+Supplementary Material 1.

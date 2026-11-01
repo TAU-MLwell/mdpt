@@ -1,0 +1,649 @@
+Introduction
+Familial hemophagocytic lymphohistiocytosis (FHLH) is an inherited disorder of immune regulation caused by defects in cytotoxic lymphocyte function. Pathogenic variants in
+PRF1
+,
+UNC13D
+,
+STX11
+, and
+STXBP2
+impair perforin-mediated killing, cytotoxic granule priming, or granule exocytosis, resulting in uncontrolled immune activation and life-threatening hyperinflammation [
+1
+,
+2
+]. Because FHLH often presents in infancy or early childhood, its diagnostic and therapeutic framework has historically been shaped by pediatric disease, including HLH-directed immunochemotherapy followed by allogeneic hematopoietic stem cell transplantation (allo-HSCT) in patients requiring definitive immune reconstitution [
+3
+,
+4
+].
+Adult-onset FHLH is increasingly recognized, but it remains diagnostically challenging. In adult practice, HLH frequently occurs in the setting of Epstein–Barr virus (EBV) infection, lymphoma, other severe infections, or inflammatory disorders. These acquired triggers often lead clinicians to classify HLH as secondary, even when an underlying inherited cytotoxic pathway defect is present [
+5
+]. As a result, germline testing may be delayed or omitted, and decisions regarding allo-HSCT may be less straightforward than in children. Recent studies have shown that HLH-related gene variants are clinically relevant in adults with severe, recurrent, refractory, EBV-associated, malignancy-associated, or otherwise unexplained HLH, but the clinical boundaries between inherited and acquired HLH in adulthood remain incompletely defined [
+6
+,
+7
+].
+Whether adult-onset FHLH shares the same genetic architecture as pediatric disease remains insufficiently defined. Although previous studies have described population-specific distributions of FHLH-associated genes and recurrent variants, few large cohorts have examined age-related differences in causative genes, zygosity, and predicted variant impact [
+8
+,
+9
+]. In adults, this question has direct clinical relevance because HLH frequently occurs with infection or malignancy, which may obscure an underlying inherited cytotoxic defect. CNS involvement further complicates disease classification and management, particularly because FHLH may present with isolated or CNS-predominant inflammation that mimics demyelinating or chronic inflammatory CNS disorders [
+10
+–
+13
+]. At the same time, allo-HSCT patterns and post-transplant outcomes in adults with genetically confirmed FHLH remain poorly defined, despite allo-HSCT being the only established curative therapy [
+1
+–
+4
+,
+14
+,
+15
+].
+To address these issues, we conducted a nationwide multicenter retrospective study of 223 patients with FHLH from 27 centers across China. We compared pediatric/adolescent-onset and adult-onset disease with respect to genetic spectrum, zygosity, predicted variant impact, precipitating triggers, CNS involvement, transplantation patterns, and survival outcomes. We specifically sought to determine whether adult-onset FHLH represents merely delayed presentation of pediatric disease or a clinically distinct subgroup with different genetic architecture and outcomes.
+Methods
+Study design and patients
+We conducted a retrospective nationwide multicenter cohort study across pediatric and adult hematology centers in China. Patients diagnosed with familial hemophagocytic lymphohistiocytosis (FHLH) between 2013 and 2025 were identified from institutional HLH registries, inpatient records, genetic testing databases, and transplantation records. At each center, all identifiable genetically confirmed cases were consecutively screened, and eligible patients were included. Genetic testing for suspected primary or familial HLH was guided by physician assessment and local practice, without a uniform testing protocol across centers. This study was approved by the Ethics Committee of Beijing Friendship Hospital, Capital Medical University (approval number. 2026-P2-171-01). Eligible patients had a clinical diagnosis of HLH according to the HLH-2004 diagnostic criteria, with evidence of an inherited FHLH-associated disorder. FHLH was primarily defined by biallelic pathogenic or likely pathogenic variants in
+PRF1
+,
+UNC13D
+,
+STX11
+, or
+STXBP2.
+Patients with monoallelic variants only, variants of uncertain significance without supportive evidence, insufficient clinical data, or alternative genetic diagnoses were excluded. Patients were classified as having pediatric/adolescent-onset (< 18 years) or adult-onset (≥ 18 years) disease.
+Data collection
+Data extraction was performed between December 2025 and January 2026. Follow-up information was obtained from outpatient and inpatient records, institutional registries, and telephone contact. The following variables were collected using a standardized case report form: sex, geographic origin, age at disease onset, age at diagnosis, family history, initial symptoms, precipitating triggers, CNS involvement, genetic variants, transplantation status, survival status, and follow-up duration. For allo-HSCT recipients, available data included the transplantation date, interval from HLH diagnosis to transplantation, donor/graft category, pre-HSCT disease status, post-transplant vital status, and cause of death.
+Genetic analysis and variant classification
+Genetic testing was performed at participating centers using targeted next-generation sequencing panels, whole-exome sequencing, whole-genome sequencing, Sanger sequencing, and/or copy-number analysis according to local clinical practice. Peripheral blood was the primary source of genomic DNA. Reported variants were reviewed and annotated according to Human Genome Variation Society nomenclature and classified according to the American College of Medical Genetics and Genomics/Association for Molecular Pathology (ACMG/AMP) guidelines. Patients were assigned to FHLH molecular subtypes according to the affected causative gene, including
+PRF1
+,
+UNC13D
+,
+STX11
+, and
+STXBP2
+.
+Among patients with available variant-level data, zygosity was classified as homozygous or compound heterozygous. In all compound heterozygous cases, the two variants were confirmed in trans by familial segregation analysis using parental and/or offspring samples, as documented in the original genetic reports. Patients carrying variants of uncertain significance (VUS) were included only when integrated assessment of available genetic, segregation, clinical, and cytotoxic-function evidence supported FHLH. VUS were not reclassified as pathogenic solely on clinical phenotype or patient-derived functional abnormalities. Patient-level variant classifications are provided in Supplementary Table
+S1
+(Additional file
+1
+). A sensitivity analysis was restricted to patients with a homozygous pathogenic/likely pathogenic (P/LP) variant or two P/LP variants confirmed in trans, excluding patients with any VUS or incomplete genotype.
+Variants were grouped as truncating or non-truncating according to predicted sequence-level consequences; these categories did not represent measured residual protein function or clinical severity. An additional sensitivity analysis used clearly truncating, clearly non-truncating, and uncertain-impact categories and repeated the age-related analysis after excluding patients carrying any uncertain-impact variant. Detailed classification rules and eligibility criteria for the genetic sensitivity analyses are provided in the Supplementary Methods (Additional file
+2
+).
+CNS involvement
+CNS involvement was defined by neurologic symptoms or signs, abnormal cerebrospinal fluid (CSF) findings, or neuroimaging abnormalities compatible with HLH-associated CNS disease. Neurologic manifestations included seizures, altered mental status, cranial nerve dysfunction, focal deficits, ataxia, or other clinician-documented abnormalities. Cerebrospinal fluid or imaging abnormalities were considered supportive when attributed to HLH-associated CNS inflammation. CNS involvement was recorded at onset, during the disease course, and before transplantation when available.
+Treatment response and outcomes
+Treatment response was retrospectively assessed from available medical records using uniform criteria. Evaluated parameters included serum soluble CD25, ferritin, blood cell counts, triglycerides, hemophagocytosis when available, and level of consciousness in patients with CNS-HLH. Complete response (CR) and partial response (PR) were defined according to the 2022 Chinese guidelines for HLH diagnosis and treatment [
+16
+,
+17
+]. CR was defined as normalization of all evaluable parameters. PR was defined as ≥ 25% improvement in at least two parameters. Progressive disease (PD) was operationally defined for this study as clinical progression requiring treatment modification.
+Overall survival was defined from FHLH diagnosis to death or last follow-up, and post-transplant survival from allo-HSCT to death or last follow-up. Follow-up was updated through October 31, 2025, and surviving patients were censored at their last documented contact.
+Statistical analysis
+Continuous variables were summarized as medians (interquartile ranges or ranges, as specified), and categorical variables as counts (percentages). Group comparisons used the Mann–Whitney U test for continuous variables and the χ² test or Fisher exact test for categorical variables, as appropriate. Trends across ordered categories of truncating and non-truncating variant burden were assessed using the Cochran–Armitage test for trend. Survival probabilities were estimated using the Kaplan–Meier method and compared using the log-rank test. Cox proportional hazards models were used to estimate hazard ratios (HRs) and 95% confidence intervals (CIs). Exploratory patient-level associations with adult-onset disease were examined using Firth-penalized logistic regression, with non-truncating variant burden, causal gene, and zygosity included in the joint model. EBV was assessed in complete-case sensitivity analyses; eligibility criteria, variable definitions, and model specifications are provided in the Supplementary Methods (Additional file
+2
+). To reduce immortal time bias, allo-HSCT was modeled as a time-dependent covariate, with patients classified as non-transplanted before transplantation and transplanted thereafter. Interaction terms were used to assess whether age at onset modified the association between allo-HSCT and survival. Analyses were performed using available data, with denominators reported for variables with missing data. Age-group comparisons of overall and post-HSCT survival were the principal analyses; baseline comparisons were descriptive, and all other analyses were exploratory. P values were unadjusted unless otherwise indicated. All tests were two-sided, and P values < 0.05 were considered statistically significant. Statistical analyses were performed using R software, version 4.6.0.
+Results
+Nationwide cohort and baseline characteristics
+A total of 223 patients with familial hemophagocytic lymphohistiocytosis (FHLH) were enrolled from 27 centers across 27 provinces, municipalities, or autonomous regions in China. The largest proportions were from Shandong (34/223, 15.2%), Henan (25/223, 11.2%), and Hebei (24/223, 10.8%) provinces, followed by Anhui, Sichuan, and Zhejiang, each contributing approximately 5% of the cohort (Fig.
+1
+).
+Fig. 1
+Geographic distribution of patients with familial hemophagocytic lymphohistiocytosis across China. Provinces, municipalities, and autonomous regions are shaded according to the number of patients originating from each region. A total of 223 patients were enrolled from 27 participating centers, and patients originated from 27 provinces, municipalities, or autonomous regions across China
+The cohort included 117 males and 106 females. The median age at disease onset was 7.3 years (range, 5 days to 67.4 years), and the median age at diagnosis was 7.7 years (range, 18 days to 67.6 years), with a median diagnostic delay of 1.5 months.
+Adult-onset disease accounted for 24.2% (54/223) of patients, constituting a substantial subgroup within this genetically confirmed cohort. Adult-onset patients had a significantly longer diagnostic delay than pediatric/adolescent-onset patients (median, 3.0 months [IQR, 1.6–9.2] vs. 1.1 months [IQR, 0.3–4.2];
+P
+< 0.001).
+Fever was the most common initial manifestation, occurring in 192 patients, while CNS symptoms at onset were the primary manifestation in 22 patients, accounting for approximately 10% of the cohort. A family history of similar clinical phenotypes or unexplained early death was documented in 16 of 214 evaluable patients (7.5%). The frequencies of fever at onset, CNS symptoms at onset, and positive family history did not differ significantly between the age groups (Table
+1
+).
+Table 1. Baseline demographic and clinical characteristics of the overall FHLH cohort and by age at disease onset
+Characteristic
+Overall cohort(n = 223)
+Adult-onset (n = 54)
+Pediatric/adolescent-onset (n = 169)
+P value
+Male sex, n/N (%)
+117/223 (52.5)
+36/54(66.7)
+81/169(47.9)
+0.019
+Age at onset,median (range)
+7.3(5 days–67.4 years)
+32.1(18.1–67.4 years)
+4.3(5 days–17.7 years)
+—
+Age at diagnosis, median (range)
+7.7(18 days–67.6 years)
+32.2(18.5–67.6 years)
+4.7(18 days–24.1 years)
+< 0.001
+Diagnostic delay, months, median (IQR)
+1.5(0.5–5.8)
+3.0(1.6–9.2)
+1.1(0.3–4.2)
+< 0.001
+Positive family history, n/N (%)
+16/214 (7.5)
+4/50(8.0)
+12/164(7.3)
+1.000
+Fever at onset, n/N (%)
+192/223 (86.1)
+47/54(87.0)
+145/169(85.8)
+1.000
+CNS symptoms at onset, n/N (%)
+22/223 (9.9)
+6/54(11.1)
+16/169(9.5)
+0.794
+Data are presented as median (range or IQR), as indicated, or n/N (%), where N denotes the number of patients with available data for each variable. Missing data were not imputed. Comparisons are descriptive; unadjusted two-sided P values were obtained using Mann–Whitney U tests for continuous variables and Fisher exact tests for categorical variables. Age at onset defined the groups (adult-onset, ≥ 18 years; pediatric/adolescent-onset, < 18 years) and was not testedCNS, central nervous system; IQR, interquartile range
+Trigger data were available for 51 of 54 adult-onset patients; 32 (62.7%) had at least one identifiable trigger. Triggers included EBV (27/51, 52.9%), other infections (6/51, 11.8%), and lymphoma (4/51, 7.8%), with overlapping categories. Lymphomas comprised Hodgkin lymphoma (
+n
+= 2), peripheral T-cell lymphoma (
+n
+= 1), and angioimmunoblastic T-cell lymphoma (
+n
+= 1); three were EBV-positive. Two EBV-positive patients also had another infectious trigger. After excluding lymphoma-associated cases, 28/47 patients (59.6%) had an identifiable trigger, with EBV remaining the most frequent (24/47, 51.1%).
+Adult-onset FHLH shows a distinct sequence-level variant spectrum
+UNC13D
+and
+PRF1
+were the predominant FHLH-associated genes in this cohort, accounting for 93.7% of all cases (
+UNC13D
+: 50.7%;
+PRF1
+: 43.0%).
+STXBP2
+and
+STX11
+variants were rare, observed in 5.4% and 0.9% of patients, respectively (Table
+2
+). The most recurrent variants were
+PRF1
+c.1349 C > T and
+UNC13D
+c.2588G > A, representing 19.9% and 25.0% of mutant alleles within each gene. Compared with pediatric/adolescent-onset patients, adult-onset patients had higher proportions of
+PRF1
+variants (57.4% vs. 38.5%) and homozygous genotypes (33.3% vs. 17.5%; Fig.
+2
+A–B). Non-truncating variants, particularly missense variants, were enriched in adult-onset disease (Fig.
+2
+C; Table
+3
+).
+Table 2. Distribution of FHLH-associated genes and zygosity patterns in the cohort
+Genetic subtype
+Gene
+Overall patients, n/N (%)
+Adult-onset, n/N (%)
+Pediatric/adolescent-onset, n/N (%)
+Patients with variant-level data, n/N (%)
+Homozygous, n/N (%)
+Compound heterozygous, n/N (%)
+FHL2
+PRF1
+96/223 (43.0)
+31/54 (57.4)
+65/169 (38.5)
+94/96 (97.9)
+14/94(14.9)
+80/94(85.1)
+FHL3
+UNC13D
+113/223 (50.7)
+23/54 (42.6)
+90/169 (53.3)
+103/113 (91.2)
+27/103(26.2)
+76/103(73.8)
+FHL4
+STX11
+2/223 (0.9)
+0/54 (0)
+2/169 (1.2)
+2/2 (100)
+2/2(100)
+0/2 (0)
+FHL5
+STXBP2
+12/223 (5.4)
+0/54 (0)
+12/169 (7.1)
+9/12 (75.0)
+2/9(22.2)
+7/9(77.8)
+Data are presented as n/N (%). Gene frequencies use the overall or age-specific cohort as the denominator; zygosity percentages use patients with available variant-level data within each gene. FHLH, familial hemophagocytic lymphohistiocytosis
+Fig. 2
+Genetic architecture and variant spectrum of FHLH across the age spectrum. Panel
+A
+included all 223 patients with available causative gene information. Panels
+B
+and
+C
+were restricted to 208 patients with available variant-level classification data. (
+A
+) Stacked bar plot showing the distribution of FHLH-associated mutated genes in pediatric/adolescent-onset and adult-onset patients. (
+B
+) Stacked bar plot showing variant zygosity patterns, including homozygous and compound heterozygous variants. (
+C
+) Stacked bar plot showing variant-type distribution, including missense, frameshift, nonsense, and splice-site/splice-region variants. The y-axis indicates the number of patients. In panel
+C
+, variant-type categories are not mutually exclusive, and one patient may contribute to more than one category if multiple variant types were present. FHLH, familial hemophagocytic lymphohistiocytosis
+Table 3. Variant burden characteristics according to age at onset
+Characteristics
+Adult-onset(n = 54)
+Pediatric/adolescent-onset(n = 154)
+P value
+Zygosity
+Homozygous
+18 (33.3)
+27 (17.5)
+0.015
+Compound heterozygous
+36 (66.7)
+127 (82.5)
+Number of truncating variants
+0
+38 (70.4)
+84 (54.5)
+1
+15 (27.8)
+54 (35.1)
+2
+1 (1.9)
+16 (10.4)
+Trend test for truncating variant burden
+0.017
+Number of non-truncating variants
+0
+1 (1.9)
+16 (10.4)
+1
+16 (29.6)
+57 (37.0)
+2
+35 (64.8)
+79 (51.3)
+3
+2 (3.7)
+2 (1.3)
+Trend test for non-truncating variant burden
+0.012
+Data are presented as n (%), with percentages calculated among evaluable patients for each analysis. Zygosity was compared using Pearson’s χ² test, and variant-burden trends using the Cochran–Armitage test. Variant burden counts recorded entries per patient, with homozygous variants represented by two entries. Truncating/non-truncating classification reflects predicted sequence-level consequences, not experimentally demonstrated residual protein function. Detailed classification criteria are provided in the Supplementary Methods. Comparisons are exploratory; two-sided P values are unadjusted for multiple comparisons
+The unadjusted association between clearly non-truncating burden and adult onset persisted in the confirmed biallelic P/LP subset (
+n
+= 100; OR per additional recorded variant, 3.41; 95% CI, 1.61–7.20;
+P
+= 0.0013) and after excluding patients carrying uncertain-impact variants (
+n
+= 161; OR, 2.25; 95% CI, 1.28–3.95;
+P
+= 0.0046; Supplementary Tables
+S3
+–
+S4
+). Available cytotoxic functional measurements are summarized descriptively in Supplementary Table
+S5
+.
+In the
+PRF1/UNC13D
+analysis set (
+n
+= 192), greater non-truncating variant burden was associated with adult onset in univariable analysis (OR per unit increase, 1.95; 95% CI, 1.17–3.39;
+P
+= 0.009). Joint adjustment for gene and zygosity attenuated the association (adjusted OR, 1.58; 95% CI, 0.94–2.75;
+P
+= 0.083). Detailed models and exploratory EBV sensitivity analyses are provided in Supplementary Tables
+S6
+–
+S7
+.
+CNS involvement across age groups and genotypes
+CNS involvement was observed in 102 of 220 evaluable patients (46.4%), and CNS symptoms at disease onset were documented in 22 patients (9.9%). Genotype-stratified analysis showed that
+PRF1
+-mutated patients had the highest frequency of CNS involvement (54/93, 58.1%), which was significantly higher than that observed in patients with non-
+PRF1
+genotypes (
+P
+= 0.0040) and in those with
+UNC13D
+variants (
+P
+= 0.0116). CNS symptoms at disease onset were also more frequent in
+PRF1
+-mutated patients.
+CNS involvement did not differ significantly by age at onset, occurring in 25 of 52 adult-onset patients (48.1%) and 77 of 168 pediatric/adolescent-onset patients (45.8%;
+P
+= 0.874). CNS symptoms at onset were also comparable between adult-onset and pediatric/adolescent-onset patients (6/54 [11.1%] vs. 16/169 [9.5%];
+P
+= 0.794).
+Among 193 patients with evaluable CNS status and survival data, an exploratory Kaplan–Meier comparison based on CNS involvement recorded during the disease course showed no statistically significant difference in overall survival (log-rank
+P
+= 0.285; Fig.
+3
+).
+Fig. 3
+Overall survival according to CNS involvement. Kaplan–Meier curves comparing overall survival between patients with and without central nervous system (CNS) involvement. No significant difference in overall survival was observed between the two groups (log-rank
+P
+= 0.285)
+Treatment and transplantation patterns according to age at onset
+Among adult-onset patients treated with etoposide- or teniposide-containing regimens, 7 of 46 achieved CR, 28 achieved PR, and 11 had PD, corresponding to CR, PR, and PD rates of 15.2%, 60.9%, and 23.9%, respectively; the overall response rate was 76.1%. Because only 4 patients received non–etoposide/teniposide regimens, formal comparison of response rates was not performed.
+Of 214 patients with available transplantation status, 139 (65.0%) underwent allo-HSCT. Compared with pediatric/adolescent-onset patients, adults underwent transplantation less frequently (49.1% vs. 70.2%;
+P
+= 0.008), had a shorter diagnosis-to-HSCT interval (median, 2.7 vs. 4.7 months;
+P
+< 0.001), and were less frequently in CR before HSCT (15.4% vs. 46.8%; Table
+4
+). Detailed donor/graft characteristics, transplant era, and outcomes are provided in Supplementary Table
+S8
+.
+Table 4. Transplantation-related characteristics according to age at onset
+Characteristics
+Adult-onset
+Pediatric/adolescent-onset
+P value
+Underwent allo-HSCT
+26/53, 49.1
+113/161, 70.2
+0.008
+Diagnosis-to-HSCT interval, months, median (IQR)
+2.7 (1.8–3.9)
+4.7 (3.3–8.9)
+< 0.001
+Pre-HSCT disease status
+0.013
+CR
+4/26, 15.4
+52/111, 46.8
+PR
+18/26, 69.2
+48/111, 43.2
+PD
+4/26, 15.4
+11/111, 9.9
+Data are n/N (%) or median (IQR), using available data. Transplantation status was available for 214 patients; diagnosis-to-HSCT interval and pre-HSCT disease status were evaluable in 132 and 137 recipients, respectively. Group comparisons used the Mann–Whitney U test and χ² or Fisher exact tests, as appropriate. The disease-status P value compares the full CR/PR/PD distribution. Comparisons are exploratory; two-sided P values are unadjusted for multiplicity. Allo-HSCT, allogeneic hematopoietic stem cell transplantation; IQR, interquartile range; CR, complete response; PR, partial response; PD, progressive disease
+Adult-onset disease is associated with inferior overall and post-transplant survival
+Overall survival was evaluable in 194 patients, with 44 deaths and a median follow-up of 48.1 months (IQR, 19.4–71.4). Median overall survival was not reached; 1-, 3-, and 5-year survival estimates were 80.2%, 75.0%, and 75.0%, respectively (Table
+5
+). Adults had lower 3-year survival than pediatric/adolescent-onset patients (51.2% vs. 82.2%; log-rank
+P
+< 0.001; Fig.
+4
+A).
+Table 5. Overall survival according to age at onset and allo-HSCT
+Analysis
+Population
+n
+Deaths
+Median OS
+1-year OS
+3-year OS
+5-year OS
+P value
+Overall survival
+Overall cohort
+194
+44
+Not reached
+80.2%
+75.0%
+75.0%
+—
+Overall survival
+Pediatric/adolescent-onset
+148
+24
+Not reached
+84.8%
+82.2%
+82.2%
+< 0.001
+Overall survival
+Adult-onset
+46
+20
+Not reached
+65.6%
+51.2%
+51.2%
+—
+Post-HSCT survival
+Pediatric/adolescent-onset
+106
+8
+Not reached
+93.2%
+92.1%
+92.1%
+< 0.001
+Post-HSCT survival
+Adult-onset
+25
+9
+Not reached
+60.8%
+60.8%
+60.8%
+—
+Survival probabilities were estimated using the Kaplan–Meier method from diagnosis for overall survival and from allo-HSCT for post-transplant survival. P values are from two-sided log-rank comparisons between age-at-onset groups, performed separately for each endpoint. Overall survival included 194 patients; post-HSCT survival included 131 recipients (25 adult-onset and 106 pediatric/adolescent-onset). OS, overall survival; allo-HSCT, allogeneic hematopoietic stem cell transplantation
+Adult onset was associated with higher mortality in univariable analysis (HR, 3.17; 95% CI, 1.75–5.75;
+P
+< 0.001) and after adjustment for diagnostic delay, causal gene, and time-dependent allo-HSCT (adjusted HR, 3.74; 95% CI, 1.96–7.12;
+P
+< 0.001; Table
+6
+). The association persisted in exploratory analyses adjusting for documented triggers and excluding hematologic malignancy-associated cases (Supplementary Table
+S9
+).
+Time-dependent allo-HSCT estimates were imprecise in both the age-adjusted model (HR, 1.06; 95% CI, 0.53–2.16;
+P
+= 0.861) and the multivariable model (HR, 1.25; 95% CI, 0.61–2.57;
+P
+= 0.535; Table
+6
+). Sparse long-term observation without transplantation, particularly among adults, limited interpretation. Fixed-covariate estimates are provided solely to illustrate potential immortal time bias (Supplementary Table
+S10
+).
+Among 131 patients with evaluable post-HSCT survival, 17 deaths occurred. Adults had lower 3-year post-HSCT survival (60.8% vs. 92.1%; log-rank
+P
+< 0.001; Fig.
+4
+D) and higher mortality (HR, 5.48; 95% CI, 2.11–14.28;
+P
+< 0.001; Table
+6
+).
+The association persisted after adjustment for pre-HSCT CR status in an exploratory Firth-penalized Cox model (adjusted HR, 3.57; 95% CI, 1.40–9.32;
+P
+= 0.009; Supplementary Table
+S11
+). Of the 17 recorded post-HSCT deaths, six were infection-related (five adults and one pediatric/adolescent-onset patient) and 11 were attributed to other transplant-associated complications; none was attributed to HLH relapse (Supplementary Table
+S8
+).
+Table 6. Cox regression models for overall and post-HSCT survival
+Model
+Outcome
+Covariate / comparison
+n
+Events
+HR
+95% CI
+P value
+Univariable Cox model
+Overall survival
+Adult-onset disease vs. pediatric/adolescent-onset disease
+194
+44
+3.17
+1.75–5.75
+< 0.001
+Cox model with allo-HSCT as a time-dependent covariate
+Overall survival
+Allo-HSCT vs. non-HSCT
+190
+44
+1.06
+0.53–2.16
+0.861
+Adult-onset disease vs. pediatric/adolescent-onset disease
+3.09
+1.70–5.61
+< 0.001
+Multivariable Cox model with time-dependent allo-HSCTᵃ
+Overall survival
+Adult-onset disease vs. pediatric/adolescent-onset disease
+190
+44
+3.74
+1.96–7.12
+< 0.001
+Diagnostic delay, per doubling of (months + 1)
+0.79
+0.63–1.01
+0.055
+PRF1 vs. UNC13D
+0.80
+0.43–1.47
+0.472
+STX11/STXBP2 vs. UNC13D
+0.39
+0.05–2.98
+0.367
+Allo-HSCT vs. non-HSCT (time-dependent)
+1.25
+0.61–2.57
+0.535
+Time-dependent interaction model
+Overall survival
+Adult-onset disease × allo-HSCT
+190
+44
+1.88
+0.55–6.49
+0.317
+Post-HSCT Cox model
+Post-HSCT survival
+Adult-onset disease vs. pediatric/adolescent-onset disease
+131
+17
+5.48
+2.11–14.28
+< 0.001
+HRs and 95% CIs were estimated using Cox proportional hazards models. Time-dependent models classified person-time as non-transplanted before allo-HSCT and transplanted thereafter; four recipients with missing diagnosis-to-HSCT intervals were excluded. The multivariable model included age-at-onset group, diagnostic delay as log₂(1 + months), gene category, and time-dependent allo-HSCT. UNC13D was the reference gene; STX11/STXBP2 were combined. All five estimates in this model are mutually adjusted. The interaction HR compares the allo-HSCT HR between adult-onset and pediatric/adolescent-onset patients. Post-HSCT follow-up began at transplantation. Fixed-covariate and CR-adjusted models are reported in Supplementary Tables S10 and S11. HR, hazard ratio; CI, confidence interval; CR, complete response; allo-HSCT, allogeneic hematopoietic stem cell transplantation
+Fig. 4
+Overall survival according to age at onset and allo-HSCT status. (
+A
+) Kaplan–Meier curves comparing overall survival from diagnosis between pediatric/adolescent-onset and adult-onset patients in the overall evaluable cohort. Adult-onset patients had significantly inferior overall survival compared with pediatric/adolescent-onset patients (log-rank
+P
+< 0.001). (
+B
+) Kaplan–Meier curves comparing overall survival from diagnosis between pediatric/adolescent-onset and adult-onset patients who did not undergo allo-HSCT. No significant difference in overall survival was observed between the two groups (log-rank
+P
+= 0.622). (
+C
+) Kaplan–Meier curves comparing overall survival from diagnosis between pediatric/adolescent-onset and adult-onset patients who underwent allo-HSCT. Adult-onset patients had significantly inferior overall survival compared with pediatric/adolescent-onset patients (log-rank
+P
+< 0.001). (
+D
+) Kaplan–Meier curves comparing post-transplant survival between pediatric/adolescent-onset and adult-onset patients, with survival time calculated from the date of allo-HSCT. Adult-onset patients had significantly inferior post-transplant survival compared with pediatric/adolescent-onset patients (log-rank
+P
+< 0.001)
+Discussion
+In this nationwide multicenter cohort study, we characterized the clinical and genetic features and outcomes of 223 patients with familial hemophagocytic lymphohistiocytosis (FHLH) in China. Adult-onset disease was characterized by enrichment of non-truncating variants, longer diagnostic delays, and poorer overall and post-transplant survival. CNS involvement was common across age groups and was most frequent in patients with
+PRF1
+variants.
+Although FHLH is classically considered a pediatric disorder [
+1
+,
+2
+], presentation in adulthood is increasingly recognized [
+2
+–
+4
+,
+18
+]. Adult-onset disease accounted for 24.2% of our cohort. For context, adults at diagnosis comprised 7.7% (11/143) of an Italian primary HLH registry cohort and 6.4% (11/171) of an earlier cohort of FHL/FHL-related disorders [
+19
+,
+20
+]. Our proportion may reflect the inclusion of adult centers, referral patterns, and nonuniform genetic testing; it is not a population-based estimate of the age distribution of FHLH. The longer median diagnostic delay in adults (3.0 vs. 1.1 months) also suggests difficulty recognizing inherited disease in this setting.
+The genetic spectrum in this cohort was dominated by
+UNC13D
+and
+PRF1
+, consistent with previous studies [
+8
+,
+9
+]. The main age-related finding was enrichment of non-truncating variants in adult-onset disease. This association persisted in unadjusted sensitivity analyses restricted to confirmed biallelic pathogenic/likely pathogenic (P/LP) cases (
+n
+= 100; OR per additional recorded variant, 3.41) and after excluding uncertain-impact variants (
+n
+= 161; OR, 2.25). However, in the
+PRF1
+/
+UNC13D
+analysis set, adjustment for gene and zygosity attenuated the association (OR, 1.95 to 1.58; adjusted 95% CI, 0.94–2.75), leaving uncertainty about an association independent of these genetic features. In the EBV complete-case subset, gene- and zygosity-adjusted estimates were already close to the null before EBV was added, so the weaker association cannot be attributed to EBV adjustment alone. Previous reports of variable clinical expression in FHLH provide a possible biological context for delayed presentation [
+7
+,
+21
+–
+24
+], although our sequence-based classification cannot establish the contribution of residual cytotoxic function. The poorer outcomes among adult-onset patients also caution against assuming that later onset predicts a milder subsequent course.
+Acquired triggers were also frequently documented in adults with inherited FHLH. EBV was documented in 27 of 51 adults (52.9%) and remained the most frequent trigger after lymphoma-associated cases were excluded (24/47, 51.1%). The nearly unchanged proportion indicates that the frequent EBV-associated presentations were not confined to patients with concomitant lymphoma. This observation is consistent with the recognized role of EBV in HLH [
+25
+]. Three of the four lymphoma-associated cases were also EBV-positive, illustrating the overlap between these triggers described in adult HLH [
+26
+–
+29
+]. Although FHLH-related germline variants have been reported in T/NK-cell lymphoma [
+30
+], this cohort cannot estimate lymphoma susceptibility. The clinical relevance of these observations is that an identifiable infectious or malignant trigger can coexist with inherited FHLH.
+CNS involvement was documented in 46.4% of evaluable patients and was most frequent among patients with
+PRF1
+variants (58.1%). CNS-predominant FHLH has been described previously [
+1
+,
+10
+,
+11
+], although the genotype association observed in our cohort requires confirmation. CNS involvement, well documented in pediatric cohorts [
+12
+], was also common in adults, with observed frequencies of 48.1% and 45.8% in adult-onset and pediatric/adolescent-onset patients, respectively. The exploratory survival comparison showed no statistically significant difference by CNS involvement (log-rank
+P
+= 0.285). Because CNS status included findings recorded during follow-up, this comparison cannot establish the prognostic value of CNS involvement at diagnosis. The composite definition also combined heterogeneous clinical, CSF, and imaging findings [
+10
+–
+13
+], while incomplete severity data prevented further stratification. These results do not exclude prognostic differences by CNS phenotype or severity, and overall survival does not capture long-term neurologic morbidity.
+Allo-HSCT remains the only established curative treatment for FHLH [
+1
+–
+4
+]. Adults underwent transplantation less often than pediatric/adolescent-onset patients (49.1% vs. 70.2%), were less often in CR before HSCT (15.4% vs. 46.8%), and more often received haploidentical grafts. Previous adult HLH transplant studies included heterogeneous populations [
+14
+,
+15
+], limiting direct comparisons with this FHLH cohort. Adult onset remained associated with poorer overall survival after adjustment for diagnostic delay, gene category, and time-dependent allo-HSCT (HR, 3.74; 95% CI, 1.96–7.12); trigger-adjusted analyses and exclusion of malignancy-associated cases yielded estimates in the same direction. Among 131 recipients with evaluable post-HSCT survival, 3-year survival was 60.8% in adult-onset patients and 92.1% in pediatric/adolescent-onset patients. The age association persisted in an exploratory analysis adjusting for pre-HSCT CR (HR, 3.57; 95% CI, 1.40–9.32). Infection accounted for five of nine adult deaths and one of eight pediatric/adolescent-onset deaths; none of the 17 deaths was attributed to HLH relapse. The clinical concern therefore encompasses both disease control before HSCT and complications afterward. Their contributions to the adult survival disadvantage could not be distinguished because conditioning, comorbidity, and longitudinal complication data were incomplete. Incomplete relapse recording also precluded a formal analysis of non-relapse mortality. In the multivariable model, the time-dependent allo-HSCT estimate was imprecise (HR, 1.25; 95% CI, 0.61–2.57). Although accounting for transplant timing reduces immortal time bias, sparse long-term observation without transplantation, particularly among adults, and residual confounding by treatment selection limit interpretation. The nonsignificant result therefore leaves the survival effect uncertain and should not be interpreted as evidence that allo-HSCT lacks benefit.
+The retrospective design, center-specific testing practices, and incomplete records limit generalizability and permit residual confounding. Survival data were incomplete for 29 of 223 patients. Variant-level analyses excluded 15 patients with insufficient records. Trigger documentation was more complete in adults than in pediatric/adolescent-onset patients, and the trigger-adjusted survival subset included only
+PRF1
+and
+UNC13D
+cases; complete-case analyses may therefore be affected by selection bias. Non-transplant treatment and response data were insufficient for reliable adjustment across age groups. Subgroup and pairwise comparisons were exploratory and were not specifically powered. Given the number of comparisons and small subgroups, findings with borderline P values require caution, and both false-positive findings and missed associations remain possible.
+In conclusion, adult-onset FHLH in this cohort was characterized by enrichment of non-truncating variants and poorer overall and post-HSCT survival. Together with existing evidence [
+5
+–
+7
+,
+18
+], these observations support considering inherited disease in adults with HLH even when an acquired trigger is identified. Clinical assessment should include appropriate germline testing and evaluation for EBV and lymphoma, with attention to CNS involvement across age groups. For transplant candidates, disease control and individual transplant-related risks warrant particular attention.
+Supplementary Information
+Below is the link to the electronic supplementary material.
+Supplementary Material 1: Patient-level genetic characteristics and eligibility for the confirmed biallelic pathogenic/likely pathogenic (P/LP) sensitivity cohort. The table provides individual-level information on age-at-onset group, causal gene, zygosity, recorded variants and their predicted sequence consequences, ACMG/AMP classifications, phase/familial segregation, and eligibility for the strict biallelic P/LP subset.
+Supplementary Material 2: Supplementary Methods and Supplementary Tables S2–S7. Detailed methods and sensitivity analyses related to genetic eligibility, variant-consequence classification, patient-level variant burden, joint genetic models, onset-trigger analyses, and available cytotoxic functional data. Table S2 summarizes analysis populations and trigger-data availability; Table S3, the confirmed biallelic P/LP sensitivity analysis; Table S4, sequence-consequence sensitivity analyses; Table S5, available cytotoxic functional data; Table S6, patient-level genetic models of adult-onset disease; and Table S7, sensitivity analyses incorporating documented EBV triggers.
+Supplementary Material 3: Supplementary Methods and Supplementary Tables S8–S11. Detailed methods and supplementary analyses related to allo-HSCT and survival. Table S8 summarizes transplantation characteristics and post-transplant causes of death; Table S9, overall-survival sensitivity analyses incorporating documented EBV and hematologic malignancy-associated triggers; Table S10, fixed-covariate allo-HSCT analyses illustrating potential immortal time bias; and Table S11, the exploratory analysis of pre-transplant remission status and post-transplant survival.
+Supplementary Material 4: STROBE reporting checklist. Completed STROBE checklist for cohort studies, with the corresponding reporting locations in the manuscript and supplementary materials.

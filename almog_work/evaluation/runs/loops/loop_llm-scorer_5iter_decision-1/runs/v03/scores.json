@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "papers_scored": 6,
+    "cells": {
+      "tp_exact": 338,
+      "fp_exact": 160,
+      "fn_exact": 176,
+      "precision": 0.678715,
+      "recall": 0.657588,
+      "f1": 0.667984
+    },
+    "keys_only": {
+      "tp": 352,
+      "fp": 146,
+      "fn": 162,
+      "precision": 0.706827,
+      "recall": 0.684825,
+      "f1": 0.695652,
+      "value_accuracy_on_matched_keys": 0.960227
+    },
+    "missing_prediction_files": []
+  },
+  "per_paper": [
+    {
+      "paper": "test_paper",
+      "gold_cells": 150,
+      "pred_cells": 136,
+      "missing_prediction_file": false,
+      "cell_precision": 0.764706,
+      "cell_recall": 0.693333,
+      "cell_f1": 0.727273,
+      "key_precision": 0.867647,
+      "key_recall": 0.786667,
+      "value_accuracy_on_matched_keys": 0.881356
+    },
+    {
+      "paper": "PMC13651293",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652250",
+      "gold_cells": 44,
+      "pred_cells": 42,
+      "missing_prediction_file": false,
+      "cell_precision": 0.97619,
+      "cell_recall": 0.931818,
+      "cell_f1": 0.953488,
+      "key_precision": 0.97619,
+      "key_recall": 0.931818,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652315",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 0.023077,
+      "cell_recall": 0.023077,
+      "cell_f1": 0.023077,
+      "key_precision": 0.023077,
+      "key_recall": 0.023077,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13651901",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652390",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    }
+  ],
+  "error_examples": [
+    {
+      "paper": "test_paper",
+      "error_type": "extra_cell",
+      "row_group": "Number of older siblingsa, n (%)",
+      "row_label": "0",
+      "column_label": "SMD",
+      "predicted_value": "0.218"
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "wrong_value",
+      "row_group": "Socioeconomic scorea, n (%)",
+      "row_label": "5",
+      "column_label": "Relative risk",
+      "predicted_value": "2.06"
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Echocardiography",
+      "row_label": "Fraction shortening (%)",
+      "column_label": "SCHEDULE: Cyclosporine (n = 45)",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Echocardiography",
+      "row_label": "E-wave deceleration time (ms)",
+      "column_label": "SCHEDULE: Everolimus (n = 38)",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Echocardiography",
+      "row_label": "E' lateral (cm/s)",
+      "column_label": "NOCTET: Combination (n = 37)",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Demographics",
+      "row_label": "Age at transplant (yr)",
+      "column_label": "SCHEDULE: Everolimus (n = 38)",
+      "predicted_value": null
+    }
+  ],
+  "feedback_remaining": 1000000,
+  "evaluations_remaining": 1000000
+}

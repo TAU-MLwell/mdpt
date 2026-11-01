@@ -1,0 +1,314 @@
+Rabies is a zoonotic disease caused by a neurotropic virus from the
+Lyssavirus
+genus. It is transmitted to humans primarily by the bite of an infected dog [
+1
+]. It affects the central nervous system and presents as an acute, almost always fatal encephalitis [
+2
+]. Rabies is 100% preventable by timely and adequate post-exposure prophylaxis (PEP) but is still responsible for an estimated 60 000 deaths worldwide every year [
+3
+]. This neglected tropical disease is a major One-Health burden in Asia and Africa due to the lack of rabies control in dogs and limited access to PEP for humans [
+4
+]. Although effective and safe human vaccines exist for rabies prophylaxis and are available in most countries, these are often inaccessible or unaffordable for those who most need it [
+5
+,
+6
+].
+The intradermal (ID) administration of rabies vaccine is promoted by the World Health Organization (WHO) [
+7
+]. Its implementation is now instrumental in Gavi's Vaccine Funding support to Rabies PEP [
+8
+] because this route is safe, immunogenic, and cost- and dose-sparing [
+9–13
+]. The Thai Red Cross regimen was the first ID regimen approved by WHO in 1992. It consists of injecting ID doses of 0.1 mL rabies vaccine at 2 sites on days 0, 3, and 7 and 1 injection on days 28 and 90. In 2004, this 5-session schedule was shortened to a 4-session regimen, the modified Thai Red Cross (mTRC) regimen (2-dose sessions on days 0, 3, 7, and 28 and elimination of the booster at day 90). These highly immunogenic ID regimens have been used successfully for decades and have contributed to improving access to PEP for many underserved people, mainly in Asia. WHO recommendations were updated in 2018, and 2 rabies PEP regimens are now recommended after exposure to a confirmed or potentially rabid animal, including an intramuscular and an ID regimen [
+7
+]. An abridged ID PEP regimen, the Institut Pasteur du Cambodge (IPC) 1-week, 3-session ID regimen, is henceforth recommended in place of the former mTRC 4-session ID regimen. The IPC 3-session ID regimen has been shown to be as safe and immunogenic as the mTRC 4-session ID regimen [
+14–16
+]. In addition, it reduces time and direct and indirect costs and improves adherence and access to PEP for underserved people [
+16–18
+]. Several countries in Asia and Africa have already adopted the IPC 3-session ID PEP, including Cambodia and Madagascar, 2 countries with high human rabies incidence [
+19
+,
+20
+].
+Rabies immunization induces long-lasting immunological memory that can be boosted by recall vaccination in the event of an exposure or repeated exposure [
+21–23
+]. Several articles and meta-analyses have shown that booster responses in people previously immunized with ID or intramuscular regimens induce fast and adequate rabies antibody levels, even after a long interval between initial immunization and booster dose [
+22
+,
+24–26
+]. These findings are of great importance for clinical practice, indicating that PEP without rabies immunoglobulins administration is sufficient and safe after a possible exposure a long time after a primary schedule. However, long-term immunogenicity and data after boosting for the new IPC 3-session ID regimen are lacking. We therefore aimed to assess long-term immune response for the IPC 3-session compared with the mTRC 4-session ID regimen and anamnestic response after a booster vaccination in people previously vaccinated with 1 of these regimens following an exposure to a confirmed or suspected rabid animal in Cambodia and Madagascar.
+METHODS
+The Rabies Elimination Support through Integrative Science and salvage Therapy-3 (RESIST-3) study was a prospective, comparative immunogenicity study conducted at 2 rabies vaccination centers located in highly rabies-enzootic countries (Institut Pasteur du Cambodge [IPC], Phnom Penh, Cambodia, and Institut Pasteur de Madagascar [IPM], Antananarivo, Madagascar) between December 2021 and January 2023.
+Participants were eligible for the study if they had previously received IPC 3-session or mTRC 4-session ID PEP at IPC or IPM after being bitten by a dog at least 2 years earlier. Using databases from the IPC and IPM rabies prevention clinics, we recruited participants randomly among individuals who had received ID PEP regimens 2, 5, or 10 years earlier. Patients who had not completed mTRC 4-session ID PEP and had received only the first 3 doses were included in the 3-session ID PEP group. Participants were excluded if they declared repeated vaccination against rabies since the initial ID PEP. Participants of all ages were eligible to participate in the study. The study protocol received ethical approval in Cambodia, Madagascar, and France. Written informed consent was obtained from participants (or legal representatives for participants aged <18 years) before prospective inclusion. Participants were informed of the result of rabies virus (RABV) antibody testing.
+Study Procedures
+At enrollment (visit 1, day 0), demographic characteristics and rabies vaccination history were collected from participants and extracted from vaccination centers’ databases. All participants received a rabies booster on day 0. The booster consisted of 2 doses of 0.1 mL of the purified Vero cell rabies vaccine (PVRV, Verorab, Sanofi, Lyon, France); each dose was administered intradermally at 2 different sites (the deltoid region of each arm;
+Figure 1
+) [
+7
+,
+12
+]. This simulated PEP boosting administered for reexposure to a dog bite several years after the initial PEP. Adverse effects were documented after boosting at day 7 (visit 2).
+Figure 1.
+Schematic overview of study groups and study procedures. Simulated PEP at >2, >5, or >10 years after initial PEP. Abbreviations: ID, intradermal; IPC, Institut Pasteur du Cambodge; mTRC, modified Thai Red Cross; PEP, post-exposure prophylaxis.
+Graphical representation of the study overview : Schematic overview of study groups. The group ID-PEP mTRC 4 sessions consisted of 4 sessions of 2 doses of 0,1 ml of rabies vaccine administrered intradermally on days 0, 3, 7 and 28. The group ID-PEP IPC 3 sessions consisted of 3 sessions of 2 doses of 0,1 ml of rabies vaccine administrered intradermally on days 0, 3 and 7. Participants of the two groups were enrolled 2, 5 or 10 years after the primary immunization and received a booster dose of rabies vaccine (2 doses of 0,1 ml of rabies vaccine administrered intradermally in 1 session). Rabies virus neutralizing antibodys were assessed just before the booster dose and seven days after.
+Two whole-blood samples were collected from participants using dry tubes and heparin tubes for acquisition of peripheral blood mononuclear cells (PBMCs): the first sample on day 0 before the vaccine booster and the second on day 7 after the booster administration. Blood samples were processed on the same day, and serum was stored at −80°C until analysis. PBMCs were isolated from heparinized venous blood of participants using Ficoll-Hypaque density gradient centrifugation (Whatman, GE Healthcare) and washed twice in 1640 Roswell Park Memorial Institute medium (RPMI)-1640 (Gibco). The cells were then stained with Trypan blue, and cell viability was analyzed and counted using an automated cell counter (Thermo Fisher Scientific). Next, PBMCs were cryopreserved in freezing medium (90% fetal bovine serum, Gibco; 10% dimethyl sulfoxide, Sigma-Aldrich) at the IPC Immunology Unit and kept at −196°C until analysis.
+Rabies Virus Neutralization Assay
+Antibody testing was conducted at the WHO rabies collaborating center, Institut Pasteur, Paris, France, using a modified rapid fluorescent focus inhibition test (RFFIT), recommended as the reference technique by WHO [
+27
+]. Laboratory study staff who titered antibodies were blinded to the participants’ initial PEP regimen. Briefly, a constant dose of cell culture–adapted rabies challenge virus, determined by a previous titration to give a percentage of cell infection between 80% and 95%, was incubated with a 3-fold serial dilution of participants’ sera. After incubation of the serum–virus mixtures for 1 hour at 37°C in a humid atmosphere under 5% CO
+2
+, a suspension of BHK-21 (CCL-10; American Type Culture Collection, Manassas, VA) cells was added. After 24 hours of incubation at 37°C in a humid atmosphere under 5% CO
+2
+, the cell monolayer was acetone-fixed and labeled with a fluorescein-conjugated anti-rabies nucleocapsid antibody (Rabies DFA Reagent, Millipore). RABV-neutralizing antibody titers in sera were calculated by comparison with a reference serum calibrated to the WHO reference serum [
+28
+]. The threshold of detection was 0.1 IU/mL. Rabies antibody titers above the threshold of 0.5 IU/mL were considered adequate [
+29
+].
+FluoroSpot Interferon-γ/Interleukin-4 Assay
+Rabies-specific T-cell response was evaluated using the FluoroSpot Plus: Human interferon (IFN)-γ/interleukin (IL)-4 kit (Mabtech) with a peptide pool called GlyRab, which is derived from 103 peptides that cover each peptide of the full rabies glycoprotein with an overlap of 10 residues, 1 µg/mL of each 15-mer peptide, purity >80% (Mimotopes, Victoria, Australia) [
+13
+]. Incubation with anti-CD3 (cluster of differentiation3–2, Mabtech) was used as a positive control, complete RPMI-160 medium (SIGMA Life Sciences) was used only as a negative control (volume matched with peptide added), and complete RPMI-160 medium (SIGMA Life Sciences) without cells was used as a background control. The FluoroSpot IFN-γ/IL-4 assay method is described by Ya et al [
+29
+].
+Outcomes
+The primary goals of this study were to assess long-term immunogenicity on day 0 before boosting of IPC 3-session compared with mTRC 4-session ID PEP and to explore the ability of a recall vaccination to increase neutralizing antibody titers, assessed as the proportion of participants with rabies antibody titers ≥0.5 IU/mL 7 days following rabies booster.
+Secondary goals were to determine and compare the geometric mean titer (GMT) of rabies antibodies at baseline and at day 7 (anamnestic response following booster) stratified by the initial ID PEP regimen (IPC 3-session or mTRC 4-session) and the delay between initial PEP and boosting (2, 5, or 10 years after) and to determine and compare the long-term T-cell response at baseline and at day 7 after a vaccine booster in function of the initial ID PEP regimen in a subgroup of participants.
+Statistical Analyses
+The sample size required per group (90 participants in the IPC 3-session and 90 in the mTRC 4-session ID PEP groups) was calculated based on previous data, with 97.6% adequate neutralizing antibody titers at 5 years in previously rabies vaccinated individuals [
+30
+], to detect a margin of 10% or more. Participants’ quantitative characteristics were summarized in terms of medians and interquartile ranges (IQRs). Categorical characteristics were described as frequency counts and percentages. GMTs were computed with a 2-sided 95% confidence interval (CI). Within-group changes between baseline and day 7 were assessed using paired
+t
+tests on log-transformed titers. IPC 3-session and mTRC 4-session groups were compared using 2-sample
+t
+tests on log-transformed titers. Results are reported as GMT ratios (day 7/day 0 and mTRC 4-session/IPC 3-session) with associated 95% CIs and
+P
+values. The comparison of IL-4– and IFN-γ–secreting T-cell response of IPC 3-session recipients and mTRC 4-session recipients to controls was done in unpaired analysis using the Kruskal–Wallis statistical test, followed by Dunn's multiple comparisons test. Statistical significance was considered at
+P
+< .05 in all tests. The data were analyzed using GraphPad Prism software versions 9.5.0, 10.2.2 (GraphPad, San Diego, CA) and R, version 4.5.0.
+RESULTS
+Between December 2021 and January 2023, 183 participants were enrolled in the RESIST-3 study (
+Figure 2
+). All participants received rabies vaccine (2 ID doses of 0.1 mL of rabies vaccine) to simulate ID PEP boosting after repeated exposure, several years after initial IPC 3-session or mTRC 4-session ID PEP. Two participants were lost to follow-up at day 7 and did not undergo blood sampling at day 7 (1 in the IPC 3-session group +10 and 1 in the mTRC 4-session group +10 years category). These 2 participants were excluded from the analysis.
+Figure 2.
+Schematic diagram of overall study process. Abbreviations: ID, intradermal; IPC, Institut Pasteur du Cambodge; mTRC, modified Thai Red Cross; PEP, post-exposure prophylaxis.
+Schematic diagram of overall study process. Enrollment of participants in Cambodia and Madagascar, follow-up of included participants and distribution of participants included in the analysis by type of initial post-exposure prophylaxis and time from initial regimen and inclusion.
+Among the 181 participants who completed the study regimen, 89 (49%) were included in Madagascar and 92 (51%) in Cambodia, 77 (43%) were female, and 47 (26%) were children aged <15 years (
+Table 1
+). The median age was 24 years (IQR, 14–42), with extremes ranging from 4 to 80 years; 101 (56%) participants had previously received the IPC 3-session and 80 (44%) had previously received the mTRC 4-session ID PEP regimen. Both groups were similar in all demographic and clinical features except for median age and time from initial PEP to booster in the category +2 years (boosting around 2 years after initial PEP). Median age was significantly higher in the mTRC 4-session group compared with the more recent IPC 3-session group, with a median of 29.5 years (IQR, 50.5–16) and 19 years (IQR, 36–13), respectively. Time from initial PEP to boosting also differed between IPC 3-session and mTRC 4-session groups in the +2 years after PEP category. Median time from initial PEP to booster was significantly longer in the mTRC 4-session group (3.7 years [IQR, 3.7–3.6]) compared with the IPC 3-session group (2.9 years [IQR, 3.6–2.4]).
+Table 1. Baseline Characteristics of Study Participants (n = 181)
+Characteristic
+3-Session IPC ID PEP Group (n = 101)
+4-Session mTRC ID PEP Group (n = 80)
+P Value
+Sex
+Male
+58 (57.4%)
+46 (57.5%)
+1
+Female
+43 (43.6%)
+34 (43.5%)
+Age, y
+19 (13–36; n = 101)
+29.5 (16–50.5; n = 80)
+.003
+Body mass index (kg/m2)(≥18 y only)
+24.2 (21.8–27.5; n = 55)
+25.4 (22.7–26.9; n = 53)
+.80
+z score (<18 y only)
+−0.91 (−1.6–0.02; n = 46)
+−0.84 (−1.62–0.1; n = 27)
+.80
+Pregnant women
+Yes
+0
+0
+No
+43 (100%)
+34 (100%)
+Time from initial PEP to booster
+Group +2 y (2–4 y)
+2.9 (2.4–3.6; n = 35)
+3.7 (3.6–3.7; n = 14)
+.001a
+Group +5 y (5–9 y)
+5.3 (5.0–5.7; n = 33)
+5.5 (5.2–5.7; n = 33)
+.23
+Group +10 y
+10.5 (10.1–10.8; n = 33)
+10.2 (10.1–10.5; n = 33)
+.10
+Time from booster to day 7 sampling, d
+7 (7–7; n = 101)
+7 (7–7; n = 80)
+Smoker
+Yes
+7 (6.9%)
+8 (10.0%)
+.64
+No
+94 (93.1%)
+72 (90%)
+Chronic conditions
+Yes
+9 (8.9%)
+13 (16.3%)
+.20
+No
+92 (91.1%)
+67 (83.8%)
+Ongoing treatment with steroids/nonsteroidal antiinflammatory drugs/immunosuppressive drugs
+Yes
+1 (1.0%)
+1 (1.3%)
+1.0
+No
+100 (99.0%)
+79 (98.8%)
+Recent other vaccine
+Yes
+27 (26.7%)
+22 (27.5%)
+1.0
+No
+74 (73.3%)
+58 (72.5%)
+Unwanted event after vaccination
+Yes
+31 (30.7%)
+25 (31.3%)
+1.0
+No
+70 (69.3%)
+55 (67.7%)
+Abbreviations: ID, intradermal; IPC, Institut Pasteur du Cambodge; mTRC, modified Thai Red Cross; PEP, post-exposure prophylaxis.Data are n (%) or median (Q1–Q3; number of participants with available data). P values were obtained using the χ2, Fisher exact, or Mann–Whitney test, where appropriate. aThe 4-session mTRC regimen was replaced by the 3-session IPC regimen in Cambodia and Madagascar in 2018.
+RABV-specific T-cell response was evaluated in a randomly selected subgroup of 35 participants from Cambodia. Among those, 21 participants had previously received IPC 3-session and 14 of them had previously received mTRC 4-session ID PEP (
+Figure 2
+).
+Long-Term Immunogenicity Before Boosting
+Immunogenicity analyses on day 0 were performed on 49 participants included in the +2 years category, 66 in the +5 years category, and 66 in the +10 years category. All IPC 3-session group participants displayed baseline rabies antibody titers ≥0.5 IU/mL, regardless of the time elapsed since initial PEP. Nine (11%) participants displayed a baseline titer <0.5 IU/mL in the mTRC 4-session ID PEP group including 1 (7%) in category +2, 3 (9%) in category +5, and 5 (15%) in category +10 years. The overall GMT on day 0 did not differ significantly between the IPC 3-session and mTRC 4-session ID PEP groups, at 2.4 (95% CI, 1.9–2.9) and 1.8 (95% CI, 1.4–2.2), respectively (
+Table 2
+). GMT by time lapse category on day 0 was significantly higher in the IPC 3-session group (2.8 [95% CI, 1.9–4.0]) compared with the mTRC 4-session group (1.5 [95% CI, 1.0–2.2]) in the +2 years category (
+P
+= .03;
+Table 2
+). However, participants of the 2 groups of this category differed in terms of median age and time from initial PEP to booster. No significant difference was observed in the +5 and +10 years categories (
+Table 2
+).
+Table 2. Geometric Mean Titers Before (Day 0) and After (Day 7) Booster Vaccination
+GMT
+3-Session IPC ID PEP Group (n = 101)
+4-Session mTRC ID PEP Group (n = 80)
+GMT Ratio (4-Session/ 3-Session)
+P Value
+Overall
+Day 0 titer, IU/mL
+2.3 (1.9–2.9)
+1.8 (1.4–2.2)
+0.8 (0.6–1.0)
+.053
+Day 7 titer, IU/mL
+21.0 (17.4–25.4)
+16.7 (14.0–20.0)
+0.8 (0.6–1.0)
+.08
+Booster response ratio (day 7/day 0)
+9 (7.1–11.2)
+9.4 (7.9–11.3)
+…
+<.001 for both groups
+By timing of initial ID PEP
+Day 0 titer (IU/mL)
++2
+2.8 (1.9–4.0)
+1.5 (1.0–2.2)
+…
+.03
++5
+2.2 (1.7–2.9)
+2.4 (1.7–3.3)
+…
+.78
++10
+2.1 (1.4–3.1)
+1.4 (1.0–2.1)
+…
+.20
+Day 7 titer
++2
+24.1 (17.4–33.4)
+13.9 (10.5–18.3)
+…
+.02
++5
+23.8 (17.3–32.8)
+18.6 (13.5–25.6)
+…
+.42
++10
+16.1 (11.4–22.7)
+16.3 (12.2–21.7)
+…
+.98
+Abbreviations: GMT, geometric mean titer; ID, intradermal; IPC, Institut Pasteur du Cambodge; mTRC, modified Thai Red Cross; PEP, post-exposure prophylaxis.Data are GMT (95% confidence interval). P values were obtained using paired t tests on log-transformed titers for within-group day 7/day 0 comparisons, using 2-sample t tests on log-transformed titers for between-group comparisons, and using the Mann–Whitney test compared rank 2-tailed for GMT by timing of initial ID PEP.
+Anamnestic Response After a Booster
+Seven days post-boosting, all participants displayed rabies antibody titers ≥0.5 IU/mL regardless of the initial PEP regimen and time since initial PEP. A rapid and robust increase in RVNA titers was observed after boosting in all participants except 3 (2 participants in the IPC 3-session +10 category and 1 in the mTRC 4-session +5 years category;
+Figure 3
+). These 3 participants showed an unexpected decrease in RVNA titers between day 0 and day 7. The overall GMT on day 7 did not differ significantly between the IPC 3-session and mTRC 4-session ID PEP groups, at 21.0 (95% CI, 17.4–25.4) and 16.7 (95% CI, 14.0–20.0), respectively (GMT ratio = 0.8; 95% CI, 0.6–1.03;
+P
+= .08;
+Table 2
+). Within-group analyses showed a significant increase in titers between baseline (day 0) and day 7 in both groups. Among participants from the mTRC 4-session regimen, GMTs increased from 1.8 (95% CI, 1.4–2.2) at baseline to 16.7 (95% CI, 14.0–20.0) at day 7 (GMT ratio = 9.4; 95% CI, 7.9–11.3;
+P
+< .001;
+Table 2
+). Similarly, in the IPC 3-session group, GMTs increased from 2.4 (95% CI, 1.9–2.9) to 21.0 (95% CI, 17.4–25.4) (GMT ratio = 9.0; 95% CI, 7.1–11.2;
+P
+< .001;
+Table 2
+). No significant difference was observed in the +5 and +10 years categories (
+Table 2
+).
+Figure 3.
+Rabies virus neutralizing antibody (RAVN) titers before and 7 days after a booster dose of rabies vaccine in participants previously vaccinated with an IPC 3-session or an mTRC 4-session intradermal (ID) post-exposure prophylaxis regimen. Median and interquartile range (IQR) are shown, with dots representing individual participant’s samples. Blue and black dots represent participants vaccinated previously with an IPC 3-session and mTRC 4-session ID post-exposure prophylaxis regimens, respectively. The dashed line indicates the 0.5 IU/mL antibody titer threshold considered to confer protection. Bars represent the median and IQR. Abbreviations: IPC, Institut Pasteur du Cambodge; mTRC, modified Thai Red Cross.
+For image description, please refer to the figure legend and surrounding text.
+Rabies-Specific T-Cell Response
+RABV-specific T-cell response was assessed in a subgroup of 35 Cambodian participants. The response of T cells to RABV peptide (GlyRab) several years after IPC 3-session versus mTRC 4-session ID PEP is shown in
+Supplementary Figure 1
+. The mean of spot-forming cells (SFCs) for IFN-γ– and IL-4–secreting T cells pre-booster and post-booster in the negative control well was 2 SFCs and 1 SFC per 300 000 PBMCs, respectively. Following the stimulation of patients’ pre-boosting PBMC with GlyRab, we found an induction of RABV-specific IL-4– and IFN-γ–secreting T cells several years after initial PEP that was similar between participants, regardless of whether they had received the IPC 3-session or mTRC 4-session regimen. However, we found no significant difference in T-cell response of both groups compared with controls (individuals with no history of any rabies vaccination;
+Supplementary Figure 1
+).
+The response of IL-4– and IFN-γ–secreting T cells was measured at day 7 following boosting to determine if there was any enhancement of rabies-specific IL-4 and IFN-γ–producing T-cell responses of individuals after several years of PEP. We stimulated participants’ samples with GlyRab and found no enhancement of either IL-4– or IFN-γ–secreting T cells after boosting, regardless of the initial regimen.
+Adverse Events Following Immunization
+Overall, 56 (31%) participants reported at least 1 adverse event (AE) at day 7 including 31 (31%) in the IPC 3-session group and 25 (31%) in the mTRC 4-session group (
+Table 1
+). The most common were itching at the injection site (n = 31), redness (n = 27), and local pain (n = 2). Thirteen participants reported at least 1 systemic AE including fever (n = 10), headache (n = 2), muscle pain (n = 1), vomiting (n = 1), and rash (n = 1). No severe AEs were reported during the study.
+DISCUSSION
+This multisite, prospective, comparative immunogenicity study provides important real-world evidence about the long-term immune and post-boosting immune response after IPC 3-session ID PEP [
+14
+]. Adequate antibody titers were achieved in 100% of participants 7 days after an ID rabies vaccine booster, regardless of the initial ID PEP regimen (3- or 4-session ID PEP) and time between initial PEP and boosting (2 to more than 10 years). Most participants showed strong antibody increases after boosting and GMT at day 0 and day 7, which did not differ significantly between the IPC 3-session and mTRC 4-session ID PEP groups. Overall, anti-RABV antibody titers were independent of the number of ID sessions and the elapsed time since initial PEP. Our result showed no significant differences in induction of the T helper 2–type cytokine IL-4–secreting T cells and the T helper 1 type cytokine IFN-γ–secreting T cells in a subgroup of individuals regardless of the PEP ID regimen initially received. Additionally, we found that a single boosting session of 2 reduced ID doses of rabies vaccine did not enhance the RABV-specific T-cell response in both IPC 3-session PEP and mTRC 4-session PEP recipients. These individuals may have already developed rabies-specific T-cell responses, and the response was not further enhanced by a single booster dose. In one study of specific T-cell response after vaccination against severe acute respiratory syndrome coronavirus 2, no increase of Omicron BA.1–specific T-cell response was evidenced, even 1 month after of a single booster vaccination [
+31
+]. In our previous study, we found increased frequencies of IL-4– and IFN-γ–secreting T cells up to 1 year after administration of the IPC PEP protocol [
+29
+]. Current exploratory analysis of the T-cell response was performed on a limited set of patients and should be repeated with larger cohorts to achieve sufficient power.
+This study has several strengths including the enrollment of participants representative of the population exposed to bites from rabid dogs in the real world, that is, persons of all ages and sex at birth, originating from African and Asian countries highly endemic for dog-mediated rabies. Moreover, the study used the golden standard test for serology (RFFIT), and laboratory study staff were blind to prior PEP regimen.
+There were some limitations in the study, including the somewhat shorter time lapse between initial PEP to boosting in the mTRC 4-session/+2 years category compared with the IPC 3-session/+2 years category. This limitation is due to the difficulty of enrolling +2 years category participants who had benefited from a mTRC 4-session regimen, as Cambodia and Madagascar adopted the IPC 3-session ID PEP regimen as soon as it was recommended by the WHO [
+12
+]. No PEP failures at either center have been recorded since that date (data not shown). Furthermore, median age in the 4-session group was significantly higher than in the 3-session group. This difference is again explained by our difficulty to include young participants in the 4-session group as this regimen has been abandoned since 2018. However, this does not limit the conclusion of this study as the results obtained in +5 and +10 years categories are very clear, and age was not a determining factor in immune response in the RESIST-2 study [
+14
+]. Finally, the fact that rabies-specific T-cell response was not further enhanced by a single booster dose may also reflect the limited sensitivity of the technique due to the low proportion of memory T cells among the PBMC collected from each patient.
+An oddity is the divergence in the results of 3 pairs of serum with a higher baseline titer compared with day 7, which cannot be explained at this point. All participants nevertheless displayed a titer ≥0.5 IU/mL at day 7.
+This study addresses a research priority that WHO formulated when it endorsed the IPC 3-session ID PEP regimen in 2018 [
+12
+]. Our findings clearly show that the IPC 3-session (1 week) ID PEP provides robust long-term immunogenicity comparable to the immune response obtained after the highly effective, formerly recommended mTRC 4-session (1 month) ID PEP regimen. The IPC regimen ensures an adequate anamnestic response within 7 days after an additional booster in all participants, even more than 10 years after initial PEP.
+Our real-world multisite study further strengthens the argument in favor of the adoption of the IPC 1-week, 3-session ID PEP regimen by low- and middle-income countries, relieving any concern related to potential differences in long-term memory. The IPC regimen can help countries alleviate vaccine shortages, make treatment more affordable, and provide more equitable access to rabies PEP at no additional risk to patients [
+14
+,
+15
+,
+30
+].
+Supplementary Material
+ciag368_Supplementary_Data

@@ -1,0 +1,648 @@
+Introduction
+Acute coronary syndrome (ACS) remains one of the leading causes of morbidity and mortality worldwide and continues to place a substantial burden on healthcare systems [
+1
+,
+2
+]. Among patients with ACS, concomitant type 2 diabetes mellitus (T2DM) identifies a particularly high-risk subgroup. Compared with patients without diabetes, those with T2DM more often exhibit diffuse coronary lesions, endothelial dysfunction, enhanced platelet reactivity, and impaired vascular repair, all of which contribute to a higher risk of recurrent ischemic events and adverse prognosis [
+3
+,
+4
+]. Although contemporary revascularization strategies and secondary prevention have improved outcomes, residual cardiovascular risk remains considerable in this population. Therefore, there is an ongoing need for simple and clinically accessible biomarkers that can better capture the pathobiological complexity of ACS with T2DM and improve risk stratification in routine practice [
+5
+,
+6
+].
+The unfavorable clinical course of ACS in T2DM is not driven by a single pathway, but rather by the convergence of inflammation, dyslipidemia, and abnormal glucose metabolism. C-reactive protein (CRP) is a widely used marker of systemic inflammation and reflects inflammatory activation that promotes plaque progression, plaque destabilization, and post-ischemic vascular injury [
+7
+,
+8
+]. In the acute ischemic setting, CRP may also be influenced by infarct-related tissue injury and concomitant inflammatory or infectious conditions, which reinforces the need to distinguish prognostic association from acute-phase severity [
+9
+]. In ACS, elevated CRP and related inflammatory biomarkers have consistently been linked to recurrent cardiovascular events and worse outcomes [
+10
+–
+12
+]. Cellular inflammatory indices have likewise been associated with coronary thrombus burden in non-ST-elevation ACS, further supporting the close relationship between inflammation and acute coronary severity [
+13
+]. Triglycerides represent an important component of atherogenic metabolic disturbance; elevated triglyceride levels are associated with triglyceride-rich lipoproteins, endothelial injury, and insulin-resistant states that accelerate atherosclerotic progression [
+14
+–
+16
+].
+Fasting glucose reflects dysglycemia and glucotoxic stress, both of which are closely related to oxidative stress, microvascular dysfunction, and adverse cardiovascular events [
+17
+]. When triglycerides and fasting glucose are combined, they form the triglyceride-glucose (TyG) index, a practical surrogate marker of insulin resistance that has shown prognostic value in ACS. Prior studies have shown that a higher TyG index predicts adverse cardiovascular outcomes in ACS [
+18
+–
+20
+]. Importantly, these three domains are biologically interrelated rather than independent. Chronic low-grade inflammation can aggravate insulin resistance and metabolic imbalance, while dysglycemia and lipid abnormalities may in turn amplify inflammatory signaling and vascular damage [
+21
+–
+23
+]. On this basis, the C-reactive protein-triglyceride-glucose index (CTI) was proposed as an integrated indicator that incorporates inflammatory burden and insulin resistance-related metabolic derangement into a single metric [
+24
+]. Insulin resistance (IR), characterized by impaired insulin sensitivity, promotes the progression of atherosclerotic cardiovascular disease and contributes to coronary plaque vulnerability. IR and hyperglycaemia are also implicated in adverse cardiovascular events.
+Existing evidence regarding CTI is still limited, but early studies suggest that it may have prognostic utility. CTI has shown predictive value in cancer populations [
+25
+], and more recent data indicate an association between higher CTI levels and recurrent cardiovascular events after percutaneous coronary intervention [
+26
+]. However, whether CTI has prognostic significance specifically in patients with ACS and T2DM, and whether it improves prediction beyond TyG, CRP, or conventional clinical variables, remain unclear. This question is clinically relevant because ACS with T2DM represents a setting in which inflammatory activity, lipid disturbance, and glycemic abnormality coexist and interact intensely. A marker that integrates these processes may therefore be informative, but its value must be demonstrated through direct component comparisons and incremental performance analyses. Accordingly, in the present prospective observational cohort, we investigated the association between CTI and MACCEs in patients with ACS and T2DM, directly compared CTI with TyG and CRP, and evaluated discrimination, reclassification, calibration, and clinical utility.
+Methods
+Study design and population
+This single-center, prospective observational cohort study was approved by the Ethics Committee of Beijing Friendship Hospital, Capital Medical University, and conducted in accordance with the Declaration of Helsinki. We consecutively enrolled 15,330 patients with ACS admitted to Beijing Friendship Hospital between January 2013 and January 2021. Exclusion criteria were as follows: (1) incomplete data on CRP, fasting plasma glucose (FPG), or triglycerides; (2) absence of T2DM; (3) severe liver dysfunction (alanine aminotransferase ≥ 5 × upper limit of normal); (4) severe renal insufficiency (eGFR < 30 mL/min/1.73 m or receiving renal replacement therapy); (5) active infection or malignancy; and (6) cardiogenic shock, prior coronary artery bypass grafting (CABG), or severe heart failure (left ventricular ejection fraction [LVEF] < 30%). ACS was defined as unstable angina pectoris (UAP), non-ST-segment elevation myocardial infarction (NSTEMI), or ST-segment elevation myocardial infarction (STEMI) [
+27
+]. T2DM was defined as a prior diagnosis, use of glucose-lowering agents, FPG ≥ 7.0 mmol/L, or HbA1c ≥ 6.5% [
+28
+]. Cardiogenic shock was defined as systolic blood pressure < 90 mmHg for ≥ 30 min, accompanied by clinical signs of pulmonary congestion and impaired end-organ perfusion (altered mental status, cold/clammy skin and extremities, urine output < 30 mL/hour, or lactate > 2.0 mmol/L), or Killip class IV [
+29
+]. After applying the exclusion criteria, 5,472 patients with ACS and T2DM were included in the final analysis. The recruitment process is shown in Fig.
+1
+.
+Fig. 1
+Flow chart of the study population. ACS, acute coronary syndrome; CABG, coronary artery bypass grafting; CTI, C-reactive protein–triglyceride–glucose index; eGFR, estimated glomerular filtration rate; LVEF, left ventricular ejection fraction
+Laboratory measurements
+Peripheral venous blood samples were collected in the morning after an overnight fast following admission and analyzed in the clinical chemistry department of Beijing Friendship Hospital. An automated biochemical analyzer (Hitachi 7150, Tokyo, Japan) was used to measure total cholesterol (TC), low-density lipoprotein cholesterol (LDL-C), high-density lipoprotein cholesterol (HDL-C), triglycerides, and FPG using enzymatic assays. Glycosylated hemoglobin A1c (HbA1c) was quantified using a Tosoh Automated Glycohemoglobin Analyzer (HLC723G8, Tokyo, Japan). CRP was measured by immunoturbidimetry (Beckman Assay, Brea, CA, USA). Because triglycerides and FPG were reported in mmol/L in the baseline table, both variables were converted to mg/dL before calculating the TyG index and CTI, using standard conversion factors of 88.57 for triglycerides and 18.02 for glucose. The TyG index was calculated as ln[triglyceride (mg/dL) × FPG (mg/dL)/2] [
+30
+]. CTI was defined as 0.412 × ln[CRP (mg/L)] + ln[triglyceride (mg/dL) × FPG (mg/dL)/2] [
+24
+]. Patients were categorized into CTI quartiles: Q1 (< 8.740), Q2 (8.740–9.439), Q3 (9.440–10.111), and Q4 (≥ 10.112). CTI was treated as a continuous variable in the primary analyses; quartiles were retained for descriptive and risk-gradient analyses rather than as externally validated clinical cut points.
+Study endpoints and definitions
+Follow-up was conducted via telephone or outpatient visits at 1, 3, and 6 months, and annually thereafter until the occurrence of the primary endpoint or March 31, 2021. The primary endpoint was MACCEs, a composite of all-cause death, non-fatal myocardial infarction, non-fatal stroke, and ischemia-driven revascularization. Endpoint definitions were aligned with internationally recognized cardiovascular and stroke outcome definitions [
+31
+]. Non-fatal stroke, including ischemic and hemorrhagic stroke, was defined as neurological dysfunction resulting from cerebral vascular obstruction or sudden rupture, as diagnosed through computed tomography or magnetic resonance imaging. Revascularization included percutaneous coronary intervention (PCI) or CABG of target or non-target vessels and was considered ischemia-driven when prompted by recurrent ischemic symptoms or objective evidence of ischemia. All events were adjudicated by two independent clinicians blinded to the study exposure; disagreements were resolved by a third reviewer.
+Demographic, clinical, and treatment data were obtained from medical records. In-hospital treatments included antiplatelet agents (aspirin, clopidogrel, or ticagrelor), -blockers, angiotensin-converting enzyme inhibitors (ACEIs) or angiotensin receptor blockers (ARBs), statins, and PCI. Estimated glomerular filtration rate (eGFR) was calculated using the Modification of Diet in Renal Disease (MDRD) equation: eGFR (mL/min/1.73 m) = 175 × (Scr)−
+1.154
+× (Age)−
+0.203
+× (0.742 if female). The race coefficient was not applied because all participants were Chinese [
+32
+]. LVEF was measured by echocardiography using Simpson’s method. Coronary angiography and PCI were performed by experienced cardiologists according to contemporary clinical practice guidelines.
+Statistical analysis
+Baseline characteristics were summarized as frequencies (percentages) for categorical variables and as mean ± standard deviation (SD) or median (interquartile range [IQR]) for continuous variables, as appropriate. Differences among CTI quartiles were compared using the [
+2
+] test for categorical variables and one-way ANOVA or the Kruskal–Wallis test for continuous variables, as appropriate.
+MACCE incidence rates were calculated per 1,000 person-years. Cumulative event incidence across CTI quartiles was illustrated using 1 − Kaplan–Meier estimates and compared with the log-rank test. Univariable Cox regression analyses were performed for CTI and other clinically relevant variables. Variables considered clinically relevant were entered simultaneously into the multivariable Cox proportional hazards model, including age, sex, BMI, ACS subtype (UAP, NSTEMI, or STEMI), hypertension, dyslipidemia, prior MI, arrhythmia, SBP, LVEF, eGFR, LDL-C, smoking status, PCI category, antiplatelet therapy, -blocker therapy, ACEI/ARB therapy, and statin therapy. For the analysis of other factors associated with MACCEs, CTI was additionally entered into the multivariable Cox model as a continuous covariate, so that the associations of other clinical variables were estimated independent of CTI. Restricted cubic spline analysis was used to explore potential nonlinearity in the association between CTI and MACCEs. Prespecified subgroup analyses were performed according to age, sex, BMI, AMI, hypertension, eGFR, smoking status, and ACS subtype. Within each subgroup, the association between CTI and MACCEs was assessed using adjusted Cox regression with CTI entered as a continuous variable. Interaction tests were performed to evaluate potential effect modification across subgroup categories. CTI was analyzed both as a continuous variable and by quartiles, with Q1 as the reference category. Hazard ratios (HRs) and 95% confidence intervals (CIs) were reported.
+Comparative and incremental prognostic analyses
+To compare CTI with its components, CTI, TyG, and ln(CRP) were standardized and analyzed per 1-SD increase in otherwise identical clinical models. A mutually adjusted model included TyG and ln(CRP) as separate covariates; CTI was not entered simultaneously with its components because it is mathematically derived from them. Five prediction models were compared: the clinical model alone, clinical + ln(CRP), clinical + TyG, clinical + ln(CRP) + TyG, and clinical + CTI (Supplementary Table S1). Incremental performance was assessed using Harrell’s C-index, 1-, 3-, and 5-year time-dependent AUCs, 3-year continuous NRI and IDI, the 3-year Brier score, calibration plots, and decision curve analysis [
+33
+,
+34
+]. Performance estimates were obtained from cross-validated predictions, and bootstrap resampling was used to derive confidence intervals for NRI and IDI.
+Sensitivity and supplementary analyses
+Missing values for BMI, SBP, LVEF, eGFR, Killip class, peak NT-proBNP, and heart rate were handled using multiple imputation by chained equations, with five imputed datasets combined using Rubin’s rules (Supplementary Table S2). Complete-case and median-imputation analyses were performed as sensitivity analyses. To address confounding by acute ACS severity, a severity-enriched model additionally included Killip class, ln(peak NT-proBNP), heart rate, and detailed PCI category. Separate models were fitted in UAP, NSTEMI, and STEMI, and multiplicative interaction terms tested heterogeneity by ACS subtype. Thirty-day and 90-day landmark analyses evaluated whether the association persisted after exclusion of early events. Effect modification by baseline LDL-C was evaluated using both continuous interaction and clinically interpretable categories. The proportional-hazards assumption was examined using scaled Schoenfeld residuals; when the global test indicated nonproportionality, a model stratified by ACS subtype and antiplatelet therapy was fitted as a sensitivity analysis [
+35
+]. For non-fatal myocardial infarction, non-fatal stroke, and ischemia-driven revascularization, death without the event of interest was treated as a competing event in cause-specific Cox and Fine–Gray subdistribution-hazard models [
+36
+].
+Statistical analyses were performed using R version 4.3.2 (R Foundation for Statistical Computing, Vienna, Austria). Revised prediction-performance, resampling, diagnostic, and competing-risk analyses were independently implemented and verified using validated survival-analysis procedures. A two-sided P value < 0.05 was considered statistically significant.
+Results
+Baseline characteristics
+As shown in Figs.
+1
+, 5,472 patients with ACS and T2DM were included in the final analysis (62.0% male; mean age 65.4 ± 10.5 years). The overall mean CTI was 9.441 ± 1.005. Baseline characteristics across CTI quartiles are presented in Table
+1
+. Patients with higher CTI values were younger and had higher BMI, heart rate, TyG index, CRP, FPG, HbA1c, total cholesterol, LDL-C, triglycerides, and NT-proBNP levels, but lower LVEF. They were also more likely to be current smokers, present with AMI, and receive clopidogrel/ticagrelor, -blockers, and ACEIs/ARBs.During a median follow-up of 3.04 (IQR: 1.07–5.02) years, 1,075 MACCEs were recorded, corresponding to 65.5 events per 1,000 person-years. The results of the Cox regression analyses are summarized in Tables
+2
+and
+3
+. In univariable Cox analysis, each 1-unit increase in CTI was associated with a higher risk of MACCEs (HR 1.24, 95% CI 1.17–1.32;
+P
+< 0.001). After multivariable adjustment, CTI remained independently associated with MACCEs (HR 1.26, 95% CI 1.17–1.36;
+P
+< 0.001). Kaplan–Meier curves showed progressively lower event-free survival across increasing CTI quartiles (Fig.
+2
+).
+Table 1. Baseline and clinical characteristics by CTI categories
+Total (n = 5472)
+CTI
+P value
+Quartile 1 (n = 1368)
+Quartile 2 (n = 1368)
+Quartile 3 (n = 1368)
+Quartile 4 (n = 1368)
+CTI
+9.441 ± 1.005
+8.174 ± 0.471
+9.097 ± 0.205
+9.770 ± 0.190
+10.722 ± 0.515
+< 0.001
+Clinical characteristics
+Age, year
+65.4 ± 10.5
+67.0 ± 9.3
+66.6 ± 10.1
+65.3 ± 10.4
+62.5 ± 11.4
+< 0.001
+Male, n (%)
+3395 (62.0)
+867 (63.4)
+830 (60.7)
+832 (60.8)
+866 (63.3)
+0.27
+BMI, kg/m2
+26.1 ± 3.5
+25.2 ± 3.3
+26.1 ± 3.3
+26.5 ± 3.6
+26.7 ± 3.5
+< 0.001
+Heart rate, bpm
+73.2 ± 13.1
+70.1 ± 11.4
+71.8 ± 12.4
+73.0 ± 12.3
+77.9 ± 14.7
+< 0.001
+SBP, mm Hg
+132.6 ± 18.8
+131.9 ± 17.9
+132.8 ± 18.0
+133.1 ± 18.7
+132.6 ± 20.4
+0.38
+Previous hypertension, n (%)
+4101 (74.9)
+1032 (75.4)
+1058 (77.3)
+1018 (74.4)
+993 (72.6)
+0.035
+Previous dyslipidemia, n (%)
+2661 (48.6)
+696 (50.9)
+638 (46.6)
+638 (46.6)
+689 (50.4)
+0.033
+Previous MI, n (%)
+503 (9.2)
+132 (9.6)
+127 (9.3)
+131 (9.6)
+113 (8.3)
+0.57
+Previous arrhythmia, n (%)
+543 (9.9)
+160 (11.7)
+161 (11.8)
+116 (8.5)
+106 (7.7)
+< 0.001
+Current smoker, n (%)
+1798 (32.9)
+338 (24.7)
+397 (29.0)
+486 (35.5)
+577 (42.2)
+< 0.001
+LVEF, %
+63.3 ± 8.9
+65.5 ± 7.7
+64.3 ± 8.5
+62.8 ± 9.2
+60.8 ± 9.5
+< 0.001
+ACS status, n (%)
+< 0.001
+UA
+3750 (68.5)
+1207 (88.2)
+1077 (78.7)
+876 (64.0)
+590 (43.1)
+NSTEMI
+879 (16.1)
+100 (7.3)
+166 (12.1)
+262 (19.2)
+351 (25.7)
+STEMI
+843 (15.4)
+61 (4.5)
+125 (9.1)
+230 (16.8)
+427 (31.2)
+Laboratory examinations
+Triglyceride-glucose index
+9.1 ± 0.7
+8.4 ± 0.4
+8.9 ± 0.4
+9.2 ± 0.5
+9.8 ± 0.6
+< 0.001
+CRP, mg/L
+2.2 (0.8, 7.3)
+0.5 (0.3, 1.0)
+1.6 (0.9, 3.1)
+3.6 (1.7, 9.7)
+10.5 (4.0, 23.1)
+< 0.001
+FPG, mmol/L
+7.6 ± 2.7
+5.9 ± 1.5
+6.8 ± 1.8
+7.8 ± 2.3
+9.9 ± 3.1
+< 0.001
+HbA1c, %
+7.5 ± 1.5
+6.9 ± 1.1
+7.2 ± 1.2
+7.5 ± 1.4
+8.3 ± 1.7
+< 0.001
+eGFR, ml/min/1.73m2
+82.2 ± 23.7
+83.3 ± 21.8
+82.0 ± 23.4
+81.1 ± 25.2
+82.2 ± 24.3
+0.12
+Total cholesterol, mmol/L
+4.3 ± 1.1
+3.8 ± 0.9
+4.1 ± 1.0
+4.4 ± 1.0
+4.8 ± 1.2
+< 0.001
+LDL-C, mmol/L
+2.4 ± 0.8
+2.0 ± 0.6
+2.3 ± 0.7
+2.5 ± 0.7
+2.8 ± 0.8
+< 0.001
+HDL-C, mmol/L
+1.1 ± 0.3
+1.1 ± 0.3
+1.1 ± 0.3
+1.0 ± 0.2
+1.0 ± 0.2
+< 0.001
+Triglycerides, mmol/L
+1.5 (1.1, 2.1)
+1.0 (0.8, 1.3)
+1.3 (1.1, 1.8)
+1.7 (1.2, 2.2)
+2.3 (1.7, 3.4)
+< 0.001
+Peak value of NT-proBNP, pg/mL
+285 (92, 1326)
+145 (63, 438)
+231 (75, 880)
+355 (108, 1626)
+729 (152, 2535)
+< 0.001
+In-hospital treatment, n (%)
+Aspirin
+4954 (90.5)
+1222 (89.3)
+1229 (89.8)
+1244 (90.9)
+1259 (92.0)
+0.074
+Clopidogrel/Ticagrelor
+3432 (62.7)
+729 (53.3)
+827 (60.5)
+909 (66.4)
+967 (70.7)
+< 0.001
+β-Blocker
+3847 (70.3)
+878 (64.2)
+952 (69.6)
+972 (71.1)
+1045 (76.4)
+< 0.001
+ACEI/ARB
+3200 (58.5)
+731 (53.4)
+787 (57.5)
+807 (59.0)
+875 (64.0)
+< 0.001
+Statins
+4837 (88.4)
+1222 (89.3)
+1205 (88.1)
+1210 (88.5)
+1200 (87.7)
+0.59
+PCI status, n (%)
+< 0.001
+No PCI performed
+2347 (42.9)
+706 (51.6)
+628 (45.9)
+568 (41.5)
+445 (32.5)
+Timely PCI
+523 (9.6)
+41 (3.0)
+83 (6.1)
+147 (10.7)
+252 (18.4)
+Other PCI
+2602 (47.6)
+621 (45.4)
+657 (48.0)
+653 (47.7)
+671 (49.0)
+Values are presented as mean ± standard deviation, median (interquartile range), or number (percentage), as appropriate. P values were calculated using one-way analysis of variance or the Kruskal–Wallis test for continuous variables and the χ² test for categorical variables, as appropriateAbbreviations: CTI C-reactive protein-triglyceride-glucose index, BMI Body mass index, SBP Systolic blood pressure, MI Myocardial infarction, LVEF Left ventricular ejection fraction, ACS Acute coronary syndrome, UA Unstable angina, NSTEMI Non-ST-segment elevation myocardial infarction, STEMI ST-segment elevation myocardial infarction, CRP C-reactive protein, FPG Fasting plasma glucose, HbA1c Glycosylated hemoglobin, eGFR Estimated glomerular filtration rate, LDL-C Low-density lipoprotein cholesterol, HDL-C High-density lipoprotein cholesterol, NT-proBNP N-terminal pro-B-type natriuretic peptide, ACEI Angiotensin-converting enzyme inhibitor, ARB Angiotensin receptor blocker, PCI Percutaneous coronary intervention
+Table 2. Association of CTI with incident MACCEs: univariable and multivariable Cox analyses
+Cases, No
+Incidence rate (95% CI), per 1000 person-years
+Univariable Cox†
+Multivariable Cox††
+HR (95% CI)
+P value
+HR (95% CI)
+P value
+CTI
+Q1
+190
+46.5 (40.4–53.6)
+1.00 (Reference)
+1.00 (Reference)
+Q2
+240
+56.2 (49.6–63.8)
+1.111 (0.918–1.345)
+0.278
+1.094 (0.901–1.329)
+0.363
+Q3
+313
+74.8 (67.0–83.6)
+1.469 (1.226–1.759)
+< 0.001
+1.440 (1.189–1.744)
+< 0.001
+Q4
+332
+85.9 (77.1–95.7)
+1.755 (1.468–2.098)
+< 0.001
+1.748 (1.426–2.142)
+< 0.001
+Per 1-unit increase*
+1075
+65.5 (61.7–69.6)
+1.238 (1.165–1.316)
+< 0.001
+1.261 (1.172–1.356)
+< 0.001
+*Continuous CTI was modeled per 1-unit increase†Univariable Cox models were fitted separately for CTI quartiles and continuous CTI††The multivariable model adjusted for age, sex, BMI, hypertension, dyslipidemia, prior MI, arrhythmia, SBP, LVEF, eGFR, LDL-C, smoking status, antiplatelet therapy, β-blocker, ACEI/ARB, ACS subtype (UAP, NSTEMI, or STEMI) and PCI category and statin therapyAbbreviations: CTI C-reactive protein–triglyceride–glucose index, MACCEs Major adverse cardiovascular and cerebrovascular events, HR Hazard ratio, CI Confidence interval, BMI Body mass index, AMI Acute myocardial infarction, SBP Systolic blood pressure, LVEF Left ventricular ejection fraction, eGFR Estimated glomerular filtration rate, LDL-C Low-density lipoprotein cholesterol, PCI Percutaneous coronary intervention, ACEI Angiotensin-converting enzyme inhibitor, ARB Angiotensin receptor blocker
+Table 3. Univariable and multivariable Cox regression analyses of other factors associated with MACCEs
+Variable
+Univariable HR (95% CI)
+P value
+Multivariable HR (95% CI)
+P value
+Age (per 1 year)
+1.033 (1.027–1.039)
+< 0.001
+1.032 (1.025–1.040)
+< 0.001
+Female vs. male
+0.901 (0.796–1.020)
+0.099
+0.781 (0.664–0.919)
+0.003
+BMI (per 1 kg/m²)
+0.963 (0.946–0.980)
+< 0.001
+0.962 (0.944–0.980)
+< 0.001
+AMI vs. non-AMI
+1.735 (1.537–1.958)
+< 0.001
+1.191 (1.026–1.382)
+0.022
+Hypertension
+1.075 (0.934–1.237)
+0.313
+1.097 (0.943–1.278)
+0.231
+Dyslipidemia
+0.940 (0.834–1.061)
+0.318
+1.049 (0.928–1.187)
+0.442
+Prior MI
+1.585 (1.324–1.897)
+< 0.001
+1.287 (1.065–1.556)
+0.009
+Arrhythmia
+1.359 (1.132–1.632)
+0.001
+1.152 (0.954–1.391)
+0.142
+SBP (per 1 mmHg)
+1.006 (1.003–1.009)
+< 0.001
+1.007 (1.003–1.010)
+< 0.001
+LVEF (per 1%)
+0.962 (0.956–0.968)
+< 0.001
+0.972 (0.965–0.978)
+< 0.001
+eGFR (per 1 mL/min/1.73 m²)
+0.990 (0.988–0.992)
+< 0.001
+0.994 (0.990–0.997)
+0.001
+LDL-C (per 1 mmol/L)
+1.054 (0.974–1.139)
+0.191
+0.995 (0.913–1.084)
+0.905
+Former smoking vs. never
+1.133 (0.962–1.336)
+0.136
+1.012 (0.839–1.220)
+0.905
+Current smoking vs. never
+1.111 (0.972–1.271)
+0.124
+1.193 (1.010–1.410)
+0.038
+PCI vs. no PCI
+0.968 (0.859–1.092)
+0.602
+0.942 (0.824–1.077)
+0.382
+Antiplatelet therapy
+0.611 (0.492–0.761)
+< 0.001
+0.719 (0.559–0.924)
+0.010
+Beta-blocker
+1.012 (0.884–1.158)
+0.868
+1.066 (0.924–1.229)
+0.383
+ACEI/ARB
+1.024 (0.904–1.159)
+0.715
+0.912 (0.797–1.044)
+0.183
+Statin
+0.704 (0.595–0.833)
+< 0.001
+0.828 (0.687–0.997)
+0.047
+The multivariable model additionally included CTI as a continuous variableMissing covariate values were handled using multiple imputation by chained equations. Estimates were combined according to Rubin’s rulesAbbreviations: MACCEs Major adverse cardiovascular and cerebrovascular events, HR Hazard ratio, CI Confidence interval, BMI Body mass index, AMI Acute myocardial infarction, MI Myocardial infarction, SBP Systolic blood pressure, LVEF Left ventricular ejection fraction, eGFR Estimated glomerular filtration rate, LDL-C Low-density lipoprotein cholesterol, PCI Percutaneous coronary intervention, ACEI Angiotensin-converting enzyme inhibitor, ARB Angiotensin receptor blocker
+Fig. 2
+Cumulative incidence of MACCEs according to CTI quartiles. Curves represent 1 − Kaplan–Meier estimates and were compared using the log-rank test. The number at risk is shown below the plot
+When CTI was analyzed by quartiles, the risk of MACCEs increased across categories. Using Q1 as the reference, the multivariable-adjusted HRs (95% CIs) were 1.09 (0.90–1.33) for Q2, 1.44 (1.19–1.74) for Q3, and 1.75 (1.43–2.14) for Q4, indicating that the excess risk was concentrated in the upper CTI quartiles (Table
+2
+). Restricted cubic spline analysis supported an overall positive association between CTI and MACCE risk. In the fully adjusted model, the association was approximately linear, with no statistically significant evidence of nonlinearity (P for nonlinearity = 0.137; Fig.
+3
+). Subgroup analyses showed broadly consistent positive associations across most prespecified strata. A sex interaction was observed (P for interaction = 0.013), whereas the association did not materially differ across ACS subtypes (P for interaction = 0.59; Fig.
+4
+). In univariable analyses, age, BMI, AMI, prior MI, arrhythmia, SBP, LVEF, eGFR, antiplatelet therapy, and statin therapy were significantly associated with MACCEs. In the multivariable model, higher age (HR 1.03 per year), current smoking (HR 1.19), AMI (HR 1.19), prior MI (HR 1.29), and higher SBP (HR 1.01 per mmHg) were independently associated with a greater risk of MACCEs, whereas female sex (HR 0.78), higher BMI (HR 0.96 per kg/m), higher LVEF (HR 0.97 per 1%), higher eGFR (HR 0.99 per mL/min/1.73 m), antiplatelet therapy (HR 0.72), and statin therapy (HR 0.83) were independently associated with a lower risk (Table
+3
+).
+Fig. 3
+Restricted cubic spline analyses of the association between CTI and MACCEs. Curves represent hazard ratios and shaded areas represent 95% confidence intervals. The base model was adjusted for age and sex; the fully adjusted model additionally included BMI, ACS subtype, hypertension, dyslipidemia, prior myocardial infarction, arrhythmia, systolic blood pressure, LVEF, eGFR, LDL-C, smoking status, PCI category, antiplatelet therapy, β-blocker, ACEI/ARB, and statin therapy
+Fig. 4
+Subgroup analyses of the association between CTI and MACCEs. Hazard ratios represent the adjusted risk per 1-SD increase in CTI. Models were adjusted for the prespecified covariates except the corresponding stratification variable. P for interaction was calculated to assess effect modification. ACS subtype analyses are shown for UAP, NSTEMI, and STEMI
+Summary of regression findings
+Overall, CTI remained independently associated with MACCEs after adjustment for conventional demographic, clinical, laboratory, treatment-related, and ACS-severity variables. The association was directionally consistent in quartile, spline, subgroup, multiple-imputation, complete-case, landmark, proportional-hazards sensitivity, and competing-risk analyses. The newly added model-comparison analyses showed modest incremental prognostic information from CTI beyond the clinical model, but did not demonstrate clear superiority over ln(CRP) alone or jointly modeled ln(CRP) and TyG.
+Comparative association and incremental prognostic performance
+In otherwise identical fully adjusted models, the adjusted HR per 1-SD increase was 1.27 (95% CI 1.18–1.36;
+P
+< 0.001) for CTI, 1.10 (1.02–1.17;
+P
+= 0.008) for TyG, and 1.29 (1.20–1.39;
+P
+< 0.001) for ln(CRP) (Supplementary Table S3; Fig.
+5
+). When TyG and ln(CRP) were entered together, their adjusted HRs were 1.08 (1.01–1.16;
+P
+= 0.027) and 1.29 (1.20–1.39;
+P
+< 0.001), respectively. The clinical model had a Harrell C-index of 0.688 and 1-, 3-, and 5-year AUCs of 0.793, 0.727, and 0.671. Adding CTI increased the C-index to 0.694 and the 3-year AUC to 0.737, with a 3-year NRI of 0.293 (95% CI 0.190–0.382), an IDI of 0.009 (0.006–0.012), and a Brier score of 0.083. The clinical + ln(CRP) model achieved a C-index of 0.698 and a 3-year AUC of 0.744, whereas the clinical + ln(CRP) + TyG model achieved a C-index of 0.697 and a 3-year AUC of 0.743 (Supplementary Table S4; Figs.
+6
+and
+7
+). Calibration was acceptable at 1, 3, and 5 years, and decision curves indicated modest net benefit from marker-augmented models over clinically relevant threshold ranges.
+Fig. 5
+Comparative associations of CTI, TyG, and ln(CRP) with MACCEs. Hazard ratios are shown per 1-SD increase after adjustment for the common clinical covariates. The mutually adjusted model contains TyG and ln(CRP) simultaneously
+Fig. 6
+Time-dependent receiver operating characteristic curves for 3-year MACCE prediction. Curves compare the clinical model with models adding ln(CRP), TyG, ln(CRP) plus TyG, or CTI
+Fig. 7
+Decision curve analysis for 3-year MACCE prediction. Net benefit is shown across threshold probabilities for the clinical model and marker-augmented models. Treat-all and treat-none strategies are displayed for reference
+ACS subtype, severity, and sensitivity analyses
+The adjusted association per 1-SD increase in CTI remained significant in UAP (HR 1.25, 95% CI 1.14–1.38), NSTEMI (HR 1.30, 1.11–1.52), and STEMI (HR 1.38, 1.15–1.67), without evidence of interaction (
+P
+= 0.59; Supplementary Table S5 and Fig.
+4
+). The severity-enriched model yielded an HR of 1.24 (1.15–1.33;
+P
+< 0.001). Results were unchanged with multiple imputation, median imputation, and complete-case analysis (Supplementary Table S6-7). Associations also persisted in 30-day and 90-day landmark analyses. Baseline LDL-C modified the association (P for interaction = 0.013) (Supplementary Table S8-9)., with adjusted HRs of 1.23, 1.21, and 1.38 across LDL-C categories < 1.8, 1.8–<2.6, and ≥ 2.6 mmol/L, respectively. The CTI-specific Schoenfeld test was not significant (
+P
+= 0.071), although the global test was significant and indicated evidence of nonproportionality; a Cox model stratified by ACS subtype and antiplatelet therapy produced a similar HR of 1.26 (1.17–1.36) (Supplementary Table S10). In Fine–Gray analyses, CTI was associated with non-fatal myocardial infarction (subdistribution HR 1.21, 1.04–1.40;
+P
+= 0.012), but not with non-fatal stroke or ischemia-driven revascularization after accounting for competing death (Supplementary Tables S1–S7 and Supplementary Figures S11–13).
+Discussion
+In this prospective cohort of 5,472 patients with ACS and T2DM, CTI remained independently associated with MACCEs in both continuous and quartile-based Cox models. Each 1-unit increase in CTI corresponded to a 26% higher adjusted hazard of MACCEs, and patients in Q3 and Q4 had progressively higher risk than those in Q1. The revised analyses extend these findings by directly comparing CTI with its components and by evaluating incremental predictive performance. CTI provided modest gains in discrimination and reclassification beyond a conventional clinical model, but ln(CRP) alone and the model containing both ln(CRP) and TyG performed at least as well. Thus, the principal contribution of CTI in this cohort is its independent association and practical integration of routinely available markers, rather than demonstrated prognostic superiority over its components. These findings are clinically relevant because residual risk after ACS is not explained by coronary anatomy and traditional risk factors alone; biomarker studies and contemporary mechanistic work indicate that inflammatory and metabolic abnormalities continue to shape recurrent-event risk after the acute phase [
+6
+,
+37
+]. In patients with diabetes, this risk appears especially important because dysglycaemia, insulin resistance, and persistent inflammation often coexist and amplify one another [
+38
+].
+The biological plausibility of CTI is strong. The TyG component reflects insulin resistance, which promotes endothelial dysfunction, oxidative stress, altered substrate utilization, and atherosclerotic progression [
+14
+,
+17
+]. Experimental and imaging studies also support links between insulin resistance and plaque lipid enrichment or plaque vulnerability [
+15
+,
+16
+]. The CRP component captures systemic inflammatory activation, a process that contributes to plaque destabilization, thrombosis, and recurrent ischemic events [
+7
+,
+8
+]. Classical ACS studies established CRP as a marker of adverse prognosis [
+10
+,
+11
+], and later work has continued to support the adverse prognostic significance of inflammatory activity in ACS [
+12
+,
+37
+].
+Just as importantly, these two axes are biologically interconnected rather than parallel but separate processes. Prior cohort studies have shown synergistic associations between TyG and hsCRP for cardiovascular events [
+21
+,
+22
+], and population analyses suggest that lipid-related and inflammatory pathways partly mediate the vascular effects captured by TyG-related dysmetabolism [
+23
+]. This integrated pathophysiological framework explains why a composite marker such as CTI can summarize inflammatory and metabolic disturbance in a single value. However, the present head-to-head analyses indicate that mathematical integration does not necessarily translate into superior discrimination: ln(CRP) retained the strongest individual association, and adding CTI produced smaller performance gains than adding ln(CRP) or ln(CRP) plus TyG. In patients with diabetes, the coexistence of metabolic dysfunction and inflammation remains biologically important, but CTI should be interpreted as a parsimonious summary marker rather than proof of a unique mechanistic pathway [
+38
+].
+Our results are also concordant with and extend prior prognostic studies. Several cohorts have shown that TyG is associated with adverse outcomes in ACS and in diabetic myocardial infarction populations [
+19
+,
+20
+]. More recent work has linked higher TyG to plaque vulnerability in T2DM [
+39
+,
+40
+]. Combined evaluation of TyG and hsCRP likewise improves cardiovascular risk stratification beyond either marker alone [
+21
+,
+22
+]. CTI was initially proposed as an inflammation- and insulin resistance-related indicator in oncology [
+24
+,
+25
+], and was later shown to have prognostic value among patients undergoing PCI [
+26
+]. The present study expands this evidence base by evaluating CTI in a large real-world cohort of ACS complicated by T2DM and, importantly, by directly testing its incremental value against TyG and CRP. Related machine-learning work has identified distinct inflammatory phenotypes after PCI using CRP, erythrocyte sedimentation rate, and other parameters, with those phenotypes associated with recurrent outcomes [
+41
+]. Together, these studies support inflammatory phenotyping while also emphasizing that no single composite index should be assumed to outperform its components without formal comparison.
+Another notable finding is that the association was most apparent in the upper CTI categories: Q2 was not independently different from Q1, whereas Q3 and Q4 were significantly associated with MACCEs. Nevertheless, the fully adjusted spline analysis showed no statistically significant nonlinearity (
+P
+= 0.137), and the continuous association should therefore be interpreted as approximately linear rather than as evidence of a validated threshold. The quartile findings are useful for describing the observed risk gradient but do not establish portable clinical cut points. Related work in diabetic coronary populations shows that insulin resistance and systemic inflammation may act jointly in diabetic chronic coronary syndrome [
+42
+], and inflammatory markers have predicted cardiovascular death in diabetic non-ST-elevation ACS [
+43
+]. Residual inflammatory risk after coronary events and revascularization has also been linked to worse outcomes in post-PCI and ACS settings [
+44
+,
+45
+]. Recent data from suspected ACS and post-ACS cohorts further show that hsCRP retains prognostic value in contemporary care and during intensive lipid-lowering therapy [
+46
+,
+47
+].
+The subgroup analysis supports the robustness of the association while also clarifying the potential influence of acute ischemic severity. Directionally similar associations were observed across strata defined by age, BMI, AMI status, hypertension, renal function, smoking status, and ACS subtype. Specifically, the adjusted association remained present in UAP, NSTEMI, and STEMI, without significant interaction by ACS subtype. It also persisted after additional adjustment for Killip class, peak NT-proBNP, heart rate, LVEF, and PCI category and in 30-day and 90-day landmark analyses. These findings argue against the association being explained solely by acute infarct severity, although a single admission CRP measurement inevitably reflects both chronic inflammatory-metabolic susceptibility and the acute-phase response. Accordingly, CTI is best described here as an admission inflammatory-metabolic biomarker, not a direct measure of stable residual inflammation. The sex interaction should be interpreted cautiously and requires independent replication. Sex-related differences in coronary plaque characteristics, inflammatory signaling, and cardiometabolic profiles may influence integrated biomarker performance [
+8
+,
+48
+].
+From a clinical standpoint, CTI is attractive because it is derived from three inexpensive and routinely available laboratory measures and can be obtained early during hospitalization. It is not intended to replace established risk scores or clinician judgment; rather, it may serve as an adjunctive marker for early risk enrichment. The decision-curve analysis suggested modest net benefit over a range of clinically relevant thresholds, consistent with a supplementary rather than stand-alone role. Because ln(CRP) and ln(CRP) plus TyG performed at least as well, the choice between CTI and its components should consider simplicity, local laboratory workflows, and external validation. Baseline LDL-C modified the observed association, but serial LDL-C measurements, statin intensity, dose changes, and long-term adherence were not systematically available; therefore, this study cannot determine whether CTI retains the same value after sustained achievement of guideline-directed lipid targets. Broader multimarker strategies in ACS support combining complementary biological pathways [
+49
+], but prospective studies are required before CTI-guided management can be recommended.
+Several limitations should be considered when interpreting our results. First, this was a single-center observational study, and residual confounding cannot be completely excluded despite multivariable adjustment, severity-enriched models, and sensitivity analyses. Second, CTI was assessed only at admission. CRP, fasting glucose, and triglycerides may fluctuate during acute ischemia, and serial measurements were unavailable; consequently, CTI may reflect both acute-phase severity and underlying inflammatory-metabolic risk. Third, follow-up lipid values, statin intensity, medication changes, and adherence were not systematically recorded, preventing direct assessment of achieved LDL-C targets or longitudinal treatment exposure. Fourth, some severely ill patients were excluded by design, which may limit generalizability to the sickest ACS populations. Fifth, multiple imputation reduced bias from partially missing covariates, but unmeasured or non-random missingness may remain. Sixth, internal resampling and cross-validation do not substitute for external validation, and the observed improvements in C-index, NRI, IDI, and decision curves were modest. Seventh, the quartile boundaries were sample-derived and should not be regarded as universal clinical cut points. Finally, this study assessed prognostic association rather than therapeutic utility; whether CTI-guided strategies improve outcomes remains unknown. Trials of anti-inflammatory therapy in atherosclerotic disease and after myocardial infarction demonstrate the relevance of inflammatory pathways [
+50
+,
+51
+], and low-dose colchicine has reduced events in chronic coronary disease [
+52
+], but these data do not establish CTI as a treatment-selection biomarker. Future studies should evaluate external calibration, serial CTI trajectories, comparison with established risk scores, and treatment interactions in diverse prospective cohorts.
+Conclusion
+In patients with ACS and T2DM, CTI was independently associated with MACCEs in univariable and multivariable Cox regression analyses. Higher CTI quartiles, particularly Q3 and Q4, were associated with progressively greater risk, and the continuous association was approximately linear after full adjustment. CTI provided modest incremental prognostic information beyond conventional clinical variables, but did not clearly outperform ln(CRP) alone or jointly modeled ln(CRP) and TyG. CTI may therefore be considered an adjunctive admission biomarker for risk stratification, pending external validation and prospective evaluation of clinical utility.
+Supplementary Information
+Supplementary Material 1.
+Supplementary Material 2.

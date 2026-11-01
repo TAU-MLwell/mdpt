@@ -1,0 +1,394 @@
+Introduction
+Dyspepsia is a commonly observed condition related to gastrointestinal (GI) disorders, affecting a significant portion of the global population [
+1
+]. Among affected individuals, approximately 60–90% show no structural abnormalities on endoscopy and are classified as having functional dyspepsia (FD) [
+2
+]. FD poses a global health concern as it significantly impacts various aspects of health-related quality of life, including physical, mental, and social domains [
+3
+]. Although the underlying mechanisms are not yet fully understood, it is hypothesized that disturbances in the gut-brain axis contribute to motility disorders, visceral hypersensitivity, and changes in mucosal and immune function [
+4
+].
+Recent studies have characterized the microbiota of the duodenal mucosal-associated microbiome (MAM) in patients with FD [
+5
+–
+8
+]. An Australian study observed that an inverse correlation between
+Streptococcus
+levels and anaerobic genera like
+Prevotella
+,
+Veillonella
+, and
+Actinomyces
+was evident, with these anaerobes significantly reduced in FD patients [
+5
+]. A Japanese study found a correlation between the prevalence of
+Streptococcus
+at all upper gut sites and the severity of FD symptoms [
+6
+]. While alpha diversity remained stable, the beta diversity of the duodenal MAM differed significantly between FD patients and controls [
+6
+]. In addition, an Australian study revealed a new strain of
+Streptococcus salivarius
+isolated from an FD duodenal biopsy [
+8
+]. Together, these findings have illustrated how duodenal mucosal microbiota alterations have been linked to FD.
+Currently, mucosal biopsies and fluid aspiration are the common techniques for collecting the mucosal microbiome [
+9
+–
+12
+]. Fluid aspiration is a procedure used for sampling the small intestinal microbiota. It is limited by the risk of contamination and may not accurately reflect the microbial composition of the mucosal surface [
+13
+,
+14
+]. Mucosal biopsies are commonly performed today because they better represent the mucosal microbiome. However, some studies have shown that mucosal biopsy samples frequently contain a significant amount of host DNA contamination, which can present difficulties for molecular investigations such as metagenomics [
+12
+,
+15
+]. In contrast, mucosal brushing has emerged as a promising alternative that addresses these issues. It mitigates the risks associated with mucosal biopsy, such as bleeding and infection, while providing a more representative sample of the mucosal surface [
+12
+,
+15
+]. Importantly, brush sampling has proven effective in obtaining a relatively high ratio of bacterial to host DNA [
+12
+,
+15
+].
+Given the limited evidence in existing research, further studies are needed to clarify the role of the duodenal microbiota in the pathophysiology of FD. In particular, understanding how different sampling methods influence microbial profiles is critical for improving the accuracy and comparability of findings. A well-designed comparative study assessing the microbial composition between patients with FD and non-FD controls, while also evaluating which sampling technique—mucosal brushing or mucosal biopsy—more accurately represents the duodenal mucosal-associated microbiota, may provide valuable insights into the microbiome’s role in disease development. This pilot study aimed primarily to compare the duodenal mucosa-associated microbiome obtained via mucosal brushing versus mucosal biopsy. As a secondary and exploratory aim, we characterized differences in microbial composition and diversity between FD patients and non-FD controls within each sampling method to generate hypotheses for future more adequately powered studies.
+Methods
+Study design
+This prospective case control pilot study was conducted at King Chulalongkorn Memorial Hospital, Thailand between February 2024 and May 2025. The study received approval from the Institutional Review Board of the Faculty of Medicine, Chulalongkorn University (IRB No. 0764/66). The protocol was registered on ClinicalTrials.gov (
+NCT06326918
+).
+Participant recruitment
+The study population consisted of two groups. The FD group included adults aged 18 years or older who met the Rome IV criteria for FD. Eligible participants must have experienced at least one of the following symptoms for at least three months, with symptom onset at least six months before diagnosis: postprandial distress syndrome (PDS) (postprandial fullness and/or early satiation occurring at least three days per week) or epigastric pain syndrome (EPS) (epigastric pain and/or burning occurring at least one day per week). All participants underwent esophago-gastro duodenoscopy (EGD) to confirm the absence of structural abnormalities. The non-FD control group consisted of individuals with no or minimal upper gastrointestinal symptoms who underwent EGD for screening or clinical indications (e.g., malignancy screening, evaluation of iron deficiency anemia when colonoscopy was declined, GERD symptoms, or follow-up of previously diagnosed gastric or duodenal ulcers) and were found to have normal endoscopic findings. Participants were excluded if they had any known organic causes of dyspepsia, such as peptic ulcers, gastrointestinal malignancies, or inflammatory bowel disease. Additional exclusion criteria included a history of gastric or hepatobiliary surgery or the use of antibiotics or probiotics within four weeks or proton pump inhibitors (PPIs) within two weeks prior to the study. Individuals with
+Helicobacter pylori
+infection, severe systemic illnesses (e.g., liver or kidney disease), immunodeficiency, or autoimmune disorders were also excluded. Furthermore, pregnant or breastfeeding individuals, as well as those unwilling or unable to undergo endoscopic procedures for duodenal mucosal sampling, were not eligible for participation.
+Specimen collection, DNA extraction and 16SRNA sequencing
+The mucosal microbiome was sampled using two techniques—duodenal brushing and duodenal biopsy
+—
+both performed at the duodenal bulb. The duodenal bulb was selected as the sampling site because this region is commonly implicated in the pathophysiology of functional dyspepsia [
+16
+,
+17
+]. All procedures were performed under a standardized pre-procedural protocol. Participants fasted for at least 8 hours prior to endoscopy, and all procedures were conducted during the morning sessions (between 8:00 AM and 12:00 PM) to minimize diurnal variation. All patients were placed in the left lateral position under deep sedation. Anesthesia was induced with intravenous 1% propofol at a dose of 1 mg/kg, followed by continuous intravenous infusion at 0.1 mg/kg/min to suppress the gag reflex and prevent procedure-related coughing. No local lidocaine pharyngeal anesthesia was used in any patient. No antibacterial mouthwash or oral antiseptics were administered prior to the procedure, and a standardized endoscope-passage protocol was followed in all cases to minimize potential carry-over from upper gastrointestinal sites. Specimens collected via each method were immediately placed in RNAlater
+®
+solution within sealed tubes. Samples were kept at room temperature for no more than two hours, after which they were frozen and stored at − 80°C until DNA extraction. According to the experimental protocol, DNA was extracted using the QIAamp
+®
+DNA Mini Kit (Qiagen, Germany), and 40 µL of DNA extract was eluted and stored at -20°C. The quality, including purity and concentration of total DNA, was assessed using a DeNovix™ UV-Vis spectrophotometer and preserved at -20°C until further analysis. The hypervariable V1-V2 region of the 16S ribosomal RNA (rRNA) gene was used as a marker to classify the bacterial taxonomy of the specimens [
+18
+]. The V1–V2 region was selected because it provides superior discriminatory power for upper gastrointestinal taxa relevant to functional dyspepsia compared with the more commonly used V3–V4 region [
+19
+,
+20
+]. Amplification was performed using the forward primer 16S_27Fmod (5’ AGRGTTTGATYMTGGCTCAG 3’) and the reverse primer 16S_338R (5’ TGCTGCCTCCCGTAGGAGT 3’). 16 S rRNA amplicon sequencing was then carried out on an Illumina MiSeq 2 × 300 bp platform (San Diego, CA, USA) at Mod Gut Co., Ltd. (Bangkok, Thailand).
+Due to the risk of contamination in low-biomass specimens, contamination control measures were implemented throughout the workflow. Sample handling, DNA extraction, PCR setup, and library preparation utilized sterile consumables and dedicated reagents. Pre-PCR and post-PCR procedures were separated to reduce amplicon carryover.
+Extraction blank controls and PCR no-template controls were used to monitor contamination. DNA concentration and quality were assessed before library preparation, and samples with low DNA yield or poor amplification were reviewed prior to sequencing. During analysis, taxa found mainly in negative controls or known reagent contaminants were excluded from interpretation as needed.
+Microbiota data processing
+Microbiota analysis was conducted using QIIME 2 (version 2024.2) [
+21
+]. Raw paired-end reads were demultiplexed with q2-demux and processed using q2-dada2 denoise-paired, including quality filtering/trimming, expected-error filtering (maxEE = 3.0), denoising, paired-end merging, and chimera removal. DADA2 generated a feature table and representative amplicon sequence variants (ASVs), where each representative sequence corresponded to a unique inferred ASV. Taxonomy was assigned using the classify-sklearn naïve Bayes classifier against the SILVA v138 [
+22
+] 99% reference database trained for the V1–V2 region. Chloroplast- and mitochondria-assigned ASVs were removed from the feature table and representative sequences. After filtering, > 99% of retained ASVs/sequences were used for phylogenetic tree construction with q2-phylogeny. Representative ASV sequences were used instead of all raw reads to generate a non-redundant dataset suitable for accurate phylogenetic inference.
+Microbiome analysis
+For community composition and diversity, counts were converted to relative abundances (total-sum scaling). Alpha diversity including genus richness, Shannon, and Simpson indices were computed from genus-level tables. For paired comparisons between mucosal brushing and biopsy, the Wilcoxon signed-rank test was used to account for within-subject pairing. For comparisons between FD and non-FD controls within each sampling method, linear regression models adjusted for age, sex, and BMI were used for the primary analysis following established practice in clinical microbiome research [
+23
+–
+25
+]. Results are presented as median [IQR] with p-values.
+Beta diversity was evaluated using the Bray–Curtis distance, which quantifies the dissimilarity in microbial community composition across samples. To assess overall differences in community structure between disease states and sampling methods, permutational multivariate analysis of variance (PERMANOVA) was performed with 999 permutations. For brushing vs. biopsy comparisons, permutations were restricted within subjects (subject ID as strata) to account for the paired design. For FD vs. non-FD control comparisons within each sampling method, age, sex, and BMI were included as covariates. Principal Coordinate Analysis (PCoA) ordination was generated using the cmdscale function in the
+ggplot2
+package (version 3.3.5). All analyses were performed in R version 4.4.1.
+Differential abundance analysis of gut microbial Taxa
+To identify microbial taxa associated with FD, differential abundance analysis was performed to detect taxa with significantly different relative abundances between FD patients and non-FD controls. A generalized linear model (GLM) was applied to assess the association between specific microbial features and FD status, while adjusting for potential confounding variables, including age, sex, and BMI. Benjamini–Hochberg false discovery rate (FDR) correction was applied via the p.adjust() function to control for multiple testing across all tested taxa; both raw p-values and FDR-adjusted q-values are reported. Analyses were performed in R version 4.4.1 using the glm() function with a Gaussian family.
+Results
+Baseline characteristics
+Among the 40 individuals included in the study, there were 20 patients in the FD group and 20 in the control group. Baseline characteristics, including age, sex, BMI, and underlying diseases, are shown in Table
+1
+. Most participants were female (70%). The mean age of the study population was 42.43 ± 16.55 years. The mean BMI was 23.74 ± 5.25 kg/m².
+Table 1. Baseline characteristic data of the patients
+FD Group(n = 20)
+Control Group(n = 20)
+p-value
+Sex, n (%)MaleFemale
+416
+812
+0.168
+Age (years), mean ± SD
+35.40 ± 15.21
+49.45 ± 15.05
+0.006
+BMI (kg/m²), mean ± SD
+22.53 ± 4.35
+24.97 ± 5.88
+0.143
+Underlying Disease
+DM
+0
+2
+0.147
+HT
+1
+4
+0.09
+DLP
+2
+5
+0.08
+MDD
+1
+0
+0.311
+OSA
+2
+0
+0.147
+Migraine
+3
+0
+0.07
+Smoking (packyears)
+0.10
+1.15
+0.150
+Alcohol drinking (Drink/day)
+0.03
+0.30
+0.161
+There was no statistically significant difference in sex distribution between the two groups (
+p
+= 0.168). However, the FD group was significantly younger than the control group (35.40 ± 15.21 vs. 49.45 ± 15.05 years,
+p
+= 0.006). BMI was slightly lower in the FD group (22.53 ± 4.35 vs. 24.97 ± 5.88 kg/m²), but this difference was not statistically significant (
+p
+= 0.143).
+Regarding underlying diseases, the prevalence of diabetes mellitus (DM), hypertension (HT), dyslipidemia (DLP), major depressive disorder (MDD), irritable bowel syndrome (IBS), migraine, smoking history (pack-years) and alcohol consumption was comparable between the two groups, with no statistically significant difference. The baseline characteristics are shown in Table
+1
+.
+Within the FD cohort (
+n
+= 20), epigastric pain syndrome (EPS) was the predominant subtype, observed in 13 patients (65%). Postprandial distress syndrome (PDS) occurred in 4 patients (20%). The remaining 3 patients (15%) exhibited an overlap phenotype with concurrent EPS and PDS features.
+Comparison between sampling methods (mucosal brushing vs. biopsy)
+Compared with mucosal brushing, biopsy specimens yielded markedly fewer usable amplicon reads after quality control. The percentage of input retained as non-chimeric reads was significantly higher in brushing than biopsy (median 78.8% [IQR 11.8] vs. 60.0% [34.6];
+p
+< 0.0001) (Fig.
+1
+A). Consistently, the final non-chimeric read counts were higher in brushing when expressed on a log₁₀ scale (median 4.52 [0.25] vs. 3.46 [0.73];
+p
+< 0.0001) (Fig.
+1
+B), corresponding to an ~ 11.5-fold higher median number of usable reads in brushing. Together, these results indicate that brushing yields a substantially stronger amplifiable bacterial signal than biopsy. In addition, quality metrics supported this interpretation. The fraction of reads removed at the filtering stage was lower for brushing than biopsy (median 11.1% [8.3] vs. 18.9% [19.8];
+p
+< 0.0001) (Supplementary Fig. 1), indicating cleaner raw data prior to denoising and chimera removal. This consistently showed that brushing retained more high-quality 16 S amplicon reads than biopsy under identical processing.
+Fig. 1 A
+Percentage of input reads retained after denoising (non-chimeric). Violin plots with embedded boxplots and jittered points. Brushing retained a greater fraction of reads than biopsy (median 78.8% vs. 60.0%;
+p
+< 0.0001).
+B.
+Non-chimeric read counts (log₁₀). Violin-plus-box plots with jittered points. Brushing yielded higher final read counts than biopsy (median 4.52 vs. 3.46 log₁₀;
+p
+< 0.0001)
+Across all samples, the same three phyla—
+Bacteroidota
+,
+Proteobacteria
+,
+and Firmicutes
+—were consistently dominant irrespective of disease status. However, their relative abundances varied according to the sampling method. In brushing specimens,
+Bacteroidota
+represented the most abundant phylum, followed by
+Proteobacteria
+and
+Firmicutes
+, whereas in biopsy specimens,
+Proteobacteria
+predominated, with
+Firmicutes
+and
+Bacteroidota
+ranking second and third, respectively (Fig.
+2
+A). At the genus level, the most abundant taxa in brushing samples were
+Prevotella
+in both FD and control groups, followed by
+Alloprevotella
+,
+Neisseria
+, and
+Streptococcus
+. In contrast, biopsy specimens showed
+Streptococcus
+,
+Escherichia
+, and
+Prevotella
+as the most abundant taxa in FD, while in controls,
+Escherichia
+was the most prevalent genus, followed by
+Prevotella
+and
+Streptococcus
+(Fig.
+2
+B).
+Fig. 2
+Mean relative abundance (%) of bacterial taxa in brushing and biopsy specimens from patients with FD and non-FD controls.
+(A)
+Phylum level.
+(B)
+Genus level. The top 10 most abundant taxa in the Brushing-FD group are shown individually, with all remaining taxa grouped as “Other”
+A total of 80 duodenal mucosal specimens were analyzed, comprising 40 samples from patients with FD (20 from mucosal brushing and 20 from mucosal biopsy) and 40 samples from non-FD controls (20 from mucosal brushing and 20 from mucosal biopsy). Genus richness was significantly higher in mucosal brushing samples compared to biopsy samples (median 81 [33] vs. 19 [17];
+p
+< 0.0001) (Fig.
+3
+A). Similarly, the Shannon diversity index, which reflects both species richness and evenness, was significantly greater in mucosal brushing samples (median 3.68 [0.46] vs. 2.60 [0.89];
+p
+< 0.0001) (Fig.
+3
+B). The Simpson diversity index also demonstrated significantly higher diversity in mucosal brushing samples (median 0.96 [0.03] vs. 0.89 [0.08];
+p
+< 0.0001) (Fig.
+3
+C). Furthermore, beta-diversity analysis based on Bray–Curtis dissimilarity revealed a statistically significant difference in microbial community composition between mucosal brushing and biopsy samples (PERMANOVA, R² = 0.16,
+p
+= 0.001) (Fig.
+4
+), indicating that the two sampling methods capture distinct microbial profiles.
+Fig. 3
+Alpha-diversity by sampling method: boxplots (median, IQR) with jittered points; brushing > biopsy for all metrics (p < 0.0001). (A) Richness (B) Shannon index (C) Simpson index
+Fig. 4
+Beta-diversity by sampling method: PCoA of Bray–Curtis dissimilarities colored by sampling method with 95% ellipses; communities differ by method (PERMANOVA
+R
+² = 0.16,
+p
+= 0.001)
+Microbial diversity analysis between functional dyspepsia and control
+Alpha diversity, assessed by genus richness, Shannon index, and Simpson index, showed no statistically significant differences between patients with FD and non-FD controls in mucosal brushing (
+p
+= 0.67,
+p
+= 0.43, and
+p
+= 0.12, respectively) (Supplementary Fig. 2A, 2B and 2 C). Similarly, beta-diversity analysis based on Bray–Curtis dissimilarity revealed no significant differences in microbial community composition between FD and control groups in mucosal brushing (PERMANOVA, R² = 0.03,
+p
+= 0.17) (Supplementary Fig. 3). Consistent results were observed in mucosal biopsy samples with genus richness, the Shannon index, and the Simpson index showing no statistically significant differences between FD patients and non-FD controls (
+p
+= 0.26,
+p
+= 0.17, and
+p
+= 0.20, respectively) (Supplementary Fig. 4A, 4B and 4 C). Likewise, beta-diversity analysis indicated no significant differences in community composition between FD and control groups in mucosal biopsy (PERMANOVA, R² = 0.03,
+p
+= 0.28) (Supplementary Fig. 5).
+Taxonomic differences between FD and control groups
+Although there were no significant changes in global diversity, exploratory differential abundance analysis revealed notable taxonomic differences at the genus level. Using a generalized linear model (GLM) adjusted for age, sex, and BMI, 11 genera showed nominally significant differences between FD and non-FD controls in mucosal brushing samples (Fig.
+5
+A). The two most enriched genera in FD were
+Streptococcus
+(Beta = 0.12,
+p
+= 0.03, FDR q = 0.78), and
+Brevundimonas
+(Beta = 0.05,
+p
+= 0.04, FDR q = 0.78). In mucosal tissue samples, 2 genera were significantly different between FD and controls, with
+Streptococcus
+(Beta = 0.20,
+p
+= 0.025, FDR q = 0.78) and
+Actinomyces
+(Beta = 0.067,
+p
+= 0.03, FDR q = 0.78) being the most predominant in FD (Fig.
+5
+B). After Benjamini–Hochberg FDR correction, no individual genus reached statistical significance (all q > 0.05).
+Fig. 5
+Differentially abundant genera by sampling method.
+(A)
+Brushing;
+(B)
+Biopsy. Bars display generalized linear model coefficients (β) for FD vs. control at the genus level. β > 0 indicates higher abundance in FD; β < 0 indicates higher abundance in controls
+Discussion
+Based on our review of the literature, this study is the first direct comparison of duodenal mucosal biopsy versus mucosal brushing for microbiome profiling in FD and controls. By pairing identical laboratory pipelines with quantitative quality metrics and diversity analyses, we demonstrated that the specimen sampling method is not just a technical choice but a determinant of the community observed. These findings have immediate methodological and clinical implications for duodenal microbiome research.
+Brushing yielded a higher proportion of retained non-chimeric reads and lower filtering loss prior to denoising compared with biopsy. These gains translated into consistently higher alpha diversity (richness, Shannon, Simpson) and a distinct beta-diversity profile versus biopsy. One possible explanation is that brushing samples a broader mucosal surface and mucus interface, potentially reducing host DNA contamination while capturing microbes present within the mucus layer that may be underrepresented in tissue cores. Practically, brushing is less invasive, reduces bleeding/infection risks, and can be performed rapidly alongside standard endoscopy [
+12
+,
+26
+,
+27
+]. Collectively, these findings indicate that mucosal brushing yields higher bacterial biomass and improved sequencing efficiency compared with biopsy. However, these differences likely reflect sampling of distinct ecological niches rather than intrinsic methodological superiority. Notably, the mucus layer represents a key interface for host–microbe interactions and mucosal immune signaling in the proximal small intestine [
+28
+]. Given that functional dyspepsia has been associated with low-grade mucosal inflammation, altered permeability, and immune activation in the duodenum [
+29
+,
+30
+], sampling approaches that capture microbes within the mucus-associated compartment may provide particular relevance for investigating microbial mechanisms contributing to FD pathophysiology.
+The phylum shift—brushing enriched for
+Bacteroidota
+while biopsy was dominated by
+Proteobacteria
+and
+Firmicutes
+—was consistent across FD and controls, indicating that sampling method is the principal determinant of the dominant profile. Brushing samples a broader mucus interface, favoring saccharolytic, mucus-adapted anaerobes (e.g.,
+Prevotella/Bacteroidota
+) [
+12
+,
+31
+]. Biopsy cores capture the epithelium-proximal, more oxygenated niche with higher host-factor exposure, where facultative aerobes (
+Proteobacteria; several Firmicutes
+) thrive [
+32
+–
+34
+]. These findings highlight that sampling technique strongly influences the observed community profile, likely reflecting differences in the spatial niches captured by each approach. Future studies should pre-specify a single technique and standardize procedures to ensure valid comparisons.
+In this pilot cohort, FD did not appear to be characterized by detectable global community-level dysbiosis —rather, targeted taxonomic shifts were observed, although the small sample size limits power to definitively exclude global differences [
+35
+,
+36
+]. Within each method, FD and controls did not differ in alpha diversity or Bray–Curtis beta diversity, aligning with three of four prior studies for alpha diversity and two of three for beta diversity [
+6
+,
+7
+,
+17
+,
+37
+].
+Among the genus-level signals identified in our exploratory analyses,
+Streptococcus
+showed the most consistent enrichment in FD compared with non-FD controls, appearing in both brushing and biopsy specimens. While this association did not survive FDR correction in our pilot cohort, the consistent direction of effect aligns with prior reports linking
+Streptococcus
+enrichment to FD symptomatology [
+6
+,
+17
+]. All taxonomic interpretations are presented at the genus level, since V1–V2 16 S rRNA sequencing does not reliably resolve species or strains; shotgun metagenomic or long-read sequencing would be required for finer-resolution inference.
+Streptococcus
+is among the predominant bacteria of the upper gastrointestinal tract, and its abundance has been shown to correlate with duodenal pH [
+38
+]. Should this association be confirmed in larger studies, increased
+Streptococcus
+abundance may contribute to mucosal inflammation, local immune activation, and enhanced duodenal permeability—mechanisms previously implicated in FD pathophysiology [
+38
+,
+39
+].
+Several other genera, including
+Brevundimonas
+and
+Actinomyces
+, showed nominally higher abundance in FD but did not remain significant after FDR correction. These findings should be regarded as hypothesis-generating and warrant validation in larger, more adequately powered cohorts. In particular,
+Brevundimonas
+should be interpreted with extreme caution, as this genus is frequently reported as a reagent- or environmental-associated contaminant in low-biomass microbiome studies [
+40
+]. We therefore do not ascribe biological relevance to this taxon; confirming any genuine mucosa-associated signal would require formal contaminant-filtering approaches (e.g., the decontam prevalence/frequency methods) and independent validation in larger cohorts.
+A key strength of this study is the paired, direct sampling under an identical laboratory pipeline, allowing differences to be attributed to the sampling method rather than processing variability. Limitations include the single-center design, enrollment of only Asian participants, and a predominance of female participants. Although between-group sex differences were not found statistically significant, these features may limit generalizability. In addition, the FD group was significantly younger than the control group (35.4 ± 15.2 vs. 49.5 ± 15.1 years,
+p
+= 0.006), which represents a potential confounder. To mitigate this, age was included as a fixed-effect covariate in all generalized linear models for differential abundance analyses; however, residual confounding cannot be fully excluded, and future studies should employ age-matched recruitment to enhance comparability between groups. The small sample size reduced statistical power and the cross-sectional design precludes assessment of temporal variability or causality. Moreover, unmeasured dietary patterns may confound duodenal microbiome profiles and contribute to between-subject variability. Another limitation is the lack of a detailed assessment of symptom profiles or symptom severity, which limits our ability to determine whether the observed microbial differences are associated with clinically meaningful outcomes. In addition, potential oral and gastric carry-over during transoral instrument passage represents an inherent limitation of upper gastrointestinal sampling that cannot be fully eliminated, despite the standardized endoscope-passage protocol used in this study. Furthermore, although negative extraction controls and careful review of common reagent-associated contaminants were applied, residual low-biomass contamination cannot be entirely excluded. Future studies should ideally incorporate paired sequencing controls and quantitative biomass estimation (e.g., qPCR-based) to more rigorously distinguish true mucosa-associated signals from background. Given the small sample size of this pilot study, our findings of no global community-level differences between FD and non-FD controls should also be interpreted with caution, as the study was not powered to definitively exclude such differences. We also acknowledge that the Gaussian-family GLMs used here may not optimally model the compositional, sparse, and zero-inflated nature of microbiome relative-abundance data. More specialized approaches—such as ANCOM-BC, MaAsLin2, beta regression, or zero-inflated models—would be better suited to these data structures and should be considered in future, larger studies. Finally, 16 S rRNA also lacks species/strain resolution and functional readouts. Shotgun metagenomics would also provide finer taxonomy and pathway inference. In particular, V1–V2 16 S rRNA sequencing provides genus-level resolution, and species- or strain-level assignments would require shotgun metagenomic or long-read sequencing approaches. Future work should be multi-center and longitudinal, with rigorous multiplicity control and shotgun/functional assays to strengthen causal inference and external validity.
+Conclusion
+In this pilot methodological comparison, mucosal brushing sampled the luminal/mucus-associated microbiota and therefore captured a microbial community with higher bacterial biomass and greater diversity than the tissue-associated compartment sampled by mucosal biopsy, reflecting the distinct ecological niches captured by each method, while being less invasive. Although no significant global differences in alpha or beta diversity were detected between FD and non-FD controls, this should be interpreted with caution given the limited sample size. Exploratory analyses suggested consistent
+Streptococcus
+enrichment in FD across both specimen sampling collection methods, mirroring prior findings; however, this should be regarded as hypothesis-generating and requires validation in larger, adequately powered cohorts. Priorities now include multi-center longitudinal studies with age-matched recruitment and shotgun metagenomic sequencing to translate these findings into precision diagnostics and therapies for FD.
+Supplementary Information
+Supplementary material 1.

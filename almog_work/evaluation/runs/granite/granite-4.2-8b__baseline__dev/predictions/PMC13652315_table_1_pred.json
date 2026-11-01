@@ -1,0 +1,479 @@
+{
+  "paper_id": "PMC13652315",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics",
+  "columns": [
+    "Demographics",
+    "Age at transplant (yr)",
+    "Male sex (%)",
+    "Systolic blood pressure (mmHg)",
+    "Diastolic blood pressure (mmHg)",
+    "Heart rate (beats/min)",
+    "Body mass index (kg/m2)",
+    "Age of donor (yr)",
+    "Cold ischemia time—min (IQR)",
+    "Creatinine (µmol/L)",
+    "Estimated glomerular filtration rate (ml/min)",
+    "Hypertension (%)",
+    "Diabetes Mellitus (%)",
+    "Medication",
+    "Platelet inhibitor (%)",
+    "Anticoagulant (%)",
+    "Diuretics (%)",
+    "Any anti‐hypertensive (%)",
+    "Beta blockers (%)",
+    "ACEi /ARB (%)",
+    "Calcium antagonist (%)",
+    "Any anti‐hypertensive (n)",
+    "Aldosterone antagonist (%)",
+    "Echocardiography",
+    "LV end‐diastolic diameter (mm)",
+    "LV end‐diastolic Inter‐ventricular septum thickness (mm)",
+    "LV posterior wall thickness in end‐diastole (mm)",
+    "Ejection fraction (%)",
+    "Fraction shortening (%)",
+    "E/A ratio",
+    "E‐wave deceleration time (ms)",
+    "E’ septal (cm/s)",
+    "E’ lateral (cm/s)",
+    "E/e’ septal",
+    "LV mass (g)",
+    "LV mass index (g/m2)"
+  ],
+  "cells": [
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Age at transplant (yr)",
+      "value": "51 ± 13"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Male sex (%)",
+      "value": "73"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Systolic blood pressure (mmHg)",
+      "value": "136 ± 16"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Diastolic blood pressure (mmHg)",
+      "value": "80 ± 12"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Heart rate (beats/min)",
+      "value": "89 ± 10"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Body mass index (kg/m2)",
+      "value": "24 ± 4"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Age of donor (yr)",
+      "value": "41 ± 14"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Cold ischemia time—min (IQR)",
+      "value": "211 (45–305)"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Creatinine (µmol/L)",
+      "value": "111 ± 45"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Estimated glomerular filtration rate (ml/min)",
+      "value": "67 ± 30"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Hypertension (%)",
+      "value": "11"
+    },
+    {
+      "row_label": "SCHEDULE (n = 83) a",
+      "row_group": "Demographics",
+      "column_label": "Diabetes Mellitus (%)",
+      "value": "9"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Age at transplant (yr)",
+      "value": "52 ± 12"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Male sex (%)",
+      "value": "74"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Systolic blood pressure (mmHg)",
+      "value": "135 ± 14"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Diastolic blood pressure (mmHg)",
+      "value": "82 ± 9"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Heart rate (beats/min)",
+      "value": "84 ± 11"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Body mass index (kg/m2)",
+      "value": "25 ± 3"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Age of donor (yr)",
+      "value": "47 ± 13"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Cold ischemia time—min (IQR)",
+      "value": "206 (35–343)"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Creatinine (µmol/L)",
+      "value": "103 ± 32"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Estimated glomerular filtration rate (ml/min)",
+      "value": "69 ± 24"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Hypertension (%)",
+      "value": "14"
+    },
+    {
+      "row_label": "NOCTET (n = 75)",
+      "row_group": "Demographics",
+      "column_label": "Diabetes Mellitus (%)",
+      "value": "22"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Platelet inhibitor (%)",
+      "value": "39"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Anticoagulant (%)",
+      "value": "4"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Diuretics (%)",
+      "value": "43"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Any anti‐hypertensive (%)",
+      "value": "73"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Beta blockers (%)",
+      "value": "21"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "ACEi /ARB (%)",
+      "value": "29"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Calcium antagonist (%)",
+      "value": "32"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Any anti‐hypertensive (n)",
+      "value": "1.3 ± 0.5"
+    },
+    {
+      "row_label": "Everolimus (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Aldosterone antagonist (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "Platelet inhibitor (%)",
+      "value": "41"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "Anticoagulant (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "Diuretics (%)",
+      "value": "39"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "Any anti‐hypertensive (%)",
+      "value": "76"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "Beta blockers (%)",
+      "value": "24"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "ACEi /ARB (%)",
+      "value": "31"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "Calcium antagonist (%)",
+      "value": "40"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "Any anti‐hypertensive (n)",
+      "value": "1.4 ± 0.4"
+    },
+    {
+      "row_label": "Cyclosporine (n = 45)",
+      "row_group": "Medication",
+      "column_label": "Aldosterone antagonist (%)",
+      "value": "2"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "Platelet inhibitor (%)",
+      "value": "19"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "Anticoagulant (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "Diuretics (%)",
+      "value": "16"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "Any anti‐hypertensive (%)",
+      "value": "84"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "Beta blockers (%)",
+      "value": "8"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "ACEi /ARB (%)",
+      "value": "54"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "Calcium antagonist (%)",
+      "value": "32"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "Any anti‐hypertensive (n)",
+      "value": "1.2 ± 0.8"
+    },
+    {
+      "row_label": "Combination (n = 37)",
+      "row_group": "Medication",
+      "column_label": "Aldosterone antagonist (%)",
+      "value": "3"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Platelet inhibitor (%)",
+      "value": "16"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Anticoagulant (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Diuretics (%)",
+      "value": "18"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Any anti‐hypertensive (%)",
+      "value": "76"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Beta blockers (%)",
+      "value": "8"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "ACEi /ARB (%)",
+      "value": "39"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Calcium antagonist (%)",
+      "value": "32"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Any anti‐hypertensive (n)",
+      "value": "1.0 ± 0.5"
+    },
+    {
+      "row_label": "Cyclosporine (n = 38)",
+      "row_group": "Medication",
+      "column_label": "Aldosterone antagonist (%)",
+      "value": "3"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "LV end‐diastolic diameter (mm)",
+      "value": "47.6 ± 4.7"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "LV end‐diastolic Inter‐ventricular septum thickness (mm)",
+      "value": "11.3 ± 1.7"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "LV posterior wall thickness in end‐diastole (mm)",
+      "value": "9.6 ± 1.4"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "Ejection fraction (%)",
+      "value": "58 ± 5"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "Fraction shortening (%)",
+      "value": "38 ± 6"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "E/A ratio",
+      "value": "2.0 ± 0.8"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "E‐wave deceleration time (ms)",
+      "value": "169 ± 36"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "E’ septal (cm/s)",
+      "value": "6.6 ± 1.5"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "E’ lateral (cm/s)",
+      "value": "10.6 ± 3.3"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "E/e’ septal",
+      "value": "10.2 ± 3.3"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "LV mass (g)",
+      "value": "180 ± 49"
+    },
+    {
+      "row_label": "Echocardiography",
+      "row_group": "Echocardiography",
+      "column_label": "LV mass index (g/m2)",
+      "value": "94 ± 21"
+    }
+  ],
+  "raw_table_text": "Table 1. Baseline characteristics.\nSCHEDULE (n = 83) a\nNOCTET (n = 75)\nEverolimus (n = 38)\nCyclosporine (n = 45)\nCombination (n = 37)\nCyclosporine (n = 38)\nDemographics\nAge at transplant (yr)\n51 ± 13\n52 ± 12\n53 ± 12\n55 ± 10\nMale sex (%)\n73\n74\n92\n85\nSystolic blood pressure (mmHg)\n136 ± 16\n135 ± 14\n141 ± 15\n143 ± 16\nDiastolic blood pressure (mmHg)\n80 ± 12\n82 ± 9\n88 ± 12\n90 ± 9\nHeart rate (beats/min)\n89 ± 10\n84 ± 11\n83 ± 13\n84 ± 14\nBody mass index (kg/m2)\n24 ± 4\n25 ± 3\n27 ± 5\n25 ± 6\nAge of donor (yr)\n41 ± 14\n47 ± 13\n39 ± 14\n34 ± 14\nCold ischemia time—min (IQR)\n211 (45–305)\n206 (35–343)\n180 (88–228)\n172 (61–203)\nCreatinine (µmol/L)\n111 ± 45\n103 ± 32\n128 ± 29\n123 ± 27\nEstimated glomerular filtration rate (ml/min)\n67 ± 30\n69 ± 24\nHypertension (%)\n11\n14\n78\n71\nDiabetes Mellitus (%)\n9\n22\n18\n11\nMedication\nPlatelet inhibitor (%)\n39\n41\n19\n16\nAnticoagulant (%)\n4\n0\n0\n0\nDiuretics (%)\n43\n39\n16\n18\nAny anti‐hypertensive (%)\n73\n76\n84\n76\nBeta blockers (%)\n21\n24\n8\n8\nACEi /ARB (%)\n29\n31\n54\n39\nCalcium antagonist (%)\n32\n40\n32\n32\nAny anti‐hypertensive (n)\n1.3 ± 0.5\n1.4 ± 0.4\n1.2 ± 0.8\n1.0 ± 0.5\nAldosterone antagonist (%)\n0\n2\n3\n3\nEchocardiography\nLV end‐diastolic diameter (mm)\n47.6 ± 4.7\n48.4 ± 4.7\n49.1 ± 5.2\n49.3 ± 5.0\nLV end‐diastolic Inter‐ventricular septum thickness (mm)\n11.3 ± 1.7\n11.0 ± 1.4\n10.5 ± 1.6\n10.2 ± 1.3\nLV posterior wall thickness in end‐diastole (mm)\n9.6 ± 1.4\n9.4 ± 1.2\n9.3 ±1.4\n9.3 ±1.3\nEjection fraction (%)\n58 ± 5\n60 ± 5\n62 ± 5\n60 ± 7\nFraction shortening (%)\n38 ± 6\n36 ± 6\n37 ± 8\n35 ± 8\nE/A ratio\n2.0 ± 0.8\n2.3 ± 0.9\n1.9 ± 0.5\n2.0 ± 0.7\nE‐wave deceleration time (ms)\n169 ± 36\n175 ± 42\n153 ± 30\n167 ± 39\nE’ septal (cm/s)\n6.6 ± 1.5\n6.5 ± 1.6\n7.7 ± 2.0\n8.7 ± 2.5\nE’ lateral (cm/s)\n10.6 ± 3.3\n10.7 ± 2.3\n10.7 ± 2.3\n12.3 ± 3.2\nE/e’ septal\n10.2 ± 3.3\n9.4 ± 2.3\n10.2 ± 4.1\n9.0 ± 3.0\nLV mass (g)\n180 ± 49\n179 ± 44\n157 ± 46\n154 ± 40\nLV mass index (g/m2)\n94 ± 21\n89 ± 18\n87 ± 22\n86 ± 17\n"
+}

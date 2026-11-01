@@ -1,0 +1,275 @@
+Introduction
+Rotator cuff disorders are among the most common shoulder pathologies, encompassing tendinitis, partial-thickness rotator cuff tears (PTRCTs), and full-thickness rotator cuff tears. PTRCTs are classified into three types: partial articular-sided supraspinatus tendon avulsion (PASTA), bursal-sided tears, and intratendinous tears. Among these, PASTA lesions are the most common and, if left untreated, may progress to full-thickness rotator cuff tears. Currently, no clear evidence supports a single optimal treatment for symptomatic partial-thickness rotator cuff tears. Ellman [
+1
+] classified partial-thickness rotator cuff tears into three grades based on tear depth: grade I, < 3 mm; grade II, 3–6 mm; and grade III, > 6 mm or exceeding 50% of tendon thickness. For patients requiring surgery, the 50% rule is widely adopted: tears involving < 50% of tendon thickness are treated with debridement, whereas tears involving > 50% are treated with repair [
+2
+].
+Current surgical options for PASTA lesions primarily include completion to full-thickness repair and transtendon repair. The transtendon technique preserves the integrity of the bursal side, the native footprint, and offers favorable biomechanical properties; therefore, many surgeons have adopted this approach [
+3
+,
+4
+]. However, with extended follow-up, limitations of the transtendon technique have emerged. Passing the anchor through the tendon may weaken the tendon, and simple suture knotting may cause bunching of the bursal side of the rotator cuff, leading to mismatch and potentially impairing healing of the articular side. Woods et al. [
+5
+] reported satisfactory clinical outcomes after transtendon repair for partial-thickness rotator cuff tears, but postoperative imaging revealed a high incidence of medial full-thickness rotator cuff failure (7 of 8 patients). Currently, controversy persists regarding the optimal treatment for PASTA lesions, including the timing and method of intervention.
+This retrospective comparative study was designed to compare the clinical efficacy of conventional transtendon repair versus tension-free transtendon repair for PASTA lesions. Patients meeting the inclusion criteria were divided into two groups based on the surgical technique received. Through postoperative follow-up, we compared the Constant-Murley Shoulder Pain Score and Constant-Murley Score (CMS) between the two groups to determine whether tension-free transtendon repair yields superior outcomes to conventional transtendon repair and to further investigate whether tendon healing is associated with the tension applied to the repaired tendon.
+Materials and methods
+Study population
+A retrospective analysis was performed on patients who underwent arthroscopic PASTA repair at Fujian Hospital of Shanghai Sixth People’s Hospital between January 2023 and June 2024. A total of 42 patients who met the inclusion and exclusion criteria were enrolled, including 20 in the experimental group (tension-free transtendon repair) and 22 in the control group (conventional transtendon repair). This study was approved by the Institutional Review Board of our institution (approval No. jjsyyll-2026-004).
+Inclusion criteria: (1) Preoperative magnetic resonance imaging (MRI) or intraoperative arthroscopic findings confirmed an isolated Ellman grade III articular-sided partial rotator cuff tear; (2) all patients presented with ipsilateral shoulder pain, night pain, and restricted shoulder motion; (3) failure of conservative treatment (including rehabilitation exercises, physical therapy, nonsteroidal anti-inflammatory drugs, and corticosteroid injections) for more than 3 months; (4) physical examination findings consistent with anterolateral acromial tenderness, positive Neer or Hawkins impingement sign, and positive Jobe test; (5) underwent either conventional or tension-free transtendon repair; and (6) postoperative follow-up of at least 12 months.
+Exclusion criteria: (1) Ellman grade I or II articular-sided rotator cuff tears; (2) intraoperative findings of bursal-sided, intratendinous, or full-thickness rotator cuff tears; (3) concomitant shoulder pathologies requiring arthroscopic treatment, such as subscapularis tear, superior labral anterior-posterior (SLAP) lesion, or glenohumeral osteoarthritis; and (4) history of previous shoulder surgery.
+To minimize selection bias, consecutive patients who met the inclusion criteria were included. Baseline characteristics between groups were compared, and no statistically significant differences were observed in age, sex, or preoperative CMS scores (Tables
+1
+).
+Table 1. Baseline characteristics of the two groups
+Characteristics
+Tension-Free Repair Group(n = 20)
+Conventional Trans-tendon Group(n = 22)
+P-value
+Sex (male/female)
+11 (55.0%) / 9 (45.0%)
+9 (40.9%) / 13 (59.1%)
+0.31
+Age (years)
+49.6 ± 10.2
+49.8 ± 9.1
+0.95
+Preoperative CMS score
+49.7 ± 8.2
+50.5 ± 11.5
+0.80
+Preoperative CMS pain score
+5.5 ± 2.8
+4.3 ± 3.6
+0.23
+Surgical side (right/left)
+13 (65.0%) / 7 (35.0%)
+14 (63.6%) / 8 (36.4%)
+0.92
+All patients underwent a standardized conservative treatment protocol for a minimum of 3 months before surgical consideration. The protocol included: (1) physical therapy consisting of stretching exercises for the posterior capsule, rotator cuff strengthening with elastic bands, and scapular stabilization exercises, supervised by a certified physical therapist twice weekly; (2) oral nonsteroidal anti-inflammatory drugs (NSAIDs) as needed for pain control; and (3) up to two corticosteroid injections into the subacromial space at intervals of at least 4 weeks. Surgery was indicated when patients continued to experience significant pain and functional limitation despite compliance with the conservative protocol, as determined by the treating physician.
+Surgical technique
+Patients were allocated to either the conventional transtendon repair group or the tension-free transtendon repair group based on the time period of surgery. The conventional technique was performed from January 2023 to September 2023, and the tension-free technique was introduced and performed from October 2023 to June 2024. All surgeries were performed by the same senior attending physician (deputy chief physician or above). General anesthesia was administered, and patients were placed in the lateral decubitus position with the affected limb abducted 40° under suspension traction. Standard sterile draping was applied. Intravenous cefuroxime sodium was administered 30 min preoperatively for infection prophylaxis.
+Standard shoulder arthroscopy portals (posterior, anterior, and lateral) were used to examine the glenohumeral joint and subacromial space. The rotator interval was debrided within the glenohumeral joint, and the PASTA lesion was identified and localized (Fig.
+1
+A), followed by debridement to fresh tissue (Fig.
+1
+B). Subsequently, in the subacromial space, subacromial bursectomy and acromioplasty were performed. The PASTA lesion previously identified in the glenohumeral joint was further confirmed, and the integrity of the bursal side of the rotator cuff was verified (Fig.
+1
+C). The arthroscope was then repositioned in the glenohumeral joint for rotator cuff repair.
+Fig. 1
+Arthroscopic transtendon repair technique for Ellman grade III PASTA lesions.
+A
+Glenohumeral view showing partial articular-sided rotator cuff tear with spinal needle localization.
+B
+After debridement, the tear extent and depth are visualized.
+C
+Subacromial view confirming an intact bursal side of the rotator cuff.
+D
+After suture anchor placement through the tendon, a spinal needle is used to pass sutures through the rotator cuff; simultaneously, a high-strength tension-relieving suture is placed across the PASTA region.
+E
+Schematic illustration of suture configuration after percutaneous passage.
+F
+Final appearance after fixation of all sutures with a knotless anchor
+Control group (conventional transtendon repair): A suture anchor was implanted directly into the center of the PASTA footprint. The rotator cuff was sutured using a spinal needle passed percutaneously through the tendon, and the sutures from the anchor were fixed with a knotless lateral anchor.
+Experimental group (tension-free transtendon repair): Based on the same procedure as the control group, an additional high-strength suture was introduced using a spinal needle approximately 1 cm medial to the PASTA lesion at the normal rotator cuff tissue (Fig.
+1
+D). Both ends of this suture were passed through the bursal side of the rotator cuff, with the anteroposterior distance between the two ends exceeding that of the PASTA tear (Fig.
+1
+E). Subsequently, both the sutures from the anchor and the high-strength suture were fixed with a knotless lateral anchor (Fig.
+1
+F). Before final fixation of the lateral anchor, the tension of the high-strength suture was adjusted relative to the anchor sutures. The high-strength suture was pulled until the PASTA lesion tissue was observed to be closely approximated to the footprint without excessive compression or bunching of the bursal side, as assessed arthroscopically. The tension was then locked by the knotless anchor. This assessment was based on the surgeon’s intraoperative visual and tactile judgment, as no quantitative tension measurement device was available. For PASTA tears with an anteroposterior length exceeding 1.5 cm, two anchors were placed; the remaining steps were identical.
+Postoperative rehabilitation and follow-up
+Postoperatively, the shoulder was immobilized in an abduction brace at 45° of abduction for 4 weeks. Early postoperative exercises included pendulum exercises (bending forward), circular motion exercises, shoulder forward flexion to 45°, shoulder extension to 45°, passive external rotation exercises, and elbow flexion-extension exercises. Overhead activities were avoided during the first 4 weeks. At 4 weeks postoperatively, the abduction brace was discontinued, and overhead stretching exercises and internal rotation stretching exercises were initiated. At 10 weeks postoperatively, combined active movements including abduction/external rotation and high-range chest expansion exercises were started.
+Imaging studies (computed tomography [CT] and MRI) were performed within 3 days postoperatively and at 3, 6, and 12 months postoperatively. Simultaneously, CMS pain scores and CMS were recorded.
+Postoperative rotator cuff integrity and retear rate were assessed using shoulder MRI obtained at 3 to 12 months postoperatively. All MRI scans were obtained using a 1.5-T Siemens MAGNETOM Aera systems (Siemens Healthineers, Erlangen, Germany) with a dedicated shoulder coil. The imaging protocol included oblique coronal, oblique sagittal, and axial T2-weighted fat-suppressed sequences. MRI evaluations were performed independently by two musculoskeletal radiologists who were blinded to the clinical data and group allocation. Disagreements were resolved by consensus. MRI evaluation was based on the Sugaya classification [
+6
+], which grades postoperative tendon healing into 5 types: type I, normal tendon thickness with uniformly low signal intensity on T2-weighted images; type II, normal tendon thickness with partial high signal intensity within the tendon on T2-weighted images; type III, thinned repaired rotator cuff tendon without discontinuity; type IV, minor discontinuity present in 1–2 images on oblique coronal and sagittal views, indicating a small full-thickness tear; and type V, marked tendon discontinuity present on more than 2 images on both oblique coronal and sagittal views, indicating a moderate or large full-thickness tear.
+Outcome measures
+(1) Demographic data: sex, age, and follow-up duration. (2) Imaging findings: preoperative (Fig.
+2
+A) and postoperative MRI (Fig.
+2
+B and C). (3) Functional scores: CMS pain score and CMS. Postoperative functional assessments and MRI evaluations were performed by assessors who were blinded to the group allocation.
+Fig. 2
+Preoperative and postoperative MRI of an Ellman grade III PASTA lesion.
+A
+Preoperative MRI showing an articular-sided partial tear exceeding 50% of tendon thickness.
+B
+,
+C
+Postoperative MRI at 3 months and 1 year after transtendon repair demonstrating satisfactory tendon healing
+Statistical analysis
+Data were processed and analyzed using SPSS version 22.0 (IBM Corp). Normally distributed continuous data are presented as mean ± standard deviation. Comparisons between the experimental and control groups were performed using independent-sample t tests. Preoperative and postoperative comparisons within each group were performed using paired t tests. Categorical variables, including Sugaya healing types, were compared using the chi-square test. A P value < 0.05 was considered statistically significant.
+Results
+A total of 42 patients were enrolled, including 20 in the experimental group (11 men, 9 women) and 22 in the control group (9 men, 13 women). The mean follow-up period was 13.2 ± 1.5 months (range, 12–14 months) in the experimental group and 13.5 ± 1.8 months (range, 12–15 months) in the control group.
+PASTA healing at 12 months postoperatively
+According to the Sugaya classification, in the control group (
+n
+= 22), there were 5 type I, 10 type II, 4 type III, and 3 type IV healing; in the experimental group (
+n
+= 20), there were 6 type I, 10 type II, 3 type III, and 1 type IV healing. No patient in either group exhibited type V healing. The proportion of patients with Sugaya type I or II healing (considered healed) was 68.18% (15/22) in the conventional group and 80.00% (16/20) in the tension-free group. This difference was not statistically significant (χ² = 0.765,
+P
+= .382).
+Constant-Murley score (CMS)
+In the control group, the postoperative CMS (90.36 ± 2.63) was significantly improved compared with the preoperative score (50.45 ± 11.53) (t = 15.071,
+P
+< .001). In the experimental group, the postoperative CMS (92.95 ± 2.42) was significantly improved compared with the preoperative score (49.65 ± 8.18) (t = 22.557,
+P
+< .001). The postoperative CMS in the experimental group (92.95 ± 2.42) was significantly higher than that in the control group (90.36 ± 2.63) (t = 3.309,
+P
+< .05). No statistically significant difference was observed in preoperative CMS between the control group (50.45 ± 11.53) and the experimental group (49.65 ± 8.18) (t = 0.258,
+P
+> .05) (Tables
+2
+,
+3
+and
+4
+).
+Constant-Murley pain score
+No statistically significant differences were observed between the two groups in preoperative CMS pain score (control: 4.32 ± 3.55; experimental: 5.50 ± 2.76; t = 1.195,
+P
+> .05) or postoperative CMS pain score (control: 12.73 ± 2.55; experimental: 13.25 ± 2.45; t = 0.677,
+P
+> .05) (Tables
+2
+,
+3
+and
+4
+).
+Table 2. Independent sample t-test results for comparing various indicators between two groups of patients
+Outcome
+Time Point
+t value
+P value
+Mean Difference (95% CI)
+CMS
+Preoperative
+-0.258
+0.797
+-0.80 (-7.10, 5.49)
+CMS
+Postoperative
+3.309
+0.002*
+2.59 (1.01, 4.16)
+CMS Pain
+Preoperative
+1.195
+0.239
+1.18 (-0.82, 3.18)
+CMS Pain
+Postoperative
+0.677
+0.503
+0.52 (-1.04, 2.08)
+*P < .05
+Table 3. Paired t-test results for intragroup comparisons of CMS and CMS pain scores
+Group
+Outcome
+Difference(Postoperative - Preoperative)
+t value
+P value
+Mean Difference(95% CI)
+Experimental
+CMS
+43.30 ± 8.58
+22.557
+< 0.001*
+5.04 (3.39, 6.69)
+Experimental
+CMS Pain
+7.75 ± 2.55
+13.581
+< 0.001*
+3.04 (1.98, 4.08)
+Control
+CMS
+39.91 ± 12.42
+15.071
+< 0.001*
+3.21 (2.16, 4.26)
+Control
+CMS Pain
+8.41 ± 3.23
+12.205
+< 0.001*
+2.60 (1.71, 3.48)
+*P < .001
+Table 4. Comparison of CMS scores and CMS pain scores between two groups of patients
+Group
+n
+Preoperative CMS
+Postoperative CMS
+Preoperative CMS Pain
+Postoperative CMS Pain
+Experimental (tension-free)
+20
+49.65 ± 8.18
+92.95 ± 2.42
+5.50 ± 2.76
+13.25 ± 2.45
+Control (conventional)
+22
+50.45 ± 11.53
+90.36 ± 2.63
+4.32 ± 3.55
+12.73 ± 2.55
+Discussion
+Partial-thickness rotator cuff tears can cause shoulder pain and functional impairment, severely affecting patients’ quality of life. For PASTA lesions involving > 50% of tendon thickness (Ellman grade III), most surgeons advocate surgical intervention to prevent progression to full-thickness tears [
+7
+]. Currently, the two mainstream surgical approaches are completion to full-thickness repair and in situ transtendon repair. Controversy remains regarding which approach is superior for articular-sided tears, largely because of the relatively low incidence and the lack of large case series comparing the two techniques [
+8
+]. However, because the transtendon technique preserves the integrity of the bursal side, the native footprint, and offers favorable biomechanical properties, many surgeons have adopted this approach [
+3
+,
+4
+,
+9
+].
+The rationale for preserving the intact bursal-sided tendon fibers is supported by both biological and biomechanical evidence. Yamakado [
+10
+] examined the histopathology of residual tendon tissue in 30 patients with Ellman grade III PASTA lesions and found that over 90% of macroscopically intact residual tendons showed moderate degenerative changes, with a mean modified semiquantitative grading score of 10.5 (range, 3–16). Importantly, the study revealed two distinct cellularity subgroups: 47% showed increased cellularity (suggesting healing potential) and 47% showed decreased cellularity (indicating an “inert state” with diminished reparative capacity). These findings suggest that while the residual tendon is often degenerated, its preservation may still be beneficial, particularly in patients with favorable cellular characteristics. Furthermore, the study found no correlation between the degree of degeneration and aging, smoking status, duration of pain, or steroid injections, indicating that patient-specific biological factors may play a more complex role in tendon healing than previously recognized.
+Nevertheless, with extended follow-up, limitations of the transtendon technique have become apparent. Passing the anchor through the tendon may weaken the tendon, and simple suture knotting may cause bunching of the bursal side of the rotator cuff, leading to mismatch and potentially impairing healing of the articular side. Woods et al. [
+5
+] reported satisfactory clinical outcomes after transtendon repair for partial-thickness rotator cuff tears, but postoperative imaging revealed a high incidence of medial full-thickness rotator cuff failure (7 of 8 patients). This alarming finding suggests that conventional transtendon repair may create a biomechanical environment that predisposes the tendon to new tear formation at a site remote from the original repair. The pathomechanism underlying this phenomenon may relate to abnormal tension distribution within the repaired tendon. Itthipanichpong et al. [
+11
+] described that overtensioning of the repair and bunching of the bursal side can result in imbalanced tendon tension, which may compromise healing and increase the risk of failure at the medial aspect of the repair. This is consistent with the concept of “failure with continuity” proposed by McCarron et al. [
+12
+], which describes a scenario where the repaired tendon retracts postoperatively without an overt full-thickness defect. In this context, our tension-free technique, which introduces a high-strength suture with slightly greater tension than the anchor sutures, aims to neutralize excessive focal stress on the PASTA lesion site and distribute tension more evenly across the tendon-footprint complex.
+Our study demonstrated that at final follow-up, both conventional transtendon repair and tension-free transtendon repair significantly improved shoulder function and reduced pain in patients with PASTA lesions. Postoperative MRI indicated satisfactory tendon healing in both groups. According to the Sugaya classification, type I and II healing was observed in 68.18% (15/22) of patients in the conventional transtendon group and in 80% (16/20) of patients in the tension-free transtendon group. However, at final follow-up, the tension-free transtendon repair group demonstrated better functional recovery, which may be attributed to the intraoperative placement of the high-strength tension-relieving suture. This tension-relieving effect reduces the tension on the PASTA lesion during the healing process after repair, thereby promoting tendon healing and consequently improving shoulder joint function.
+The superior functional outcomes observed in the tension-free group may also be explained by the more physiological load distribution achieved by our technique. A biomechanical study by Gonzalez-Lomas et al. [
+13
+] directly compared in situ transtendon repair with tear completion and repair for partial articular-sided supraspinatus tendon tears using 10 pairs of fresh-frozen cadaveric shoulders with standardized 50% articular-sided tears. The in situ transtendon repair demonstrated significantly less gap formation (
+P
+= .0001) and higher mean ultimate failure strength (
+P
+= .0011) compared with the double-row repair following tear completion. These findings confirm the biomechanical superiority of preserving the intact bursal-sided tendon fibers and support the rationale of our tension-free modification to the transtendon technique.
+Similar findings have been reported in the international literature. Kim et al. [
+14
+] treated 24 patients with PASTA lesions using a technique that restored tendon tension with a spinal needle and high-strength suture. At 6-month follow-up, MRI scans of 21 patients showed Sugaya type I or II healing, along with improved range of motion, pain relief, and functional scores. However, it should be noted that in Kim et al.‘s series, 87.5% of patients underwent concomitant capsular release and 75% underwent subacromial decompression, introducing potential confounders that limit direct comparison with our findings. The present study, while also including some concomitant procedures, maintained consistency between groups, allowing for more direct attribution of outcome differences to the tension-free modification.
+The clinical significance of our findings must be considered within the broader context of PASTA repair literature. A systematic review and meta-analysis by Thamrongskulsiri et al. [
+9
+], which included 7 studies comprising 497 shoulders, demonstrated that transtendon repair and tear completion repair yield comparable clinical outcomes, with overall retear rates of 7.7% and 11.6%, respectively (healing rates 92.3% vs. 88.4%), and adhesive capsulitis rates of 4.7% and 3.3%. Importantly, no significant differences were observed in postoperative range of motion (forward flexion mean difference − 1.22°, 95% CI -5.28 to 3.34; external rotation mean difference − 1.39°, 95% CI -3.19 to 0.42) or retear rate (OR 0.72, 95% CI 0.29–1.08). These findings establish that both conventional techniques are effective, but they do not directly address the issue of tension optimization. Our study extends this evidence by demonstrating that further refinement of the transtendon approach—specifically, tension reduction through an auxiliary high-strength suture—can yield additional functional benefits without compromising healing rates.
+It is important to distinguish between clinical improvement and structural healing. While both groups demonstrated significant clinical improvement in CMS and pain scores, the structural healing rates (Sugaya type I/II) were 68.18% and 80.00% for the conventional and tension-free groups, respectively, with no statistically significant difference. This suggests that the functional improvement observed may not be directly correlated with imaging-documented healing, consistent with previous reports that clinical outcomes and structural integrity do not always correlate.
+The evidence from this study should be interpreted with caution. Given the retrospective design, small sample size, and single-center setting, the certainty of evidence is low. The findings should be considered preliminary and hypothesis-generating rather than conclusive.
+Although the postoperative CMS difference between groups (2.59 points) reached statistical significance (
+P
+= .002), this difference is below the generally accepted minimal clinically important difference (MCID) for the CMS after rotator cuff repair. Kukkonen et al. [
+15
+] demonstrated an MCID estimate of 10.4 points for the Constant score in patients with rotator cuff tears. For calcific tendinitis of the rotator cuff, the MCID for the Constant-Murley score has been reported as 9.8 points [
+16
+]. Therefore, while the tension-free technique confers a statistically significant advantage, its clinical superiority over conventional transtendon repair may be modest. The clinical significance of this difference should be interpreted with caution, and the findings should be considered preliminary.
+Limitations
+This study has several limitations. First, as a retrospective study, a formal a priori sample size calculation was not performed. The sample size was determined by the available cases meeting the strict inclusion criteria during the study period. Therefore, the study may be underpowered to detect small differences between groups, and the findings should be interpreted as preliminary and hypothesis-generating.
+Second, the non-randomized, time-based allocation introduces potential selection bias, as changes in surgical technique, surgeon experience, or patient selection over time may have influenced outcomes. Although baseline characteristics were comparable between groups, unmeasured confounders cannot be excluded.
+Third, the assessment of “tension-free” repair was based on the surgeon’s qualitative intraoperative judgment rather than quantitative tension measurement. The absence of objective tension assessment tools limits the reproducibility and standardization of the technique. Future studies incorporating intraoperative tension measurement devices would strengthen the evidence for this approach.
+Fourth, the functional assessment was primarily limited to the CMS. While CMS pain scores were collected, other validated shoulder outcome measures such as the ASES and UCLA scores were not systematically recorded. The use of a single primary functional score limits the comprehensiveness of the clinical evaluation.
+Fifth, the follow-up duration of approximately 12–15 months, while adequate for short-term functional assessment, is insufficient to evaluate long-term outcomes such as late retear, progressive tendon degeneration, or medial cuff failure, which have been reported to occur beyond 2 years postoperatively in some series [
+17
+]. Longer follow-up studies are needed to assess the durability of the tension-free repair.
+Sixth, this was a single-center study, and all surgeries were performed by a single experienced surgeon. While this ensures technical consistency, it may limit the generalizability of the findings to other surgeons or institutions.
+Seventh, the proposed biomechanical advantage of the tension-free technique is based on the conceptual framework of reducing focal stress at the repair site, as supported by the biomechanical study by Gonzalez-Lomas et al. However, our study did not include direct biomechanical measurements. Future studies incorporating intraoperative tension sensors or postoperative dynamic imaging could provide more objective evidence.
+Therefore, future multicenter, large-sample prospective cohort studies are needed to provide more robust clinical evidence.
+Conclusions
+This retrospective study suggests that the tension-free modification of transtendon repair may provide modest functional benefits compared with conventional transtendon repair for Ellman grade III PASTA lesions, with comparable healing rates. However, given the small sample size, retrospective design, and the between-group CMS difference being below the established MCID, these findings should be considered hypothesis-generating rather than definitive. Larger, prospective, randomized controlled trials with longer follow-up and objective tension measurement are needed to confirm the clinical superiority of this technique.

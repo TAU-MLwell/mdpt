@@ -1,0 +1,466 @@
+{
+  "paper_id": "PMC13715285",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline demographic and clinical characteristics of study patients",
+  "columns": [
+    "Variable",
+    "Total (N = 200)",
+    "Normal dCA (N = 84)",
+    "Impaired dCA (N = 116)",
+    "p-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years), mean ± SD",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "64.7 ± 13.2"
+    },
+    {
+      "row_label": "Age (years), mean ± SD",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "61.3 ± 12.8"
+    },
+    {
+      "row_label": "Age (years), mean ± SD",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "67.2 ± 13.1"
+    },
+    {
+      "row_label": "Age (years), mean ± SD",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.002"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "118 (59.0)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "48 (57.1)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "70 (60.3)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.649"
+    },
+    {
+      "row_label": "BMI (kg/m²), mean ± SD",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "25.4 ± 4.8"
+    },
+    {
+      "row_label": "BMI (kg/m²), mean ± SD",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "25.1 ± 4.5"
+    },
+    {
+      "row_label": "BMI (kg/m²), mean ± SD",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "25.6 ± 5.0"
+    },
+    {
+      "row_label": "BMI (kg/m²), mean ± SD",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.468"
+    },
+    {
+      "row_label": "Charlson Comorbidity Index, median (IQR)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "4 (2–6)"
+    },
+    {
+      "row_label": "Charlson Comorbidity Index, median (IQR)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "3 (2–5)"
+    },
+    {
+      "row_label": "Charlson Comorbidity Index, median (IQR)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "5 (3–7)"
+    },
+    {
+      "row_label": "Charlson Comorbidity Index, median (IQR)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.008"
+    },
+    {
+      "row_label": "APACHE II score, median (IQR)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "22 (17–28)"
+    },
+    {
+      "row_label": "APACHE II score, median (IQR)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "19 (15–24)"
+    },
+    {
+      "row_label": "APACHE II score, median (IQR)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "24 (19–30)"
+    },
+    {
+      "row_label": "APACHE II score, median (IQR)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "SOFA score, median (IQR)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "9 (7–12)"
+    },
+    {
+      "row_label": "SOFA score, median (IQR)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "7 (5–10)"
+    },
+    {
+      "row_label": "SOFA score, median (IQR)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "10 (8–13)"
+    },
+    {
+      "row_label": "SOFA score, median (IQR)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Septic shock, n (%)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "134 (67.0)"
+    },
+    {
+      "row_label": "Septic shock, n (%)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "45 (53.6)"
+    },
+    {
+      "row_label": "Septic shock, n (%)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "89 (76.7)"
+    },
+    {
+      "row_label": "Septic shock, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Infection source, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.124"
+    },
+    {
+      "row_label": "Pulmonary",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Total (N = 200)",
+      "value": "77 (38.5)"
+    },
+    {
+      "row_label": "Pulmonary",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Normal dCA (N = 84)",
+      "value": "29 (34.5)"
+    },
+    {
+      "row_label": "Pulmonary",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "48 (41.4)"
+    },
+    {
+      "row_label": "Abdominal",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Total (N = 200)",
+      "value": "54 (27.0)"
+    },
+    {
+      "row_label": "Abdominal",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Normal dCA (N = 84)",
+      "value": "24 (28.6)"
+    },
+    {
+      "row_label": "Abdominal",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "30 (25.9)"
+    },
+    {
+      "row_label": "Urinary",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Total (N = 200)",
+      "value": "31 (15.5)"
+    },
+    {
+      "row_label": "Urinary",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Normal dCA (N = 84)",
+      "value": "16 (19.0)"
+    },
+    {
+      "row_label": "Urinary",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "15 (12.9)"
+    },
+    {
+      "row_label": "Other",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Total (N = 200)",
+      "value": "38 (19.0)"
+    },
+    {
+      "row_label": "Other",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Normal dCA (N = 84)",
+      "value": "15 (17.9)"
+    },
+    {
+      "row_label": "Other",
+      "row_group": "Infection source, n (%)",
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "23 (19.8)"
+    },
+    {
+      "row_label": "SAE Grade, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Grade I (GCS 13–14)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Total (N = 200)",
+      "value": "72 (36.0)"
+    },
+    {
+      "row_label": "Grade I (GCS 13–14)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Normal dCA (N = 84)",
+      "value": "42 (50.0)"
+    },
+    {
+      "row_label": "Grade I (GCS 13–14)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "30 (25.9)"
+    },
+    {
+      "row_label": "Grade II (GCS 9–12)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Total (N = 200)",
+      "value": "84 (42.0)"
+    },
+    {
+      "row_label": "Grade II (GCS 9–12)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Normal dCA (N = 84)",
+      "value": "32 (38.1)"
+    },
+    {
+      "row_label": "Grade II (GCS 9–12)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "52 (44.8)"
+    },
+    {
+      "row_label": "Grade III (GCS 3–8)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Total (N = 200)",
+      "value": "44 (22.0)"
+    },
+    {
+      "row_label": "Grade III (GCS 3–8)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Normal dCA (N = 84)",
+      "value": "10 (11.9)"
+    },
+    {
+      "row_label": "Grade III (GCS 3–8)",
+      "row_group": "SAE Grade, n (%)",
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "34 (29.3)"
+    },
+    {
+      "row_label": "Mechanical ventilation, n (%)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "156 (78.0)"
+    },
+    {
+      "row_label": "Mechanical ventilation, n (%)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "58 (69.0)"
+    },
+    {
+      "row_label": "Mechanical ventilation, n (%)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "98 (84.5)"
+    },
+    {
+      "row_label": "Mechanical ventilation, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.009"
+    },
+    {
+      "row_label": "Vasopressor use, n (%)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "148 (74.0)"
+    },
+    {
+      "row_label": "Vasopressor use, n (%)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "52 (61.9)"
+    },
+    {
+      "row_label": "Vasopressor use, n (%)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "96 (82.8)"
+    },
+    {
+      "row_label": "Vasopressor use, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.001"
+    },
+    {
+      "row_label": "Procalcitonin (ng/mL), median (IQR)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "8.4 (3.2–21.6)"
+    },
+    {
+      "row_label": "Procalcitonin (ng/mL), median (IQR)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "6.1 (2.4–15.3)"
+    },
+    {
+      "row_label": "Procalcitonin (ng/mL), median (IQR)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "10.8 (4.1–26.4)"
+    },
+    {
+      "row_label": "Procalcitonin (ng/mL), median (IQR)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.003"
+    },
+    {
+      "row_label": "Lactate (mmol/L), median (IQR)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "3.2 (1.8–5.4)"
+    },
+    {
+      "row_label": "Lactate (mmol/L), median (IQR)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "2.4 (1.5–4.1)"
+    },
+    {
+      "row_label": "Lactate (mmol/L), median (IQR)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "3.8 (2.2–6.1)"
+    },
+    {
+      "row_label": "Lactate (mmol/L), median (IQR)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Hemoglobin (g/dL), mean ± SD",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "10.2 ± 2.1"
+    },
+    {
+      "row_label": "Hemoglobin (g/dL), mean ± SD",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "10.6 ± 1.9"
+    },
+    {
+      "row_label": "Hemoglobin (g/dL), mean ± SD",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "9.9 ± 2.2"
+    },
+    {
+      "row_label": "Hemoglobin (g/dL), mean ± SD",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.021"
+    },
+    {
+      "row_label": "Creatinine (mg/dL), median (IQR)",
+      "row_group": null,
+      "column_label": "Total (N = 200)",
+      "value": "1.8 (1.1–2.9)"
+    },
+    {
+      "row_label": "Creatinine (mg/dL), median (IQR)",
+      "row_group": null,
+      "column_label": "Normal dCA (N = 84)",
+      "value": "1.5 (0.9–2.4)"
+    },
+    {
+      "row_label": "Creatinine (mg/dL), median (IQR)",
+      "row_group": null,
+      "column_label": "Impaired dCA (N = 116)",
+      "value": "2.1 (1.3–3.2)"
+    },
+    {
+      "row_label": "Creatinine (mg/dL), median (IQR)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.006"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variable</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Total (<italic toggle=\"yes\">N</italic> = 200)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Normal dCA (<italic toggle=\"yes\">N</italic> = 84)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Impaired dCA (<italic toggle=\"yes\">N</italic> = 116)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age (years), mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64.7 ± 13.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">61.3 ± 12.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">67.2 ± 13.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.002</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Male sex, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">118 (59.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">48 (57.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70 (60.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.649</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">BMI (kg/m²), mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25.4 ± 4.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25.1 ± 4.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25.6 ± 5.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.468</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Charlson Comorbidity Index, median (IQR)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (2–6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (2–5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (3–7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.008</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">APACHE II score, median (IQR)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22 (17–28)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">19 (15–24)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24 (19–30)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">SOFA score, median (IQR)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9 (7–12)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7 (5–10)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (8–13)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Septic shock, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">134 (67.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">45 (53.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">89 (76.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Infection source, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.124</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Pulmonary</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">77 (38.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">29 (34.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">48 (41.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Abdominal</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">54 (27.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24 (28.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">30 (25.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Urinary</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31 (15.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16 (19.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15 (12.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Other</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">38 (19.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15 (17.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23 (19.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">SAE Grade, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Grade I (GCS 13–14)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">72 (36.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">42 (50.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">30 (25.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Grade II (GCS 9–12)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">84 (42.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">32 (38.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">52 (44.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Grade III (GCS 3–8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">44 (22.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (11.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">34 (29.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Mechanical ventilation, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">156 (78.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">58 (69.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">98 (84.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.009</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Vasopressor use, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">148 (74.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">52 (61.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">96 (82.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Procalcitonin (ng/mL), median (IQR)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.4 (3.2–21.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6.1 (2.4–15.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10.8 (4.1–26.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.003</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Lactate (mmol/L), median (IQR)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.2 (1.8–5.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.4 (1.5–4.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.8 (2.2–6.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hemoglobin (g/dL), mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10.2 ± 2.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10.6 ± 1.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.9 ± 2.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.021</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Creatinine (mg/dL), median (IQR)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.8 (1.1–2.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.5 (0.9–2.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.1 (1.3–3.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.006</td></tr></tbody></table>"
+}

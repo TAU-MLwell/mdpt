@@ -1,0 +1,71 @@
+Loop folder: almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6
+[baseline] extracting 6 papers and scoring
+    extracting test_paper (1/6)
+    test_paper: invalid model output, retrying (attempt 2)
+    test_paper: invalid model output, retrying (attempt 3)
+    test_paper: dropped 5 repeated cell(s)
+    extracting PMC13651293 (2/6)
+    extracting PMC13652250 (3/6)
+    extracting PMC13652315 (4/6)
+    extracting PMC13651901 (5/6)
+    extracting PMC13652390 (6/6)
+    all papers extracted; sending predictions to the scorer
+[baseline] done: cell F1 0.885 (evaluations left 1000000, feedback left 1000000)
+[iteration 1/5] asking the optimizer for new guidance
+[iteration 1/5] v01 guidance written (3000 chars); extracting and scoring
+    extracting test_paper (1/6)
+    extracting PMC13651293 (2/6)
+    extracting PMC13652250 (3/6)
+    extracting PMC13652315 (4/6)
+    extracting PMC13651901 (5/6)
+    extracting PMC13652390 (6/6)
+    all papers extracted; sending predictions to the scorer
+[iteration 1/5] done: v01 cell F1 0.886 (previous best 0.885); best so far v01; evaluations left 1000000, feedback left 1000000
+[iteration 2/5] asking the optimizer for new guidance
+[iteration 2/5] v02 guidance written (3445 chars); extracting and scoring
+    extracting test_paper (1/6)
+    test_paper: invalid model output, retrying (attempt 2)
+    extracting PMC13651293 (2/6)
+    extracting PMC13652250 (3/6)
+    extracting PMC13652315 (4/6)
+    extracting PMC13651901 (5/6)
+    extracting PMC13652390 (6/6)
+    all papers extracted; sending predictions to the scorer
+[iteration 2/5] done: v02 cell F1 0.624 (previous best 0.886); best so far v01; evaluations left 1000000, feedback left 1000000
+[iteration 3/5] asking the optimizer for new guidance
+[iteration 3/5] v03 guidance written (3315 chars); extracting and scoring
+    extracting test_paper (1/6)
+    test_paper: dropped 13 repeated cell(s)
+    extracting PMC13651293 (2/6)
+    extracting PMC13652250 (3/6)
+    extracting PMC13652315 (4/6)
+    extracting PMC13651901 (5/6)
+    extracting PMC13652390 (6/6)
+    all papers extracted; sending predictions to the scorer
+[iteration 3/5] done: v03 cell F1 0.885 (previous best 0.886); best so far v01; evaluations left 1000000, feedback left 1000000
+[iteration 4/5] asking the optimizer for new guidance
+[iteration 4/5] v04 guidance written (3625 chars); extracting and scoring
+    extracting test_paper (1/6)
+    test_paper: invalid model output, retrying (attempt 2)
+    test_paper: dropped 5 repeated cell(s)
+    extracting PMC13651293 (2/6)
+    extracting PMC13652250 (3/6)
+    extracting PMC13652315 (4/6)
+    extracting PMC13651901 (5/6)
+    extracting PMC13652390 (6/6)
+    all papers extracted; sending predictions to the scorer
+[iteration 4/5] done: v04 cell F1 0.850 (previous best 0.886); best so far v01; evaluations left 1000000, feedback left 1000000
+[iteration 5/5] asking the optimizer for new guidance
+[iteration 5/5] v05 guidance written (3637 chars); extracting and scoring
+    extracting test_paper (1/6)
+    test_paper: dropped 14 repeated cell(s)
+    extracting PMC13651293 (2/6)
+    extracting PMC13652250 (3/6)
+    extracting PMC13652315 (4/6)
+    extracting PMC13651901 (5/6)
+    extracting PMC13652390 (6/6)
+    all papers extracted; sending predictions to the scorer
+[iteration 5/5] done: v05 cell F1 0.653 (previous best 0.886); best so far v01; evaluations left 1000000, feedback left 1000000
+Loop finished: almog_work/evaluation/runs/loops/loop_llm-scorer_5iter_luna-6
+Stop reason: max_iterations; iterations run: 5
+Cell F1: baseline 0.885115 -> best 0.88563 (v01)

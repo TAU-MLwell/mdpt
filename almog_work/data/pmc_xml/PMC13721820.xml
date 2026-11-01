@@ -1,0 +1,968 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Oral Microbiol</journal-id><journal-id journal-id-type="iso-abbrev">J Oral Microbiol</journal-id><journal-id journal-id-type="pmc-domain-id">1486</journal-id><journal-id journal-id-type="pmc-domain">joralmicro</journal-id><journal-id journal-id-type="nlm-id">101551049</journal-id><journal-title-group><journal-title>Journal of Oral Microbiology</journal-title></journal-title-group><issn pub-type="epub">2000-2297</issn><publisher><publisher-name>Taylor &amp; Francis</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13721820</article-id><article-id pub-id-type="pmcid-ver">PMC13721820.1</article-id><article-id pub-id-type="pmcaid">13721820</article-id><article-id pub-id-type="pmcaiid">13721820</article-id><article-id pub-id-type="pmid">42964690</article-id><article-id pub-id-type="doi">10.1080/20002297.2026.2735104</article-id><article-id pub-id-type="publisher-id">2735104</article-id><article-version-alternatives><article-version article-version-type="pmc-version">1</article-version><article-version article-version-type="VoR" vocab="JAV" vocab-identifier="http://www.niso.org/publications/rp/RP-8-2008.pdf" vocab-term="Version of Record">Version of Record</article-version></article-version-alternatives><article-categories><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group><subj-group subj-group-type="article-type"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Alterations in oral microbiome and salivary metabolome profiles associated with myocardial infarction: a case-control study</article-title><alt-title alt-title-type="left-running-head">S. LEI ET AL.</alt-title><alt-title alt-title-type="right-running-head">JOURNAL OF ORAL MICROBIOLOGY</alt-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Lei</surname><given-names initials="S">Shengnan</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation/">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition/">Funding acquisition</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing – original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft/">Writing – original draft</role><xref rid="aff1" ref-type="aff">a</xref><xref rid="aff2" ref-type="aff">b</xref><xref rid="aff3" ref-type="aff">c</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="T">Tuo</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis/">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff2" ref-type="aff">b</xref><xref rid="aff3" ref-type="aff">c</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Xie</surname><given-names initials="X">Xiaodong</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation/">Validation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff4" ref-type="aff">d</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="X">Xu</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff5" ref-type="aff">e</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Song</surname><given-names initials="T">Tianzhu</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation/">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology/">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff1" ref-type="aff">a</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5233-1480</contrib-id><name name-style="western"><surname>Khan</surname><given-names initials="I">Ikram</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/conceptualization/">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff6" ref-type="aff">f</xref><xref rid="cor0001" ref-type="corresp">*</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="Z">Zhiqiang</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision/">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-review-editing/" vocab-term="Writing – review &amp; editing">Writing – review &amp; editing</role><xref rid="aff1" ref-type="aff">a</xref><xref rid="cor0001" ref-type="corresp">*</xref></contrib><aff id="aff1">
+<label>a</label>
+<institution>School of Stomatology, Key Laboratory of Oral Disease, Northwest Minzu University</institution>, <city>Lanzhou</city>, <state>Gansu</state>, <country>People's Republic of China</country>
+</aff><aff id="aff2">
+<label>b</label>
+<institution>Northwest Institute of Eco-Environment and Resources, Chinese Academy of Sciences</institution>, <city>Lanzhou</city>, <state>Gansu</state>, <country>People's Republic of China</country>
+</aff><aff id="aff3">
+<label>c</label>
+<institution>University of Chinese Academy of Sciences</institution>, <city>Beijing</city>, <country>People's Republic of China</country>
+</aff><aff id="aff4">
+<label>d</label>
+<institution>Department of Genetics, School of Basic Medical Sciences, Lanzhou University</institution>, <city>Lanzhou</city>, <state>Gansu</state>, <country>People's Republic of China</country>
+</aff><aff id="aff5">
+<label>e</label>
+<institution>General Hospital of the People's Liberation Army Xizang Military</institution>, <city>Lhasa</city>, <country>People's Republic of China</country>
+</aff><aff id="aff6">
+<label>f</label>
+<institution>School of Chemistry and Chemical Engineering, National Key Laboratory of Natural Product Chemistry, Lanzhou University</institution>, <city>Lanzhou</city>, <state>Gansu</state>, <country>People's Republic of China</country>
+</aff></contrib-group><author-notes><corresp id="cor0001">
+<bold>CONTACT</bold> Dr. Ikram Khan <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ikram@lzu.edu.cn">ikram@lzu.edu.cn</email>; <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="dr_ikramkhan@outlook.com">dr_ikramkhan@outlook.com</email>
+<institution>School of Chemistry and Chemical Engineering, National Key Laboratory of Natural Product Chemistry, Lanzhou University</institution>, <city>Lanzhou</city>, <postal-code>730000</postal-code>, <state>Gansu</state>, <country>People's Republic of China</country>; Prof. Zhiqiang Li <email xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="lizhiqiang6767@163.com">lizhiqiang6767@163.com</email>
+<institution>School of Stomatology, Key Laboratory of Oral Disease, Northwest Minzu University</institution>, <city>Lanzhou</city>, <postal-code>730000</postal-code>, <state>Gansu</state>, <country>People's Republic of China</country>
+</corresp></author-notes><pub-date date-type="pub" publication-format="electronic"><day>29</day><month>10</month><year>2026</year></pub-date><pub-date date-type="collection" publication-format="electronic"><year>2026</year></pub-date><volume>18</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">503397</issue-id><elocation-id>2735104</elocation-id><pub-history><event event-type="pmc-release"><date><day>29</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>31</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-01 09:52:57.913"><day>01</day><month>11</month><year>2026</year></date></event><event event-type="received"><date><day>29</day><month>4</month><year>2026</year></date></event><event event-type="revised"><date><day>7</day><month>9</month><year>2026</year></date></event><event event-type="accepted"><date><day>13</day><month>9</month><year>2026</year></date></event><event event-type="tagger"><event-desc>MPS</event-desc><date><day>23</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2026 The Author(s). Published by Informa UK Limited, trading as Taylor &amp; Francis Group.</copyright-statement><copyright-year>2026</copyright-year><copyright-holder>The Author(s)</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link>), which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited. The terms on which this article has been published allow the posting of the Accepted Manuscript in a repository by the author(s) or with their consent.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ZJOM_18_2735104.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="ZJOM_18_2735104.pdf"/><abstract><title>Abstract</title><sec disp-level="1" id="s0001"><title>Background</title><p>Few studies have comprehensively profiled both the salivary microbiome and metabolome in myocardial infarction (MI). This case-control study therefore characterized microbial and metabolic alterations in MI patients and identified potential diagnostic signatures.</p></sec><sec disp-level="1" id="s0002"><title>Methods</title><p>Seventy participants (35 MI patients and 35 matched healthy controls) were enrolled. Salivary microbiota were profiled via 16S rRNA (V3–V4) sequencing, and metabolites were analyzed using untargeted LC-MS. Microbial diversity, taxonomic composition, and predicted functional pathways were assessed. Diagnostic performance was evaluated by ROC analysis, and microbiota–metabolite correlations.</p></sec><sec disp-level="1" id="s0003"><title>Results</title><p>Significant differences in oral microbial diversity were observed between MI patients and controls. MI patients exhibited significantly higher alpha diversity and a distinct community structure, with beta diversity separating between groups. Enriched taxa included <italic toggle="yes">Bacteroidota</italic>, <italic toggle="yes">Veillonella</italic>, and <italic toggle="yes">Prevotella_7</italic>, while <italic toggle="yes">Streptococcus</italic> and <italic toggle="yes">Porphyromonas</italic> were depleted in MI patients. A four-metabolite panel comprising elevated L-2-aminoadipic acid and reduced thromboxane B2, 4-oxo-2-nonenal, and arginyl-glutamate distinguished MI from controls with high diagnostic accuracy (AUC = 0.92–0.94). Pathway analysis implicated ferroptosis and arginine/proline metabolism as candidate mechanisms. Correlation analysis revealed a significant positive association between <italic toggle="yes">Streptococcus</italic> and L-2-aminoadipic acid.</p></sec><sec disp-level="1" id="s0004"><title>Conclusion</title><p>MI is associated with distinct oral microbial and salivary metabolomic signatures. A four-metabolite panel shows promise as a potential non-invasive biomarker signature, though external validation is required. Given the cross-sectional design, causality cannot be established.</p></sec></abstract><kwd-group kwd-group-type="author-keywords"><title>Keywords</title><kwd>Myocardial infarction</kwd><kwd>oral microbiota</kwd><kwd>salivary metabolomics</kwd><kwd>microbiome-metabolome interaction</kwd><kwd>biomarkers</kwd></kwd-group><support-group><funding-group><award-group><funding-source>
+<institution-wrap><institution>Central University Funds of Northwest Minzu University</institution></institution-wrap>
+</funding-source><award-id>31920260146</award-id></award-group><funding-statement>
+This study was supported by Central University Funds of Northwest Minzu University (Grant No. 31920260146).</funding-statement></funding-group></support-group><counts><fig-count count="7"/><table-count count="2"/><equation-count count="0"/><ref-count count="72"/><page-count count="20"/><word-count count="7788"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec disp-level="1" id="s0005"><title>Background</title><p>Cardiovascular disease, particularly MI, remains a leading cause of global mortality, accounting for approximately 17.2 million deaths annually worldwide despite significant advances in prevention, early diagnosis, and interventional treatment [<xref rid="cit0001" ref-type="bibr">1</xref>,<xref rid="cit0002" ref-type="bibr">2</xref>]. Traditional risk factors, including hypertension, dyslipidemia, diabetes mellitus, smoking, and obesity, do not fully explain the observed burden of MI, suggesting that additional, non-traditional pathogenic drivers contribute to disease susceptibility and progression [<xref rid="cit0003" ref-type="bibr">3</xref>,<xref rid="cit0004" ref-type="bibr">4</xref>]. Among these emerging risk factors, chronic low-grade systemic inflammation has garnered considerable attention, as it plays a central role in all stages of atherosclerosis, from endothelial dysfunction and plaque formation to vulnerable plaque rupture and thrombotic occlusion [<xref rid="cit0005" ref-type="bibr">5</xref>,<xref rid="cit0006" ref-type="bibr">6</xref>]. This recognition has shifted research focus toward extra-cardiovascular sources of inflammation, particularly microbial ecosystems distant from the heart.</p><p>The oral cavity, the second most diverse microbial habitat in the human body after the gut, harbours over 700 bacterial species and represents a plausible and underappreciated contributor to cardiovascular pathology [<xref rid="cit0007" ref-type="bibr">7</xref>,<xref rid="cit0008" ref-type="bibr">8</xref>]. Epidemiological studies have consistently demonstrated a positive association between periodontitis, a chronic inflammatory disease triggered by oral dysbiosis, and increased risk of MI, with meta-analyses reporting odds ratios ranging from 1.3 to 2.5 after adjustment for traditional cardiovascular risk factors [<xref rid="cit0009" ref-type="bibr">9–12</xref>]. The causal link between periodontitis and cardiovascular disease has been formally recognised in consensus reports [<xref rid="cit0013" ref-type="bibr">13</xref>]. However, the mechanistic basis of this association remains incompletely understood. Proposed pathways include transient bacteremia, in which oral microbes or their virulence factors enter the circulation and directly colonise atherosclerotic plaques, and systemic diffusion of microbial metabolites or pathogen-associated molecular patterns (PAMPs), such as lipopolysaccharide (LPS), which may perpetuate low-grade endotoxemia and fuel inflammatory cascades [<xref rid="cit0014" ref-type="bibr">14–16</xref>].</p><p>Despite growing interest, prior research has been limited by a narrow focus on a handful of cultured pathogens, most notably <italic toggle="yes">Porphyromonas gingivalis</italic> and <italic toggle="yes">Fusobacterium nucleatum</italic>. Meanwhile, the vast majority of uncultivated or understudied oral taxa have been largely overlooked [<xref rid="cit0007" ref-type="bibr">7</xref>]. Recent multi-omics studies have begun to characterise the oral microbiome in MI patients. Hernández-Ruiz et al. compared the oral microbiome and inflammatory profiles in STEMI patients according to an inflammation-based risk score, revealing associations between specific taxa and systemic inflammatory markers [<xref rid="cit0017" ref-type="bibr">17</xref>]. Furthermore, Hernández-Ruiz and colleagues have also investigated the potential association of the oral microbiome with trimethylamine N-oxide (TMAO) quantification in Mexican patients with myocardial infarction, providing evidence for a link between oral microbial composition and this gut-derived metabolite implicated in cardiovascular risk [<xref rid="cit0018" ref-type="bibr">18</xref>]. Similarly, integrated microbiome and metabolome analyses have identified distinct oral microbial signatures in acute MI cohorts [<xref rid="cit0009" ref-type="bibr">9–12</xref>]. However, the functional potential of the oral microbiome, reflected in the metabolome, has received limited investigation.</p><p>Metabolites represent the downstream readout of microbial and host metabolic activities, and they can directly influence host physiology by modulating inflammation, oxidative stress, and platelet function [<xref rid="cit0019" ref-type="bibr">19–21</xref>]. Saliva, which is rich in both host-derived and microbe-derived metabolites, offers a uniquely non-invasive and readily accessible medium to capture these dynamic interactions in real time [<xref rid="cit0022" ref-type="bibr">22</xref>,<xref rid="cit0023" ref-type="bibr">23</xref>]. Saliva was selected as the sampling medium for this multi-omics study because it offers several advantages over other oral sampling methods: it is non-invasive, easily collected, requires minimal training, and reflects both host-derived and microbial metabolites from the entire oral cavity. In contrast, subgingival plaque provides site-specific information but requires specialised training for collection and may not capture the global oral microbial landscape [<xref rid="cit0007" ref-type="bibr">7</xref>]. However, saliva also presents notable limitations that warrant consideration. The presence of endogenous proteases, including salivary proteases such as kallikrein, cathepsin B, and matrix metalloproteinases, as well as bacterial-derived proteolytic enzymes, can significantly affect protein stability and degradation, potentially compromising proteomic analyses [<xref rid="cit0024" ref-type="bibr">24</xref>,<xref rid="cit0025" ref-type="bibr">25</xref>]. These proteolytic activities may alter the abundance of peptide and protein biomarkers, introduce variability in downstream analyses, and complicate the interpretation of protein-based findings. Additionally, salivary flow rate and composition can be influenced by circadian rhythms, hydration status, and diurnal variation, which may affect metabolite concentrations and microbial composition [<xref rid="cit0026" ref-type="bibr">26</xref>]. Furthermore, the dilution of systemic biomarkers in saliva can be substantial, necessitating sensitive analytical methods for accurate detection [<xref rid="cit0027" ref-type="bibr">27</xref>]. To mitigate these limitations, we implemented stringent pre-analytical protocols including immediate sample chilling, rapid centrifugation, and storage at −80 °C within 2 hours of collection, as detailed in the Methods section.</p><p>While integrated microbiome–metabolome analyses have revolutionised our understanding of the gut–brain and gut–liver axes, their application to the oral–cardiac axis has been remarkably limited [<xref rid="cit0028" ref-type="bibr">28–30</xref>]. Most studies have focused on blood or serum samples, with limited attention to saliva as a non-invasive medium for capturing both local and systemic metabolic signals. The gut–heart axis has been extensively studied through microbiome and metabolome integration [<xref rid="cit0031" ref-type="bibr">31</xref>]; the oral–heart axis remains comparatively underexplored, representing a significant knowledge gap. This proposed bidirectional communication highlights the potential of saliva as a non-invasive medium for exploring cardiovascular health.</p><p>To address this gap, we conducted a case–control study integrating 16S rRNA sequencing and untargeted LC-MS metabolomics to profile the oral microbiome and salivary metabolome of acute MI patients and matched healthy controls. We sought to define taxonomic shifts in the oral microbiome associated with MI, characterise salivary metabolomic alterations to identify potential diagnostic metabolites, map these metabolic changes to biological pathways, and explore correlations between dysbiotic taxa and discriminant metabolites. We hypothesised that MI is associated with a distinct oral microbial and metabolomic signature that could serve as a basis for the development of non-invasive diagnostic biomarkers. Saliva integrates host-derived and microbial metabolites, making it a non-invasive window into both compartments, though causal attribution requires further investigation.</p></sec><sec disp-level="1" id="s0006"><title>Materials and methods</title><sec disp-level="2" id="s0006-s2001"><title>Study design and participant recruitment</title><p>This was a cross-sectional case-control study conducted at the General Hospital of the People's Liberation Army Xizang Military Area Command, Lhasa, China. Seventy participants, including 35 MI patients and 35 healthy controls, were recruited between March and October 2025.</p><p>
+<italic toggle="yes">Inclusion criteria for MI patients</italic>: (1) age ≥ 18 years; (2) diagnosis of ST-segment elevation myocardial infarction (STEMI) according to the Fourth Universal Definition of Myocardial Infarction [<xref rid="cit0032" ref-type="bibr">32</xref>]; (3) hospitalisation within 12 hours of symptom onset; (4) confirmed by elevated cardiac troponin I (&gt;99th percentile) and electrocardiographic changes (ST-segment elevation ≥1 mm in ≥2 contiguous leads or new left bundle branch block); and (5) ability to provide informed consent.</p><p>Exclusion criteria for MI patients: (1) history of any chronic inflammatory or autoimmune disease (e.g. rheumatoid arthritis, inflammatory bowel disease, systemic lupus erythematosus); (2) active infectious diseases requiring systemic antibiotic therapy; (3) use of systemic antibiotics, including prophylactic or therapeutic courses, within the 3 months preceding hospitalisation; (4) use of systemic corticosteroids or other potent immunosuppressive or anti-inflammatory medications (e.g. methotrexate, cyclosporine, TNF-<italic toggle="yes">α</italic> inhibitors) within the 3 months preceding hospitalisation; (5) use of probiotic supplements within the 1 month preceding hospitalisation; (6) severe renal or hepatic impairment; (7) malignancy or ongoing oncological treatment; (8) pregnancy or lactation; and (9) inability to provide informed consent. Use of over-the-counter non-steroidal anti-inflammatory drugs (NSAIDs) for acute pain relief was not an exclusion criterion, but frequency and timing of use were recorded for potential confounding adjustment.</p><p>Healthy controls were recruited from the same geographical region through community health screenings and hospital staff volunteers. All controls underwent a comprehensive medical history review, physical examination, and 12-lead ECG to exclude undiagnosed cardiovascular disease. None had a history of MI, coronary artery disease, stroke, heart failure, or any chronic inflammatory condition. The same exclusion criteria regarding antibiotic, immunosuppressive, anti-inflammatory, and probiotic use within the preceding 3 months (or 1 month for probiotics) were applied to healthy controls.</p><p>A standardised questionnaire was administered to all participants to capture detailed information on medication use, including the type, dose, duration, and timing of any antibiotic, anti-inflammatory, immunosuppressive, or probiotic agents taken within the 6 months preceding sample collection. This information was used to assess potential confounding.</p></sec><sec disp-level="2" id="s0006-s2002"><title>Oral examination</title><p>The same oral examination protocol was applied to both MI patients and healthy controls. A single calibrated dentist performed comprehensive oral examinations immediately before saliva collection. Full-mouth periodontal examination was performed at six sites per tooth using a manual probe (UNC-15). Recorded parameters included bleeding on probing (BOP, %), expressed as the percentage of sites exhibiting bleeding within 15 seconds after probing. Periodontitis was classified according to the 2017 AAP/CDC case definition (mild/moderate/severe) based on clinical attachment loss, probing pocket depth, and radiographic assessment of alveolar bone loss. Radiographs were obtained to assess alveolar bone loss, defined as the distance from the cementoenamel junction to the alveolar bone crest.</p><p>For caries assessment, all permanent teeth (excluding third molars) were examined visually using the International Caries Detection and Assessment System II (ICDAS II) criteria <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.icdas.org/">https://www.icdas.org/</uri>. The ICDAS II system classifies caries lesions from Score 0 (sound surface) to Score 6 (extensive cavitation with exposed dentine). Caries was diagnosed at ICDAS II score ≥ 3 (enamel breakdown or more advanced lesions). The Decayed, Missing, and Filled Teeth (DMFT) index was calculated according to World Health Organisation criteria [<xref rid="cit0033" ref-type="bibr">33</xref>], with the D component including teeth with ICDAS II scores ≥ 3, M including teeth missing due to caries or periodontal disease, and F including teeth with permanent restorations without recurrent caries.</p><p>BOP was interpreted with caution in MI patients, as antiplatelet medications may influence gingival bleeding independent of periodontal inflammation [<xref rid="cit0033" ref-type="bibr">33</xref>]. No participant had received a dental cleaning in the preceding year or periodontal treatment within the past 3 months. The plaque index was initially recorded but was excluded from analysis because the time elapsed since the participants' last oral hygiene procedure was not recorded, limiting its reliability as a measure of habitual oral hygiene in the acute MI setting. Detailed oral hygiene habits (frequency of brushing, flossing, use of mouthwash) were not systematically assessed, representing a study limitation.</p></sec><sec disp-level="2" id="s0006-s2003"><title>Saliva sample collection</title><p>Saliva was collected on the first hospitalisation day before coronary interventions. Participants fasted for at least one hour. Unstimulated whole saliva was collected into separate sterile tubes for microbiome and metabolomic analyses. For microbiome analysis, 2 mL of saliva was collected into tubes prefilled with DNA preservation solution. For metabolomic analysis, 3 mL of saliva was collected into preservative-free tubes, immediately placed on ice, centrifuged at 4,000 × g for 10 minutes at 4 °C, aliquoted, and stored at −80 °C within 2 hours. Extraction blanks (phosphate-buffered saline) were included in each metabolomic batch; features detected in blanks were excluded. The same protocol was applied to controls.</p></sec><sec disp-level="2" id="s0006-s2004"><title>DNA extraction and bacterial 16S rRNA gene sequencing</title><p>Total genomic DNA was purified from 100 µL of each saliva sample following the standardised protocol for the TGuide S96 Magnetic Soil/Stool DNA Kit (Biomarker Technologies Co., Ltd., Beijing, China). Following extraction, DNA concentrations were determined using a high-sensitivity fluorometric assay (Qubit dsDNA HS Assay Kit, Invitrogen) to ensure accurate measurement. Extraction blanks and PCR negative controls were included in each batch; no amplicon was detected in negative controls. The final DNA eluates were stored at –80 °C to preserve stability for subsequent molecular analyses.</p><p>The hypervariable V3-V4 region of the bacterial 16S rRNA gene was amplified from genomic DNA using the universal primers 338F (5'-ACTCCTACGGGAGGCAGCA-3') and 806 R (5'-GGACTACHVGGGTWTCTAAT-3'). Primer pairs were modified with sample-specific Illumina index adaptors. PCR was performed in 10 µL reactions containing 5–50 ng DNA template, 0.3 µL of each primer (10 µM), 5 µL KOD FX Neo Buffer, 2 µL dNTPs (2 mM), and 0.2 µL KOD FX Neo polymerase. The thermocycling protocol consisted of initial denaturation at 95 °C for 5 min; 25 cycles of 95 °C for 30 s, 50 °C for 30 s, and 72 °C for 40 s; and a final extension at 72 °C for 7 min. Amplicons were purified with Agencourt AMPure XP beads, quantified fluorometrically (Qubit dsDNA HS Assay), pooled in equimolar ratios, and sequenced on an Illumina NovaSeq 6000 platform.</p></sec><sec disp-level="2" id="s0006-s2005"><title>Bioinformatic analysis</title><p>Bioinformatic processing was conducted on the BMK Cloud platform (Biomarker Technologies Co., Ltd.). Raw sequencing reads were processed to remove primers and low-quality bases using Cutadapt (v1.9.1) and Trimmomatic (v0.33), respectively. Paired-end reads were merged with FLASH (v1.2.11), and chimeric sequences were identified and removed with UCHIME (v8.1). High-quality sequences were obtained by filtering with USEARCH (v10.0) to discard sequences shorter than 100 bp or with an expected error rate &gt;2%. Operational taxonomic units (OTUs) were clustered at 97% similarity and the Ribosomal Database Project (RDP) database (version 11.5). OTU clustering at 97% similarity was performed to maintain compatibility with previous studies in this field and with the RDP database, which was selected due to platform compatibility. While ASV-based approaches offer higher resolution, OTU-based analysis remains widely used and validated for comparative microbiome studies. Before diversity analysis, the OTU table was rarefied to the minimum sequencing depth (32,481 sequences per sample). Alpha diversity was measured using Chao1, Shannon, Simpson, and ACE indices. PERMANOVA was performed using the adonis2 function in R (vegan package) with Bray-Curtis dissimilarity as the distance metric to assess beta diversity. Relative abundance was assessed at the phylum and genus levels. LEfSe was selected as the primary method for differential abundance analysis as it is a standard and validated approach for microbiome biomarker discovery [<xref rid="cit0034" ref-type="bibr">34</xref>]. While additional methods such as ANCOM-BC could provide complementary insights, LEfSe remains widely used and accepted in oral microbiome studies. Microbial community function was predicted from the 16S data using PICRUSt2 and annotated against the KEGG database. Differences in functional pathways were assessed using Welch's t-test.</p></sec><sec disp-level="2" id="s0006-s2006"><title>Salivary metabolite extraction and LC-MS analysis</title><p>Frozen saliva supernatant aliquots (200 µL) were thawed on ice and mixed with 600 µL of ice-cold methanol:acetonitrile: water (2:2:1, v/v/v) containing isotopically labelled internal standards. The mixture was vortexed for 30 seconds, incubated at −20 °C for 1 hour to precipitate proteins, and centrifuged at 14,000 × g for 20 minutes at 4 °C. The supernatant was transferred to a clean tube and dried under a gentle stream of nitrogen gas at 30 °C. The dried extract was reconstituted in 100 µL of 50% aqueous acetonitrile containing 0.1% formic acid, vortexed for 30 seconds, and centrifuged at 14,000 × g for 10 minutes at 4 °C. The final supernatant (1 µL) was injected into the UHPLC system. Protein pellets were solubilized in 0.1 M NaOH, and protein concentration was measured using the BCA assay for normalisation purposes.</p><p>Untargeted metabolomic profiling was performed using a Waters Acquity I-Class PLUS UHPLC system coupled to a Xevo G2-XS QTof high-resolution mass spectrometer. Separation was achieved on an Acquity UPLC HSS T3 column (100 mm × 2.1 mm, 1.8 µm) maintained at 40 °C. The mobile phase consisted of (A) 0.1% formic acid in water and (B) 0.1% formic acid in acetonitrile. The gradient programme was as follows: 0–1 min, 1% B; 1–8 min, 1–99% B; 8–10 min, 99% B; 10–10.1 min, 99–1% B; and 10.1–12 min, 1% B. Total run time was 12 minutes. The injection volume was 1 µL. The mass spectrometer operated in MSe mode with electrospray ionisation (ESI) in both positive and negative polarities. Data were acquired in a single cycle with alternating low (2 V) and high (10–40 V) collision energies. Source parameters included a capillary voltage of ±2.0 kV (positive/negative), a cone voltage of 30 V, a source temperature of 150 °C, and a desolvation temperature of 500 °C. Gas flows were set to 50 L/h (cone) and 800 L/h (desolvation). Data acquisition was controlled by MassLynx software (v4.2).</p><p>The following isotopically labelled internal standards were added to each sample before extraction to monitor extraction efficiency and correct for matrix effects: L-phenylalanine-d5 (for amino acids), cholic acid-d4 (for bile acids), and 13C5-L-glutamic acid (for organic acids). All internal standards were purchased from Sigma-Aldrich. The coefficient of variation for internal standard peak areas was &lt;15% across all samples, indicating consistent extraction performance.</p></sec><sec disp-level="2" id="s0006-s2007"><title>LC-MS data processing and metabolite annotation</title><p>Raw LC-MS data were processed using Progenesis QI software (v2.3, Waters Corporation). The processing workflow consisted of the following steps: (1) alignment: retention time alignment was performed using the QC sample as a reference to correct for retention time drift; (2) peak picking: features were detected with a minimum peak width of 5 seconds and a signal-to-noise ratio threshold of 5; (3) deconvolution and filtering: co-eluting peaks were deconvoluted using the software's isotope and adduct modelling algorithm; features with &gt;50% missing values across samples were excluded; (4) blank subtraction: features detected in extraction blanks with a signal intensity &gt;5% of that in the mean sample signal were removed to exclude background contaminants; and (5) data normalisation: feature intensities were normalised by total peak area, probabilistic quotient normalisation (PQN), and total protein concentration; results were consistent across methods and PQN-normalised data are reported in the main text. Missing values were imputed using the k-nearest neighbour algorithm (k = 5) in the impute R package.</p><p>Metabolite annotation was performed by matching accurate mass (mass error &lt; 10 ppm) and retention time to (1) authentic standards (where available), (2) the Human Metabolome Database (HMDB, v4.0), (3) METLIN (v2.0), and (4) the in-house library of &gt;500 standards. Confidence levels were assigned according to the Metabolomics Standards Initiative: Level 1 (confirmed by authentic standard), Level 2 (putatively annotated based on accurate mass and MS/MS fragmentation matching), Level 3 (putatively characterised compound class), and Level 4 (unknown). For differential metabolites reported in the main text, all were annotated at Level 2 or higher, with 4-oxo-2-nonenal confirmed by an authentic standard (Level 1).</p></sec><sec disp-level="2" id="s0006-s2008"><title>Statistical analysis</title><p>No formal power calculation was performed for this study. Sample size is comparable to published multi-omics studies [<xref rid="cit0008" ref-type="bibr">8,10–12,35–37</xref>]. Descriptive statistics were used to assess baseline characteristics; quantitative variables are presented as mean and standard deviation (±) for normally distributed variables and as median (IQR) for non-normally distributed variables, and categorical variables as percentages. Normality of continuous variables was assessed using the Shapiro–Wilk test. Group differences in clinical indices were assessed using the Student's t-test for normally distributed quantitative variables (age, BMI, systolic BP, diastolic BP, LDL, HDL, number of teeth, missing teeth, salivary flow rate, DMFT components, and BOP) or the nonparametric Mann–Whitney test for non-normally distributed variables (triglycerides). Categorical variables (sex, smoking, diabetes mellitus, periodontitis) were compared using the chi-square test. Spearman's correlation coefficient was used to assess relationships between oral microbiota and salivary metabolites and clinical parameters, visualised via the R package ‘pheatmap.’ For metabolomic data, we identified differential metabolites using OPLS-DA (VIP &gt; 1), followed by univariate testing with Benjamini–Hochberg correction for multiple comparisons. Statistical significance was defined as a <italic toggle="yes">p</italic>-value of ≤ 0.05.</p></sec></sec><sec sec-type="results" disp-level="1" id="s0007"><title>Results</title><sec disp-level="2" id="s0007-s2001"><title>Baseline characteristics of the participants</title><p>A total of 70 participants were enrolled, comprising 35 patients with MI and 35 healthy individuals. The demographic and clinical characteristics of the participants are summarised in <xref rid="t0001" ref-type="table">Table 1</xref>. Among the clinical parameters, higher age, BMI, triglycerides, LDL-cholesterol, and lower HDL-cholesterol levels were observed in patients with MI than in healthy individuals. However, no significant differences were observed in demographic and clinical parameters between the groups.</p><table-wrap position="float" id="t0001" orientation="portrait"><label>Table 1.</label><caption><p>Demographic information, clinical parameters, and medical history of participants.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th align="left" colspan="1" rowspan="1">Characteristics</th><th align="center" colspan="1" rowspan="1">MI patients (<italic toggle="yes">n</italic> = 35)</th><th align="center" colspan="1" rowspan="1">Healthy individuals (<italic toggle="yes">n</italic> = 35)</th><th align="center" colspan="1" rowspan="1">
+<italic toggle="yes">P</italic>-value</th></tr></thead><tbody><tr><td align="left" colspan="1" rowspan="1">Age (years)</td><td align="center" colspan="1" rowspan="1">43.65 ± 7.20</td><td align="center" colspan="1" rowspan="1">41.11 ± 6.85</td><td align="center" colspan="1" rowspan="1">0.135</td></tr><tr><td align="left" colspan="1" rowspan="1">Sex (Male/Female)</td><td align="center" colspan="1" rowspan="1">34/1</td><td align="center" colspan="1" rowspan="1">34/1</td><td align="center" colspan="1" rowspan="1">1.000</td></tr><tr><td align="left" colspan="1" rowspan="1">Body mass index (kg/m<sup>2</sup>)</td><td align="center" colspan="1" rowspan="1">27.4 ± 4.2</td><td align="center" colspan="1" rowspan="1">26.8 ± 4.0</td><td align="center" colspan="1" rowspan="1">0.542</td></tr><tr><td align="left" colspan="1" rowspan="1">Smoking (yes/no)</td><td align="center" colspan="1" rowspan="1">18/17</td><td align="center" colspan="1" rowspan="1">18/17</td><td align="center" colspan="1" rowspan="1">0.999</td></tr><tr><td align="left" colspan="1" rowspan="1">Diabetes mellitus (yes/no)</td><td align="center" colspan="1" rowspan="1">3/32</td><td align="center" colspan="1" rowspan="1">0/35</td><td align="center" colspan="1" rowspan="1">0.239</td></tr><tr><td align="left" colspan="1" rowspan="1">Systolic BP (mmHg)</td><td align="center" colspan="1" rowspan="1">128.97 ± 21.54</td><td align="center" colspan="1" rowspan="1">122.02 ± 15.61</td><td align="center" colspan="1" rowspan="1">0.126</td></tr><tr><td align="left" colspan="1" rowspan="1">Diastolic BP (mmHg)</td><td align="center" colspan="1" rowspan="1">90.51 ± 18.77</td><td align="center" colspan="1" rowspan="1">84.48 ± 13.70</td><td align="center" colspan="1" rowspan="1">0.116</td></tr><tr><td align="left" colspan="1" rowspan="1">Triglycerides (mmol/L)</td><td align="center" colspan="1" rowspan="1">2.48 ± 3.06</td><td align="center" colspan="1" rowspan="1">1.38 ± 0.72</td><td align="center" colspan="1" rowspan="1">0.165</td></tr><tr><td align="left" colspan="1" rowspan="1">LDL (mmol/L)</td><td align="center" colspan="1" rowspan="1">3.25 ± 1.29</td><td align="center" colspan="1" rowspan="1">3.05 ± 1.10</td><td align="center" colspan="1" rowspan="1">0.135</td></tr><tr><td align="left" colspan="1" rowspan="1">HDL (mmol/L)</td><td align="center" colspan="1" rowspan="1">0.86 ± 0.25</td><td align="center" colspan="1" rowspan="1">0.99 ± 0.20</td><td align="center" colspan="1" rowspan="1">0.113</td></tr><tr><td colspan="4" align="left" rowspan="1">
+<bold>Medical management of MI patients</bold>
+</td></tr><tr><td align="left" colspan="1" rowspan="1">Aspirin loading (300 mg)</td><td align="center" colspan="1" rowspan="1">35/35 (100%)</td><td align="center" colspan="1" rowspan="1">-</td><td align="center" colspan="1" rowspan="1">-</td></tr><tr><td align="left" colspan="1" rowspan="1">Ticagrelor loading (180 mg)</td><td align="center" colspan="1" rowspan="1">35/35 (100%)</td><td align="center" colspan="1" rowspan="1">-</td><td align="center" colspan="1" rowspan="1">-</td></tr><tr><td align="left" colspan="1" rowspan="1">Statin (any)</td><td align="center" colspan="1" rowspan="1">35/35 (100%)</td><td align="center" colspan="1" rowspan="1">-</td><td align="center" colspan="1" rowspan="1">-</td></tr><tr><td align="left" colspan="1" rowspan="1">Beta-blocker</td><td align="center" colspan="1" rowspan="1">22/35 (63%)</td><td align="center" colspan="1" rowspan="1">-</td><td align="center" colspan="1" rowspan="1">-</td></tr><tr><td align="left" colspan="1" rowspan="1">ACEi/ARB</td><td align="center" colspan="1" rowspan="1">18/35 (51%)</td><td align="center" colspan="1" rowspan="1">-</td><td align="center" colspan="1" rowspan="1">-</td></tr><tr><td align="left" colspan="1" rowspan="1">Number of teeth</td><td align="center" colspan="1" rowspan="1">26.2 ± 3.5</td><td align="center" colspan="1" rowspan="1">27.1 ± 3.8</td><td align="center" colspan="1" rowspan="1">0.312</td></tr><tr><td align="left" colspan="1" rowspan="1">Missing teeth</td><td align="center" colspan="1" rowspan="1">3.8 ± 3.2</td><td align="center" colspan="1" rowspan="1">2.9 ± 3.0</td><td align="center" colspan="1" rowspan="1">0.241</td></tr><tr><td align="left" colspan="1" rowspan="1">Salivary flow rate (mL/min)</td><td align="center" colspan="1" rowspan="1">0.32 ± 0.11</td><td align="center" colspan="1" rowspan="1">0.35 ± 0.09</td><td align="center" colspan="1" rowspan="1">0.213</td></tr><tr><td align="left" colspan="1" rowspan="1">Periodontitis (yes/no)</td><td align="center" colspan="1" rowspan="1">14/21</td><td align="center" colspan="1" rowspan="1">11/24</td><td align="center" colspan="1" rowspan="1">0.452</td></tr><tr><td colspan="4" align="left" rowspan="1">
+<bold>Periodontitis severity</bold>
+</td></tr><tr><td align="left" colspan="1" rowspan="1">Mild</td><td align="center" colspan="1" rowspan="1">6</td><td align="center" colspan="1" rowspan="1">5</td><td align="center" colspan="1" rowspan="1">-</td></tr><tr><td align="left" colspan="1" rowspan="1">Moderate</td><td align="center" colspan="1" rowspan="1">7</td><td align="center" colspan="1" rowspan="1">5</td><td align="center" colspan="1" rowspan="1">-</td></tr><tr><td align="left" colspan="1" rowspan="1">Severe</td><td align="center" colspan="1" rowspan="1">1</td><td align="center" colspan="1" rowspan="1">1</td><td align="center" colspan="1" rowspan="1">-</td></tr><tr><td colspan="4" align="left" rowspan="1">
+<bold>DMFT index</bold>
+</td></tr><tr><td align="left" colspan="1" rowspan="1">Decayed (D)</td><td align="center" colspan="1" rowspan="1">1.8 ± 1.5</td><td align="center" colspan="1" rowspan="1">1.5 ± 1.3</td><td align="center" colspan="1" rowspan="1">0.391</td></tr><tr><td align="left" colspan="1" rowspan="1">Missing (M)</td><td align="center" colspan="1" rowspan="1">3.8 ± 3.2</td><td align="center" colspan="1" rowspan="1">2.9 ± 3.0</td><td align="center" colspan="1" rowspan="1">0.241</td></tr><tr><td align="left" colspan="1" rowspan="1">Filled (F)</td><td align="center" colspan="1" rowspan="1">0.9 ± 1.2</td><td align="center" colspan="1" rowspan="1">1.4 ± 1.6</td><td align="center" colspan="1" rowspan="1">0.152</td></tr><tr><td align="left" colspan="1" rowspan="1">DMFT total score</td><td align="center" colspan="1" rowspan="1">6.5 ± 4.2</td><td align="center" colspan="1" rowspan="1">5.8 ± 3.9</td><td align="center" colspan="1" rowspan="1">0.478</td></tr><tr><td align="left" colspan="1" rowspan="1">BOP (%)</td><td align="center" colspan="1" rowspan="1">28.5 ± 12.3</td><td align="center" colspan="1" rowspan="1">24.2 ± 11.5</td><td align="center" colspan="1" rowspan="1">0.139</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><p>Data are presented as mean and standard deviation. Student's t-test and the Mann–Whitney U test were applied for comparisons of clinical variables between two groups. Abbreviations: ACEi, angiotensin-converting enzyme inhibitor; ARB, angiotensin receptor blocker; BOP, bleeding on probing; DMFT, Decayed, Missing, Filled Teeth; SD, standard deviation.</p></fn></table-wrap-foot></table-wrap></sec><sec disp-level="2" id="s0007-s2002"><title>OTU distribution and microbial diversity</title><p>To characterise the oral microbial community structure in MI patients and healthy controls, we first assessed OTU distribution and sequencing depth. MI patients showed 12,923 unique OTUs versus 10,303 in controls, with 2,252 shared OTUs (<xref rid="f0001" ref-type="fig">Figure 1A</xref>). Rarefaction curves reached a plateau, indicating adequate sequencing depth (<xref rid="f0001" ref-type="fig">Figure 1B</xref>). These results confirm adequate sequencing depth and reveal a distinct, more diverse oral microbiota in MI patients.</p><fig position="float" id="f0001" orientation="portrait"><label>Figure 1.</label><caption><p>
+OTUs distribution and microbial sequencing depth between groups. (A) Venn diagram showing unique and shared OTUs between the MI and control groups. (B) Rarefaction curves showing sequencing depth.</p></caption><alt-text>Two-panel figure. Panel A: Venn diagram with 12923.</alt-text><long-desc>The two-panel figure shows a Venn diagram and a Rarefraction Curves. Panel A is a Venn diagram with two overlapping circles. The left circle, labelled MI, contains the number 12923 OTUs. The right circle, labelled Cont, contains the number 10303 OTUs. The overlapping region between the MI and Cont circles contains the number 2252. Panel B is a Rarefraction curve of MI and Control group. . The horizontal axis is labelled Number of sequences sampled, ranging from 0 to 40000. The vertical axis is labelled Feature numbers, ranging from 0 to 700. Two lines with error bars are plotted. The MI group line, shown in blue, and the Control group line, shown in orange, both start near 0, 0. Both lines show a rapid increase in feature numbers as the number of sequences sampled increases, then the rate of increase slows, indicating a plateauing trend. The MI line consistently shows higher feature numbers than the Control group line across the entire range of sequences sampled. The MI line reaches approximately 620 feature numbers at 45000 sequences sampled, while the Control line reaches approximately 550 feature numbers at 45000 sequences sampled.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="ZJOM_A_2735104_F0001_C.webp"/></fig><p>To investigate the profile of the oral microbiota, we conducted 16S rRNA sequencing on the participants' saliva samples. The alpha diversity at the OTU level was determined with the Chao, ACE, Shannon, and Simpson indices. No significant differences were observed in the Chao1 and ACE indices between patients with MI and healthy individuals, indicating similar species richness between the two groups. However, the diversity indices, including Shannon and Simpson, were significantly higher in patients with MI than in healthy controls (<xref rid="f0002" ref-type="fig">Figure 2A–D</xref>). This finding suggests that MI is associated with greater microbial evenness and diversity within the oral cavity, reflecting a shift toward a more heterogeneous microbial community. The increased alpha diversity in MI patients may indicate a disruption of the normal oral microbial equilibrium, potentially driven by systemic inflammatory changes, medication effects, or altered oral environmental conditions associated with acute myocardial infarction. Notably, the Chao1 and ACE indices, which primarily measure species richness, did not differ significantly between groups, suggesting that the observed increase in Shannon and Simpson diversity is driven primarily by changes in species evenness rather than an increase in the total number of species present.</p><p>Beta diversity was measured with the Bray–Curtis distance, and the PCoA plot demonstrated distinct microbial community structures between groups (<xref rid="f0002" ref-type="fig">Figure 2E</xref>). Significant inter-group differences in microbial community structure were confirmed by PERMANOVA analysis of Bray-Curtis distances (<italic toggle="yes">p</italic> = 0.001; <xref rid="f0002" ref-type="fig">Figure 2F</xref>). However, the small effect size (R<sup>2</sup> = 0.021) indicates that group-level differences explain only a modest fraction of community variation. This suggests that other unmeasured factors (e.g. diet, oral hygiene, host genetics) contribute substantially to inter-individual variation, and the clinical significance of these compositional differences should be interpreted with caution.</p><fig position="float" id="f0002" orientation="portrait"><label>Figure 2.</label><caption><p>Oral microbiota diversity between patients with MI and Control groups. (A–D) Alpha diversity indices: (a) Chao index, (b) ACE index, (c) Shannon index, (d) Simpson index. Statistical significance was determined using the Mann–Whitney U test (<italic toggle="yes">p</italic> &lt; 0.05). (E) PCoA result based on Bray-Curtis distance. (F) PERMANOVA test based on Bray–Curtis distance (<italic toggle="yes">p</italic> = 0.001, R<sup>2</sup> = 0.021). 2.</p></caption><alt-text>Six-panel figure: box plots of 4 diversity indices, Bray-Curtis dissimilarity,.</alt-text><long-desc>The six-panel figure presents box plots of four alpha diversity indices and Bray-Curtis dissimilarity, alongside a PCoA scatter plot, comparing MI and Control groups. Panel A shows Chao1 index box plots; the MI group is generally higher than the Control group, with a p value of 0.065. Panel B displays ACE index box plots; the MI group is generally higher than the Control group, with a p value of 0.06. Panel C shows Shannon index box plots; the MI group is generally higher than the Control group, with a p value of 0.0065. Panel D displays Simpson index box plots; the MI group is generally higher than the Control group, with a p value of 0.0031. Panel E presents a PCoA scatter plot titled PC1 versus PC2, where PC1 explains 2.89 percentage of variation and PC2 explains 2.29 percentage of variation. The MI and Control data points show substantial overlap, indicating no clear separation between groups. Panel F shows Bray-Curtis dissimilarity box plots for All between group, MI, and Control. The MI group shows a slightly higher median dissimilarity than the All between group and Control groups. The panel title indicates R squared equals 0.021 and p value equals 0.001.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="ZJOM_A_2735104_F0002_C.webp"/></fig></sec><sec disp-level="2" id="s0007-s2003"><title>Taxonomic composition, microbiota markers, and predicted functional pathways</title><p>Distinct differences in oral microbiota composition were observed between patients with MI and healthy individuals. The oral bacterial community was composed predominantly of 10 bacterial phyla and genera. At the phylum level, MI patients showed higher relative abundance of <italic toggle="yes">Bacteroidota</italic>, <italic toggle="yes">Fusobacteriota</italic>, and <italic toggle="yes">Actinobacteriota</italic>, and lower abundance of <italic toggle="yes">Firmicutes</italic>, <italic toggle="yes">Proteobacteria</italic>, and <italic toggle="yes">Patescibacteria</italic> (<xref rid="f0003" ref-type="fig">Figure 3A</xref>). At the genus level, MI was enriched in <italic toggle="yes">Veillonella, Prevotella_7, Neisseria, Prevotella, Alloprevotella, Fusobacterium</italic>, and <italic toggle="yes">Actinomyces</italic>, while <italic toggle="yes">Streptococcus, Porphyromonas</italic>, and <italic toggle="yes">Haemophilus</italic> were depleted (<xref rid="f0003" ref-type="fig">Figure 3B</xref>).</p><fig position="float" id="f0003" orientation="portrait"><label>Figure 3.</label><caption><p>The relative abundance of the oral microbiota at the phylum and genus levels, LEfSe analysis, and predicted functional pathways. (A) The bar plot shows the relative abundance of bacterial phyla between MI patients and controls. (B) The relative abundance of bacterial genera. (C) LEfSe analysis shows significant differential taxa between both groups. (D) The cladogram illustrates the phylogenetic distribution of microbial taxa in each group. (E) Variations in functional pathways between patients with MI and healthy groups. Functional pathways were predicted from 16S rRNA sequencing data using PICRUSt2 and annotated against the KEGG database. Statistical significance was determined using Welch's t-test.</p></caption><alt-text>Five panels display microbial abundance at phylum and genus levels, differential taxa, and functional pathways for.</alt-text><long-desc>The five-panel figure displays microbial abundance, differential taxa, and functional pathways between MI and control groups. Panel A, a stacked bar graph, shows similar relative abundance of.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="ZJOM_A_2735104_F0003_C.webp"/></fig><p>We further investigated potential oral bacterial biomarkers that distinguished patients with MI from healthy comparators. LEfSe analysis was used to identify distinct microbial signatures with significant differences in abundance across groups. The LDA scores indicated that nine species, including the phylum <italic toggle="yes">Bacteroidota</italic> and the genera <italic toggle="yes">Veillonella</italic> and <italic toggle="yes">Prevotella_7, were enriched</italic> in patients with MI, whereas 10 species were enriched in the healthy comparators (<xref rid="f0003" ref-type="fig">Figure 3C</xref>). The cladogram further illustrated the key phylogenetic lineages driving the compositional differences between patients with MI and healthy individuals (<xref rid="f0003" ref-type="fig">Figure 3D</xref>).</p><p>The functional profiles of the oral microbiota were annotated with the KEGG database.</p><p>Among the level 2 pathways with a relative abundance greater than 0.5%, the amino acid metabolism, energy metabolism, and metabolism of cofactors and vitamins were significantly upregulated in the MI group, whereas the membrane transport, lipid metabolism, replication and repair, carbohydrate metabolism, and translation metabolism pathways were markedly downregulated (<xref rid="f0003" ref-type="fig">Figure 3E</xref>).</p></sec><sec disp-level="2" id="s0007-s2004"><title>Salivary metabolomic profiling reveals distinct signatures in MI</title><p>To investigate the interplay between the oral microbiome and host metabolism, we performed untargeted metabolomic profiling on saliva samples from MI patients and controls. This analysis revealed substantial differences in the salivary metabolome. A volcano plot illustrated the distribution of 1,465 identified metabolites, with 738 upregulated and 727 downregulated in the MI group (<xref rid="f0004" ref-type="fig">Figure 4A</xref>). Among these, five metabolites, including 13Z, 16Z-Docosadienoic acid and L-2-Aminoadipic acid, were significantly upregulated, while SM (d19:1/PGJ2), Asparaginyl-Lysine, and Sorbaldehyde were considerably downregulated and showed correlation with clinical MI markers.</p><p>Principal Component Analysis (PCA) demonstrated a discernible separation between groups, with the first two principal components (PC1 = 30.29%, PC2 = 13.77%) accounting for a substantial portion of the metabolic variance (<xref rid="f0004" ref-type="fig">Figure 4B</xref>). The partial overlap observed reflects expected heterogeneity among MI patients, potentially attributable to clinical variables such as comorbidities or disease severity. To enhance group separation, a supervised Orthogonal Projections to Latent Structures-Discriminant Analysis (OPLS-DA) was employed, which clearly distinguished the MI metabolomic profile from that of controls (<xref rid="f0004" ref-type="fig">Figure 4C</xref>). We identified 10 metabolites that were significantly upregulated in the MI group compared to the controls (<xref rid="f0004" ref-type="fig">Figure 4D</xref>). Using stringent criteria, 20 distinct metabolites were identified. Key upregulated metabolites included ticagrelor, juvenile hormone III, and various complex lipids. Downregulated metabolites included seryltyrosine, the antioxidant gamma-L-glutamyl-L-cysteine, and pirfenidone (<xref rid="f0004" ref-type="fig">Figure 4E</xref>). Collectively, these results confirm a significant shift in the salivary metabolomic landscape following MI.</p><fig position="float" id="f0004" orientation="portrait"><label>Figure 4.</label><caption><p>Salivary metabolomic profiling distinguishes MI patients from controls. (A) A volcano plot visualises differential metabolite abundance. (B) The PCA score plot demonstrates distance-based clustering and separation between MI and control groups. (C) The OPLS-DA score plot confirms separation between the MI and control groups. (D) The radar chart shows the top 10 upregulated metabolites in the MI group (E). The bar plot shows the top 20 significantly altered metabolite signatures in the MI group.</p></caption><alt-text>Five-panel metabolomic profiling graph: volcano, two scatter, radar, and bar plots presenting metabolite.</alt-text><long-desc>The five-panel graph shows metabolomic profiling. Panel A is a volcano plot with log2 Fold Change on the horizontal axis and minus log10 P value on the vertical axis. It displays red dots for upregulated, blue for downregulated, and grey for unchanged metabolites. Panel B is a PCA scatter plot with PC1 30.29 percentage on the horizontal axis and PC2 13.77 percentage on the vertical axis, showing two overlapping clusters of red circles for SH group and light blue triangles for SP group, enclosed by ellipses. Panel C is an OPLS-DA scatter plot with t1 9 percentage on the horizontal axis and to1 25 percentage on the vertical axis, showing two distinct, separated clusters of red and blue points, also enclosed by an ellipse. Panel D is a radar chart displaying ten metabolites, all showing a value of minus 10.9 on the radial axis. Panel E is a horizontal bar plot with log2FC on the horizontal axis, showing ten red bars for upregulated metabolites with positive log2FC values up to 10.23, and ten green bars for downregulated metabolites with negative log2FC values down to minus 41.7.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="ZJOM_A_2735104_F0004_C.webp"/></fig></sec><sec disp-level="2" id="s0007-s2005"><title>Salivary metabolites as potential biomarkers for MI</title><p>To assess the diagnostic potential of the salivary metabolome, we performed receiver operating characteristic (ROC) analysis. Four metabolites demonstrated high discriminatory power, with area under the curve (AUC) values ranging from 0.92 to 0.94. Levels of L-2-Aminoadipic acid were significantly elevated in the MI group (<italic toggle="yes">p</italic> &lt; 0.001), whereas 4-oxo-2-nonenal (<italic toggle="yes">p</italic> &lt; 0.001), arginyl-glutamate (<italic toggle="yes">p</italic> = 0.002), and thromboxane B2 (<italic toggle="yes">p</italic> &lt; 0.001) were decreased considerably (<xref rid="f0005" ref-type="fig">Figure 5</xref>). These results indicate a promising diagnostic signal in this discovery cohort, though AUC estimates may be optimistic without external validation.</p><fig position="float" id="f0005" orientation="portrait"><label>Figure 5.</label><caption><p>Diagnostic performance of salivary metabolites for MI. ROC analysis of differential metabolites that effectively discriminate MI patients from healthy controls.</p></caption><alt-text>Four-panel graph: ROC curves &amp; box plots for 4 metabolites. Steep ROC curves, box plots compare Cont and MI groups. High AUC.</alt-text><long-desc>This four-panel graph shows Receiver Operating Characteristic (ROC) curves and box plots for four metabolites. Each ROC curve generally rises steeply from 0,0 then gradually to 1,1.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="ZJOM_A_2735104_F0005_C.webp"/></fig></sec><sec disp-level="2" id="s0007-s2006"><title>Functional variations in the salivary metabolome</title><p>To elucidate the functional implications of the altered salivary metabolome, we performed KEGG pathway enrichment analysis. Compared with healthy controls, MI patients exhibited significant perturbations in five metabolic and signalling pathways, including biotin metabolism, ferroptosis, arginine and proline metabolism, taste transduction, and FoxO signalling (<xref rid="f0006" ref-type="fig">Figure 6A</xref>).</p><fig position="float" id="f0006" orientation="portrait"><label>Figure 6.</label><caption><p>Altered salivary metabolome and predicted functional pathways in MI. (A) Bar plot of enriched KEGG pathways from metabolomic analysis shows significantly altered metabolic processes in MI patients compared to controls. (B) Network analysis illustrates the relationship between key metabolic pathways (light yellow nodes) and their associated differential metabolites. Node size corresponds to the number of metabolites per pathway, and colour intensity represents the average log2(fold change) of those metabolites.</p></caption><alt-text>Two-panel figure. Panel A: bubble plot of pathway enrichment stats. Panel B: network diagram.</alt-text><long-desc>The two-panel figure shows pathway enrichment and network analysis. Panel A is a bubble plot titled "Statistics of Pathway Enrichment". The horizontal axis is Rich_factor, ranging from 1.6 to 2.8. The vertical axis lists 21 pathways including Biotin metabolism, Ferroptosis, and Arginine and proline metabolism. Markers vary by pvalue (darker for lower values), Count (larger for higher values), and Diff (triangle down for down, up for up, circle for up and down). Biotin metabolism, Ferroptosis, Arginine and proline metabolism, and Taste transduction show darker pvalues, indicating higher significance. Panel B is a network diagram illustrating relationships between five central pathway nodes and numerous peripheral metabolite nodes. Central nodes are Biotin metabolism, Ferroptosis, Arginine and proline metabolism, Taste transduction, and FoxO signalling pathway. Peripheral nodes are labelled "pos_" or "neg_" followed by numbers. Lines connect pathways to their associated metabolites. Node size corresponds to a size legend from 4 to 10. A fold change legend ranges from 0 to minus 30, with darker shades indicating lower fold change.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="ZJOM_A_2735104_F0006_C.webp"/></fig><p>To further explore the functional relationships among the differentially abundant metabolites, we performed KEGG pathway enrichment analysis and visualised the results using a network plot (<xref rid="f0006" ref-type="fig">Figure 6B</xref>). The analysis revealed that the altered metabolites in MI patients were significantly enriched in multiple metabolic pathways (<xref rid="t0002" ref-type="table">Table 2</xref>). The network plot illustrated the interconnections among these pathways and their shared metabolites, highlighting several central hubs of metabolic perturbation.</p><table-wrap position="float" orientation="landscape" id="t0002"><label>Table 2 .</label><caption><p>Salivary metabolites linked to metabolic pathways relevant to MI pathophysiology.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th align="left" colspan="1" rowspan="1">Arginine and Proline metabolism</th><th align="center" colspan="1" rowspan="1">Taste transduction</th><th align="center" colspan="1" rowspan="1">Ferroptosis</th><th align="center" colspan="1" rowspan="1">Biotin metabolism</th><th align="center" colspan="1" rowspan="1">FoxO signalling pathway</th></tr></thead><tbody><tr><td align="left" colspan="1" rowspan="1">Pos_23252: S-Adenosylmethioninamine</td><td align="left" colspan="1" rowspan="1">Pos_525: Aspartame</td><td align="left" colspan="1" rowspan="1">Pos_21934: Arachidonic acid</td><td align="left" colspan="1" rowspan="1">Pos_18461: 7,8-Diaminononanoate</td><td align="left" colspan="1" rowspan="1">Pos_25588: ADP</td></tr><tr><td align="left" colspan="1" rowspan="1">Pos_2878: L-Proline</td><td align="left" colspan="1" rowspan="1">Pos_1687: Acetylcholine</td><td align="left" colspan="1" rowspan="1">Pos_20953: gamma-L-Glutamyl-L-cysteine</td><td align="left" colspan="1" rowspan="1">Pos_3602: Biotin</td><td align="left" colspan="1" rowspan="1">Pos_1949: L-Glutamic acid</td></tr><tr><td align="left" colspan="1" rowspan="1">Pos_172: Spermine</td><td align="left" colspan="1" rowspan="1">Pos_1863: Sucrose</td><td align="left" colspan="1" rowspan="1">Pos_26623: 1-Octadecanoyl-2-(7Z,10Z,13Z,16Z-docosatetraenoyl)-sn-glycero-3-phosphoethanolamine</td><td align="left" colspan="1" rowspan="1">Neg_11316: Biocytin</td><td align="left" colspan="1" rowspan="1">Neg_8543: L-Glutamate</td></tr><tr><td align="left" colspan="1" rowspan="1">Pos_20960: N(omega)-Hydroxyarginine</td><td align="left" colspan="1" rowspan="1">Pos_25588: ADP</td><td align="left" colspan="1" rowspan="1">Pos_1949: L-Glutamic acid</td><td align="left" colspan="1" rowspan="1">Neg_3134: 8-Amino-7-oxononanoate</td><td align="left" colspan="1" rowspan="1">Neg_2234: D-Glucose</td></tr><tr><td align="left" colspan="1" rowspan="1">Pos_1556: gamma-Glutamyl-gamma-aminobutyraldehyde</td><td align="left" colspan="1" rowspan="1">Pos_1949: L-Glutamic acid</td><td align="left" colspan="1" rowspan="1">Neg_8543: L-Glutamate</td><td align="left" colspan="1" rowspan="1">Neg_5491: Dethiobiotin</td><td align="left" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Pos_1949: L-Glutamic acid</td><td align="left" colspan="1" rowspan="1">Neg_8543: L-Glutamate</td><td align="left" colspan="1" rowspan="1">Neg_3357: (R)-Mevalonate</td><td align="left" colspan="1" rowspan="1">Neg_6407: 8-Amino-7-oxononanoic acid</td><td align="left" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Neg_8543: L-Glutamate</td><td align="left" colspan="1" rowspan="1">Neg_2120: Maltose</td><td align="left" colspan="1" rowspan="1">Neg_13934: Adrenic acid</td><td align="left" colspan="1" rowspan="1"> </td><td align="left" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Neg_2885: Trans-4-Hydroxy-L-proline</td><td align="left" colspan="1" rowspan="1">Neg_3911: Serotonin</td><td align="left" colspan="1" rowspan="1"> </td><td align="left" colspan="1" rowspan="1"> </td><td align="left" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Neg_11313: S-Adenosyl-L-methionine</td><td align="left" colspan="1" rowspan="1">Neg_2234: D-Glucose</td><td align="left" colspan="1" rowspan="1"> </td><td align="left" colspan="1" rowspan="1"> </td><td align="left" colspan="1" rowspan="1"> </td></tr><tr><td align="left" colspan="1" rowspan="1">Neg_9239: 4-Guanidinobutanamide</td><td align="center" colspan="1" rowspan="1"> </td><td align="center" colspan="1" rowspan="1"> </td><td align="center" colspan="1" rowspan="1"> </td><td align="center" colspan="1" rowspan="1"> </td></tr></tbody></table></table-wrap></sec><sec disp-level="2" id="s0007-s2007"><title>Correlation analysis of oral microbiota with clinical and metabolomic profiles</title><p>Associations between the top 5 most abundant species, clinical parameters, and metabolites were assessed through Spearman's correlation analysis. As an oral microbial biomarker for MI, no statistically significant associations were observed between oral microbial taxa and clinical parameters (<xref rid="f0007" ref-type="fig">Figure 7A</xref>). In contrast, <italic toggle="yes">Streptococcus</italic> showed a significant positive correlation with L-2-Aminoadipic acid metabolite (<xref rid="f0007" ref-type="fig">Figure 7B</xref>).</p><fig position="float" id="f0007" orientation="portrait"><label>Figure 7.</label><caption><p>Associations between oral microbiota, clinical parameters, and salivary metabolites. (A) Correlation heatmap between oral bacterial taxa and clinical markers. (B) Correlation heatmap between selected oral bacterial taxa and significantly altered metabolites. Positive correlations are indicated in brown and negative correlations in blue. Statistical significance: *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01. Correlation coefficients and <italic toggle="yes">p</italic>-values were calculated using Spearman's correlation test.</p></caption><alt-text>A two-panel heatmap shows correlations. Panel A links bacteria to clinical markers. Panel B links bacteria to metabolites.</alt-text><long-desc>The two-panel heatmap shows correlations between oral bacteria and clinical markers or metabolites. Panel A displays a heatmap with six bacterial taxa on the horizontal axis and nine clinical markers on the vertical axis. The colour scale ranges from minus 0.1 (dark blue, negative correlation) to 0.2 (dark red, positive correlation). Streptococcus and Haemophilus show positive correlations with SBP, DBP, LDL, TG, Smoking, BMI, and Age, and negative correlations with HDL. Prevotella_7 and Patescibacteria show opposite trends. Panel B displays a heatmap with six bacterial taxa on the horizontal axis and seven metabolites on the vertical axis. The colour scale ranges from minus 0.1 (dark blue) to 0.3 (dark red). L.2-Aminoadipic.acid shows a strong positive correlation with Streptococcus, marked with two asterisks. Most other metabolites, including Sorbaldehyde, show negative correlations with most bacterial taxa.</long-desc><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="color" position="float" orientation="portrait" xlink:href="ZJOM_A_2735104_F0007_C.webp"/></fig></sec></sec><sec sec-type="discussion" disp-level="1" id="s0008"><title>Discussion</title><p>This study integrated 16S rRNA sequencing and untargeted LC-MS metabolomics to characterise the oral microbiome and salivary metabolome of MI patients compared to healthy controls. We identified distinct microbial community shifts, altered alpha diversity, and a robust metabolomic signature that distinguished MI patients from controls with high diagnostic accuracy. Several previous studies have investigated oral microbial alterations in MI patients, reporting associations with genera such as <italic toggle="yes">Veillonella, Streptococcus</italic>, and <italic toggle="yes">Prevotella</italic> [<xref rid="cit0008" ref-type="bibr">8</xref>,<xref rid="cit0010" ref-type="bibr">10</xref>,<xref rid="cit0012" ref-type="bibr">12</xref>,<xref rid="cit0038" ref-type="bibr">38</xref>]; however, most focused on bacterial composition alone without integrating metabolomic data. Our study extends these findings by pairing microbial profiling with salivary metabolomics, revealing potential functional links between dysbiotic taxa and altered metabolites.</p><p>MI patients showed increased alpha diversity and distinct beta diversity. These findings align with a previous study [<xref rid="cit0038" ref-type="bibr">38</xref>], while some studies showed inverse results [<xref rid="cit0008" ref-type="bibr">8</xref>,<xref rid="cit0010" ref-type="bibr">10</xref>,<xref rid="cit0012" ref-type="bibr">12</xref>], discrepancies that may reflect heterogeneity in disease acuity, medication use, oral health status, and sequencing protocols. Nevertheless, altered diversity consistently supports oral dysbiosis in MI. Although the PERMANOVA analysis revealed a statistically significant difference in beta diversity between MI patients and controls (<italic toggle="yes">p</italic> = 0.001), the proportion of variance explained by group membership was modest (R<sup>2</sup> = 0.021). This distinction is important, as statistical significance does not necessarily imply a strong separation between groups or a large effect size. The modest R<sup>2</sup> value indicates that while MI status contributes to microbial community variation, other unmeasured factors likely play a more substantial role in shaping the oral microbiome [<xref rid="cit0039" ref-type="bibr">39</xref>,<xref rid="cit0040" ref-type="bibr">40</xref>].</p><p>The dysbiotic signature included enrichment of <italic toggle="yes">Veillonella, Prevotella_7</italic>, and Bacteroidota, and depletion of <italic toggle="yes">Streptococcus</italic> and <italic toggle="yes">Porphyromonas</italic>. <italic toggle="yes">Veillonella</italic> ferments lactate to propionate, potentially sustaining pro-inflammatory states, while <italic toggle="yes">Prevotella</italic> species induce Th17-mediated mucosal inflammation [<xref rid="cit0041" ref-type="bibr">41</xref>,<xref rid="cit0042" ref-type="bibr">42</xref>]. The Th17 pathway is a well-established driver of periodontal tissue destruction. Th17 cells produce interleukin-17 (IL-17), which promotes neutrophil recruitment and osteoclastogenesis, leading to alveolar bone resorption [<xref rid="cit0043" ref-type="bibr">43</xref>]. In periodontitis, Th17-driven mucosal inflammation is a hallmark of disease progression, and the presence of Th17-related biomarkers in periodontal tissues has been confirmed across multiple experimental studies [<xref rid="cit0044" ref-type="bibr">44</xref>]. Notably, Prevotella species have a marked capacity to drive Th17 immune responses through Toll-like receptor 2 activation, leading to production of Th17-polarising cytokines such as IL-23 and IL-1 from antigen-presenting cells [<xref rid="cit0045" ref-type="bibr">45</xref>]. This mechanism is biologically relevant to our findings, as the enrichment of Prevotella_7 in MI patients may contribute to a pro-inflammatory milieu that extends beyond the oral cavity. Beyond local ecology, these genera play important roles in the nitrate–nitrite–nitric oxide (NO) pathway, a major alternative source of NO bioavailability independent of the classical L-arginine–eNOS pathway [<xref rid="cit0046" ref-type="bibr">46</xref>]. Oral bacteria such as <italic toggle="yes">Veillonella</italic> and <italic toggle="yes">Streptococcus</italic> express nitrate reductases that reduce dietary nitrate to nitrite, which is subsequently reduced to NO in the acidic gastric environment and systemic circulation, contributing to vasodilation and blood pressure regulation [<xref rid="cit0047" ref-type="bibr">47</xref>]; <italic toggle="yes">Prevotella</italic> species have also been implicated in nitrate reduction [<xref rid="cit0048" ref-type="bibr">48</xref>]. The depletion of <italic toggle="yes">Streptococcus</italic> observed in our MI patients could therefore reduce NO bioavailability, contributing to endothelial dysfunction and hypertension, while enrichment of <italic toggle="yes">Veillonella</italic> might represent a compensatory response requiring functional metagenomic confirmation.</p><p>Although we performed a comprehensive periodontal examination, the periodontal parameters (PPD, CAL, BOP) and periodontitis severity did not differ significantly between MI patients and controls (<xref rid="t0001" ref-type="table">Table 1</xref>). Correlation analysis revealed no significant associations between periodontal parameters and the relative abundance of differentially abundant taxa, nor between periodontitis severity and alpha or beta diversity indices. These findings suggest that the observed microbial differences between MI patients and controls are not primarily driven by periodontal disease severity, but rather reflect broader oral dysbiosis associated with MI status.</p><p>Interestingly, we found a lower abundance of <italic toggle="yes">Porphyromonas</italic>, contrasting with studies reporting enrichment of <italic toggle="yes">P. gingivalis</italic> in cardiovascular disease [<xref rid="cit0049" ref-type="bibr">49</xref>], a discrepancy that may reflect strain-level heterogeneity, community context, or medication effects, as statins have been shown to reduce anaerobic bacterial load [<xref rid="cit0050" ref-type="bibr">50</xref>]. Given its relevance as a key periodontal pathogen, the role of <italic toggle="yes">P</italic>. gingivalis in periodontitis and systemic disease warrants detailed consideration. <italic toggle="yes">P</italic>. gingivalis is a Gram-negative anaerobic bacterium that possesses multiple virulence factors, including gingipains (cysteine proteases), lipopolysaccharide (LPS), and fimbriae, which collectively contribute to periodontal tissue destruction [<xref rid="cit0051" ref-type="bibr">51</xref>]. Gingipains degrade host proteins, disrupt the complement system, and impair neutrophil function, facilitating bacterial survival and immune evasion [<xref rid="cit0052" ref-type="bibr">52</xref>]. The LPS of <italic toggle="yes">P</italic>. gingivalis is structurally distinct from that of other Gram-negative bacteria, acting as a weak agonist of TLR4 while effectively activating TLR2, which promotes a pro-inflammatory response through MyD88-dependent signalling [<xref rid="cit0053" ref-type="bibr">53</xref>]. Systemically, <italic toggle="yes">P</italic>. gingivalis has been implicated in atherosclerosis through multiple mechanisms, including induction of endothelial dysfunction, promotion of foam cell formation, and enhancement of platelet aggregation [<xref rid="cit0054" ref-type="bibr">54</xref>]. The presence of <italic toggle="yes">P</italic>. gingivalis DNA and antigens has been detected in human atherosclerotic plaques, suggesting direct bacterial involvement in vascular pathology [<xref rid="cit0055" ref-type="bibr">55</xref>]. The depletion of Porphyromonas observed in our cohort is noteworthy, as it contrasts with the well-established role of this pathogen in periodontal and cardiovascular diseases. This discrepancy may be attributed to the relatively mild periodontal disease status of our participants, as severe periodontitis is more consistently associated with <italic toggle="yes">P</italic>. gingivalis enrichment [<xref rid="cit0056" ref-type="bibr">56</xref>]. Alternatively, statin therapy, which was administered to all MI patients in our study, has been shown to inhibit the growth of <italic toggle="yes">P</italic>. gingivalis and reduce its virulence factors, potentially explaining the lower abundance observed in the MI group [<xref rid="cit0057" ref-type="bibr">57</xref>]. Notably, Tannerella forsythia, another key member of the red complex, has been linked to cardiovascular outcomes [<xref rid="cit0058" ref-type="bibr">58</xref>,<xref rid="cit0059" ref-type="bibr">59</xref>], though it was not among the significantly enriched or depleted taxa in our LEfSe analysis, likely due to limitations of 16S rRNA V3–V4 sequencing in resolving this fastidious anaerobe or the relatively mild periodontal disease in our participants. Periodontal severity did not show significant associations with microbial composition, likely due to limited sample size and inclusion of controls with periodontitis (31%), which attenuated group differences [<xref rid="cit0057" ref-type="bibr">57</xref>]. Moreover, statins may have contributed to the depletion of anaerobic taxa such as <italic toggle="yes">Porphyromonas</italic>, though we cannot isolate this effect from other therapies or the disease state itself. BOP interpretation in MI patients also requires caution, as antiplatelet and anticoagulant therapies may increase gingival bleeding propensity independent of the underlying inflammatory state.</p><p>The salivary metabolome showed elevated L-2-Aminoadipic acid (2-AAA), a metabolite linked to diabetes and coronary heart disease risk, and depleted gamma-L-Glutamyl-L-cysteine (<italic toggle="yes">γ</italic>-GC), a glutathione precursor [<xref rid="cit0060" ref-type="bibr">60</xref>,<xref rid="cit0061" ref-type="bibr">61</xref>], suggesting redox imbalance. A four-metabolite panel (2-AAA elevated; thromboxane B2, 4-oxo-2-nonenal, arginyl-glutamate depleted) demonstrated high discriminatory performance (AUC 0.92–0.94) [<xref rid="cit0062" ref-type="bibr">62</xref>,<xref rid="cit0063" ref-type="bibr">63</xref>]. The detection of ticagrelor in saliva confirms medication adherence in MI patients but may also independently influence the metabolomic signature. Thromboxane B2 depletion in saliva is notable, as it is typically elevated systemically in CVD [<xref rid="cit0064" ref-type="bibr">64</xref>,<xref rid="cit0065" ref-type="bibr">65</xref>], suggesting compartment-specific metabolic shifts. Though salivary thromboxane B2 may not directly mirror systemic levels, paired plasma–saliva studies are needed to resolve this. However, clinical translation of this panel requires external validation, medication-effect characterisation, and pre-analytical standardisation [<xref rid="cit0027" ref-type="bibr">27</xref>], and benchmarking against established tools such as troponin; the most plausible application is as a non-invasive screening tool in low-resource or pre-hospital settings, pending prospective evaluation.</p><p>Pathway analysis identified ferroptosis and arginine/proline metabolism as altered in saliva. The metabolites linked to ferroptosis (<xref rid="t0002" ref-type="table">Table 2</xref>), arachidonic acid, adrenic acid, and <italic toggle="yes">γ</italic>-GC, are implicated in lipid peroxidation and glutathione metabolism, central processes in ferroptotic cell death, a known driver of ischaemia–reperfusion injury in cardiomyocytes [<xref rid="cit0066" ref-type="bibr">66–68</xref>]. In the arginine and proline metabolism pathway, L-proline, spermine, and S-adenosylmethionine were altered, suggesting disturbances in NO bioavailability and polyamine metabolism, with arginine metabolism disturbance contributing to endothelial dysfunction [<xref rid="cit0069" ref-type="bibr">69–71</xref>]. Salivary metabolites originate from both host systemic circulation and local oral microbial activity; thus, these discriminant metabolites likely reflect systemic metabolic shifts in MI that are detectable in saliva. While <italic toggle="yes">P</italic>. gingivalis was depleted in our cohort, this organism has been implicated in ferroptosis-related pathways through its effects on iron metabolism, oxidative stress, and lipid peroxidation; our study did not investigate this mechanism specifically, and its depletion, possibly related to statin use, precludes direct inference. Future studies combining metagenomic and functional analyses are needed to explore the interplay between periodontal pathogens and ferroptotic pathways in MI.</p><p>The pharmacological management of MI patients warrants careful consideration when interpreting our metabolomic findings. All patients received loading doses of aspirin and ticagrelor, and statin therapy was initiated upon admission. Statins modulate 2-AAA metabolism and reduce 4-oxo-2-nonenal through pleiotropic anti-inflammatory and antioxidant effects [<xref rid="cit0066" ref-type="bibr">66</xref>]; they inhibit the mevalonate pathway, potentially affecting 2-AAA production, and upregulate antioxidant defence systems, lowering 4-oxo-2-nonenal [<xref rid="cit0067" ref-type="bibr">67</xref>]. Thus, some metabolite differences may reflect acute medication effects rather than disease pathophysiology. Similarly, aspirin irreversibly inhibits cyclooxygenase-1, reducing thromboxane B2 [<xref rid="cit0068" ref-type="bibr">68</xref>], which may partially explain its depletion in saliva despite typical systemic elevation in CVD. This underscores the importance of considering medication history in metabolomic studies; future studies should include medication-naïve patients or carefully control for medication status to disentangle disease-related from treatment-related metabolic signatures.</p><p>Despite these significant findings, this study has several limitations. (i) The modest sample size (<italic toggle="yes">n</italic> = 35/group) limits statistical power, particularly for correlation analyses, and the metabolite panel requires validation in larger cohorts. (ii) Although we performed a comprehensive periodontal examination, the relatively mild periodontal disease burden in our cohort (mostly mild to moderate periodontitis, with only one severe case per group) may have limited our ability to detect associations between periodontal severity and microbial composition. The lack of significant correlation between periodontal parameters and microbial taxa suggests that the observed oral dysbiosis in MI patients is not simply a reflection of periodontal disease severity but may be influenced by systemic factors related to MI itself. (iii) 16S rRNA (V3–V4) sequencing lacks species-level resolution and provides only relative abundance data, as demonstrated by Castillo et al. [<xref rid="cit0072" ref-type="bibr">72</xref>]; targeted qPCR offers superior sensitivity for fastidious anaerobes, and future studies should employ qPCR, full-length 16S sequencing, or shotgun metagenomics for higher taxonomic and functional resolution. (iv) The cross-sectional and single-centre designs preclude causal inference and limit generalisability. (v) The only significant microbiota–metabolite correlation was a positive association between <italic toggle="yes">Streptococcus</italic> and 2-AAA; however, genus-level resolution precludes attribution to a specific species or mechanistic inference. (vi) Potential confounders such as diet, oral hygiene, and socioeconomic status were not fully accounted for. (vii) While LEfSe was used as the primary method for differential abundance analysis, complementary approaches such as DESeq2 should be applied in future studies with larger cohorts to further validate the microbial signatures identified in this study.</p></sec><sec sec-type="conclusions" disp-level="1" id="s0009"><title>Conclusion</title><p>In conclusion, the present study demonstrates that myocardial infarction is associated with distinct alterations in oral microbial composition and salivary metabolomic profiles. The four-metabolite panel (L-2-aminoadipic acid elevated; thromboxane B2, 4-oxo-2-nonenal, and arginyl-glutamate reduced) distinguished MI patients from controls with good accuracy, suggesting that saliva may serve as a potential non-invasive source of metabolite-based biomarkers. Altered pathways, including ferroptosis and arginine/proline metabolism, represent candidate mechanisms for further investigation, though causality remains to be established. These findings provide a foundation for future prospective studies of the oral–cardiac axis and underscore the need for external validation in larger, independent cohorts with standardised pre-analytical protocols.</p></sec></body><back><ack><title>Acknowledgements</title><p>The authors would like to thank the General Hospital of the People's Liberation Army, Xizang Military, Lhasa, China, for its contribution and support. The authors would also like to express their sincere thanks to the participants who provided saliva samples voluntarily.</p><p>
+All authors have read and agreed to the published version of the manuscript.</p></ack><sec sec-type="COI-statement" disp-level="1" id="s0010"><title>Disclosure statement</title><p>The authors declare that the research was conducted without any commercial or financial relationships that could be construed as a potential conflict of interest.</p></sec><sec sec-type="data-availability" disp-level="1" id="s0011"><title>Data availability statement</title><p>The 16S rRNA gene sequencing raw data have been submitted to NCBI and can be found at: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/bioproject/1359138">http://www.ncbi.nlm.nih.gov/bioproject/1359138</uri>.</p></sec><sec disp-level="1" id="s0012"><title>Ethics approval</title><p>Northwest Minzu University Medical Ethics Committee (Approval No. XBMZ-YX-20230262). All procedures followed the Declaration of Helsinki. Written informed consent was obtained from all participants.</p></sec><ref-list><title>References</title><ref id="cit0001"><label>[1]</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Shao</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tian</surname>
+<given-names>J</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<part-title>Coronary artery disease: from mechanism to clinical practice</part-title> In: <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Wang</surname>
+<suffix>M.</suffix>
+</string-name>
+</person-group>, editor. <source>Coronary Artery Disease: Therapeutics and Drug Discovery. Advances in Experimental Medicine and Biology</source> (<volume>vol 1177</volume>). <publisher-loc>Singapore</publisher-loc>: <publisher-name>Springer</publisher-name>; <year>2020</year>. pp. <fpage>1</fpage>–<lpage>36.</lpage> doi: <pub-id pub-id-type="doi">10.1007/978-981-15-2517-9_1</pub-id>
+<pub-id pub-id-type="pmid">32246442</pub-id></mixed-citation></ref><ref id="cit0002"><label>[2]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Irfan</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bacha</surname>
+<given-names>AS</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Host–Microbiota metabolic interactions in atherosclerosis: oral, gut, and blood perspectives</article-title>. <source>Probiotics Antimicrob Proteins</source>. <year>2026</year>;<fpage>1</fpage>–<lpage>8</lpage>. doi: <pub-id pub-id-type="doi">10.1007/s12602-026-11054-2</pub-id>
+<pub-id pub-id-type="pmid">42154390</pub-id></mixed-citation></ref><ref id="cit0003"><label>[3]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Joseph</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leong</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKee</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Reducing the global burden of cardiovascular disease, part 1: the epidemiology and risk factors</article-title>. <source>Circ Res</source>. <year>2017</year>;<volume>121</volume>(<issue>6</issue>):<fpage>677</fpage>–<lpage>694</lpage>. doi: <pub-id pub-id-type="doi">10.1161/CIRCRESAHA.117.308903</pub-id>
+<pub-id pub-id-type="pmid">28860318</pub-id></mixed-citation></ref><ref id="cit0004"><label>[4]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zaheen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pender</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dang</surname>
+<given-names>QM</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Myocardial infarction in the young: aetiology, emerging risk factors, and the role of novel biomarkers</article-title>. <source>J Cardiovasc Dev Dis</source>. <year>2025</year>;<volume>12</volume>(<issue>4</issue>):<fpage>148</fpage>. doi: <pub-id pub-id-type="doi">10.3390/jcdd12040148</pub-id>
+<pub-id pub-id-type="pmcid">PMC12028068</pub-id><pub-id pub-id-type="pmid">40278206</pub-id></mixed-citation></ref><ref id="cit0005"><label>[5]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gallucci</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turazza</surname>
+<given-names>FM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Inno</surname>
+<given-names>A</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Atherosclerosis and the bidirectional relationship between cancer and cardiovascular disease: from bench to bedside-part 1</article-title>. <source>Int J Mol Sci</source>. <year>2024</year>;<volume>25</volume>(<issue>8</issue>):<fpage>4232</fpage>. doi: <pub-id pub-id-type="doi">10.3390/ijms25084232</pub-id>
+<pub-id pub-id-type="pmcid">PMC11049833</pub-id><pub-id pub-id-type="pmid">38673815</pub-id></mixed-citation></ref><ref id="cit0006"><label>[6]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Madaudo</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coppola</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parlati</surname>
+<given-names>AL</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Discovering inflammation in atherosclerosis: insights from pathogenic pathways to clinical practice</article-title>. <source>Int J Mol Sci</source>. <year>2024</year>;<volume>25</volume>(<issue>11</issue>):<fpage>6016</fpage>. doi: <pub-id pub-id-type="doi">10.3390/ijms25116016</pub-id>
+<pub-id pub-id-type="pmcid">PMC11173271</pub-id><pub-id pub-id-type="pmid">38892201</pub-id></mixed-citation></ref><ref id="cit0007"><label>[7]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Willis</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gabaldón</surname>
+<given-names>T</given-names>
+</string-name>
+</person-group>. <article-title>The human oral microbiome in health and disease: from sequences to ecosystems</article-title>. <source>Microorganisms</source>. <year>2020</year>;<volume>8</volume>(<issue>2</issue>):<fpage>308</fpage>. doi: <pub-id pub-id-type="doi">10.3390/microorganisms8020308</pub-id>
+<pub-id pub-id-type="pmcid">PMC7074908</pub-id><pub-id pub-id-type="pmid">32102216</pub-id></mixed-citation></ref><ref id="cit0008"><label>[8]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Irfan</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Integrated oral microbiome and metabolome analysis unveils key biomarkers and functional pathway alterations in patients with acute myocardial infarction</article-title>. <source>Front Cell Infect Microbiol</source>. <year>2025</year>;<volume>15</volume>:<elocation-id>1607845</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fcimb.2025.1607845</pub-id>
+<pub-id pub-id-type="pmcid">PMC12350251</pub-id><pub-id pub-id-type="pmid">40822584</pub-id></mixed-citation></ref><ref id="cit0009"><label>[9]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Maier</surname>
+<given-names>T</given-names>
+</string-name>
+</person-group>. <article-title>Oral microbiome in health and disease: maintaining a healthy, balanced ecosystem and reversing dysbiosis</article-title>. <source>Microorganisms</source>. <year>2023</year>;<volume>11</volume>(<issue>6</issue>):<fpage>1453</fpage>. doi: <pub-id pub-id-type="doi">10.3390/microorganisms11061453</pub-id>
+<pub-id pub-id-type="pmcid">PMC10304820</pub-id><pub-id pub-id-type="pmid">37374955</pub-id></mixed-citation></ref><ref id="cit0010"><label>[10]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lei</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>J</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Distinct blood and oral microbiome profiles reveal altered microbial composition and functional pathways in myocardial infarction patients</article-title>. <source>Front Cell Infect Microbiol</source>. <year>2025</year>;<volume>15</volume>:<elocation-id>1506382</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fcimb.2025.1506382</pub-id>
+<pub-id pub-id-type="pmcid">PMC12034738</pub-id><pub-id pub-id-type="pmid">40297611</pub-id></mixed-citation></ref><ref id="cit0011"><label>[11]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lei</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Assessing oral and toothbrush microbial profiles among high-altitude individuals with and without periodontal disease: a case-control study</article-title>. <source>BMC Oral Health</source>. <year>2024</year>;<volume>24</volume>(<issue>1</issue>):<fpage>993</fpage>. doi: <pub-id pub-id-type="doi">10.3389/fcimb.2025.1506382</pub-id>
+<pub-id pub-id-type="pmcid">PMC11344349</pub-id><pub-id pub-id-type="pmid">39182077</pub-id></mixed-citation></ref><ref id="cit0012"><label>[12]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>
+<given-names>P</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Insights into the blood, gut, and oral microbiomes in Chinese patients with myocardial infarction: a case-control study</article-title>. <source>BMC Microbiol</source>. <year>2025</year>;<volume>25</volume>(<issue>1</issue>):<fpage>226</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s12866-025-03878-9</pub-id>
+<pub-id pub-id-type="pmcid">PMC12008866</pub-id><pub-id pub-id-type="pmid">40253360</pub-id></mixed-citation></ref><ref id="cit0013"><label>[13]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sanz</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marco del Castillo</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jepsen</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Periodontitis and cardiovascular diseases: consensus report</article-title>. <source>J Clin Periodontol</source>. <year>2020</year>;<volume>47</volume>(<issue>3</issue>):<fpage>268</fpage>–<lpage>288</lpage>. doi: <pub-id pub-id-type="doi">10.1111/jcpe.13189</pub-id>
+<pub-id pub-id-type="pmcid">PMC7027895</pub-id><pub-id pub-id-type="pmid">32011025</pub-id></mixed-citation></ref><ref id="cit0014"><label>[14]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rai</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Agrawal</surname>
+<given-names>DK</given-names>
+</string-name>
+</person-group>. <article-title>The role of damage-and pathogen-associated molecular patterns in inflammation-mediated vulnerability of atherosclerotic plaques</article-title>. <source>Can J Physiol Pharmacol</source>. <year>2017</year>;<volume>95</volume>(<issue>10</issue>):<fpage>1245</fpage>–<lpage>1253</lpage>. doi: <pub-id pub-id-type="doi">10.1139/cjpp-2016-0664</pub-id>
+<pub-id pub-id-type="pmid">28746820</pub-id></mixed-citation></ref><ref id="cit0015"><label>[15]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>L</given-names>
+</string-name>
+</person-group>. <article-title>PAMPs and DAMPs as the bridge between periodontitis and atherosclerosis: the potential therapeutic targets</article-title>. <source>Front Cell Dev Biol</source>. <year>2022</year>;<volume>10</volume>:<elocation-id>856118</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fcell.2022.856118</pub-id>
+<pub-id pub-id-type="pmcid">PMC8915442</pub-id><pub-id pub-id-type="pmid">35281098</pub-id></mixed-citation></ref><ref id="cit0016"><label>[16]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Erridge</surname>
+<given-names>C</given-names>
+</string-name>
+</person-group>. <article-title>The roles of pathogen-associated molecular patterns in atherosclerosis</article-title>. <source>Trends Cardiovasc Med</source>. <year>2008</year>;<volume>18</volume>(<issue>2</issue>):<fpage>52</fpage>–<lpage>56</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.tcm.2007.12.003</pub-id>
+<pub-id pub-id-type="pmid">18308195</pub-id></mixed-citation></ref><ref id="cit0017"><label>[17]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hernández-Ruiz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amezcua-Guerra</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>López-Vidal</surname>
+<given-names>Y</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Comparative characterization of inflammatory profile and oral microbiome according to an inflammation-based risk score in ST-segment elevation myocardial infarction</article-title>. <source>Front Cell Infect Microbiol</source>. <year>2023</year>;<volume>13</volume>:<elocation-id>1095380</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fcimb.2023.1095380</pub-id>
+<pub-id pub-id-type="pmcid">PMC9968971</pub-id><pub-id pub-id-type="pmid">36860987</pub-id></mixed-citation></ref><ref id="cit0018"><label>[18]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hernández-Ruiz</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Escalona Montaño</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amezcua-Guerra</surname>
+<given-names>LM</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Potential association of the oral microbiome with trimethylamine N‐Oxide quantification in Mexican patients with myocardial infarction</article-title>. <source>Mediators Inflamm</source>. <year>2024</year>;<volume>2024</volume>(<issue>1</issue>):<elocation-id>3985731</elocation-id>. doi: <pub-id pub-id-type="doi">10.1155/2024/3985731</pub-id>
+<pub-id pub-id-type="pmcid">PMC10898950</pub-id><pub-id pub-id-type="pmid">38415052</pub-id></mixed-citation></ref><ref id="cit0019"><label>[19]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Qian</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ho</surname>
+<given-names>JW</given-names>
+</string-name>
+</person-group>. <article-title>Challenges and emerging systems biology approaches to discover how the human gut microbiome impacts host physiology</article-title>. <source>Biophys Rev</source>. <year>2020</year>;<volume>12</volume>(<issue>4</issue>):<fpage>851</fpage>–<lpage>863</lpage>. doi: <pub-id pub-id-type="doi">10.1007/s12551-020-00724-2</pub-id>
+<pub-id pub-id-type="pmcid">PMC7429608</pub-id><pub-id pub-id-type="pmid">32638331</pub-id></mixed-citation></ref><ref id="cit0020"><label>[20]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>SY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Han</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>JY</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Advancing gut microbiome research: the shift from metagenomics to multi-omics and future perspectives</article-title>. <source>J Microbiol Biotechnol</source>. <year>2025</year>;<volume>35</volume>:<elocation-id>e2412001</elocation-id>. doi: <pub-id pub-id-type="doi">10.4014/jmb.2412.12001</pub-id>
+<pub-id pub-id-type="pmcid">PMC12010094</pub-id><pub-id pub-id-type="pmid">40223273</pub-id></mixed-citation></ref><ref id="cit0021"><label>[21]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ahmad</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moussa</surname>
+<given-names>DG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siqueira</surname>
+<given-names>WL</given-names>
+</string-name>
+</person-group>. <article-title>Metabolomics for dental caries diagnosis: past, present, and future</article-title>. <source>MSRv</source>. <year>2025</year>;<volume>44</volume>(<issue>3</issue>):<fpage>454</fpage>–<lpage>490</lpage>. doi: <pub-id pub-id-type="doi">10.1002/mas.21896</pub-id>
+<pub-id pub-id-type="pmid">38940512</pub-id></mixed-citation></ref><ref id="cit0022"><label>[22]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Matsuoka</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soria</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pires</surname>
+<given-names>JR</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Natural and induced immune responses in the oral cavity and saliva</article-title>. <source>BMC Immunol</source>. <year>2025</year>;<volume>26</volume>(<issue>1</issue>):<fpage>34</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s12865-025-00713-8</pub-id>
+<pub-id pub-id-type="pmcid">PMC12007159</pub-id><pub-id pub-id-type="pmid">40251519</pub-id></mixed-citation></ref><ref id="cit0023"><label>[23]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>González Agurto</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olivares</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Canedo-Marroquín</surname>
+<given-names>G</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>The intersection of the oral microbiome and salivary metabolites in head and neck cancer: from diagnosis to treatment</article-title>. <source>Cancers</source>. <year>2024</year>;<volume>16</volume>(<issue>20</issue>):<fpage>3545</fpage>. doi: <pub-id pub-id-type="doi">10.3390/cancers16203545</pub-id>
+<pub-id pub-id-type="pmcid">PMC11506592</pub-id><pub-id pub-id-type="pmid">39456639</pub-id></mixed-citation></ref><ref id="cit0024"><label>[24]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hazare</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhagwat</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Diverse origins of fibrinolytic enzymes: a comprehensive review</article-title>. <source>Heliyon</source>. <year>2024</year>;<volume>10</volume>(<issue>5</issue>):<fpage>2405</fpage>–<lpage>8440</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.heliyon.2024.e26668</pub-id>
+<pub-id pub-id-type="pmcid">PMC10907686</pub-id><pub-id pub-id-type="pmid">38434287</pub-id></mixed-citation></ref><ref id="cit0025"><label>[25]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ioannou</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katsoulieris</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Afratis</surname>
+<given-names>NA</given-names>
+</string-name>
+</person-group>. <article-title>Matrix dynamics and microbiome crosstalk: matrix metalloproteinases as key players in disease and therapy</article-title>. <source>Int J Mol Sci</source>. <year>2025</year>;<volume>26</volume>(<issue>8</issue>):<fpage>3621</fpage>. doi: <pub-id pub-id-type="doi">10.3390/ijms26083621</pub-id>
+<pub-id pub-id-type="pmcid">PMC12027064</pub-id><pub-id pub-id-type="pmid">40332093</pub-id></mixed-citation></ref><ref id="cit0026"><label>[26]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Groschl</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rauh</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dorr</surname>
+<given-names>HG</given-names>
+</string-name>
+</person-group>. <article-title>Circadian rhythm of salivary cortisol, 17α-hydroxyprogesterone, and progesterone in healthy children</article-title>. <source>Clin Chem</source>. <year>2003</year>;<volume>49</volume>(<issue>10</issue>):<fpage>1688</fpage>–<lpage>1691</lpage>. doi: <pub-id pub-id-type="doi">10.1373/49.10.1688</pub-id>
+<pub-id pub-id-type="pmid">14500602</pub-id></mixed-citation></ref><ref id="cit0027"><label>[27]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hernandes</surname>
+<given-names>VV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barbas</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dudzik</surname>
+<given-names>D</given-names>
+</string-name>
+</person-group>. <article-title>A review of blood sample handling and pre‐processing for metabolomics studies</article-title>. <source>Electrophoresis</source>. <year>2017</year>;<volume>38</volume>(<issue>18</issue>):<fpage>2232</fpage>–<lpage>2241</lpage>. doi: <pub-id pub-id-type="doi">10.1002/elps.201700086</pub-id>
+<pub-id pub-id-type="pmid">28543881</pub-id></mixed-citation></ref><ref id="cit0028"><label>[28]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Caradonna</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abate</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schiano</surname>
+<given-names>E</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Trimethylamine-N-oxide (TMAO) as a rising-star metabolite: implications for human health</article-title>. <source>Metabolites</source>. <year>2025</year>;<volume>15</volume>(<issue>4</issue>):<fpage>220</fpage>. doi: <pub-id pub-id-type="doi">10.3390/metabo15040220</pub-id>
+<pub-id pub-id-type="pmcid">PMC12029716</pub-id><pub-id pub-id-type="pmid">40278349</pub-id></mixed-citation></ref><ref id="cit0029"><label>[29]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Heinrich-Sanchez</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vital</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group>. <article-title>Trimethylamine-N-oxide formation, the bacterial taxa involved, and intervention strategies to reduce its concentration in the human body</article-title>. <source>Ann Med</source>. <year>2025</year>;<volume>57</volume>(<issue>1</issue>):<elocation-id>2525403</elocation-id>. doi: <pub-id pub-id-type="doi">10.1080/07853890.2025.2525403</pub-id>
+<pub-id pub-id-type="pmcid">PMC12224733</pub-id><pub-id pub-id-type="pmid">40598778</pub-id></mixed-citation></ref><ref id="cit0030"><label>[30]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaplan</surname>
+<given-names>RC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burk</surname>
+<given-names>RD</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>The oral microbiota, microbial metabolites, and immuno-inflammatory mechanisms in cardiovascular disease</article-title>. <source>Int J Mol Sci</source>. <year>2024</year>;<volume>25</volume>(<issue>22</issue>):<fpage>12337</fpage>. doi: <pub-id pub-id-type="doi">10.3390/ijms252212337</pub-id>
+<pub-id pub-id-type="pmcid">PMC11594421</pub-id><pub-id pub-id-type="pmid">39596404</pub-id></mixed-citation></ref><ref id="cit0031"><label>[31]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stražar</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mohamed</surname>
+<given-names>AM</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Gut microbiome and metabolome profiling in the framingham heart study reveals cholesterol-metabolizing bacteria</article-title>. <source>Cell</source>. <year>2024</year>;<volume>187</volume>(<issue>8</issue>):<fpage>1834</fpage>–<lpage>1852</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.cell.2024.03.014</pub-id>
+<pub-id pub-id-type="pmcid">PMC11071153</pub-id><pub-id pub-id-type="pmid">38569543</pub-id></mixed-citation></ref><ref id="cit0032"><label>[32]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>McLaren</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Alencar</surname>
+<given-names>JN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aslanger</surname>
+<given-names>EK</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>From ST-segment elevation MI to occlusion MI: the new paradigm shift in acute myocardial infarction</article-title>. <source>JACC: Advances</source>. <year>2024</year>;<volume>3</volume>(<issue>11</issue>):<elocation-id>101314</elocation-id>. doi: <pub-id pub-id-type="doi">10.1016/j.jacadv.2024.101314</pub-id>
+<pub-id pub-id-type="pmcid">PMC11492056</pub-id><pub-id pub-id-type="pmid">39435181</pub-id></mixed-citation></ref><ref id="cit0033"><label>[33]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Surma</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lip</surname>
+<given-names>GY</given-names>
+</string-name>
+</person-group>. <article-title>Periodontitis and atrial fibrillation</article-title>. <source>Eur J Prev Cardiol</source>. <year>2025</year>;<elocation-id>zwaf626</elocation-id>. doi: <pub-id pub-id-type="doi">10.1093/eurjpc/zwaf626</pub-id>
+<pub-id pub-id-type="pmid">41061679</pub-id></mixed-citation></ref><ref id="cit0034"><label>[34]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Segata</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Izard</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waldron</surname>
+<given-names>L</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Metagenomic biomarker discovery and explanation</article-title>. <source>Genome Biol</source>. <year>2011</year>;<volume>12</volume>(<issue>6</issue>):<elocation-id>R60.</elocation-id>
+<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://genomebiology.com/2011/11/6/R60">http://genomebiology.com/2011/11/6/R60</uri>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/gb-2011-12-6-r60</pub-id><pub-id pub-id-type="pmcid">PMC3218848</pub-id><pub-id pub-id-type="pmid">21702898</pub-id></mixed-citation></ref><ref id="cit0035"><label>[35]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kakakhel</surname>
+<given-names>MA</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Comparison of microbial populations in the blood of patients with myocardial infarction and healthy individuals</article-title>. <source>Front Microbiol</source>. <year>2022</year>;<volume>13</volume>:<elocation-id>845038</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fmicb.2022.845038</pub-id>
+<pub-id pub-id-type="pmcid">PMC9176212</pub-id><pub-id pub-id-type="pmid">35694288</pub-id></mixed-citation></ref><ref id="cit0036"><label>[36]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panaiotov</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Attia</surname>
+<given-names>KA</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Integrated analysis of blood microbiome and metabolites reveals key biomarkers and functional pathways in myocardial infarction</article-title>. <source>J Transl Med</source>. <year>2025</year>;<volume>23</volume>(<issue>1</issue>):<fpage>797</fpage>. doi: <pub-id pub-id-type="doi">10.1186/s12967-025-06165-3</pub-id>
+<pub-id pub-id-type="pmcid">PMC12269162</pub-id><pub-id pub-id-type="pmid">40671045</pub-id></mixed-citation></ref><ref id="cit0037"><label>[37]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Usman</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Analysis of the blood bacterial composition of patients with acute coronary syndrome and chronic coronary syndrome</article-title>. <source>Front Cell Infect Microbiol</source>. <year>2022</year>;<volume>12</volume>:<elocation-id>943808</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fcimb.2022.943808</pub-id>
+<pub-id pub-id-type="pmcid">PMC9577097</pub-id><pub-id pub-id-type="pmid">36268223</pub-id></mixed-citation></ref><ref id="cit0038"><label>[38]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>YL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>BY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feng</surname>
+<given-names>ZH</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Roles of oral and gut microbiota in acute myocardial infarction</article-title>. <source>J Adv Res</source>. <year>2025</year>;<volume>74</volume>:<fpage>319</fpage>–<lpage>332</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.jare.2024.10.009</pub-id>
+<pub-id pub-id-type="pmcid">PMC12302727</pub-id><pub-id pub-id-type="pmid">39447641</pub-id></mixed-citation></ref><ref id="cit0039"><label>[39]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gilbert</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blaser</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caporaso</surname>
+<given-names>JG</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Current understanding of the human microbiome</article-title>. <source>Nat Med</source>. <year>2018</year>;<volume>24</volume>(<issue>4</issue>):<fpage>392</fpage>–<lpage>400</lpage>. doi: <pub-id pub-id-type="doi">10.1038/nm.4517</pub-id>
+<pub-id pub-id-type="pmcid">PMC7043356</pub-id><pub-id pub-id-type="pmid">29634682</pub-id></mixed-citation></ref><ref id="cit0040"><label>[40]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Falony</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joossens</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vieira-Silva</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Population-level analysis of gut microbiome variation</article-title>. <source>Sci</source>. <year>2016</year>;<volume>352</volume>(<issue>6285</issue>):<fpage>560</fpage>–<lpage>564</lpage>. doi: <pub-id pub-id-type="doi">10.1126/science.aad3503</pub-id>
+<pub-id pub-id-type="pmid">27126039</pub-id></mixed-citation></ref><ref id="cit0041"><label>[41]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Yekani</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dastgir</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fattahi</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Microbiological and molecular aspects of periodontitis pathogenesis: an infection-induced inflammatory condition</article-title>. <source>Front Cell Infect Microbiol</source>. <year>2025</year>;<volume>15</volume>:<elocation-id>1533658</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fcimb.2025.1533658</pub-id>
+<pub-id pub-id-type="pmcid">PMC12095233</pub-id><pub-id pub-id-type="pmid">40406516</pub-id></mixed-citation></ref><ref id="cit0042"><label>[42]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cai</surname>
+<given-names>Z</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Prevotella induces the production of Th17 cells in the colon of mice</article-title>. <source>J Immunol Res</source>. <year>2020</year>;<volume>2020</volume>(<issue>1</issue>):<elocation-id>9607328</elocation-id>. doi: <pub-id pub-id-type="doi">10.1155/2020/9607328</pub-id>
+<pub-id pub-id-type="pmcid">PMC7657696</pub-id><pub-id pub-id-type="pmid">33204736</pub-id></mixed-citation></ref><ref id="cit0043"><label>[43]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Abusleme</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moutsopoulos</surname>
+<given-names>NM</given-names>
+</string-name>
+</person-group>. <article-title>IL‐17: overview and role in oral immunity and microbiome</article-title>. <source>Oral Dis</source>. <year>2017</year>;<volume>23</volume>(<issue>7</issue>):<fpage>854</fpage>–<lpage>865</lpage>. doi: <pub-id pub-id-type="doi">10.1111/odi.12598</pub-id>
+<pub-id pub-id-type="pmcid">PMC5398954</pub-id><pub-id pub-id-type="pmid">27763707</pub-id></mixed-citation></ref><ref id="cit0044"><label>[44]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sidharthan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gopalakrishnan</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kheur</surname>
+<given-names>S</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Assessment of the role of Th17 cells and related biomarkers in periodontitis: a systematic review</article-title>. <source>Arch Oral Biol</source>. <year>2025</year>;<volume>175</volume>:<elocation-id>106272</elocation-id>. doi: <pub-id pub-id-type="doi">10.1016/j.archoralbio.2025.106272</pub-id>
+<pub-id pub-id-type="pmid">40359716</pub-id></mixed-citation></ref><ref id="cit0045"><label>[45]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Larsen</surname>
+<given-names>JM</given-names>
+</string-name>
+</person-group>. <article-title>The immune response to prevotella bacteria in chronic inflammatory disease</article-title>. <source>Immunology</source>. <year>2017</year>;<volume>151</volume>(<issue>4</issue>):<fpage>363</fpage>–<lpage>374</lpage>. doi: <pub-id pub-id-type="doi">10.1111/imm.12760</pub-id>
+<pub-id pub-id-type="pmcid">PMC5506432</pub-id><pub-id pub-id-type="pmid">28542929</pub-id></mixed-citation></ref><ref id="cit0046"><label>[46]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lundberg</surname>
+<given-names>JO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gladwin</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weitzberg</surname>
+<given-names>E</given-names>
+</string-name>
+</person-group>. <article-title>Strategies to increase nitric oxide signalling in cardiovascular disease</article-title>. <source>Nat Rev Drug Discovery</source>. <year>2015</year>;<volume>14</volume>(<issue>9</issue>):<fpage>623</fpage>–<lpage>641</lpage>. doi: <pub-id pub-id-type="doi">10.1038/nrd4623</pub-id>
+<pub-id pub-id-type="pmid">26265312</pub-id></mixed-citation></ref><ref id="cit0047"><label>[47]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Silva-Cunha</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lacchini</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanus-Santos</surname>
+<given-names>JE</given-names>
+</string-name>
+</person-group>. <article-title>Facilitating nitrite-derived S-Nitrosothiol formation in the upper gastrointestinal tract in the therapy of cardiovascular diseases</article-title>. <source>Antioxidants</source>. <year>2024</year>;<volume>13</volume>(<issue>6</issue>):<fpage>691</fpage>. doi: <pub-id pub-id-type="doi">10.3390/antiox13060691</pub-id>
+<pub-id pub-id-type="pmcid">PMC11200996</pub-id><pub-id pub-id-type="pmid">38929130</pub-id></mixed-citation></ref><ref id="cit0048"><label>[48]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Du</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>Z</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Role of oral and gut microbiomes in enterosalivary nitrate metabolism and their effects on systemic disease</article-title>. <source>Front Cell Infect Microbiol</source>. <year>2025</year>;<volume>15</volume>:<elocation-id>1612223</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fcimb.2025.1612223</pub-id>
+<pub-id pub-id-type="pmcid">PMC12267184</pub-id><pub-id pub-id-type="pmid">40677520</pub-id></mixed-citation></ref><ref id="cit0049"><label>[49]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Curia</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pignatelli</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D’Antonio</surname>
+<given-names>DL</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Oral porphyromonas gingivalis and fusobacterium nucleatum abundance in subjects in primary and secondary cardiovascular prevention, with or without heterozygous familial hypercholesterolemia</article-title>. <source>Biomedicines</source>. <year>2022</year>;<volume>10</volume>(<issue>9</issue>):<fpage>2144</fpage>. doi: <pub-id pub-id-type="doi">10.3390/biomedicines10092144</pub-id>
+<pub-id pub-id-type="pmcid">PMC9496065</pub-id><pub-id pub-id-type="pmid">36140246</pub-id></mixed-citation></ref><ref id="cit0050"><label>[50]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Petit</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Batool</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bugueno</surname>
+<given-names>IM</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Contribution of statins towards periodontal treatment: a review</article-title>. <source>Mediators Inflamm</source>. <year>2019</year>;<volume>2019</volume>(<issue>1</issue>):<elocation-id>6367402</elocation-id>. doi: <pub-id pub-id-type="doi">10.1155/2019/6367402</pub-id>
+<pub-id pub-id-type="pmcid">PMC6415285</pub-id><pub-id pub-id-type="pmid">30936777</pub-id></mixed-citation></ref><ref id="cit0051"><label>[51]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Heme competition triggers an increase in the pathogenic potential of porphyromonas gingivalis in porphyromonas gingivalis-candida albicans mixed biofilm</article-title>. <source>Front Microbiol</source>. <year>2020</year>;<volume>11</volume>:<elocation-id>596459</elocation-id>. doi: <pub-id pub-id-type="doi">10.3389/fmicb.2020.596459</pub-id>
+<pub-id pub-id-type="pmcid">PMC7738433</pub-id><pub-id pub-id-type="pmid">33343538</pub-id></mixed-citation></ref><ref id="cit0052"><label>[52]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hajishengallis</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Diaz</surname>
+<given-names>PI</given-names>
+</string-name>
+</person-group>. <article-title>Porphyromonas gingivalis: immune subversion activities and role in periodontal dysbiosis</article-title>. <source>Curr Oral Health Rep</source>. <year>2020</year>;<volume>7</volume>(<issue>1</issue>):<fpage>12</fpage>–<lpage>21</lpage>. doi: <pub-id pub-id-type="doi">10.1007/s40496-020-00249-3</pub-id>
+<pub-id pub-id-type="pmcid">PMC7747940</pub-id><pub-id pub-id-type="pmid">33344104</pub-id></mixed-citation></ref><ref id="cit0053"><label>[53]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Haritha</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jayakumar</surname>
+<given-names>A</given-names>
+</string-name>
+</person-group>. <article-title>Syndromes as they relate to periodontal disease</article-title>. <source>Periodontol 2000</source>. <year>2011</year>;<volume>56</volume>(<issue>1</issue>):<fpage>65</fpage>. doi: <pub-id pub-id-type="doi">10.1111/j.1600-0757.2010.00363.x</pub-id>
+<pub-id pub-id-type="pmid">21501237</pub-id></mixed-citation></ref><ref id="cit0054"><label>[54]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Schenkein</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papapanou</surname>
+<given-names>PN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Genco</surname>
+<given-names>R</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Mechanisms underlying the association between periodontitis and atherosclerotic disease</article-title>. <source>Periodontol 2000</source>. <year>2020</year>;<volume>83</volume>(<issue>1</issue>):<fpage>90</fpage>–<lpage>106</lpage>. doi: <pub-id pub-id-type="doi">10.1111/prd.12304</pub-id>
+<pub-id pub-id-type="pmid">32385879</pub-id></mixed-citation></ref><ref id="cit0055"><label>[55]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gaetti-Jardim</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcelino</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feitosa</surname>
+<given-names>AC</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Quantitative detection of periodontopathic bacteria in atherosclerotic plaques from coronary arteries</article-title>. <source>J Med Microbiol</source>. <year>2009</year>;<volume>58</volume>(<issue>12</issue>):<fpage>1568</fpage>–<lpage>1575</lpage>. doi: <pub-id pub-id-type="doi">10.1099/jmm.0.013383-0</pub-id>
+<pub-id pub-id-type="pmid">19679682</pub-id></mixed-citation></ref><ref id="cit0056"><label>[56]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>de Coo</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cruz</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quintela</surname>
+<given-names>I</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Genome‐wide association study of stage III/IV grade C periodontitis (former aggressive periodontitis) in a spanish population</article-title>. <source>J Clin Periodontol</source>. <year>2021</year>;<volume>48</volume>(<issue>7</issue>):<fpage>896</fpage>–<lpage>906</lpage>. doi: <pub-id pub-id-type="doi">10.1111/jcpe.13460</pub-id>
+<pub-id pub-id-type="pmid">33745150</pub-id></mixed-citation></ref><ref id="cit0057"><label>[57]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kamińska</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aliko</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hellvard</surname>
+<given-names>A</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Effects of statins on multispecies oral biofilm identify simvastatin as a drug candidate targeting porphyromonas gingivalis</article-title>. <source>J Periodontol</source>. <year>2019</year>;<volume>90</volume>(<issue>6</issue>):<fpage>637</fpage>–<lpage>646</lpage>. doi: <pub-id pub-id-type="doi">10.1002/JPER.18-0179</pub-id>
+<pub-id pub-id-type="pmcid">PMC6545270</pub-id><pub-id pub-id-type="pmid">30506795</pub-id></mixed-citation></ref><ref id="cit0058"><label>[58]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Moscoso</surname>
+<given-names>SB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mendoza</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castillo</surname>
+<given-names>DM</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Periodontitis progression during cardiac rehabilitation after acute coronary syndrome: cohort study</article-title>. <source>Oral Dis</source>. <year>2025</year>;<volume>31</volume>(<issue>11</issue>):<fpage>3167</fpage>–<lpage>3178</lpage>. doi: <pub-id pub-id-type="doi">10.1111/odi.15382</pub-id>
+<pub-id pub-id-type="pmid">40364535</pub-id></mixed-citation></ref><ref id="cit0059"><label>[59]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Håheim</surname>
+<given-names>LL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwarze</surname>
+<given-names>PE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thelle</surname>
+<given-names>DS</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Low levels of antibodies for the oral bacterium tannerella forsythia predict cardiovascular disease mortality in men with myocardial infarction: a prospective cohort study</article-title>. <source>Med Hypotheses</source>. <year>2020</year>;<volume>138</volume>:<elocation-id>109575</elocation-id>. doi: <pub-id pub-id-type="doi">10.1016/j.mehy.2020.109575</pub-id>
+<pub-id pub-id-type="pmid">32088522</pub-id></mixed-citation></ref><ref id="cit0060"><label>[60]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jang</surname>
+<given-names>HB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>WH</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>2-Aminoadipic acid (2-AAA) as a potential biomarker for insulin resistance in childhood obesity</article-title>. <source>Sci Rep</source>. <year>2019</year>;<volume>9</volume>(<issue>1</issue>):<elocation-id>13610</elocation-id>. doi: <pub-id pub-id-type="doi">10.1038/s41598-019-49578-z</pub-id>
+<pub-id pub-id-type="pmcid">PMC6754510</pub-id><pub-id pub-id-type="pmid">31541119</pub-id></mixed-citation></ref><ref id="cit0061"><label>[61]</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hubert</surname>
+<given-names>M.</given-names>
+</string-name>
+</person-group> Investigating the Effects of 2-Aminoadipic Acid on Beta-Cell and Human Islet Function. <year>2025.</year> doi: <pub-id pub-id-type="doi">10.7939/r3-x1e6-qx71</pub-id>
+</mixed-citation></ref><ref id="cit0062"><label>[62]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Church</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franks</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Medara</surname>
+<given-names>N</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Impact of oral hygiene practices in reducing cardiometabolic risk, incidence, and mortality: a systematic review</article-title>. <source>Int J Environ Res Public Health</source>. <year>2024</year>;<volume>21</volume>(<issue>10</issue>):<fpage>1319</fpage>. doi: <pub-id pub-id-type="doi">10.3390/ijerph21101319</pub-id>
+<pub-id pub-id-type="pmcid">PMC11508105</pub-id><pub-id pub-id-type="pmid">39457293</pub-id></mixed-citation></ref><ref id="cit0063"><label>[63]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Dame</surname>
+<given-names>ZT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aziat</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mandal</surname>
+<given-names>R</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>The human saliva metabolome</article-title>. <source>Metabolomics</source>. <year>2015</year>;<volume>11</volume>(<issue>6</issue>):<fpage>1864</fpage>–<lpage>1883</lpage>. doi: <pub-id pub-id-type="doi">10.1007/s11306-015-0840-5</pub-id>
+</mixed-citation></ref><ref id="cit0064"><label>[64]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rade</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kronsberg</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kickler</surname>
+<given-names>TS</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Association of systemic thromboxane generation with risk of developing heart failure</article-title>. <source>J Am Coll Cardiol</source>. <year>2025</year>;<volume>85</volume>(<issue>1</issue>):<fpage>58</fpage>–<lpage>70</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.jacc.2024.09.010</pub-id>
+<pub-id pub-id-type="pmcid">PMC12231177</pub-id><pub-id pub-id-type="pmid">39779056</pub-id></mixed-citation></ref><ref id="cit0065"><label>[65]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liang</surname>
+<given-names>F</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Association of thromboxane generation with the bleeding events in aspirin users</article-title>. <source>Platelets</source>. <year>2025</year>;<volume>36</volume>(<issue>1</issue>):<elocation-id>2473953</elocation-id>. doi: <pub-id pub-id-type="doi">10.1080/09537104.2025.2473953</pub-id>
+<pub-id pub-id-type="pmid">40113268</pub-id></mixed-citation></ref><ref id="cit0066"><label>[66]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Piatek</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feuerstein</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zach</surname>
+<given-names>V</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Nitric oxide metabolites: associations with cardiovascular biomarkers and clinical parameters in patients with HFpEF</article-title>. <source>ESC heart failure</source>. <year>2022</year>;<volume>9</volume>(<issue>6</issue>):<fpage>3961</fpage>–<lpage>3972</lpage>. doi: <pub-id pub-id-type="doi">10.1002/ehf2.14116</pub-id>
+<pub-id pub-id-type="pmcid">PMC9773705</pub-id><pub-id pub-id-type="pmid">35979962</pub-id></mixed-citation></ref><ref id="cit0067"><label>[67]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Mommersteeg</surname>
+<given-names>PM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schoemaker</surname>
+<given-names>RG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eisel</surname>
+<given-names>UL</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>Nitric oxide dysregulation in patients with heart failure: the association of depressive symptoms with L-arginine, asymmetric dimethylarginine, symmetric dimethylarginine, and isoprostane</article-title>. <source>Biopsychosoc Sci Med</source>. <year>2015</year>;<volume>77</volume>(<issue>3</issue>):<fpage>292</fpage>–<lpage>302</lpage>. doi: <pub-id pub-id-type="doi">10.1097/PSY.0000000000000162</pub-id>
+<pub-id pub-id-type="pmid">25790241</pub-id></mixed-citation></ref><ref id="cit0068"><label>[68]</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Monnier</surname>
+<given-names>VM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nemet</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sell</surname>
+<given-names>DR</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<part-title>Transition metals and other forms of oxidative protein damage in renal disease.</part-title> In: <source>Studies on Renal Disorders 2010 Nov 22</source>. <publisher-loc>Totowa, NJ</publisher-loc>: <publisher-name>Humana Press</publisher-name>. p. <fpage>25</fpage>–<lpage>50</lpage>. doi: <pub-id pub-id-type="doi">10.1007/978-1-60761-857-7_2</pub-id>
+</mixed-citation></ref><ref id="cit0069"><label>[69]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Zheng</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Conrad</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group>. <article-title>Ferroptosis: when metabolism meets cell death</article-title>. <source>Physiol Rev</source>. <year>2025</year>;<volume>105</volume>(<issue>2</issue>):<fpage>651</fpage>–<lpage>706</lpage>. doi: <pub-id pub-id-type="doi">10.1152/physrev.00031.2024</pub-id>
+<pub-id pub-id-type="pmid">39661331</pub-id></mixed-citation></ref><ref id="cit0070"><label>[70]</label><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>W</given-names>
+</string-name>
+</person-group>. Ferroptotic Pathways and Iron Dynamics in Gastrointestinal Inflammation and Wound Healing (Doctoral dissertation). <year>2025</year>. doi: <pub-id pub-id-type="doi">10.7302/25682</pub-id>
+</mixed-citation></ref><ref id="cit0071"><label>[71]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>
+<given-names>Y</given-names>
+</string-name>
+</person-group>. <article-title>Advances in ferroptosis research: a comprehensive review of mechanism exploration, drug development, and disease treatment</article-title>. <source>Pharmaceuticals</source>. <year>2025</year>;<volume>18</volume>(<issue>3</issue>):<fpage>334</fpage>. doi: <pub-id pub-id-type="doi">10.3390/ph18030334</pub-id>
+<pub-id pub-id-type="pmcid">PMC11944624</pub-id><pub-id pub-id-type="pmid">40143112</pub-id></mixed-citation></ref><ref id="cit0072"><label>[72]</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Castillo</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rifkin</surname>
+<given-names>RF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cowan</surname>
+<given-names>DA</given-names>
+</string-name>, <etal>et al.</etal>
+</person-group>
+<article-title>The healthy human blood microbiome: fact or fiction?</article-title>
+<source>Front Cell Infect Microbiol</source>. <year>2019</year>;<volume>9</volume>:<fpage>148</fpage>. doi: <pub-id pub-id-type="doi">10.3389/fcimb.2019.00148</pub-id>
+<pub-id pub-id-type="pmcid">PMC6519389</pub-id><pub-id pub-id-type="pmid">31139578</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

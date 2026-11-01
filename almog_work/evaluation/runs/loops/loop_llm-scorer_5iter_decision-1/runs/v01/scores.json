@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "papers_scored": 6,
+    "cells": {
+      "tp_exact": 299,
+      "fp_exact": 192,
+      "fn_exact": 215,
+      "precision": 0.608961,
+      "recall": 0.581712,
+      "f1": 0.595025
+    },
+    "keys_only": {
+      "tp": 310,
+      "fp": 181,
+      "fn": 204,
+      "precision": 0.631365,
+      "recall": 0.603113,
+      "f1": 0.616915,
+      "value_accuracy_on_matched_keys": 0.964516
+    },
+    "missing_prediction_files": []
+  },
+  "per_paper": [
+    {
+      "paper": "test_paper",
+      "gold_cells": 150,
+      "pred_cells": 129,
+      "missing_prediction_file": false,
+      "cell_precision": 0.697674,
+      "cell_recall": 0.6,
+      "cell_f1": 0.645161,
+      "key_precision": 0.782946,
+      "key_recall": 0.673333,
+      "value_accuracy_on_matched_keys": 0.891089
+    },
+    {
+      "paper": "PMC13651293",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652250",
+      "gold_cells": 44,
+      "pred_cells": 42,
+      "missing_prediction_file": false,
+      "cell_precision": 0.97619,
+      "cell_recall": 0.931818,
+      "cell_f1": 0.953488,
+      "key_precision": 0.97619,
+      "key_recall": 0.931818,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652315",
+      "gold_cells": 130,
+      "pred_cells": 130,
+      "missing_prediction_file": false,
+      "cell_precision": 0.023077,
+      "cell_recall": 0.023077,
+      "cell_f1": 0.023077,
+      "key_precision": 0.023077,
+      "key_recall": 0.023077,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13651901",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 1.0,
+      "cell_recall": 1.0,
+      "cell_f1": 1.0,
+      "key_precision": 1.0,
+      "key_recall": 1.0,
+      "value_accuracy_on_matched_keys": 1.0
+    },
+    {
+      "paper": "PMC13652390",
+      "gold_cells": 30,
+      "pred_cells": 30,
+      "missing_prediction_file": false,
+      "cell_precision": 0.166667,
+      "cell_recall": 0.166667,
+      "cell_f1": 0.166667,
+      "key_precision": 0.166667,
+      "key_recall": 0.166667,
+      "value_accuracy_on_matched_keys": 1.0
+    }
+  ],
+  "error_examples": [
+    {
+      "paper": "PMC13652315",
+      "error_type": "extra_cell",
+      "row_group": "Medication",
+      "row_label": "Any anti-hypertensive (n)",
+      "column_label": "Cyclosporine (n = 45)",
+      "predicted_value": "1.0 ± 0.5"
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "Socioeconomic scorea, n (%)",
+      "row_label": "4",
+      "column_label": "Allergic infants (n = 6,911)",
+      "predicted_value": null
+    },
+    {
+      "paper": "test_paper",
+      "error_type": "missing_cell",
+      "row_group": "",
+      "row_label": "Epidural anesthesia during labora, n (%)",
+      "column_label": "Relative risk",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652390",
+      "error_type": "extra_cell",
+      "row_group": "",
+      "row_label": "Hospitals with WeChat accounts",
+      "column_label": "Total hospitals",
+      "predicted_value": "155 (98.1)"
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Echocardiography",
+      "row_label": "E' lateral (cm/s)",
+      "column_label": "SCHEDULE: Cyclosporine (n = 45)",
+      "predicted_value": null
+    },
+    {
+      "paper": "PMC13652315",
+      "error_type": "missing_cell",
+      "row_group": "Demographics",
+      "row_label": "Heart rate (beats/min)",
+      "column_label": "SCHEDULE: Everolimus (n = 38)",
+      "predicted_value": null
+    }
+  ],
+  "feedback_remaining": 1000000,
+  "evaluations_remaining": 1000000
+}

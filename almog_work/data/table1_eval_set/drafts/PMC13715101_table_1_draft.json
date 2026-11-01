@@ -1,0 +1,389 @@
+{
+  "paper_id": "PMC13715101",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Comparison of baseline characteristics between Fall and Non-Fall group",
+  "columns": [
+    "Characteristics",
+    "Total (N = 209)",
+    "Fall group (n = 50)",
+    "Non-Fall group (n = 159)",
+    "Statistics (t/χ²)",
+    "P-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Sex, n (%)",
+      "row_group": null,
+      "column_label": "Statistics (t/χ²)",
+      "value": "0.231"
+    },
+    {
+      "row_label": "Sex, n (%)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.631"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "90 (43.06%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "23 (46%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "67 (42.14%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "119 (56.94%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "27 (54%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "92 (57.86%)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "70.2 ± 3.9"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "70.9 ± 4.6"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "70.0 ± 3.7"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Statistics (t/χ²)",
+      "value": "1.452"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": "Sex, n (%)",
+      "column_label": "P-value",
+      "value": "0.148"
+    },
+    {
+      "row_label": "Height (cm)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "162.8 ± 8.0"
+    },
+    {
+      "row_label": "Height (cm)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "162.5 ± 8.1"
+    },
+    {
+      "row_label": "Height (cm)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "162.8 ± 8.0"
+    },
+    {
+      "row_label": "Height (cm)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Statistics (t/χ²)",
+      "value": "-0.297"
+    },
+    {
+      "row_label": "Height (cm)",
+      "row_group": "Sex, n (%)",
+      "column_label": "P-value",
+      "value": "0.766"
+    },
+    {
+      "row_label": "Weight (kg)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "63.9 ± 10.3"
+    },
+    {
+      "row_label": "Weight (kg)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "63.1 ± 8.5"
+    },
+    {
+      "row_label": "Weight (kg)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "64.1 ± 10.8"
+    },
+    {
+      "row_label": "Weight (kg)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Statistics (t/χ²)",
+      "value": "-0.597"
+    },
+    {
+      "row_label": "Weight (kg)",
+      "row_group": "Sex, n (%)",
+      "column_label": "P-value",
+      "value": "0.551"
+    },
+    {
+      "row_label": "BMI (kg/m2)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "24.1 ± 3.1"
+    },
+    {
+      "row_label": "BMI (kg/m2)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "23.9 ± 2.7"
+    },
+    {
+      "row_label": "BMI (kg/m2)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "24.1 ± 3.1"
+    },
+    {
+      "row_label": "BMI (kg/m2)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Statistics (t/χ²)",
+      "value": "-0.399"
+    },
+    {
+      "row_label": "BMI (kg/m2)",
+      "row_group": "Sex, n (%)",
+      "column_label": "P-value",
+      "value": "0.690"
+    },
+    {
+      "row_label": "WHR",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "0.89 ± 0.06"
+    },
+    {
+      "row_label": "WHR",
+      "row_group": "Sex, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "0.88 ± 0.06"
+    },
+    {
+      "row_label": "WHR",
+      "row_group": "Sex, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "0.89 ± 0.06"
+    },
+    {
+      "row_label": "WHR",
+      "row_group": "Sex, n (%)",
+      "column_label": "Statistics (t/χ²)",
+      "value": "-0.884"
+    },
+    {
+      "row_label": "WHR",
+      "row_group": "Sex, n (%)",
+      "column_label": "P-value",
+      "value": "0.378"
+    },
+    {
+      "row_label": "IPAQ(MET-min/week)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "2184.3 ± 491.9"
+    },
+    {
+      "row_label": "IPAQ(MET-min/week)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "2071.1 ± 526.5"
+    },
+    {
+      "row_label": "IPAQ(MET-min/week)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "2219.9 ± 476.6"
+    },
+    {
+      "row_label": "IPAQ(MET-min/week)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Statistics (t/χ²)",
+      "value": "-1.877"
+    },
+    {
+      "row_label": "IPAQ(MET-min/week)",
+      "row_group": "Sex, n (%)",
+      "column_label": "P-value",
+      "value": "0.062"
+    },
+    {
+      "row_label": "Living status, n (%)",
+      "row_group": null,
+      "column_label": "Statistics (t/χ²)",
+      "value": "0.001"
+    },
+    {
+      "row_label": "Living status, n (%)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.977"
+    },
+    {
+      "row_label": "Alone",
+      "row_group": "Living status, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "29 (13.88%)"
+    },
+    {
+      "row_label": "Alone",
+      "row_group": "Living status, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "7 (14%)"
+    },
+    {
+      "row_label": "Alone",
+      "row_group": "Living status, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "22 (13.84%)"
+    },
+    {
+      "row_label": "Not alone",
+      "row_group": "Living status, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "180 (86.12%)"
+    },
+    {
+      "row_label": "Not alone",
+      "row_group": "Living status, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "43 (86%)"
+    },
+    {
+      "row_label": "Not alone",
+      "row_group": "Living status, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "137 (86.16%)"
+    },
+    {
+      "row_label": "Smoking history, n (%)",
+      "row_group": null,
+      "column_label": "Statistics (t/χ²)",
+      "value": "—"
+    },
+    {
+      "row_label": "Smoking history, n (%)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "1.000"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Smoking history, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "12 (5.74%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Smoking history, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "3 (6%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Smoking history, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "9 (5.7%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Smoking history, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "197 (94.26%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Smoking history, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "47 (94%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Smoking history, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "150 (94.3%)"
+    },
+    {
+      "row_label": "Drinking history, n (%)",
+      "row_group": null,
+      "column_label": "Statistics (t/χ²)",
+      "value": "—"
+    },
+    {
+      "row_label": "Drinking history, n (%)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.727"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Drinking history, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "11 (5.26%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Drinking history, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "3 (6%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Drinking history, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "8 (5%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Drinking history, n (%)",
+      "column_label": "Total (N = 209)",
+      "value": "198 (94.74%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Drinking history, n (%)",
+      "column_label": "Fall group (n = 50)",
+      "value": "47 (94%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Drinking history, n (%)",
+      "column_label": "Non-Fall group (n = 159)",
+      "value": "151 (95%)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Characteristics</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Total<break /> (<italic toggle=\"yes\">N</italic> = 209)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Fall group<break /> (<italic toggle=\"yes\">n</italic> = 50)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Non-Fall group<break /> (<italic toggle=\"yes\">n</italic> = 159)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Statistics<break /> (t/χ²)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">P</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Sex, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.231</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.631</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Male</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">90 (43.06%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23 (46%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">67 (42.14%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Female</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">119 (56.94%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27 (54%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">92 (57.86%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Age (years)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.2 ± 3.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.9 ± 4.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.0 ± 3.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.452</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.148</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Height (cm)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">162.8 ± 8.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">162.5 ± 8.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">162.8 ± 8.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.297</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.766</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Weight (kg)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">63.9 ± 10.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">63.1 ± 8.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64.1 ± 10.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.597</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.551</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> BMI (kg/m<sup>2</sup>)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24.1 ± 3.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23.9 ± 2.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24.1 ± 3.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.399</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.690</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> WHR</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.89 ± 0.06</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.88 ± 0.06</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.89 ± 0.06</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.884</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.378</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p> IPAQ</p><p>(MET-min/week)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2184.3 ± 491.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2071.1 ± 526.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2219.9 ± 476.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-1.877</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.062</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Living status, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.001</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.977</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Alone</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">29 (13.88%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7 (14%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22 (13.84%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Not alone</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">180 (86.12%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">43 (86%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">137 (86.16%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Smoking history, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">—</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.000</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12 (5.74%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9 (5.7%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">197 (94.26%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">47 (94%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">150 (94.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Drinking history, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">—</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.727</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (5.26%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8 (5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">198 (94.74%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">47 (94%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">151 (95%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr></tbody></table>"
+}

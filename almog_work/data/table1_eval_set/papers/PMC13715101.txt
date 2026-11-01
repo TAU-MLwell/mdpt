@@ -1,0 +1,704 @@
+Introduction
+The global transition toward an aging demographic has intensified public health concerns, particularly regarding the high prevalence of falls. Data from the World Health Organization (WHO) indicates that the population aged 60 and above will likely soar to 2.1 billion by 2050. Falls currently pose a critical threat to geriatric health, affecting approximately 35% of individuals over 65 and up to 50% of those aged 80 + annually. As the world’s second leading cause of accidental injury-related mortality, falls often precipitate a cascade of complications, including fractures, traumatic brain injuries, and diminished functional independence. Beyond physical morbidity, the economic strain is profound, accounting for nearly 37.3 million medical visits and 684,000 deaths every year. Furthermore, the psychological impact—notably the “fear of falling”—often triggers a detrimental cycle of activity restriction and functional decline, escalating the risk of subsequent falls [
+1
+]. Addressing this issue has thus become a cross-sectoral priority for healthcare systems and society at large.
+Accurately screening for fall risk and establishing targeted interventions are fundamental to mitigating fall-related incidents. However, current assessment methodologies are often constrained by limited precision and suboptimal ecological validity. Conventional clinical tools, such as subjective rating scales and basic functional tests, frequently lack the sensitivity to detect subtle motor impairments in community-dwelling seniors; these instruments often suffer from a “ceiling effect,” where individuals achieve satisfactory scores despite harboring latent risks [
+2
+,
+3
+]. While sensor-based gait analysis has improved identification accuracy, its scope remains limited by the specificity of the motor tasks performed [
+4
+]. Most existing paradigms rely on steady-state walking, failing to capture the dynamic stability required in complex, real-world environments [
+5
+]. To bridge this gap, dual-task protocols—which synchronize cognitive interference with postural challenges—have emerged as a more ecologically valid paradigm, effectively simulating the complex, real-world conditions under which falls typically occur [
+6
+]. This paradigm is particularly relevant to fall risk because dual-task walking requires the simultaneous allocation of cognitive and motor resources, thereby directly challenging executive function and attentional control systems. In older adults at an elevated risk of falls, these cognitive and neural networks are frequently impaired. When attentional resources are depleted by concurrent cognitive demands, severe cognitive-motor interference occurs, manifesting as pronounced gait instability. Nevertheless, the integration of these heterogeneous data streams, ranging from categorical functional scores to high-frequency spatiotemporal gait metrics, poses a significant analytical challenge.
+To harvest these multi-source data, machine learning (ML) provides a promising analytical framework for integrating heterogeneous clinical and gait-related data, offering the capacity to uncover latent data patterns. Unlike conventional linear approaches, ML-driven frameworks can model complex, non-linear interactions across diverse parameters, and they may improve screening performance by capturing these intricate, nonlinear relationships among multidimensional risk factors [
+7
+]. However, existing ML-based fall screening models also present distinct limitations. First, their discriminatory performance remains highly inconsistent, with reported classification accuracies varying substantially due to high heterogeneity in study populations and unstandardized assessment protocols [
+8
+]. Second, despite utilizing advanced algorithms, the vast majority of current ML models still rely on a single assessment domain—focusing either exclusively on isolated clinical questionnaires or standard walking metrics—thereby failing to capture the multifactorial nature of falls [
+9
+].
+To address the critical gap of limited multimodal integration approaches in current screening models, this study focuses on community-dwelling older adults, employing a multidimensional and standardized assessment framework to systematically investigate critical fall-related risk factors, including anthropometric parameters, static and dynamic balance, mobility, and muscular strength. Crucially, we also evaluate spatiotemporal gait parameters under dual-task conditions involving cognitive interference and postural perturbations. Using retrospective fall incidents over the past year as the primary outcome, key discriminatory variables were extracted from this multidimensional feature set. By identifying the optimal machine learning algorithm to construct a high-performance classification model, this study aims to empower clinicians with a precision screening tool for early identification and timely intervention. We hypothesized that a comprehensive feature set incorporating physical capacities and dual-task gait metrics would provide highly discriminatory patterns for fall screening, and that machine learning classifiers could successfully leverage these complex interaction dynamics to achieve accurate faller classification. This is instrumental in reducing fall incidence, alleviating the associated healthcare burden, and advancing the overarching goal of healthy aging.
+Materials and methods
+Participants
+A total of 216 older adults were initially recruited for this study. Of these, 7 individuals were excluded due to lower limb joint pain. Consequently, 209 community-dwelling older adults aged 65 years and older (70.2 ± 3.9 years; 162.8 ± 8.0 cm; 63.9 ± 10.3 kg; Table
+1
+) were included in the final analysis, including 119 females and 90 males. Inclusion criteria were: (1) age ≥ 65 years; (2) ability to walk independently without assistive devices; (3) absence of medications that could affect balance (sedatives, hypnotics, antidepressants, and benzodiazepines); and (4) stable health status sufficient to complete balance and cognitive tasks. Exclusion criteria were: (1) visual impairments, trauma, or musculoskeletal disorders affecting balance or mobility; (2) neurological diseases such as Parkinson’s disease, multiple sclerosis, or stroke; (3) cognitive impairment preventing comprehension or completion of tasks; and (4) non-intrinsic falls within the previous year caused by traffic accidents, external violence, or acute illnesses. All participants provided written informed consent after a detailed explanation of the experimental procedures. The study protocol adhered to the Declaration of Helsinki and was approved by the Beijing Sport University Ethics Committee for Exercise Science (Approval No. 2025254 H).
+Protocol
+This study employs a retrospective case-control design to develop a machine learning-based fall risk prediction model for community-dwelling older adults. Participants are categorized into “fallers” and “non-fallers” based on their self-reported fall history over the previous one year. Demographic information—including age, living status, smoking and drinking history, and detailed fall records (frequency, timing, location, and etiology)—is collected. Anthropometric measures are obtained to calculate Body Mass Index (BMI) and Waist-to-Hip Ratio (WHR). Furthermore, physical activity levels were assessed using the International Physical Activity Questionnaire (IPAQ), a previously published instrument for the assessment of habitual physical activity. Total physical activity was calculated and expressed as metabolic equivalent task minutes per week (MET-min/week) according to the published IPAQ scoring protocol [
+10
+]. The experimental protocol integrates a battery of comprehensive functional physical assessments with gait analysis under a dual-task paradigm, characterized by simultaneous postural perturbations and cognitive interference. Specifically, participants perform a battery of functional assessments, including the Berg Balance Scale (BBS), the Short Physical Performance Battery (SPPB), the Star Excursion Balance Test (SEBT), the Eyes-Closed Single-Leg Stance Test (EC-SLST), the Five Times Sit-to-Stand Test (FTSTS), Handgrip Strength (HGS) test, and the Timed Up and Go Test (TUGT). Concurrently, an optical motion capture system is utilized to extract spatiotemporal gait parameters during the dual-task challenges. Specifically, participants were required to navigate a customized walkway featuring unpredictable surface perturbations while concurrently performing a modified Stroop task. This paradigm was designed to induce cognitive-motor interference, enabling a precise evaluation of postural coordination and fall-related balance performance under the combined stress of attentional distraction and environmental instability. To ensure experimental consistency and eliminate potential interference from footwear on plantar proprioception and balance performance, all participants wore standardized shoes (Zulijian Senior Walking Shoes, China), and all assessments are conducted by a trained physical therapist. Following data acquisition, a feature selection process is performed to identify the most discriminative indicators across all functional and gait metrics. These optimized features are subsequently used to train and validate machine learning models aimed at accurately identifying high-risk individuals in community settings.
+Functional physical assessments
+Participants performed a battery of seven functional physical assessments administered by a trained physical therapist. First, the BBS was utilized to provide an overview of postural control, derived from 14 specific items evaluating both static and dynamic stability. Overall physical performance was determined through the SPPB, which specifically incorporates three components: a standing balance test (side-by-side, semi-tandem, and tandem stances), a 4-meter gait speed test, and a repetitive chair stand test (five times) to assess lower-limb power. The SEBT was utilized to assess dynamic balance. Participants maintained a single-leg stance while extending the contralateral limb as far as possible in eight directions: anterior, anteromedial, medial, posteromedial, posterior, posterolateral, lateral, and anterolateral. To mitigate learning effects, participants completed two practice trials per direction, followed by three formal test trials, with the mean reach distance recorded for each. To account for anatomical variations, each reach distance was normalized to the participant’s leg length (mean reach distance / leg length × 100). Furthermore, composite scores for the left and right legs were calculated as the average of the normalized reach distances across all eight directions. The EC-SLST evaluated postural stability under visual deprivation, participants stood on one leg with eyes closed, performing two trials per leg, and the maximum duration was recorded as the longest time they could maintain the stance. The FTSTS assessed lower-limb strength and balance, participants sat on a 43 cm-high armless chair, crossed their arms over the chest, and completed five rapid sit-to-stand cycles, the mean of three trials was recorded. HGS, a key fall-risk factor reflecting overall muscle strength, was measured with a Jamar dynamometer, three consecutive measurements were performed per hand, with a 30-second interval between attempts, and the maximum value was recorded. Finally, the TUGT assessed functional mobility, participants rose from a seated position, walked 3 m back and forth, and returned to the chair, the mean of three trials was recorded.
+Dual-task gait assessment and instrumentation
+By integrating mechanical perturbations with cognitive interference, this protocol effectively simulated the multifactorial complexity of real-world fall scenarios. The gait assessment was performed on a 6.9 m walkway, divided into acceleration (3.0 m), testing (2.4 m), and deceleration (1.5 m) zones. While the acceleration and deceleration segments consisted of rigid wood, the testing zone introduced physical perturbations via an alternating surface configuration: a 0.6 m soft segment, a 1.2 m rigid segment, and a final 0.6 m soft segment. The soft segments were comprised of 20 cm thick polyurethane foam (density: 45D). To ensure the perturbations remained unpredictable, the entire walkway was covered with a black elastic cloth, effectively concealing the transitions between the different support surfaces (Supplementary Figure S1). Participants were instructed to traverse the walkway at their natural gait speed. Participants were required to change into knee-length form-fitting shorts to ensure unobstructed visibility of the anatomical joint markers. To ensure participant safety, two researchers walked alongside at a safe distance, remaining vigilant to provide immediate physical support in the event of a loss of balance or trip.
+Cognitive load was imposed via a modified Stroop task programmed in E-Prime 2.0. Participants were required to verbally identify the ink color of incongruent Chinese characters (“Red,” “Green,” “Blue,” and “Yellow”) presented in a randomized sequence. To maximize executive function challenge, all stimuli were strictly incongruent (e.g., the word “Blue” printed in red ink). The stimuli were displayed in 450-point font on a 100-inch monitor (144 Hz) positioned 1.0 m from the walkway endpoint. Each character appeared for 1000 ms, followed by a 500 ms inter-stimulus interval. Prior to the formal assessment, participants completed a 10-stimulus practice session to ensure task familiarity and minimize learning effects. During the formal assessment, participants performed three trials, starting from the baseline of the walkway upon a verbal command and traversing its entire length while responding to the Stroop stimuli. All trials were video-recorded to verify cognitive response accuracy.
+Lower-limb kinematics were recorded in real-time at 200 Hz using an infrared optical motion capture system (QTM 783, Qualisys AB, Gothenburg, Sweden). To facilitate precise biomechanical modeling, detailed anthropometric measurements—including shod height, shoe length, and joint heights—were collected for each participant. These data were then used to establish individualized models based on the Helen Hayes Marker Set. Marker trajectories were processed in Qualisys Track Manager, exported in C3D format, and analyzed using Visual3D (C-motion Inc., USA). A seven-segment rigid-body model (pelvis, bilateral thighs, shanks, and feet) was constructed for each participant. A fourth-order Butterworth filter was applied for noise reduction. Foot-pelvis kinematics were used to identify gait events (left heel strike, right toe-off, right heel strike, left toe-off) and calculate temporal-spatial parameters using the Metric Compute Temporal Distance pipeline [
+11
+]. To eliminate acceleration and deceleration artifacts, analysis focused on the steady-state walking phase, defined from the 3rd step to 2 steps prior to gait termination. To minimize anthropometric confounding, spatiotemporal parameters were dimensionless normalized using leg length and gravitational acceleration as scaling factors [
+12
+,
+13
+]. The following spatiotemporal parameters were calculated: cycle time, swing time, stance time, step time, step length, stride length, stride width, walking speed, steps per minute, strides per minute, and double limb support time. Additionally, gait variability and asymmetry were quantified using the Coefficient of Variation (CV) and Symmetry Index (SI), respectively [
+14
+]:
+\documentclass[12pt]{minimal}
+                                                  \usepackage{amsmath}
+                                                  \usepackage{wasysym}
+                                                  \usepackage{amsfonts}
+                                                  \usepackage{amssymb}
+                                                  \usepackage{amsbsy}
+                                                  \usepackage{mathrsfs}
+                                                  \usepackage{upgreek}
+                                                  \setlength{\oddsidemargin}{-69pt}
+                                                  \begin{document}$$CV=\left(\frac{Standard\ Deviation}{Mean}\right)\times\:100\%$$\end{document}
+\documentclass[12pt]{minimal}
+                                                  \usepackage{amsmath}
+                                                  \usepackage{wasysym}
+                                                  \usepackage{amsfonts}
+                                                  \usepackage{amssymb}
+                                                  \usepackage{amsbsy}
+                                                  \usepackage{mathrsfs}
+                                                  \usepackage{upgreek}
+                                                  \setlength{\oddsidemargin}{-69pt}
+                                                  \begin{document}$$\:SI=\frac{|{X}_{\mathrm{Left}}-{X}_{\mathrm{Right}}|}{0.5\times\:({X}_{\mathrm{Left}}+{X}_{\mathrm{Right}})}\times\:100\%$$\end{document}
+Fall assessment and grouping
+Participants were divided into fallers and non-fallers based on self-reported falls in the preceding one year. Falls were defined according to the World Health Organization as unintended events resulting in a person coming to rest on the ground, floor, or lower level, excluding falls due to major physiological causes or overwhelming external forces. Participants with ≥ 1 fall in the past year were classified as Fall group (
+n
+= 50), while those without falls were classified as Non-Fall group (
+n
+= 159). Fall history was obtained via structured face-to-face interviews to minimize recall bias. Demographics between groups were balanced, with no significant differences in baseline characteristics (Table
+1
+).
+Table 1. Comparison of baseline characteristics between Fall and Non-Fall group
+Characteristics
+Total(N = 209)
+Fall group(n = 50)
+Non-Fall group(n = 159)
+Statistics(t/χ²)
+P-value
+Sex, n (%)
+0.231
+0.631
+Male
+90 (43.06%)
+23 (46%)
+67 (42.14%)
+Female
+119 (56.94%)
+27 (54%)
+92 (57.86%)
+Age (years)
+70.2 ± 3.9
+70.9 ± 4.6
+70.0 ± 3.7
+1.452
+0.148
+Height (cm)
+162.8 ± 8.0
+162.5 ± 8.1
+162.8 ± 8.0
+-0.297
+0.766
+Weight (kg)
+63.9 ± 10.3
+63.1 ± 8.5
+64.1 ± 10.8
+-0.597
+0.551
+BMI (kg/m2)
+24.1 ± 3.1
+23.9 ± 2.7
+24.1 ± 3.1
+-0.399
+0.690
+WHR
+0.89 ± 0.06
+0.88 ± 0.06
+0.89 ± 0.06
+-0.884
+0.378
+IPAQ(MET-min/week)
+2184.3 ± 491.9
+2071.1 ± 526.5
+2219.9 ± 476.6
+-1.877
+0.062
+Living status, n (%)
+0.001
+0.977
+Alone
+29 (13.88%)
+7 (14%)
+22 (13.84%)
+Not alone
+180 (86.12%)
+43 (86%)
+137 (86.16%)
+Smoking history, n (%)
+—
+1.000
+Yes
+12 (5.74%)
+3 (6%)
+9 (5.7%)
+No
+197 (94.26%)
+47 (94%)
+150 (94.3%)
+Drinking history, n (%)
+—
+0.727
+Yes
+11 (5.26%)
+3 (6%)
+8 (5%)
+No
+198 (94.74%)
+47 (94%)
+151 (95%)
+BMI Body Mass Index, WHR Waist to Hip Ratio, IPAQ International Physical Activity Questionnaire
+Machine learning framework and model development
+To ensure robust model generalizability and mitigate potential bias arising from a single train/test split, a rigorous, two-stage repeated validation framework comprising 50 random iterations was employed. In each individual iteration across both stages, the total dataset was randomly partitioned into a training set (70%) and an independent test set (30%; see Fig.
+1
+). Crucially, to preclude data leakage and ensure strict reproducibility, all preprocessing, feature selection, and class-balancing procedures were strictly nested within the training process of each iteration, whereas the test split was kept entirely untouched during all upstream data processing and model optimization procedures, serving exclusively for final evaluation.
+In the first stage, the 50-iteration framework was executed strictly to establish a robust and reproducible feature subset. Within the training split of each individual iteration, data standardization was initially performed, followed by Least Absolute Shrinkage and Selection Operator (LASSO) regression. The optimal regularization parameter (λ) for LASSO was determined via an internal 10-fold cross-validation nested entirely within that iteration’s training fold. By leveraging L
+1
+regularization, LASSO effectively achieved feature sparsity by shrinking the coefficients of non-informative variables exactly to zero [
+15
+]. Across the 50 independent iterations, the selection frequency of each variable was systematically quantified. Variables achieving a pre-established stability selection threshold (selection frequency ≥ 50%) were subsequently aggregated to form the definitive, invariant feature subset. This 50% cutoff dictates that a given feature must be selected by LASSO in more than half of the random data splits (i.e., > 25 times), demonstrating that the variable is inherently insensitive to minor sample perturbations rather than being an artifactual predictor resulting from the randomness of a specific data partition. This threshold aligns with the classic majority voting mechanism in ensemble learning, which effectively balances feature sparsity—by minimizing sample-dependent false positives—with model sensitivity, thereby ensuring that consistently reliable and non-artifactual predictors are captured across different data subsets.
+In the second stage, once the robust feature subset was established, this identical, optimized feature subset was strictly anchored and uniformly applied to evaluate eight machine learning algorithms: Support Vector Machine (SVM), Random Forest (RF), Logistic Regression (LR), Naive Bayes (NB), K-Nearest Neighbors (KNN), Extreme Gradient Boosting (XGBoost), Decision Tree (DT), and Multi-Layer Perceptron (MLP). To account for the randomness of a single data split and ensure a stable evaluation, the 50-iteration train/test splitting profile was re-employed. Within the training split of each iteration, subsequent to feature anchoring, the Synthetic Minority Over-sampling Technique (SMOTE) was applied exclusively to address class imbalance. Concurrently, a five-fold cross-validation framework combined with a grid search was utilized within the training split to optimize hyperparameters and fit the final models. The corresponding independent test split, which remained untouched throughout the feature selection, SMOTE, and tuning processes, retained its original clinical distribution to ensure a reliable and unbiased performance estimation [
+16
+]. All procedures were executed using Scikit-learn in Python (v3.7.0) [
+17
+,
+18
+].
+Model performance was rigorously evaluated on the independent test set using the Area Under the Receiver Operating Characteristic curve (AUC), accuracy, sensitivity, specificity, precision, F1 score, and Brier score. Beyond statistical metrics, Calibration Curves and Decision Curve Analysis (DCA) were employed to assess the reliability of probability estimates and the clinical net benefit of the models, respectively [
+19
+]. The final model performance was reported as the mean ± standard deviation across all iterations.
+To demystify the “black-box” nature of the machine learning algorithms, Shapley Additive Explanations (SHAP) were applied to the representative model that achieved the median performance across the 50 iterations to quantify feature contributions [
+20
+]. Global feature importance was visualized via mean absolute SHAP bar plots, while SHAP summary plots illustrated the direction and magnitude of influence for each variable. Furthermore, SHAP waterfall plots provided local explanations for individual predictions by tracing the cumulative impact of features from the baseline to the final risk score.
+Fig. 1
+Flowchart of the study design and machine learning pipeline
+Statistical Analysis
+Statistical analyses were performed using SPSS (v26.0, IBM Corp., USA) and Python (v3.7.0). The normality of continuous variables was assessed via the Shapiro-Wilk test. To compare demographic characteristics and functional test outcomes between groups, independent samples t-tests were employed for normally distributed data (reported as mean ± SD), while Mann-Whitney U tests were used for non-parametric data. Categorical variables were expressed as frequencies (%) and analyzed using Chi-square or Fisher’s exact tests. To control for false positives in multiple univariate comparisons, P-values for group differences in clinical and gait metrics were adjusted using the Benjamini-Hochberg False Discovery Rate (FDR) procedure. The significance level was set at
+p
+< 0.05. All data preprocessing, feature selection, and machine learning workflows were implemented in Python.
+Results
+Comparison of functional physical assessments and spatiotemporal gait parameters between groups
+Comparison of functional physical assessments and spatiotemporal gait parameters between the two groups is summarized in Table
+2
+. Regarding functional performance, the Fall group demonstrated significantly longer TUGT durations compared with the Non-fall group (9.6 ± 1.2 s vs. 8.9 ± 1.1 s,
+p
+< 0.001). However, no significant intergroup differences were observed in balance and strength measures, including BBS, SPPB, SEBT-Left, SEBT-Right, FTSTS, EC-SLST, and HGS (all
+p
+≥ 0.069, all FDR-adjusted
+p
+≥ 0.097).
+Regarding mean spatiotemporal parameters, the Fall group exhibited significantly prolonged cycle time, stance time, step time, and double-limb support time (all
+p
+< 0.001, all FDR-adjusted
+p
+< 0.001), as well as significantly shorter step length and stride length (
+p
+< 0.001, FDR-adjusted
+p
+< 0.001), and lower walking speed, steps per minute, and strides per minute (all
+p
+< 0.001, all FDR-adjusted
+p
+< 0.001), compared with the Non-fall group. However, no significant intergroup differences were observed in swing time (
+p
+= 0.083, FDR-adjusted
+p
+= 0.110) and stride width (
+p
+= 0.083, FDR-adjusted
+p
+= 0.110).
+Regarding gait variability, the Fall group demonstrated significantly higher CV for cycle time, swing time, stance time, step time, and double-limb support time (all
+p
+< 0.001, all FDR-adjusted
+p
+< 0.001). Similarly, CV of step length and CV of stride length were significantly higher in fallers (
+p
+< 0.001, FDR-adjusted
+p
+< 0.001), as were the CV of steps per minute and CV of strides per minute (
+p
+< 0.001, FDR-adjusted
+p
+< 0.001). In contrast, no significant difference was observed in the CV of stride width (
+p
+= 0.091, FDR-adjusted
+p
+= 0.117). Crucially, the evaluation of effect sizes revealed that these gait variability measures exhibited the largest magnitudes among all examined parameters, and therefore may represent particularly discriminative features for fall screening.
+Regarding the spatiotemporal SI, the Fall group exhibited significantly higher SI for cycle time, stance time, and step time (all
+p
+< 0.001, all FDR-adjusted
+p
+< 0.001), as well as for swing time (
+p
+= 0.001, FDR-adjusted
+p
+= 0.002). Furthermore, the SI of step length (
+p
+= 0.003, FDR-adjusted
+p
+= 0.005), stride length (
+p
+< 0.001, FDR-adjusted
+p
+< 0.001), steps per minute (
+p
+= 0.003, FDR-adjusted
+p
+= 0.005), and strides per minute (
+p
+< 0.001, FDR-adjusted
+p
+< 0.001) were all significantly elevated in the Fall group compared with the Non-fall group.
+Table 2. Comparison of functional physical assessments and spatiotemporal gait parameters between Fall and Non-Fall group
+Metrics
+Fall group(n = 50)
+Non-Fall group(n = 159)
+Statistics(t)
+P-value
+Effect size(d)
+FDR-adjusted P-value
+Functional Physical Assessments
+BBS (score)
+55.2 ± 1.4
+55.3 ± 1.5
+-0.321
+0.748
+-0.052
+0.748
+SPPB (score)
+11.6 ± 1.0
+11.9 ± 0.4
+-1.575
+0.121
+-0.365
+0.155
+SEBT-Left (%)
+65.8 ± 12.1
+66.7 ± 11.4
+-0.512
+0.609
+-0.083
+0.640
+SEBT-Right (%)
+65.7 ± 11.8
+68.4 ± 11.4
+-1.492
+0.137
+-0.242
+0.165
+TUGT (s)
+9.6 ± 1.2
+8.9 ± 1.1
+3.956
+< 0.001
+0.641
+< 0.001
+FTSTS (s)
+9.1 ± 2.3
+8.8 ± 1.9
+0.917
+0.360
+0.149
+0.399
+EC-SLST (s)
+8.3 ± 7.0
+7.1 ± 6.6
+1.083
+0.280
+0.176
+0.319
+HGS (kg)
+22.4 ± 5.4
+24.1 ± 6.7
+-1.841
+0.069
+-0.266
+0.097
+Spatiotemporal Gait Parameters
+Cycle time
+4.96 ± 0.81
+4.22 ± 0.64
+6.788
+< 0.001
+1.101
+< 0.001
+Swing time
+1.32 ± 0.20
+1.28 ± 0.15
+1.745
+0.083
+0.283
+0.110
+Stance time
+3.65 ± 0.70
+2.97 ± 0.52
+7.445
+< 0.001
+1.207
+< 0.001
+Step time
+2.47 ± 0.42
+2.11 ± 0.32
+6.387
+< 0.001
+1.036
+< 0.001
+Double limb support time
+2.31 ± 0.59
+1.70 ± 0.41
+8.167
+< 0.001
+1.324
+< 0.001
+Step length
+0.49 ± 0.09
+0.60 ± 0.09
+-7.622
+< 0.001
+-1.236
+< 0.001
+Stride length
+0.98 ± 0.20
+1.21 ± 0.18
+-7.768
+< 0.001
+-1.259
+< 0.001
+Stride width
+0.16 ± 0.04
+0.15 ± 0.03
+1.740
+0.083
+0.282
+0.110
+Speed
+0.20 ± 0.05
+0.29 ± 0.06
+-9.331
+< 0.001
+-1.513
+< 0.001
+Steps per minute
+0.43 ± 0.07
+0.49 ± 0.06
+-5.331
+< 0.001
+-0.864
+< 0.001
+Strides per minute
+0.22 ± 0.04
+0.24 ± 0.03
+-4.751
+< 0.001
+-0.770
+< 0.001
+CV of cycle time (%)
+19.08 ± 13.47
+6.47 ± 4.07
+10.426
+< 0.001
+1.691
+< 0.001
+CV of swing time (%)
+15.68 ± 9.47
+8.89 ± 3.66
+7.472
+< 0.001
+1.212
+< 0.001
+CV of stance time (%)
+19.45 ± 11.49
+9.17 ± 4.42
+9.332
+< 0.001
+1.513
+< 0.001
+CV of step time (%)
+19.92 ± 11.34
+9.05 ± 4.18
+10.128
+< 0.001
+1.642
+< 0.001
+CV of double limb support time (%)
+30.34 ± 13.69
+17.90 ± 7.5
+8.212
+< 0.001
+1.331
+< 0.001
+CV of step length (%)
+26.50 ± 9.04
+16.40 ± 6.57
+8.618
+< 0.001
+1.397
+< 0.001
+CV of stride length (%)
+22.63 ± 10.54
+11.41 ± 6.02
+9.414
+< 0.001
+1.526
+< 0.001
+CV of stride width (%)
+23.21 ± 15.92
+20.12 ± 9.33
+1.696
+0.091
+0.275
+0.117
+CV of steps per minute (%)
+16.56 ± 7.34
+8.77 ± 3.91
+9.728
+< 0.001
+1.577
+< 0.001
+CV of strides per minute (%)
+21.26 ± 24.57
+6.78 ± 7.78
+6.496
+< 0.001
+1.053
+< 0.001
+SI of cycle time (%)
+5.82 ± 8.55
+1.78 ± 1.85
+5.584
+< 0.001
+0.905
+< 0.001
+SI of swing time (%)
+8.16 ± 7.2
+5.42 ± 4.23
+3.313
+0.001
+0.537
+0.002
+SI of stance time (%)
+6.46 ± 6.68
+3.31 ± 2.71
+4.837
+< 0.001
+0.784
+< 0.001
+SI of step time (%)
+8.63 ± 6.46
+4.97 ± 4.18
+4.676
+< 0.001
+0.758
+< 0.001
+SI of step length (%)
+12.01 ± 6.99
+8.79 ± 6.58
+2.974
+0.003
+0.482
+0.005
+SI of stride length (%)
+7.16 ± 9.04
+3.19 ± 2.26
+5.068
+< 0.001
+0.822
+< 0.001
+SI of steps per minute (%)
+6.77 ± 4.49
+4.76 ± 4.05
+2.978
+0.003
+0.483
+0.005
+SI of strides per minute (%)
+6.83 ± 12.92
+1.96 ± 4.10
+4.157
+< 0.001
+0.674
+< 0.001
+Spatiotemporal gait parameters are expressed as dimensionless normalized values (adjusted for leg length and gravitational acceleration); BBS, Berg Balance Scale; SPPB, Short Physical Performance Battery; SEBT-Left, Star Excursion Balance Test performed in a Left-leg stance; SEBT-Right, Star Excursion Balance Test performed in a Right-leg stance; TUGT, Timed Up and Go Test; FTSTS, Five Times Sit to Stand Test; EC-SLST, Eye Closed-Single Leg Stance Test; HGS, Handgrip Strength; CV, Coefficient of Variance; SI, Symmetry Index; FDR, False Discovery Rate
+Feature selection
+To ensure the comparability and structural balance of the data splits, baseline characteristics and potential predictors were compared between the training and test sets derived from the representative iteration that achieved the median performance baseline. No statistically significant differences were found across any feature variables between the two subsets within this representative split (
+p
+> 0.05; Supplementary Table 1).
+The study used LASSO regression to identify candidate feature variables. A total of 41 features were initially included, comprising age, BMI, WHR, IPAQ, SEBT-Left, SEBT-Right, BBS, SPPB, TUGT, FTSTS, EC-SLST, HGS, and 29 gait-related parameters. Within each of the 50 repeated stratified validation iterations, the optimal regularization parameter λ for LASSO was strictly determined via internal 10-fold cross-validation. When aggregated across the 50 iterations, the mean coefficient trajectories of non-informative variables were systematically shrunk toward zero as the penalty parameter λ increased to achieve feature sparsity (Fig.
+2
+A). Concurrently, the mean partial likelihood deviance path, bounded by its cross-validation error limits, was utilized to anchor the finalized optimal parameter (Fig.
+2
+B). To minimize sample-dependent selection bias and evaluate feature robustness across varying cohort compositions, the selection frequency of each variable across all 50 independent runs was quantified (Fig.
+2
+C). By enforcing a pre-established stability threshold of ≥ 50% selection frequency, exactly 10 core metrics were successfully retained as the definitive, stable feature subset. This optimized predictor profile integrates foundational physiological capacity with multi-dimensional gait control, explicitly including: TUGT (100%), CV of step time (98%), HGS (98%), CV of step length (96%), double limb support time (92%), CV of cycle time (90%), SI of stride length (84%), CV of swing time (56%), SI of stance time (54%), and SI of step length (50%). Importantly, variables that were informative but exhibited higher sample sensitivity—such as Speed (48%), Strides per Minute (46%), and WHR (40%)—fell just below the baseline cutoff. All variables falling below this 50% consistency baseline were systematically excluded, ensuring that subsequent multi-model validation was driven exclusively by highly stable and robust biomarkers.
+Fig. 2
+Dynamic Feature Screening and Frequency-Based Feature Extraction via 50-Times Repeated LASSO.
+A
+: Coefficient profiles of 41 candidate features as a function of the log(λ) sequence aggregated across 50 iterations;
+B
+: Relationship between binomial deviance and log(λ) for optimal parameter selection with standard deviation error bounds;
+C
+: Selection frequency of candidate features across 50 repeated data splits, with the dashed line indicating the 50% stability threshold.
+Construction and validation of fall-risk prediction models
+Eight machine learning models—NB, RF, LR, MLP, XGBoost, SVM, KNN, and DT—were developed. To prevent data leakage, independent test sets aggregated across the 50 validation iterations were used to evaluate the finalized performance of each model. Overall, all candidate algorithms demonstrated robust classification performance, with the majority of models achieving an average AUC exceeding 0.90. In terms of discriminative ability, the NB model performed the highest absolute discriminatory capacity with an AUC of 0.927 ± 0.033, demonstrating a favorable overall profile for risk probabilistic screening. Concurrently, competitive and highly comparable AUC values were achieved by LR (0.919 ± 0.040), XGBoost (0.917 ± 0.044), RF (0.916 ± 0.045), and SVM (0.916 ± 0.040). For other performance metrics, the models showed very similar results. The KNN model achieved the highest accuracy (0.879 ± 0.033) and F1 score (0.736 ± 0.084). XGBoost and RF also performed well, with accuracies of 0.877 ± 0.037 and 0.875 ± 0.031, respectively, and both obtained the same F1 score of 0.718. In short, the performance differences among the top models were very small. However, the NB model remains a strong candidate for practical screening because it is simple, efficient, and provides stable probability outputs, while ensemble models like XGBoost and RF offer slightly better definitive classifications. Table
+3
+summarizes the performance of all eight models on the test set, and Fig.
+3
+A shows their ROC curves.
+To evaluate the clinical utility of the developed models, Decision Curve Analysis was performed to calculate the average net benefit on the independent test set across all 50 repeated validation splits (Fig.
+3
+B). Across a broad range of clinically relevant probability thresholds, almost all models showed a positive net benefit compared to the “Treat All” and “Treat None” strategies. Specifically, in the test set, the NB model achieved good net benefit at lower threshold probabilities. In the wider mid-to-high threshold ranges, other models like KNN, SVM, and XGBoost showed highly competitive or slightly higher net benefits. In short, these averaged test set curves prove that all the primary models provide a reliable and practical basis for clinical decision-making within acceptable threshold ranges.
+The classification reliability was further validated by calculating the average calibration curves and Brier scores on the independent test set across all 50 repeated validation splits (Fig.
+3
+C). Overall, most models showed good alignment between the predicted probabilities and observed outcomes, with their average calibration curves closely following the 45-degree perfect calibration line. This visual alignment was quantitatively supported by the Brier scores on the test set. Specifically, XGBoost, RF, and LR tied for the best average Brier score (0.091), indicating excellent prediction accuracy and low error. They were followed closely by SVM (0.093) and NB (0.097 ± 0.024), which also demonstrated highly competitive calibration performance. In short, these averaged results prove that the probabilistic estimates from the primary models are stable and reliable for risk prediction.
+Table 3. Evaluation results of eight machine learning models validated on the test set
+Model
+AUC
+Accuracy
+Precision
+Sensitivity
+Specificity
+F1 score
+Brier score
+NB
+0.927 ± 0.033
+0.866 ± 0.036
+0.762 ± 0.114
+0.673 ± 0.147
+0.926 ± 0.048
+0.699 ± 0.092
+0.097 ± 0.024
+LR
+0.919 ± 0.040
+0.869 ± 0.034
+0.754 ± 0.107
+0.696 ± 0.143
+0.922 ± 0.042
+0.711 ± 0.087
+0.091 ± 0.023
+XGBoost
+0.917 ± 0.044
+0.877 ± 0.037
+0.791 ± 0.093
+0.672 ± 0.133
+0.942 ± 0.033
+0.718 ± 0.095
+0.091 ± 0.023
+RF
+0.916 ± 0.045
+0.875 ± 0.031
+0.780 ± 0.098
+0.683 ± 0.125
+0.935 ± 0.035
+0.718 ± 0.080
+0.091 ± 0.022
+SVM
+0.916 ± 0.040
+0.867 ± 0.033
+0.751 ± 0.106
+0.695 ± 0.125
+0.921 ± 0.043
+0.710 ± 0.077
+0.093 ± 0.021
+KNN
+0.905 ± 0.043
+0.879 ± 0.033
+0.763 ± 0.079
+0.727 ± 0.136
+0.927 ± 0.032
+0.736 ± 0.084
+0.093 ± 0.021
+MLP
+0.904 ± 0.044
+0.866 ± 0.047
+0.758 ± 0.132
+0.671 ± 0.142
+0.927 ± 0.049
+0.701 ± 0.109
+0.101 ± 0.025
+DT
+0.865 ± 0.053
+0.847 ± 0.041
+0.783 ± 0.146
+0.524 ± 0.147
+0.948 ± 0.043
+0.611 ± 0.126
+0.115 ± 0.018
+SVM Support Vector Machine, RF Random Forest, LR Logistic Regression, NB Naive Bayes, KNN K-Nearest Neighbors, XGBoost Extreme Gradient Boosting, DT Decision Tree, MLP Multi-Layer Perceptron
+Fig. 3
+Classification performance of eight machine learning models.
+A
+: ROC curves of eight machine learning models validated on the independent test set averaged across 50 iterations;
+B
+: Decision curves of eight machine learning models validated on the independent test set averaged across 50 iterations;
+C
+: Calibration curves of eight machine learning models validated on the independent test set averaged across 50 iterations
+Model Explanation
+SHAP analysis was used to measure feature contributions within the NB model. To provide a representative evaluation, the analysis was performed on the model from the validation run that achieved the median performance. Global feature importance (Fig.
+4
+A) showed that the CV of Cycle Time was the most important predictor (0.0830), followed by the CV of Step Time (0.0584) and the CV of Step Length (0.0406). Other key contributors included the SI of Stride Length (0.0317), CV of Swing Time (0.0314), SI of Stance Time (0.0312), and Double Limb Support Time (0.0282). The remaining features, including TUGT (0.0221), HGS (0.0146), and SI of Step Length (0.0096), provided smaller contributions to the model.
+SHAP summary plot (Fig.
+4
+B) explained the direction of these effects. Lower values for HGS were associated with a higher fall risk. In contrast, higher values for all gait variability metrics (such as CV of Cycle Time, CV of Step Time, and CV of Step Length), asymmetry metrics (SI of Stride Length, SI of Stance Time), temporal parameters (Double Limb Support Time), and functional tests (TUGT) were correlated with higher fall risk. To show how the model works for an individual, a SHAP waterfall plot (Fig.
+4
+C) displays the feature contributions for a representative participant. Based on the 10 selected features, the model estimated a 92.6% probability of this individual being identified into the historical faller cohort.
+Fig. 4
+Model interpretability analysis based on SHAP using the model with median performance.
+A
+: Global feature importance ranking;
+B
+: SHAP summary plot illustrating feature value distribution and impact;
+C
+: SHAP waterfall plot for individual fall risk prediction
+Discussion
+The primary objective of this study was to identify an optimal classification model for retrospective fall risk identification in community-dwelling older adults using functional assessments and dual-task gait data, and to rigorously validate its performance. Our comparative analysis of multiple machine learning algorithms demonstrated that the NB model achieved favorable overall discriminatory capacity, and other primary algorithms also showed highly competitive and comparable performance. While most traditional functional tests lacked significant discriminative power in this healthy population, gait parameters, variability, and symmetry metrics under dual-task conditions exhibited significant discriminative ability. The 10 key predictors identified via LASSO regression enabled the establishment of an effective screening model. This approach provides a computationally efficient and highly interpretable framework for early fall risk screening. Combining machine learning with functional tests and dual-task gait biomarkers offers a highly promising assessment tool for identifying individuals at risk and assisting fall prevention in clinical practice.
+A compelling finding of this study is the discrepancy in discriminative power between traditional functional assessments and dual-task gait parameters. Most traditional functional tests showed limited discriminative ability; for instance, in our cohort of healthy and active community-dwelling older adults, most participants scored near the maximum on scales such as the BBS and SPPB—a phenomenon known as the “ceiling effect.” This renders such tools insufficiently sensitive to detect subtle, underlying impairments in dynamic balance among high-functioning individuals [
+21
+,
+22
+]. While these traditional scales effectively screen frail individuals with overt functional deficits, they often fail to capture the advanced sensorimotor integration required for navigating complex, non-steady-state environments [
+23
+]. In contrast, gait parameters, variability, and symmetry under dual-task conditions exhibited highly significant inter-group differences. This occurs because the introduction of a cognitive task creates competition for limited attentional resources between the cognitive and motor domains [
+6
+,
+24
+]. This “cognitive-motor interference” disrupts compensatory mechanisms, thereby exposing latent gait instabilities—such as increased CV of cycle time and step time—that remain hidden during simple walking or static functional tests. Consequently, dynamic gait parameters under dual-tasking are better able to capture subtle neuromotor control deficits in complex scenarios.
+The selection of 10 key predictors via LASSO regression underscores the multi-dimensional nature of fall risk, integrating neuromuscular strength with spatio-temporal gait control. The predominant contribution of variability metrics (e.g., CV of cycle time and step length) and symmetry metrics (e.g., SI of stride length and stance time) signifies that the rhythmic consistency and bilateral balance of gait are sensitive markers of neurological integrity. High variability and asymmetry reflect an impaired ability to regulate the center of mass within a moving base of support, a hallmark of subclinical balance deficits [
+25
+,
+26
+]. Furthermore, the inclusion of HGS and TUGT in the final model highlights the necessity of baseline physiological capacity. For instance, HGS represents a proxy for overall muscular strength [
+27
+], providing the “force foundation” required for postural recovery during a trip [
+28
+]. Meanwhile, temporal parameters such as double-limb support time reflect a compensatory strategy; an increased duration in this phase suggests a “cautious gait” pattern, where the individual maximizes ground contact to mitigate perceived instability [
+26
+,
+29
+]. However, it must be acknowledged that feature-selection algorithms like LASSO can exhibit sensitivity to sample variations, meaning the specific subset of selected parameters may partially depend on the characteristics of the current cohort. To minimize this sample-dependent bias, we implemented a 50-times repeated stratified splitting workflow to ensure the robustness of the representative feature set. Although this approach successfully maximizes selection stability by anchoring the definitive feature subset on cumulative frequencies, relying on aggregate institutional information introduces a subtle, higher-level dependence on the global sample, meaning the finalized feature space is not completely agnostic to the broader cohort. Nevertheless, these 10 metrics should be interpreted as promising discriminative candidates within our study population rather than universal, definitive biomarkers, and their long-term stability warrants further validation across external datasets. By synergizing these diverse biomarkers, the model effectively reflects the comprehensive balance capacity of older adults to prevent falls in complex environments.
+Regarding model performance, the majority of the developed machine learning algorithms demonstrated highly robust and competitive performance on the independent test set, though certain models like DT showed relatively lower efficiency. Among the top-performing models, the NB classifier showed stable overall capabilities, which can be closely linked to the specific characteristics of our dataset. First, NB is highly efficient for relatively small sample sizes (
+n
+= 209), as it requires fewer parameters to be estimated and is less prone to overfitting than more complex, non-linear models [
+30
+]. Under the constraints of our current study, which involves a limited sample size and a class imbalance (50 fallers out of 209 participants), simpler probabilistic models like NB operate with an independent feature assumption. This assumption helps restrict model variance and avoids capturing sample-specific noise, leading to highly stable and reliable estimations on constrained clinical data. Second, while NB assumes conditional independence among features, it remains remarkably effective even when this assumption is partially violated, especially when the discriminatory variables—such as HGS and gait variability—represent distinct physiological domains [
+31
+]. Furthermore, the probabilistic nature of NB aligns well with clinical fall risk assessment, providing a continuous probability score (as shown in the SHAP waterfall plot) rather than a simple binary classification [
+32
+]. However, the clinical utility of this model must be balanced with the observed trade-off between sensitivity and specificity. Driven by the class imbalance in our dataset (50 fallers vs. 159 non-fallers), the model naturally optimizes toward a higher specificity, meaning some individuals with a past history of falls might be missed. Rather than relying on a rigid binary classification, clinicians can utilize the continuous probability scores yielded by the NB framework to flexibly adjust decision thresholds based on screening priorities. This transparency, combined with the feature selection by LASSO, ensures that the model remains both computationally lean and highly interpretable, making it a viable candidate for integration into real-time screening systems or mobile health applications.
+Despite the promising results, several limitations warrant consideration. First, this study utilized a cross-sectional design based on retrospective fall history, which may be subject to recall bias. Consequently, our framework must be strictly conceptualized as a retrospective faller/non-faller classification rather than true prospective fall prediction. Prospective longitudinal studies are therefore required to validate the causal relationship between these gait biomarkers and future fall incidents, as well as to confirm the predictive efficacy of the models in real-time screening. Second, our cohort was limited to community-dwelling older adults who were relatively independent and healthy. Coupled with the single-center design of this study, the generalizability of the developed model to heterogeneous cohorts, including frailer populations, those with severe neurological conditions, or individuals in institutional settings, remains to be established. Consequently, caution should be exercised when extrapolating these findings to broader clinical populations without multi-center validation. Third, gait data were collected in a controlled laboratory environment, which may not fully reflect the complexities of navigation in real-world settings (e.g., uneven terrain or environmental distractions). Future research should focus on validating these machine learning frameworks using long-term, “free-living” gait data obtained via household monitoring to enhance the ecological validity of the risk screening system. Finally, our dataset exhibits a certain degree of class imbalance (50 fallers vs. 159 non-fallers). Although this faller incidence rate of 23.9% closely mirrors the real-world epidemiological prevalence reported by the WHO, the relatively small absolute number of fallers might limit the models’ exposure to rare gait phenotypes. Future multi-center studies encompassing more diverse geriatric cohorts are warranted to further rigorously establish the broader generalizability of this framework.
+Conclusions
+In conclusion, this study demonstrates that an integrated machine learning approach, utilizing well-performing probabilistic and ensemble algorithms, provides a robust and highly interpretable framework for assessing fall risk in community-dwelling older adults. Our findings highlight that gait variability metrics under dual-task conditions possess enhanced discriminatory capacity compared to traditional functional assessments. By combining these dynamic gait markers with clinical functional assessments (such as TUGT and HGS), our 10-feature model creates a practical set of indicators that accurately classifies historical fall status. These results suggest that the synergy between using optical motion capture to analyze gait under dual-task challenges and probabilistic machine learning can facilitate early, personalized screening and evaluation, helping to identify high-risk individuals and potentially guiding timely interventions to mitigate the socioeconomic impact of falls in the aging population.
+Supplementary Information
+Supplementary Material 1.

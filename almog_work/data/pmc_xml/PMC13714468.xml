@@ -1,0 +1,703 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Actas Esp Psiquiatr</journal-id><journal-id journal-id-type="iso-abbrev">Actas Esp Psiquiatr</journal-id><journal-id journal-id-type="pmc-domain-id">4213</journal-id><journal-id journal-id-type="pmc-domain">aep</journal-id><journal-id journal-id-type="nlm-id">100886502</journal-id><journal-id journal-id-type="publisher-id">stme</journal-id><journal-title-group><journal-title>Actas Españolas de Psiquiatría</journal-title></journal-title-group><issn pub-type="ppub">1139-9287</issn><issn pub-type="epub">1578-2735</issn><publisher><publisher-name>Fundación Juan José López-Ibor</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13714468</article-id><article-id pub-id-type="pmcid-ver">PMC13714468.1</article-id><article-id pub-id-type="pmcaid">13714468</article-id><article-id pub-id-type="pmcaiid">13714468</article-id><article-id pub-id-type="pmid">42928676</article-id><article-id pub-id-type="doi">10.62641/aep.2299</article-id><article-id pub-id-type="publisher-id">10.62641/aep.2299</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>The Impact of Trait Mindfulness on Quality of Life in Patients With Bipolar Disorder: The Serial Mediating Role of Emotion Dysregulation and Depressive/Manic Symptoms</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="Y">Yangyang</given-names></name><xref rid="aff1" ref-type="aff"><sup>1</sup>
+</xref><xref rid="cor1" ref-type="corresp"><sup>*</sup>
+</xref></contrib></contrib-group><aff id="aff1"><sup>1</sup>Xiamen Xianyue Hospital, Xianyue Hospital Affiliated With Xiamen Medical College, Fujian Psychiatric Center, Fujian Clinical Research Center for Mental Disorders, 361012 Xiamen, Fujian, China
+</aff><author-notes><corresp id="cor1"><sup>*</sup>Corresponding author details: Yangyang Xu, Xiamen Xianyue Hospital, Xianyue Hospital Affiliated With Xiamen Medical College, Fujian Psychiatric Center, Fujian Clinical Research Center for Mental Disorders, 361012 Xiamen, Fujian, China. Email: <email>yangyangxu1990@126.com</email>
+</corresp></author-notes><pub-date pub-type="epub"><day>15</day><month>10</month><year>2026</year></pub-date><pub-date pub-type="collection"><season>Sep-Oct</season><year>2026</year></pub-date><volume>54</volume><issue>5</issue><issue-id pub-id-type="pmc-issue-id">524256</issue-id><fpage>1598</fpage><lpage>1609</lpage><history><date date-type="received"><day>22</day><month>4</month><year>2026</year></date><date date-type="rev-recd"><day>17</day><month>7</month><year>2026</year></date><date date-type="accepted"><day>22</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>15</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>29</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-29 00:07:49.460"><day>29</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>Copyright: © 2026 The Author(s).</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">
+CC BY 4.0 license</ext-link>.
+</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ActEsp-54-5-1598-1609.pdf"/><abstract><sec><title>Background:</title><p>To explore the impact of trait mindfulness on the quality of life (QoL) in patients with bipolar disorder (BD) and to examine the serial mediating roles of emotion dysregulation and depressive/manic symptoms.</p></sec><sec><title>Methods:</title><p>A cross-sectional study based on previous medical record data was conducted. Clinical records and scale data of 256 patients with BD who received outpatient or inpatient care at Xiamen Xianyue Hospital (Xiamen Mental Health Center) between June 2022 and June 2024 were extracted, all of whom carried a Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)-confirmed diagnosis. All scale assessments had been completed at the time of the index clinical visit, including the Five Facet Mindfulness Questionnaire (FFMQ), the Difficulties in Emotion Regulation Scale (DERS), the Self-Rating Depression Scale (SDS), the Bech-Rafaelsen Mania Scale (BRMS), and the Brief Quality of Life in Bipolar Disorder scale (Brief QoL.BD). Age, sex, bipolar subtype, illness duration, current mood state, and current pharmacological treatment were entered as covariates. Two separate serial mediation models (one with depressive symptoms and one with manic symptoms as the second-stage mediator) were tested using regression-based mediation analysis with bias-corrected bootstrapping (5000 resamples) under the PROCESS framework (Model 6).</p></sec><sec><title>Results:</title><p>Correlation analysis showed that trait mindfulness in patients with BD was significantly and positively correlated with QoL (r = 0.472, <italic toggle="yes">p</italic> &lt; 0.001), and significantly and negatively correlated with emotion dysregulation (r = –0.523, <italic toggle="yes">p</italic> &lt; 0.001), depressive symptoms (r = –0.457, <italic toggle="yes">p</italic> &lt; 0.001), and manic symptoms (r = –0.406, <italic toggle="yes">p</italic> &lt; 0.001). Serial mediation analysis revealed that the indirect effect of trait mindfulness on QoL through emotion dysregulation and depressive symptoms was 0.086 (95% CI [0.047, 0.132]), with a model explanatory power (adjusted R<sup>2</sup>) of 0.385. The indirect effect through emotion dysregulation and manic symptoms was 0.052 (95% CI [0.016, 0.091]), with a model explanatory power (adjusted R<sup>2</sup>) of 0.307.
+</p></sec><sec><title>Conclusions:</title><p>In this cross-sectional study based on previous medical record data, emotion dysregulation together with mood symptoms jointly served as a serial mediating chain linking trait mindfulness to QoL in patients with BD, and the depression-related chain conveyed a stronger mediating effect than the mania-related chain. Above findings suggest that a higher level of trait mindfulness may be associated with better QoL through enhanced emotion regulation and milder depressive/manic symptoms, with the depressive pathway being the most salient. The direction of these pathways still needs further verification by prospective designs.</p></sec></abstract><kwd-group kwd-group-type="author"><kwd>bipolar disorder</kwd><kwd>mindfulness</kwd><kwd>quality of life</kwd><kwd>emotion dysregulation</kwd><kwd>mood symptoms</kwd></kwd-group><funding-group><award-group id="award01"><funding-source>Medical and Health Guidance Project of Xiamen</funding-source><award-id>3502Z20244ZD1310</award-id></award-group><award-group id="award02"><funding-source>hospital-level scientific research project of Xiamen Xianyue Hospital (Xiamen Mental Health Center) in 2023</funding-source><award-id>2023-XYYB02</award-id></award-group><funding-statement>This study was supported by the Medical and Health Guidance Project of Xiamen, China (3502Z20244ZD1310); and the hospital-level scientific research project of Xiamen Xianyue Hospital (Xiamen Mental Health Center) in 2023 (2023-XYYB02).</funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="S1"><title>Introduction</title><p id="S1.p1">Bipolar disorder (BD) is a chronic and recurrent psychiatric condition that 
+imposes a heavy burden of disability. Beyond depressive and manic episodes, 
+patients frequently display persistent functional impairment and diminished 
+quality of life (QoL) even during inter-episode intervals [<xref rid="b1" ref-type="bibr">1</xref>]. In recent years, 
+the prevailing clinical view has increasingly stressed that long-term treatment 
+targets in BD should jointly address subjective QoL and the restoration of social 
+functioning [<xref rid="b2" ref-type="bibr">2</xref>, <xref rid="b3" ref-type="bibr">3</xref>]. Accumulating evidence indicates that, even when patients are 
+relatively stable, their QoL remains well below that of the general population 
+and is jointly influenced by sleep disturbances, cognitive load, and residual 
+mood symptoms [<xref rid="b4" ref-type="bibr">4</xref>, <xref rid="b5" ref-type="bibr">5</xref>]. Clarifying the key mechanisms—particularly protective 
+factors and their pathways—that shape QoL in BD is therefore crucial for 
+refining clinical intervention.</p><p id="S1.p2">Trait mindfulness denotes an individual’s relatively stable disposition to 
+attend to present-moment experience in daily life with open awareness and a 
+non-judgmental stance [<xref rid="b6" ref-type="bibr">6</xref>]. It has recently been recognized as an important 
+protective factor for emotion regulation and functional recovery in BD. Earlier 
+work on euthymic BD has indicated that a lower level of trait mindfulness is 
+coupled with poorer QoL and a greater tendency toward mood symptom recurrence 
+[<xref rid="b7" ref-type="bibr">7</xref>]. Nevertheless, direct evidence on how trait mindfulness relates to QoL in BD 
+is still limited, and most existing studies have examined only direct effects, 
+leaving the underlying pathways largely unexplored.</p><p id="S1.p3">Emotion dysregulation is widely considered a transdiagnostic mechanism of 
+central importance in BD. A growing body of evidence shows that BD patients 
+present broad difficulties across domains such as non-acceptance of emotional 
+responses, poor impulse control, and limited emotional clarity, and that such 
+regulatory abnormalities are consistently related to both the depressive and the 
+manic dimensions of mood symptoms [<xref rid="b8" ref-type="bibr">8</xref>, <xref rid="b9" ref-type="bibr">9</xref>]. Recent evidence suggests that 
+dispositional mindfulness is associated with emotion regulation strategies and 
+mood symptom dimensions in BD, and that maladaptive regulation strategies may 
+mediate the relationship between mindfulness and depressive or anxiety symptoms 
+[<xref rid="b10" ref-type="bibr">10</xref>]. In this context, people with higher trait mindfulness may relate to 
+negative emotions with a more accepting and non-reactive attitude, thereby 
+reducing emotion dysregulation and potentially contributing to better QoL. 
+Although this mediating pathway has received empirical support, most of the 
+existing work has relied on simple mediation models and has not yet teased apart 
+how the depressive and manic symptom chains differ.</p><p id="S1.p4">On the other hand, depressive and manic symptoms appear to shape QoL in BD 
+through distinct mechanisms. Recent evidence from a large BD cohort suggests that 
+residual depressive symptoms are associated with QoL and may represent an 
+important target for improving functioning and QoL in BD [<xref rid="b11" ref-type="bibr">11</xref>]. Even though 
+emotion dysregulation is associated with both symptom types, their mediating 
+positions along the chain “trait mindfulness <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w1" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> emotion 
+dysregulation <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w2" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL” may diverge: emotion dysregulation could act 
+on depressive and manic symptoms sequentially, which then shape QoL via two 
+parallel serial paths. To date, however, few studies have simultaneously 
+incorporated both symptom types into a single mediation framework to clarify 
+their specific roles within the trait-mindfulness-to-QoL linkage.</p><p id="S1.p5">Against this background, the present study adopts a cross-sectional study based 
+on previous medical record data and a serial mediation framework, in which trait 
+mindfulness (Five Facet Mindfulness Questionnaire (FFMQ)) serves as the predictor (X), QoL (12-item short form of the Brief Quality of Life in Bipolar Disorder scale (Brief QoL.BD-12)) as the 
+outcome (Y), emotion dysregulation (Difficulties in Emotion Regulation Scale (DERS)) as the first-level mediator (M1), and 
+depressive (Self-Rating Depression Scale (SDS)) and manic symptoms (Bech-Rafaelsen Mania Scale (BRMS)) as two second-level mediators (M2), 
+respectively. We aim to examine two serial mediation pathways: trait mindfulness 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w3" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> emotion dysregulation <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w4" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> depressive/manic symptoms 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w5" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL. Two hypotheses are proposed: (1) emotion dysregulation 
+mediates the trait-mindfulness-QoL link; and (2) depressive and manic symptoms 
+each form a separate serial chain downstream of emotion dysregulation—that is, 
+mindfulness acts on QoL through emotion dysregulation and then, in turn, via 
+depressive or manic symptoms. By distinguishing these two mediation pathways, the 
+study seeks to provide more nuanced empirical evidence for mechanistic research 
+on QoL in BD and to offer a theoretical basis for clinical interventions centered 
+on mindfulness and emotion regulation.</p></sec><sec id="S2"><title>Materials and Methods</title><sec id="S2.SS1"><title>Study Design</title><p id="S2.SS1.p1">This study was designed as a cross-sectional study based on previous medical 
+record data. Clinical records and psychological assessment data of patients with BD were extracted from the electronic medical record system 
+and the affiliated psychological assessment database of Xiamen Xianyue Hospital 
+(Xiamen Mental Health Center). The study covered patients attending Xiamen 
+Xianyue Hospital (Xiamen Mental Health Center) from June 2022 to June 2024.</p></sec><sec id="S2.SS2"><title>Inclusion and Exclusion Criteria</title><p id="S2.SS2.p1">Inclusion criteria: (1) aged 18 years or older; (2) medical records documenting 
+a diagnosis of BD (type I or II) established according to the 
+Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) [<xref rid="b12" ref-type="bibr">12</xref>] 
+and confirmed by at least two attending-level (or higher) psychiatrists; (3) 
+complete clinical documentation, with all required scale assessments on file.</p><p id="S2.SS2.p2">Exclusion criteria: (1) comorbidity with schizophrenia spectrum disorders, 
+schizoaffective disorder, or other severe psychiatric disorders; (2) severe 
+neurological conditions, organic brain disorders, or major physical illnesses; 
+and (3) dependence on or abuse of alcohol or other psychoactive substances.</p></sec><sec id="S2.SS3"><title>Participants</title><p id="S2.SS3.p1">From these databases, 256 patients with BD who fulfilled the eligibility 
+criteria were identified through a sequential records-screening process. A total 
+of 270 potentially relevant records with a preliminary BD-related diagnosis were 
+initially retrieved. During the eligibility verification process, 14 records were 
+removed because they did not meet the predefined inclusion criteria, mainly due 
+to incomplete scale records or insufficient documentation for DSM-5 diagnostic 
+confirmation. Finally, 256 patients fulfilled all inclusion criteria and were 
+included in the analysis. Among the 256 included patients, 158 (61.7%) were 
+outpatients and 98 (38.3%) were inpatients at the time of assessment. As to the 
+current mood state at the index visit, classification was determined according to 
+psychiatrists’ clinical diagnosis based on DSM-5 criteria, complete medical 
+history, mental status examination, and chart documentation: 132 patients 
+(51.6%) were in a euthymic state, 78 (30.5%) in a depressive episode, and 46 
+(17.9%) in a manic or hypomanic episode. Sociodemographic data, clinical 
+information, and psychological assessment data were then collated.</p></sec><sec id="S2.SS4"><title>Measures</title><sec id="S2.SS4.SSS1"><title>General Information Questionnaire</title><p id="S2.SS4.SSS1.p1">The general information questionnaire was developed based on a literature review 
+and clinical experience. Sociodemographic variables included sex, age, ethnicity, 
+educational level, marital status, and employment status. Disease-related 
+variables included history of psychiatric disorders, current diagnosis, duration 
+of illness, family history, hospitalization status, and current pharmacological 
+treatment.</p></sec><sec id="S2.SS4.SSS2"><title>FFMQ</title><p id="S2.SS4.SSS2.p1">Trait mindfulness was measured with the FFMQ originally developed by Baer <italic toggle="yes">et al</italic>. [<xref rid="b6" ref-type="bibr">6</xref>]. The instrument contains 39 items loading on five 
+facets—observing, describing, acting with awareness, non-judging of inner 
+experience, and non-reactivity to inner experience—each rated on a 5-point 
+Likert-type scale. Total scores range from 39 to 195, with higher values denoting 
+a stronger trait-level tendency toward mindfulness. In the present sample, 
+Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w6" alttext="\alpha{}" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> of the total scale was 0.89, and Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w7" alttext="\alpha{}" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> of 
+the five subscales ranged from 0.78 to 0.88.</p></sec><sec id="S2.SS4.SSS3"><title>DERS</title><p id="S2.SS4.SSS3.p1">Difficulties in emotion regulation were assessed with the DERS originally 
+developed by Gratz and Roemer [<xref rid="b13" ref-type="bibr">13</xref>]. This questionnaire comprises 36 items grouped 
+into six subscales: non-acceptance of emotional responses, difficulty engaging in 
+goal-directed behavior, difficulty with impulse control, lack of emotional 
+awareness, limited access to regulation strategies, and lack of emotional 
+clarity. Each item is scored on a 5-point scale; summed scores range from 36 to 
+180, with higher values indicating more pronounced regulation difficulties. In 
+the present sample, internal consistency of the full scale was satisfactory 
+(Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w8" alttext="\alpha{}" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.91).</p></sec><sec id="S2.SS4.SSS4"><title>SDS</title><p id="S2.SS4.SSS4.p1">Depressive symptoms were quantified with the SDS introduced by Zung [<xref rid="b14" ref-type="bibr">14</xref>]. The scale consists of 20 items tapping affective, 
+somatic, psychomotor, and psychological dimensions of depression, each scored on 
+a 4-point Likert format. Raw scores span 20–80 and are converted to a standard 
+score (raw <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w9" alttext="\times{}" display="inline" overflow="scroll"><mml:mo>×</mml:mo></mml:math></inline-formula> 1.25) falling between 25 and 100, with higher standard 
+scores reflecting greater severity of depressive symptomatology. In the present 
+sample, internal consistency was satisfactory (Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w10" alttext="\alpha{}" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.86).</p></sec><sec id="S2.SS4.SSS5"><title>BRMS</title><p id="S2.SS4.SSS5.p1">Manic symptoms were rated using the BRMS, 
+originally described by Bech <italic toggle="yes">et al</italic>.[<xref rid="b15" ref-type="bibr">15</xref>]. This 11-item 
+clinician-administered instrument uses a 0–4 scoring format for each item, so 
+that total scores fall within 0–44; a higher total reflects a more severe manic 
+state. In the present sample, internal consistency was acceptable (Cronbach’s 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w11" alttext="\alpha{}" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.83). SDS and BRMS were used only as continuous measures of 
+depressive and manic symptom severity in the correlation and mediation analyses, 
+rather than as diagnostic tools or criteria for mood-state classification.</p></sec><sec id="S2.SS4.SSS6"><title>Brief Quality of Life in Bipolar Disorder (Brief QoL.BD)</title><p id="S2.SS4.SSS6.p1">QoL was evaluated using the Brief QoL.BD-12, devised by Michalak <italic toggle="yes">et al</italic>. 
+[<xref rid="b16" ref-type="bibr">16</xref>]. The instrument samples 12 life domains—physical health, sleep, enjoyment, 
+cognition, leisure, social relationships, self-esteem/motivation, finances, 
+household activities, social acceptance, mobility, and self-identity—each 
+scored on a 5-point Likert scale. Total scores range from 12 to 60, with higher 
+scores denoting better perceived QoL. In the present sample, internal 
+consistency was excellent (Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w12" alttext="\alpha{}" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.89).</p></sec></sec><sec id="S2.SS5"><title>Data Collection and Processing</title><p id="S2.SS5.p1">Two trained investigators independently reviewed outpatient and inpatient 
+medical records collected at Xiamen Xianyue Hospital (Xiamen Mental Health 
+Center) between June 2022 and June 2024. The extracted data covered: (1) 
+sociodemographic characteristics; (2) disease-related information; and (3) 
+psychological assessment data (scores on the FFMQ [<xref rid="b6" ref-type="bibr">6</xref>], DERS [<xref rid="b13" ref-type="bibr">13</xref>], SDS [<xref rid="b14" ref-type="bibr">14</xref>], BRMS 
+[<xref rid="b15" ref-type="bibr">15</xref>], and Brief QoL.BD [<xref rid="b16" ref-type="bibr">16</xref>]). Every record was cross-checked before being entered 
+into a unified database. 
+</p></sec><sec id="S2.SS6"><title>Statistical Analysis</title><p id="S2.SS6.p1">Data cleaning and statistical analyses were carried out using Python 3.11 
+(Python Software Foundation, Wilmington, DE, USA), together with the pandas, 
+statsmodels, and pingouin libraries. Mediation analyses were implemented under 
+the PROCESS macro framework (Model 6) re-coded in Python. As to specific 
+procedures, the analyses included:</p><p id="S2.SS6.p2">(1) Descriptive analysis: continuous variables were expressed as mean <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w13" alttext="\pm{}" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 
+standard deviation (SD), and categorical variables were expressed as frequencies 
+and percentages. For Table <xref rid="S2.T1" ref-type="table">1</xref>, QoL.BD scores were treated as continuous outcomes. 
+Differences in QoL.BD scores across categorical grouping variables were examined 
+using independent-samples <italic toggle="yes">t</italic>-tests for two-group variables and one-way analysis of variance (ANOVA) for 
+variables with three or more groups. Welch’s correction was applied when the 
+homogeneity of variance assumption was not met. Associations between continuous 
+baseline variables, such as age and illness duration, and QoL.BD scores were 
+assessed using Spearman correlation analysis. Normality of continuous variables 
+was assessed using the Shapiro-Wilk test combined with visual inspection of Q-Q 
+plots. The main continuous variables used in the Pearson correlation analysis, 
+including FFMQ, DERS, SDS, BRMS, and Brief QoL.BD scores, showed approximately 
+normal distributions; therefore, Pearson correlation analysis was considered 
+appropriate for examining their bivariate linear associations.</p><table-wrap position="float" id="S2.T1" orientation="portrait"><label>Table 1.
+</label><caption><p><bold>Baseline characteristics and univariate analysis of QoL in included patients (n = 256)</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;border-bottom:1px solid #000;"><td colspan="2" rowspan="1">Characteristic</td><td rowspan="1" colspan="1">Value (n = 256)</td><td rowspan="1" colspan="1">QoL.BD score</td><td rowspan="1" colspan="1">Statistic</td><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td></tr><tr><td colspan="2" rowspan="1">Age (years)</td><td rowspan="1" colspan="1">38.4 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w14" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 13.7</td><td rowspan="1" colspan="1">—</td><td rowspan="1" colspan="1">r = –0.057</td><td rowspan="1" colspan="1">0.368</td></tr><tr><td colspan="2" rowspan="1">Sex, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = –0.212</td><td rowspan="1" colspan="1">0.832</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Male</td><td rowspan="1" colspan="1">110 (43.0)</td><td rowspan="1" colspan="1">41.99 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w15" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.59</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Female</td><td rowspan="1" colspan="1">146 (57.0)</td><td rowspan="1" colspan="1">42.22 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w16" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.57</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Ethnicity, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = 1.091</td><td rowspan="1" colspan="1">0.289</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Han</td><td rowspan="1" colspan="1">238 (93.0)</td><td rowspan="1" colspan="1">42.28 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w17" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.55</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Other</td><td rowspan="1" colspan="1">18 (7.0)</td><td rowspan="1" colspan="1">39.97 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w18" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.67</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Educational level, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">F = 0.654</td><td rowspan="1" colspan="1">0.521</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Junior high school or below</td><td rowspan="1" colspan="1">47 (18.4)</td><td rowspan="1" colspan="1">43.19 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w19" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.96</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Senior high school/vocational</td><td rowspan="1" colspan="1">92 (35.9)</td><td rowspan="1" colspan="1">41.45 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w20" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 9.02</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">College or above</td><td rowspan="1" colspan="1">117 (45.7)</td><td rowspan="1" colspan="1">42.21 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w21" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.44</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Marital status, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = –1.641</td><td rowspan="1" colspan="1">0.102</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Single/divorced/widowed</td><td rowspan="1" colspan="1">118 (46.1)</td><td rowspan="1" colspan="1">41.17 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w22" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.72</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Married</td><td rowspan="1" colspan="1">138 (53.9)</td><td rowspan="1" colspan="1">42.93 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w23" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.36</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Employment status, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = 0.407</td><td rowspan="1" colspan="1">0.684</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Employed/student</td><td rowspan="1" colspan="1">146 (57.0)</td><td rowspan="1" colspan="1">42.31 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w24" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.64</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Unemployed/retired/on sick leave</td><td rowspan="1" colspan="1">110 (43.0)</td><td rowspan="1" colspan="1">41.87 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w25" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.49</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Setting at index assessment, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = –0.648</td><td rowspan="1" colspan="1">0.518</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Outpatient</td><td rowspan="1" colspan="1">158 (61.7)</td><td rowspan="1" colspan="1">41.85 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w26" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.82</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Inpatient</td><td rowspan="1" colspan="1">98 (38.3)</td><td rowspan="1" colspan="1">42.55 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w27" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.14</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Bipolar subtype, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = –1.462</td><td rowspan="1" colspan="1">0.145</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Bipolar I disorder</td><td rowspan="1" colspan="1">167 (65.2)</td><td rowspan="1" colspan="1">41.58 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w28" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 9.04</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Bipolar II disorder</td><td rowspan="1" colspan="1">89 (34.8)</td><td rowspan="1" colspan="1">43.13 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w29" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.52</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Illness duration (years)</td><td rowspan="1" colspan="1">15.6 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w30" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.1</td><td rowspan="1" colspan="1">—</td><td rowspan="1" colspan="1">r = –0.104</td><td rowspan="1" colspan="1">0.097</td></tr><tr><td colspan="2" rowspan="1">Current mood state, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">F = 34.948</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w31" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Euthymic</td><td rowspan="1" colspan="1">132 (51.6)</td><td rowspan="1" colspan="1">45.79 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w32" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.52</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Depressive episode</td><td rowspan="1" colspan="1">78 (30.5)</td><td rowspan="1" colspan="1">39.53 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w33" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.55</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Manic/hypomanic episode</td><td rowspan="1" colspan="1">46 (17.9)</td><td rowspan="1" colspan="1">35.97 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w34" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.93</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">History of psychiatric disorders prior to BD diagnosis, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = –0.793</td><td rowspan="1" colspan="1">0.429</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Yes</td><td rowspan="1" colspan="1">63 (24.6)</td><td rowspan="1" colspan="1">41.44 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w35" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.43</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">No</td><td rowspan="1" colspan="1">193 (75.4)</td><td rowspan="1" colspan="1">42.34 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w36" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.90</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Family history of psychiatric disorders, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = 0.128</td><td rowspan="1" colspan="1">0.898</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Yes</td><td rowspan="1" colspan="1">71 (27.7)</td><td rowspan="1" colspan="1">42.23 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w37" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.25</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">No</td><td rowspan="1" colspan="1">185 (72.3)</td><td rowspan="1" colspan="1">42.08 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w38" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.70</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Prior psychiatric hospitalization, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"><italic toggle="yes">t</italic> = 0.378</td><td rowspan="1" colspan="1">0.706</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Yes</td><td rowspan="1" colspan="1">112 (43.8)</td><td rowspan="1" colspan="1">42.35 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w39" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.70</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">No</td><td rowspan="1" colspan="1">144 (56.2)</td><td rowspan="1" colspan="1">41.94 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w40" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.48</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Current pharmacological treatment, n (%)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">F = 47.253</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w41" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Mood stabilizer monotherapy</td><td rowspan="1" colspan="1">76 (29.7)</td><td rowspan="1" colspan="1">49.49 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w42" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 6.03</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Mood stabilizer + antipsychotic</td><td rowspan="1" colspan="1">104 (40.6)</td><td rowspan="1" colspan="1">40.51 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w43" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.09</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Mood stabilizer + antidepressant</td><td rowspan="1" colspan="1">48 (18.8)</td><td rowspan="1" colspan="1">35.43 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w44" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.97</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Others/combinations</td><td rowspan="1" colspan="1">28 (10.9)</td><td rowspan="1" colspan="1">39.59 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w45" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 6.28</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn><p>Continuous variables are presented as mean <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w46" alttext="\pm{}" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> standard deviation 
+(SD), and categorical variables as n (%). QoL.BD scores are presented as mean 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w47" alttext="\pm{}" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> SD. Differences in QoL.BD scores across categorical variables were 
+analyzed using independent-samples <italic toggle="yes">t</italic>-tests or one-way ANOVA, as appropriate; 
+Welch’s correction was applied when the homogeneity of variance assumption was 
+not met. Associations between continuous baseline variables and QoL.BD scores 
+were assessed using Spearman correlation analysis. BD, bipolar disorder; QoL.BD, Quality of Life in Bipolar Disorder.</p></fn></table-wrap-foot></table-wrap><p id="S2.SS6.p3">(2) As the main scale scores were approximately normally distributed, Pearson 
+correlation analysis was applied to examine the linear relationships among trait 
+mindfulness, emotion dysregulation, depressive symptoms, manic symptoms, and 
+QoL. As Pearson correlation only reflects unadjusted bivariate linear 
+relationships and does not control for confounders, it was used solely for 
+preliminary description and was not relied upon as the primary method for 
+mediation inference;</p><p id="S2.SS6.p4">(3) Regression-based serial mediation analyses were performed under the PROCESS 
+Model 6 framework. Two separate serial mediation models were specified rather 
+than a single parallel-mediator model: in Model A, trait mindfulness (X) 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w48" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> emotion dysregulation (M1) <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w49" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> depressive symptoms 
+(M2) <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w50" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL (Y); in Model B, trait mindfulness (X) 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w51" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> emotion dysregulation (M1) <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w52" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> manic symptoms (M2) 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w53" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL (Y). Above two models were estimated 
+independently to avoid conceptual confusion between parallel and serial 
+mediation, and the wording “parallel and sequential pathways” used in the earlier 
+version has been corrected accordingly. Age, sex, bipolar subtype (BD I vs BD 
+II), illness duration, current mood state (euthymic/depressive episode/manic-hypomanic episode), and current pharmacological treatment (mood stabilizer 
+only/mood stabilizer plus antipsychotic/mood stabilizer plus antidepressant/others) were entered as covariates in all path equations. Before model 
+estimation, regression assumptions were systematically checked: normality of 
+residuals was assessed using the Shapiro-Wilk test and Q-Q plots; 
+multicollinearity was screened using the variance inflation factor (VIF), with 
+VIF <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w54" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 5 considered acceptable; and heteroscedasticity was examined using the 
+Breusch-Pagan test. Standardized coefficients (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w55" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula>) were reported 
+consistently for all path estimates. Indirect effects were estimated using 
+bias-corrected bootstrapping with 5000 resamples to derive 95% confidence 
+intervals (95% CI); an indirect effect was considered statistically significant 
+when the 95% CI did not include zero. Above all, model performance was reported 
+using adjusted R<sup>2</sup> together with standardized residual diagnostics rather 
+than R<sup>2</sup> alone, since R<sup>2</sup> in isolation is inadequate for path/mediation 
+models. Two-sided <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w56" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05 was taken as the threshold of statistical 
+significance.</p></sec></sec><sec id="S3"><title>Results</title><sec id="S3.SS1"><title>Common Method Bias Test</title><p id="S3.SS1.p1">Potential common method bias was examined using Harman’s single-factor test. The 
+first unrotated factor accounted for 27.631% of the total variance, which was 
+below the commonly used 50% criterion for this test [<xref rid="b17" ref-type="bibr">17</xref>, <xref rid="b18" ref-type="bibr">18</xref>], suggesting that no 
+dominant single factor was present. As to the limitation of Harman’s 
+single-factor test, it has been recognized that this approach is relatively crude 
+and may not fully detect inflation introduced by self-report measurement. 
+Therefore, above result should be interpreted as a preliminary screen only, and 
+the potential inflation of associations due to common method variance is further 
+discussed as a limitation in section “Discussion”. More robust approaches, such as the 
+confirmatory factor analysis (CFA) marker variable approach, still need further 
+verification in subsequent multi-source datasets.</p></sec><sec id="S3.SS2"><title>Sample Characteristics</title><p id="S3.SS2.p1">Of the 270 potentially relevant records initially screened, 14 records did not 
+meet the eligibility requirements during data verification, and 256 valid cases 
+were finally included, with an effective inclusion rate of 94.8%. The sample 
+comprised 110 male (43.0%) and 146 female (57.0%) patients, aged between 20 and 
+68 years (mean = 38.4 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w57" alttext="\pm{}" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 13.7 years). As to the clinical profile, 167 
+patients (65.2%) had bipolar I disorder and 89 (34.8%) had bipolar II disorder, 
+with a mean illness duration of 15.6 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w58" alttext="\pm{}" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 7.1 years. Detailed baseline 
+demographic and clinical characteristics—including ethnicity, educational 
+level, marital status, employment status, history of psychiatric disorders, 
+family history of psychiatric disorders, prior hospitalization history, current 
+mood state, and current pharmacological treatment—are summarized in Table <xref rid="S2.T1" ref-type="table">1</xref>. 
+Univariate analysis showed that current mood state and current pharmacological 
+treatment were significantly associated with QoL.BD scores (both <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w59" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 
+0.001), whereas age, sex, ethnicity, educational level, marital status, 
+employment status, assessment setting, bipolar subtype, illness duration, history 
+of psychiatric disorders prior to BD diagnosis, family history of psychiatric 
+disorders, and prior psychiatric hospitalization were not significantly 
+associated with QoL.BD scores (all <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w60" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05).</p></sec><sec id="S3.SS3"><title>Descriptive Statistics and Correlation Analysis</title><p id="S3.SS3.p1">The means, SDs, and bivariate Pearson correlation coefficients 
+of all variables are presented in Table <xref rid="S3.T2" ref-type="table">2</xref>. Trait mindfulness was significantly 
+positively correlated with QoL (r = 0.472, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w61" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001), and 
+significantly negatively correlated with difficulties in emotion regulation (r = 
+–0.523, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w62" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001), depressive symptoms (r = –0.457, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w63" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 
+0.001), and manic symptoms (r = –0.406, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w64" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001). Above correlations 
+are unadjusted and were used solely for preliminary description; 
+covariate-adjusted estimates are reported in section “Chain Mediation Analysis”.</p><table-wrap position="float" id="S3.T2" orientation="portrait"><label>Table 2.
+</label><caption><p><bold>Means, SDs, and correlation matrix of all 
+variables (n = 256)</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;border-bottom:1px solid #000;"><td rowspan="1" colspan="1">Variable</td><td rowspan="1" colspan="1">Mean</td><td rowspan="1" colspan="1">SD</td><td rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1">2</td><td rowspan="1" colspan="1">3</td><td rowspan="1" colspan="1">4</td><td rowspan="1" colspan="1">5</td></tr><tr><td rowspan="1" colspan="1">1 Trait mindfulness</td><td rowspan="1" colspan="1">123.60</td><td rowspan="1" colspan="1">17.73</td><td rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">2 Difficulties in emotion regulation</td><td rowspan="1" colspan="1">99.05</td><td rowspan="1" colspan="1">12.41</td><td rowspan="1" colspan="1">–0.523***</td><td rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">3 Depressive symptoms</td><td rowspan="1" colspan="1">57.09</td><td rowspan="1" colspan="1">12.65</td><td rowspan="1" colspan="1">–0.457***</td><td rowspan="1" colspan="1">0.588***</td><td rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">4 Manic symptoms</td><td rowspan="1" colspan="1">12.89</td><td rowspan="1" colspan="1">5.34</td><td rowspan="1" colspan="1">–0.406***</td><td rowspan="1" colspan="1">0.469***</td><td rowspan="1" colspan="1">0.418***</td><td rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1"/></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1">5 QoL</td><td rowspan="1" colspan="1">42.12</td><td rowspan="1" colspan="1">8.56</td><td rowspan="1" colspan="1">0.472***</td><td rowspan="1" colspan="1">–0.517***</td><td rowspan="1" colspan="1">–0.504***</td><td rowspan="1" colspan="1">–0.485***</td><td rowspan="1" colspan="1">1</td></tr></tbody></table><table-wrap-foot><fn><p>QoL, quality of life; SD, standard deviation. Values on the diagonal are 1.000 (self-correlation). ***<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w65" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001.</p></fn></table-wrap-foot></table-wrap><p id="S3.SS3.p2">Difficulties in emotion regulation were significantly positively correlated with 
+depressive symptoms (r = 0.588, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w66" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001) and manic symptoms (r = 
+0.469, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w67" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001). Both depressive and manic symptoms were 
+significantly negatively correlated with QoL (r = –0.504 and –0.485, 
+respectively; <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w68" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001).</p></sec><sec id="S3.SS4"><title>Chain Mediation Analysis</title><sec id="S3.SS4.SSS1"><title>Model A: Depression Pathway</title><p id="S3.SS4.SSS1.p1">Model A was adjusted for age, sex, bipolar subtype, illness duration, current 
+mood state, and current pharmacological treatment. Assumption checks indicated 
+that residuals were approximately normal (Shapiro-Wilk W = 0.987, <italic toggle="yes">p</italic> = 0.073), all VIF values were below 2.6, and the Breusch-Pagan test did not reveal 
+severe heteroscedasticity (<italic toggle="yes">p</italic> = 0.118), supporting the validity of the 
+regression-based mediation framework. After covariate adjustment, trait 
+mindfulness still exerted a significant total effect on QoL (c = 
+0.317, SE = 0.041, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w69" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001). After including the two mediators, the 
+direct effect remained significant (c<sup>′</sup> = 0.119, SE = 0.045, <italic toggle="yes">p</italic> = 
+0.008), indicating a partial mediation effect. Path analysis (Fig. <xref rid="S3.F1" ref-type="fig">1</xref>) showed 
+that trait mindfulness significantly negatively predicted difficulties in emotion 
+regulation (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w70" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = –0.468, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w71" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001) and depressive symptoms 
+(<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w72" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = –0.053, <italic toggle="yes">p</italic> = 0.037). Difficulties in emotion regulation 
+significantly positively predicted depressive symptoms (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w73" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 0.421, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w74" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001) and negatively predicted QoL (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w75" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 
+–0.190, <italic toggle="yes">p</italic> = 0.002). Depressive symptoms were also significantly 
+negatively related to QoL (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w76" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = –0.436, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w77" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001). 
+Bias-corrected bootstrap analysis with 5000 resamples (see Table <xref rid="S3.T3" ref-type="table">3</xref>) indicated 
+that all three indirect pathways were significant: (1) Trait mindfulness 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w78" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> difficulties in emotion regulation <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w79" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL (indirect effect = 0.089, 95% CI [0.049, 0.132], accounting for 28.08% of 
+the total effect); (2) Trait mindfulness <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w80" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> depressive symptoms 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w81" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL (indirect effect = 0.023, 95% CI [0.005, 0.044], 
+7.26% of the total effect); (3) Trait mindfulness <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w82" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> difficulties 
+in emotion regulation <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w83" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> depressive symptoms <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w84" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL (chain indirect effect = 0.086, 95% CI [0.047, 0.132], 27.13% of the 
+total effect). The total indirect effect was 0.198 (95% CI [0.132, 0.267], 
+62.47% of the total effect), and the model explained 38.5% of the variance in 
+QoL (adjusted R<sup>2</sup> = 0.385).</p><fig position="float" id="S3.F1" orientation="portrait"><label>Fig. 1.
+</label><caption><p><bold>Serial mediation model for the depression pathway (Model A)</bold>. Path coefficients are 
+standardized <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w85" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> values, adjusted for age, sex, bipolar subtype, illness 
+duration, current mood state, and current pharmacological treatment. ***<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w86" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001, **<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w87" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.01, *<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w88" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="S3.F1.g1" position="float" orientation="portrait" xlink:href="ActEsp-54-5-1598-1609-F1.webp"/></fig><table-wrap position="float" id="S3.T3" orientation="portrait"><label>Table 3.
+</label><caption><p><bold>Bootstrap mediation effects for Model A—depression pathway 
+(n = 256)</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;border-bottom:1px solid #000;"><td rowspan="1" colspan="1">Path and effect</td><td rowspan="1" colspan="1">Effect</td><td rowspan="1" colspan="1">SE</td><td rowspan="1" colspan="1">95% CI</td><td rowspan="1" colspan="1">Proportion (%)</td></tr><tr><td rowspan="1" colspan="1">Total effect (c)</td><td rowspan="1" colspan="1">0.317</td><td rowspan="1" colspan="1">0.041</td><td rowspan="1" colspan="1">[0.237, 0.397]</td><td rowspan="1" colspan="1">100.00%</td></tr><tr><td rowspan="1" colspan="1">Direct effect (c′)</td><td rowspan="1" colspan="1">0.119</td><td rowspan="1" colspan="1">0.045</td><td rowspan="1" colspan="1">[0.031, 0.207]</td><td rowspan="1" colspan="1">37.53%</td></tr><tr><td rowspan="1" colspan="1">Total indirect effect</td><td rowspan="1" colspan="1">0.198</td><td rowspan="1" colspan="1">0.034</td><td rowspan="1" colspan="1">[0.132, 0.267]</td><td rowspan="1" colspan="1">62.47%</td></tr><tr><td rowspan="1" colspan="1">X<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w89" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>M1<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w90" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>Y</td><td rowspan="1" colspan="1">0.089</td><td rowspan="1" colspan="1">0.021</td><td rowspan="1" colspan="1">[0.049, 0.132]</td><td rowspan="1" colspan="1">28.08%</td></tr><tr><td rowspan="1" colspan="1">X<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w91" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>M2 (Depression)<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w92" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>Y</td><td rowspan="1" colspan="1">0.023</td><td rowspan="1" colspan="1">0.01</td><td rowspan="1" colspan="1">[0.005, 0.044]</td><td rowspan="1" colspan="1">7.26%</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1">X<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w93" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>M1<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w94" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>M2 (Depression)<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w95" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>Y</td><td rowspan="1" colspan="1">0.086</td><td rowspan="1" colspan="1">0.021</td><td rowspan="1" colspan="1">[0.047, 0.132]</td><td rowspan="1" colspan="1">27.13%</td></tr></tbody></table><table-wrap-foot><fn><p>Indirect effects were estimated using bias-corrected bootstrapping with 
+5000 resamples. X = Trait mindfulness (FFMQ); M1 = Difficulties in emotion 
+regulation (DERS); M2 = Depressive symptoms (SDS); Y = QoL (Brief 
+QoL.BD). CI, confidence interval; SE, standard error. Models were adjusted for 
+age, sex, bipolar subtype, illness duration, current mood state, and current 
+pharmacological treatment.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS4.SSS2"><title>Model B: Mania Pathway</title><p id="S3.SS4.SSS2.p1">In the mania pathway model, regression assumptions were likewise satisfied 
+(Shapiro-Wilk W = 0.984, <italic toggle="yes">p</italic> = 0.052; VIF <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w96" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 2.4; Breusch-Pagan <italic toggle="yes">p</italic> = 0.156) after adjustment for the same covariate set. Path analysis (see Fig. <xref rid="S3.F2" ref-type="fig">2</xref>) showed that trait mindfulness significantly negatively predicted difficulties 
+in emotion regulation (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w97" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = –0.468, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w98" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001) and manic 
+symptoms (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w99" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = –0.043, <italic toggle="yes">p</italic> = 0.048). Difficulties in emotion 
+regulation significantly positively predicted manic symptoms (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w100" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 0.338, 
+<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w101" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001) and negatively predicted QoL (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w102" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 
+–0.196, <italic toggle="yes">p</italic> = 0.001). Manic symptoms were significantly negatively related 
+to QoL (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w103" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = –0.328, <italic toggle="yes">p</italic> = 0.002). The direct effect 
+remained significant (c<sup>′</sup> = 0.159, SE = 0.046, <italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w104" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.001). 
+Bias-corrected bootstrap results (see Table <xref rid="S3.T4" ref-type="table">4</xref>) revealed that all indirect effects 
+were significant: (1) Trait mindfulness <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w105" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> difficulties in emotion 
+regulation <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w106" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL (indirect effect = 0.092, 95% CI 
+[0.050, 0.137], 29.02% of the total effect); (2) Trait mindfulness 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w107" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> manic symptoms <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w108" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL (indirect effect = 
+0.014, 95% CI [0.002, 0.030], 4.42% of the total effect); (3) Trait mindfulness 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w109" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> difficulties in emotion regulation <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w110" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> manic symptoms 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w111" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL (chain indirect effect = 0.052, 95% CI [0.016, 
+0.091], 16.43% of the total effect). The total indirect effect was 0.158 (95% 
+CI [0.101, 0.219], 49.87% of the total effect), and the model explained 30.7% 
+of the variance in QoL (adjusted R<sup>2</sup> = 0.307).</p><table-wrap position="float" id="S3.T4" orientation="portrait"><label>Table 4.
+</label><caption><p><bold>Bootstrap mediation effects for Model B—mania pathway (n = 256)</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;border-bottom:1px solid #000;"><td rowspan="1" colspan="1">Path and effect</td><td rowspan="1" colspan="1">Effect</td><td rowspan="1" colspan="1">SE</td><td rowspan="1" colspan="1">95% CI</td><td rowspan="1" colspan="1">Proportion (%)</td></tr><tr><td rowspan="1" colspan="1">Total effect (c)</td><td rowspan="1" colspan="1">0.317</td><td rowspan="1" colspan="1">0.041</td><td rowspan="1" colspan="1">[0.237, 0.397]</td><td rowspan="1" colspan="1">100.00%</td></tr><tr><td rowspan="1" colspan="1">Direct effect (c′)</td><td rowspan="1" colspan="1">0.159</td><td rowspan="1" colspan="1">0.046</td><td rowspan="1" colspan="1">[0.069, 0.249]</td><td rowspan="1" colspan="1">50.13%</td></tr><tr><td rowspan="1" colspan="1">Total indirect effect</td><td rowspan="1" colspan="1">0.158</td><td rowspan="1" colspan="1">0.03</td><td rowspan="1" colspan="1">[0.101, 0.219]</td><td rowspan="1" colspan="1">49.87%</td></tr><tr><td rowspan="1" colspan="1">X<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w112" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>M1<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w113" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>Y</td><td rowspan="1" colspan="1">0.092</td><td rowspan="1" colspan="1">0.022</td><td rowspan="1" colspan="1">[0.050, 0.137]</td><td rowspan="1" colspan="1">29.02%</td></tr><tr><td rowspan="1" colspan="1">X<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w114" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>M2 (Mania)<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w115" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>Y</td><td rowspan="1" colspan="1">0.014</td><td rowspan="1" colspan="1">0.007</td><td rowspan="1" colspan="1">[0.002, 0.030]</td><td rowspan="1" colspan="1">4.42%</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1">X<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w116" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>M1<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w117" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>M2 (Mania)<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w118" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula>Y</td><td rowspan="1" colspan="1">0.052</td><td rowspan="1" colspan="1">0.018</td><td rowspan="1" colspan="1">[0.016, 0.091]</td><td rowspan="1" colspan="1">16.43%</td></tr></tbody></table><table-wrap-foot><fn><p>Indirect effects were estimated using bias-corrected bootstrapping with 
+5000 resamples. X = Trait mindfulness (FFMQ); M1 = Difficulties in emotion 
+regulation (DERS); M2 = Manic symptoms (BRMS); Y = QoL (Brief 
+QoL.BD). CI, confidence interval; SE, standard error. Models were adjusted for 
+age, sex, bipolar subtype, illness duration, current mood state, and current 
+pharmacological treatment.</p></fn></table-wrap-foot></table-wrap><fig position="float" id="S3.F2" orientation="portrait"><label>Fig. 2.
+</label><caption><p><bold>Serial mediation model for the mania pathway (Model B)</bold>. Path coefficients are standardized 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w119" alttext="\beta{}" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> values, adjusted for age, sex, bipolar subtype, illness duration, 
+current mood state, and current pharmacological treatment. ***<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w120" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 
+0.001, **<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w121" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.01, *<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w122" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="S3.F2.g1" position="float" orientation="portrait" xlink:href="ActEsp-54-5-1598-1609-F2.webp"/></fig></sec></sec></sec><sec id="S4"><title>Discussion</title><p id="S4.p1">This study examined the relationship between trait mindfulness and QoL in patients with BD and tested the serial mediating roles 
+of difficulties in emotion regulation and depressive/manic symptoms within a 
+cross-sectional study based on previous medical record data. The findings 
+supported the hypothesized associative model: trait mindfulness was not only 
+directly and positively associated with QoL, but was also linked to 
+it indirectly through two separate serial pathways involving difficulties in 
+emotion regulation and emotional symptoms. The mediating effect of the 
+depression-related serial chain was stronger than that of the mania-related 
+chain, suggesting that, in this sample, the favorable association between trait 
+mindfulness and QoL in BD patients was more closely related to 
+depression-related emotion regulation difficulties. As above analysis showed, the 
+present results provide preliminary empirical evidence for understanding the 
+mechanisms potentially underlying trait mindfulness and offer implications for 
+clinical intervention, while the directionality of these pathways still needs 
+further verification.</p><p id="S4.p2">Above analysis suggested that trait mindfulness was moderately positively 
+correlated with QoL in BD patients, and its direct association 
+remained significant after covariate adjustment and inclusion of the mediators. 
+This finding is consistent with recent evidence suggesting that mindful awareness 
+is associated with residual mood symptoms and functional status in patients with 
+BD [<xref rid="b19" ref-type="bibr">19</xref>]. Functional recovery and QoL remain important treatment-related outcomes 
+in BD [<xref rid="b20" ref-type="bibr">20</xref>]. One possible explanation is that individuals with a higher level of 
+trait mindfulness may be more capable of monitoring present-moment experiences 
+with acceptance, which can reduce affective reactivity and negative appraisal of 
+illness-related limitations and may thereby be associated with better perceived 
+QoL [<xref rid="b7" ref-type="bibr">7</xref>, <xref rid="b21" ref-type="bibr">21</xref>]. Components of mindfulness, such as acting with awareness 
+and non-reactivity, may be relevant to patients’ perceived QoL in BD. 
+This interpretation is consistent with evidence linking dispositional mindfulness 
+to life quality in BD and with the QoL.BD framework, which includes 
+functioning-related and self-related quality-of-life domains [<xref rid="b16" ref-type="bibr">16</xref>, <xref rid="b22" ref-type="bibr">22</xref>, <xref rid="b23" ref-type="bibr">23</xref>]. From the 
+angle of clinical rehabilitation assessment, trait mindfulness may therefore be 
+regarded as a positive psychological resource that is statistically associated 
+with—rather than causally independent of—symptom improvement; this 
+associative interpretation is more consistent with the observational nature of 
+the present design. 
+</p><p id="S4.p3">Difficulties in emotion regulation were found to significantly mediate the 
+relationship between trait mindfulness and QoL, and this pathway was 
+consistent across both the depression and mania models. This finding supports the 
+notion that emotion regulation difficulties represent a transdiagnostic mechanism 
+in BD. Recent intervention evidence in BD suggests that mindfulness-based 
+psychoeducation can improve mindfulness and emotion regulation strategies in 
+patients with BD [<xref rid="b24" ref-type="bibr">24</xref>]. In addition, prior work has indicated that emotion 
+regulation difficulties or emotional regulation strategies may mediate the 
+associations between trait mindfulness, mood symptoms, and QoL in BD 
+[<xref rid="b7" ref-type="bibr">7</xref>, <xref rid="b10" ref-type="bibr">10</xref>]. This pathway is closely linked to mindfulness facets such as nonjudgment 
+and emotional clarity. Individuals with higher mindfulness are better able to 
+identify and tolerate negative emotions without being overwhelmed by them. In 
+both serial mediation models, the simple indirect pathway (trait mindfulness 
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w123" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> difficulties in emotion regulation <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w124" alttext="\rightarrow{}" display="inline" overflow="scroll"><mml:mo>→</mml:mo></mml:math></inline-formula> QoL) accounted for the largest proportion of the total indirect effect, 
+indicating that emotion regulation difficulties may partially explain the 
+association between mindfulness and QoL in the present sample. This 
+suggests that improving emotion regulation capacity may represent a direct and 
+efficient intervention target for enhancing QoL in BD patients.</p><p id="S4.p4">A key contribution of this study lies in simultaneously examining depressive and 
+manic symptoms as secondary mediators within a serial mediation framework and 
+comparing their relative effects. Although both serial pathways were significant, 
+the depressive pathway demonstrated a stronger effect size and higher explanatory 
+power than the manic pathway. This difference has important theoretical and 
+clinical implications. QoL in BD patients appears to be closely 
+related to depressive symptoms, which is consistent with recent evidence showing 
+that residual or subsyndromal depressive symptoms are associated with impaired 
+functioning and reduced QoL in BD [<xref rid="b25" ref-type="bibr">25</xref>, <xref rid="b26" ref-type="bibr">26</xref>]. Furthermore, the present study reveals 
+that trait mindfulness more effectively alleviates depressive symptoms through 
+improvements in emotion regulation, thereby indirectly enhancing QoL. 
+In contrast, the impact of manic symptoms on QoL is more complex: 
+mild manic states may be associated with increased subjective well-being, whereas 
+severe mania leads to substantial functional impairment. In the present 
+relatively stable BD sample, manic symptoms remained negatively associated with 
+QoL, but their mediating role was weaker. This may reflect the lower and residual 
+nature of manic symptoms during non-acute phases; recent evidence suggests that 
+manic residual symptoms are less frequent than depressive residual symptoms but 
+should not be ignored [<xref rid="b27" ref-type="bibr">27</xref>, <xref rid="b28" ref-type="bibr">28</xref>]. From a mechanistic perspective, the 
+association between emotion regulation difficulties and depressive symptoms is 
+stronger than that with manic symptoms, which may underlie the greater effect of 
+the depressive pathway. From a mechanistic perspective, emotion regulation 
+difficulties are closely associated with both depressive and manic symptom 
+dimensions in BD, although the strength and pattern of these associations may 
+vary across mood states and regulation strategies [<xref rid="b29" ref-type="bibr">29</xref>]. Trait mindfulness may 
+exert a stronger buffering effect on the former, as mindfulness training 
+emphasizes awareness and acceptance, which directly counteract experiential 
+avoidance and cognitive fusion associated with depression [<xref rid="b30" ref-type="bibr">30</xref>, <xref rid="b31" ref-type="bibr">31</xref>].</p><p id="S4.p5">Above findings carry potentially meaningful implications for psychosocial 
+interventions in BD, although such implications should be drawn cautiously given 
+that the design was a cross-sectional study based on previous medical record 
+data. Strengthening trait mindfulness may be considered as one candidate target 
+in rehabilitation. Mindfulness-based cognitive therapy has previously been 
+reported to be beneficial for emotional symptoms and functional recovery in BD 
+[<xref rid="b32" ref-type="bibr">32</xref>], and acceptance and commitment therapy has also been explored as a 
+psychological intervention for patients with BD [<xref rid="b33" ref-type="bibr">33</xref>]. The present associative 
+findings offer additional mechanism-oriented support for interventions targeting 
+mindfulness, acceptance, and emotion regulation. Interventions may prioritize the 
+development of emotion regulation skills, particularly emotional acceptance, 
+impulse control, and access to adaptive strategies [<xref rid="b34" ref-type="bibr">34</xref>], as above factors 
+appeared to be the most prominent statistical links between mindfulness and 
+symptom relief in this sample. Given the stronger depression-related serial 
+chain, greater clinical attention should be paid to the early identification and 
+management of depressive symptoms, even during relatively stable phases. For 
+patients with prominent manic symptoms, mindfulness-based interventions may be 
+enhanced by incorporating modules targeting impulse control and early emotional 
+warning signals.</p><p id="S4.p6">Several limitations should be acknowledged. First, this was a cross-sectional 
+study based on previous medical record data, and all variables were assessed at a 
+single time point; therefore, the temporal order and causal direction among trait 
+mindfulness, emotion dysregulation, mood symptoms, and QoL could not be 
+determined. Second, although several demographic and clinical covariates were 
+adjusted for, residual confounding from factors such as comorbid anxiety, sleep 
+quality, psychotherapy exposure, and medication dosage could not be fully 
+excluded. Third, most variables were measured using self-report scales, which may 
+introduce common method bias despite the preliminary screening result. Fourth, 
+cognitive factors and dimensional features of manic symptoms were not assessed, 
+which may limit the explanatory completeness of the mediation model. Finally, the 
+sample was drawn from a single center with a moderate sample size, and the 
+generalizability of the findings needs to be verified in larger, multi-center, 
+longitudinal studies.</p><p id="S4.p7">Based on the above analyses, the present study constructed two separate serial 
+mediation models in BD patients and suggested that trait mindfulness was 
+statistically related to QoL through difficulties in emotion 
+regulation and emotional symptoms (depressive or manic). Difficulties in emotion 
+regulation emerged as a core mediating mechanism, and the depression-related 
+chain showed a significantly stronger mediating effect than the mania-related 
+chain. Future research directions—such as prospective longitudinal 
+verification, randomized controlled trials of mindfulness-based interventions, 
+the inclusion of cognitive mediators (attention, working memory, executive 
+function), the dimensional decomposition of manic symptoms (euphoria vs 
+irritability/dysphoria), and the introduction of neurobiological markers and 
+ecological momentary assessment—are discussed above and represent promising 
+directions for clarifying the dynamic mechanisms by which trait mindfulness 
+safeguards QoL in BD.</p></sec><sec id="S5"><title>Conclusions</title><p id="S5.p1">In the present cross-sectional study based on previous medical record data 
+involving 256 patients with BD, trait mindfulness was positively 
+associated with QoL, and this association was conveyed serially 
+through emotion dysregulation together with depressive or manic symptoms. The 
+depression-related serial chain carried a larger mediating effect than the 
+mania-related chain. Above findings, while restricted to associative inference, 
+suggest that interventions targeting trait mindfulness and emotion 
+regulation—particularly addressing depressive symptoms—may be promising 
+candidates for improving QoL in BD and still need further 
+verification in prospective, multi-center, controlled studies.</p></sec><sec sec-type="data-availability" id="S6"><title>Availability of Data and Materials</title><p id="S6.p1">The datasets used and/or analysed during the current study are available from the corresponding author on reasonable request.</p></sec></body><back><ack id="S9"><title>Acknowledgment</title><p id="S9.p1">Not applicable.</p></ack><sec id="S7"><title>Author Contributions</title><p id="S7.p1">YYX independently completed the study design, data collection and analysis, manuscript drafting, revision, and final approval. The author has read and approved the final manuscript and agrees to be accountable for all aspects of the work.</p></sec><sec id="S8"><title>Ethics Approval and Consent to Participate</title><p id="S8.p1">This study was approved by the Ethics Committee of Xiamen Xianyue Hospital (Xiamen Mental Health Center) (Approval No.: 2024-KY-049), and informed consent had been obtained from all participants. This study was conducted in accordance with the Declaration of Helsinki (2013 revision).</p></sec><sec id="S10"><title>Funding</title><p id="S10.p1">This study was supported by the Medical and Health Guidance Project of Xiamen, China (3502Z20244ZD1310); and the hospital-level scientific research project of Xiamen Xianyue Hospital (Xiamen Mental Health Center) in 2023 (2023-XYYB02).</p></sec><sec sec-type="COI-statement" id="S11"><title>Conflict of Interest</title><p id="S11.p1">The author declares no conflict of interest.</p></sec><ref-list><title>References</title><ref id="b1"><label>[1]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Oliva</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Fico</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>De Prisco</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Gonda</surname><given-names>X</given-names></name>
+<name name-style="western"><surname>Rosa</surname><given-names>AR</given-names></name>
+<name name-style="western"><surname>Vieta</surname><given-names>E</given-names></name>
+</person-group><article-title>Bipolar disorders: an update on critical aspects</article-title><source>
+<italic toggle="yes">The Lancet Regional Health</italic>
+</source><year>2025</year><volume>48</volume><fpage>101135</fpage><pub-id pub-id-type="doi">10.1016/j.lanepe.2024.101135</pub-id><pub-id pub-id-type="pmcid">PMC11732062</pub-id><pub-id pub-id-type="pmid">39811787</pub-id></element-citation></ref><ref id="b2"><label>[2]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Miller</surname><given-names>TH</given-names></name>
+</person-group><article-title>Bipolar Disorder</article-title><source>
+<italic toggle="yes">Primary Care</italic>
+</source><year>2016</year><volume>43</volume><fpage>269</fpage><lpage>284</lpage><pub-id pub-id-type="doi">10.1016/j.pop.2016.02.003</pub-id><pub-id pub-id-type="pmid">27262007</pub-id></element-citation></ref><ref id="b3"><label>[3]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Nierenberg</surname><given-names>AA</given-names></name>
+<name name-style="western"><surname>Agustini</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Köhler-Forsberg</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Cusin</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Katz</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Sylvia</surname><given-names>LG</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Diagnosis and Treatment of Bipolar Disorder: A Review</article-title><source>
+<italic toggle="yes">JAMA</italic>
+</source><year>2023</year><volume>330</volume><fpage>1370</fpage><lpage>1380</lpage><pub-id pub-id-type="doi">10.1001/jama.2023.18588</pub-id><pub-id pub-id-type="pmid">37815563</pub-id></element-citation></ref><ref id="b4"><label>[4]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Çelik</surname><given-names>HEA</given-names></name>
+<name name-style="western"><surname>Ceylan</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Bağcı</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Akdede</surname><given-names>BB</given-names></name>
+<name name-style="western"><surname>Alptekin</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Özerdem</surname><given-names>A</given-names></name>
+</person-group><article-title>Quality of Life of Individuals with Bipolar Disorder and Schizophrenia</article-title><source>
+<italic toggle="yes">Nöro Psikiyatri Arşivi</italic>
+</source><year>2022</year><volume>59</volume><fpage>309</fpage><lpage>314</lpage><pub-id pub-id-type="doi">10.29399/npa.28089</pub-id><pub-id pub-id-type="pmcid">PMC9723842</pub-id><pub-id pub-id-type="pmid">36514519</pub-id></element-citation></ref><ref id="b5"><label>[5]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>YC</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>YR</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>YY</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>MY</given-names></name>
+<name name-style="western"><surname>Feng</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Su</surname><given-names>Z</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Quality of life in patients with euthymic bipolar disorder: a systematic review and meta-analysis of comparative studies</article-title><source>
+<italic toggle="yes">Journal of Affective Disorders</italic>
+</source><year>2026</year><volume>393</volume><fpage>120218</fpage><pub-id pub-id-type="doi">10.1016/j.jad.2025.120218</pub-id><pub-id pub-id-type="pmid">40921218</pub-id></element-citation></ref><ref id="b6"><label>[6]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Baer</surname><given-names>RA</given-names></name>
+<name name-style="western"><surname>Smith</surname><given-names>GT</given-names></name>
+<name name-style="western"><surname>Hopkins</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Krietemeyer</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Toney</surname><given-names>L</given-names></name>
+</person-group><article-title>Using self-report assessment methods to explore facets of mindfulness</article-title><source>
+<italic toggle="yes">Assessment</italic>
+</source><year>2006</year><volume>13</volume><fpage>27</fpage><lpage>45</lpage><pub-id pub-id-type="doi">10.1177/1073191105283504</pub-id><pub-id pub-id-type="pmid">16443717</pub-id></element-citation></ref><ref id="b7"><label>[7]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Carruthers</surname><given-names>SP</given-names></name>
+<name name-style="western"><surname>Rossell</surname><given-names>SL</given-names></name>
+<name name-style="western"><surname>Murray</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Karantonis</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Furlong</surname><given-names>LS</given-names></name>
+<name name-style="western"><surname>Van Rheenen</surname><given-names>TE</given-names></name>
+</person-group><article-title>Mindfulness, mood symptom tendencies and quality of life in bipolar disorder: An examination of the mediating influence of emotion regulation difficulties</article-title><source>
+<italic toggle="yes">Journal of Affective Disorders</italic>
+</source><year>2022</year><volume>298</volume><fpage>166</fpage><lpage>172</lpage><pub-id pub-id-type="doi">10.1016/j.jad.2021.10.107</pub-id><pub-id pub-id-type="pmid">34715199</pub-id></element-citation></ref><ref id="b8"><label>[8]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Fletcher</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Foley</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Thomas</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Michalak</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Berk</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Berk</surname><given-names>M</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Web-based intervention to improve quality of life in late stage bipolar disorder (ORBIT): randomised controlled trial protocol</article-title><source>
+<italic toggle="yes">BMC Psychiatry</italic>
+</source><year>2018</year><volume>18</volume><fpage>221</fpage><pub-id pub-id-type="doi">10.1186/s12888-018-1805-9</pub-id><pub-id pub-id-type="pmcid">PMC6044003</pub-id><pub-id pub-id-type="pmid">30001704</pub-id></element-citation></ref><ref id="b9"><label>[9]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Oliva</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>De Prisco</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Fico</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Possidente</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Bort</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Fortea</surname><given-names>L</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Highest correlations between emotion regulation strategies and mood symptoms in bipolar disorder: A systematic review and Bayesian network meta-analysis</article-title><source>
+<italic toggle="yes">Neuroscience and Biobehavioral Reviews</italic>
+</source><year>2025</year><volume>169</volume><fpage>105967</fpage><pub-id pub-id-type="doi">10.1016/j.neubiorev.2024.105967</pub-id><pub-id pub-id-type="pmid">39631486</pub-id></element-citation></ref><ref id="b10"><label>[10]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Burgos-Julián</surname><given-names>FA</given-names></name>
+<name name-style="western"><surname>Díaz-Silveira</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Ruíz-Íñiguez</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Santed-Germán</surname><given-names>MA</given-names></name>
+</person-group><article-title>Mindfulness trait and the potential mediating role of emotional regulation strategies in bipolar disorder</article-title><source>
+<italic toggle="yes">Anales de Psicología/Annals of Psychology</italic>
+</source><year>2024</year><volume>40</volume><fpage>171</fpage><lpage>178</lpage><pub-id pub-id-type="doi">10.6018/analesps.549581</pub-id></element-citation></ref><ref id="b11"><label>[11]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Roux</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Frileux</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Vidal</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Aubin</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Belzeaux</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Courtet</surname><given-names>P</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Relationships between cognition, functioning, and quality of life of euthymic patients with bipolar disorder: Structural equation modeling with the FACE-BD cohort</article-title><source>
+<italic toggle="yes">European Psychiatry: The Journal of the Association of European Psychiatrists</italic>
+</source><year>2024</year><volume>67</volume><fpage>e78</fpage><pub-id pub-id-type="doi">10.1192/j.eurpsy.2024.1789</pub-id><pub-id pub-id-type="pmcid">PMC11730061</pub-id><pub-id pub-id-type="pmid">39543921</pub-id></element-citation></ref><ref id="b12"><label>[12]</label><element-citation publication-type="book"><person-group person-group-type="author">
+<collab>American Psychiatric Association</collab><collab>DSM-5 Task Force</collab>
+</person-group><article-title>Diagnostic and Statistical Manual of Mental Disorders: DSM-5T⁢M</article-title><publisher-name>American Psychiatric Publishing</publisher-name><publisher-loc>Arlington, VA</publisher-loc><year>2013</year><comment>5th ed</comment><pub-id pub-id-type="doi">10.1176/appi.books.9780890425596</pub-id></element-citation></ref><ref id="b13"><label>[13]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Gratz</surname><given-names>KL</given-names></name>
+<name name-style="western"><surname>Roemer</surname><given-names>L</given-names></name>
+</person-group><article-title>Multidimensional assessment of emotion regulation and dysregulation: development, factor structure, and initial validation of the Difficulties in Emotion Regulation Scale</article-title><source>
+<italic toggle="yes">Journal of Psychopathology and Behavioral Assessment</italic>
+</source><year>2004</year><volume>26</volume><fpage>41</fpage><lpage>54</lpage><pub-id pub-id-type="doi">10.1023/B:JOBA.0000007455.08539.94</pub-id></element-citation></ref><ref id="b14"><label>[14]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zung</surname><given-names>WW</given-names></name>
+</person-group><article-title>A self-rating depression scale</article-title><source>
+<italic toggle="yes">Archives of General Psychiatry</italic>
+</source><year>1965</year><volume>12</volume><fpage>63</fpage><lpage>70</lpage><pub-id pub-id-type="doi">10.1001/archpsyc.1965.01720310065008</pub-id><pub-id pub-id-type="pmid">14221692</pub-id></element-citation></ref><ref id="b15"><label>[15]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bech</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Rafaelsen</surname><given-names>OJ</given-names></name>
+<name name-style="western"><surname>Kramp</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Bolwig</surname><given-names>TG</given-names></name>
+</person-group><article-title>The mania rating scale: scale construction and inter-observer agreement</article-title><source>
+<italic toggle="yes">Neuropharmacology</italic>
+</source><year>1978</year><volume>17</volume><fpage>430</fpage><lpage>431</lpage><pub-id pub-id-type="doi">10.1016/0028-3908(78)90022-9</pub-id><pub-id pub-id-type="pmid">673161</pub-id></element-citation></ref><ref id="b16"><label>[16]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Michalak</surname><given-names>EE</given-names></name>
+<name name-style="western"><surname>Murray</surname><given-names>G</given-names></name>
+<collab>Collaborative RESearch Team to Study Psychosocial Issues in Bipolar Disorder (CREST.BD)</collab>
+</person-group><article-title>Development of the QoL.BD: a disorder-specific scale to assess quality of life in bipolar disorder</article-title><source>
+<italic toggle="yes">Bipolar Disorders</italic>
+</source><year>2010</year><volume>12</volume><fpage>727</fpage><lpage>740</lpage><pub-id pub-id-type="doi">10.1111/j.1399-5618.2010.00865.x</pub-id><pub-id pub-id-type="pmid">21040290</pub-id></element-citation></ref><ref id="b17"><label>[17]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Podsakoff</surname><given-names>PM</given-names></name>
+<name name-style="western"><surname>MacKenzie</surname><given-names>SB</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>JY</given-names></name>
+<name name-style="western"><surname>Podsakoff</surname><given-names>NP</given-names></name>
+</person-group><article-title>Common method biases in behavioral research: a critical review of the literature and recommended remedies</article-title><source>
+<italic toggle="yes">The Journal of Applied Psychology</italic>
+</source><year>2003</year><volume>88</volume><fpage>879</fpage><lpage>903</lpage><pub-id pub-id-type="doi">10.1037/0021-9010.88.5.879</pub-id><pub-id pub-id-type="pmid">14516251</pub-id></element-citation></ref><ref id="b18"><label>[18]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Howard</surname><given-names>MC</given-names></name>
+<name name-style="western"><surname>Boudraux</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Oglesby</surname><given-names>W</given-names></name>
+</person-group><article-title>Can Harman’s single-factor test reliably distinguish between research designs? Not in published management studies</article-title><source>
+<italic toggle="yes">European Journal of Work and Organizational Psychology</italic>
+</source><year>2024</year><volume>33</volume><fpage>790</fpage><lpage>804</lpage><pub-id pub-id-type="doi">10.1080/1359432X.2024.2393462</pub-id></element-citation></ref><ref id="b19"><label>[19]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alkan</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Erensoy</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Berkol</surname><given-names>TD</given-names></name>
+</person-group><article-title>Mindful Attention Awareness and Residual Mood and Anxiety Symptoms in Remitted Patients With Bipolar I Disorder</article-title><source>
+<italic toggle="yes">Alpha Psychiatry</italic>
+</source><year>2025</year><volume>26</volume><fpage>46029</fpage><pub-id pub-id-type="doi">10.31083/AP46029</pub-id><pub-id pub-id-type="pmcid">PMC12416035</pub-id><pub-id pub-id-type="pmid">40926830</pub-id></element-citation></ref><ref id="b20"><label>[20]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bonnín</surname><given-names>CDM</given-names></name>
+<name name-style="western"><surname>Reinares</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Martínez-Arán</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Jiménez</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Sánchez-Moreno</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Solé</surname><given-names>B</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Improving Functioning, Quality of Life, and Well-being in Patients With Bipolar Disorder</article-title><source>
+<italic toggle="yes">The International Journal of Neuropsychopharmacology/Official Scientific Journal of the Collegium Internationale Neuropsychopharmacologicum (CINP)</italic>
+</source><year>2019</year><volume>22</volume><fpage>467</fpage><lpage>477</lpage><pub-id pub-id-type="doi">10.1093/ijnp/pyz018</pub-id><pub-id pub-id-type="pmcid">PMC6672628</pub-id><pub-id pub-id-type="pmid">31093646</pub-id></element-citation></ref><ref id="b21"><label>[21]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lindsay</surname><given-names>EK</given-names></name>
+<name name-style="western"><surname>Creswell</surname><given-names>JD</given-names></name>
+</person-group><article-title>Mechanisms of mindfulness training: Monitor and Acceptance Theory (MAT)</article-title><source>
+<italic toggle="yes">Clinical Psychology Review</italic>
+</source><year>2017</year><volume>51</volume><fpage>48</fpage><lpage>59</lpage><pub-id pub-id-type="doi">10.1016/j.cpr.2016.10.011</pub-id><pub-id pub-id-type="pmcid">PMC5195874</pub-id><pub-id pub-id-type="pmid">27835764</pub-id></element-citation></ref><ref id="b22"><label>[22]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zimmer-Gembeck</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Clear</surname><given-names>SJ</given-names></name>
+<name name-style="western"><surname>Campbell</surname><given-names>SM</given-names></name>
+</person-group><article-title>Peer relationships and stress: Indirect associations of dispositional mindfulness with depression, anxiety and loneliness via ways of coping</article-title><source>
+<italic toggle="yes">Journal of Adolescence</italic>
+</source><year>2021</year><volume>93</volume><fpage>177</fpage><lpage>189</lpage><pub-id pub-id-type="doi">10.1016/j.adolescence.2021.11.003</pub-id><pub-id pub-id-type="pmid">34785381</pub-id></element-citation></ref><ref id="b23"><label>[23]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alzahrani</surname><given-names>H</given-names></name>
+</person-group><article-title>Understanding quality of life in bipolar disorder: associated factors and coping strategies</article-title><source>
+<italic toggle="yes">Frontiers in Psychology</italic>
+</source><year>2024</year><volume>15</volume><fpage>1484747</fpage><pub-id pub-id-type="doi">10.3389/fpsyg.2024.1484747</pub-id><pub-id pub-id-type="pmcid">PMC11605513</pub-id><pub-id pub-id-type="pmid">39618999</pub-id></element-citation></ref><ref id="b24"><label>[24]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kaplan</surname><given-names>SN</given-names></name>
+<name name-style="western"><surname>Gençarslan</surname><given-names>DÖ</given-names></name>
+</person-group><article-title>The effects of mindfulness-based psycoeducation program on the perceived stress levels and emotion regulation strategies of patients diagnosed with bipolar disorder</article-title><source>
+<italic toggle="yes">Archives of Psychiatric Nursing</italic>
+</source><year>2024</year><volume>52</volume><fpage>167</fpage><lpage>174</lpage><pub-id pub-id-type="doi">10.1016/j.apnu.2024.07.020</pub-id><pub-id pub-id-type="pmid">39260979</pub-id></element-citation></ref><ref id="b25"><label>[25]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Pastuszak</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Cubała W</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Kwaśny</surname><given-names>A</given-names></name>
+</person-group><article-title>Residual Depressive Symptoms in Treatment-Resistant Bipolar Depression Following Short-Term Ketamine Administration</article-title><source>
+<italic toggle="yes">Drugs-Real World Outcomes</italic>
+</source><year>2024</year><volume>11</volume><fpage>565</fpage><lpage>571</lpage><pub-id pub-id-type="doi">10.1007/s40801-024-00453-y</pub-id><pub-id pub-id-type="pmcid">PMC11589017</pub-id><pub-id pub-id-type="pmid">39269606</pub-id></element-citation></ref><ref id="b26"><label>[26]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Berk</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Corrales</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Trisno</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Dodd</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Yatham</surname><given-names>LN</given-names></name>
+<name name-style="western"><surname>Vieta</surname><given-names>E</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Bipolar II disorder: a state-of-the-art review</article-title><source>
+<italic toggle="yes">World Psychiatry: Official Journal of the World Psychiatric Association (WPA)</italic>
+</source><year>2025</year><volume>24</volume><fpage>175</fpage><lpage>189</lpage><pub-id pub-id-type="doi">10.1002/wps.21300</pub-id><pub-id pub-id-type="pmcid">PMC12079553</pub-id><pub-id pub-id-type="pmid">40371769</pub-id></element-citation></ref><ref id="b27"><label>[27]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Vidal</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Brunet-Gouet</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Frileux</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Aubin</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Belzeaux</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Courtet</surname><given-names>P</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Exploring the Association Between Residual Mood Symptoms and Self-Reported Side Effects in the Euthymic Phase of Bipolar Disorders: A Cross-Sectional Network Analysis</article-title><source>
+<italic toggle="yes">Depression and Anxiety</italic>
+</source><year>2024</year><volume>2024</volume><fpage>3375145</fpage><pub-id pub-id-type="doi">10.1155/2024/3375145</pub-id><pub-id pub-id-type="pmcid">PMC11918507</pub-id><pub-id pub-id-type="pmid">40226716</pub-id></element-citation></ref><ref id="b28"><label>[28]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhao</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Zheng</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Fang</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Huang</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>L</given-names></name>
+</person-group><article-title>Manic Residual Symptoms Also Deserve Attention: A Symptom Network Analysis of Residual Symptoms in Bipolar Disorder</article-title><source>
+<italic toggle="yes">Neuropsychiatric Disease and Treatment</italic>
+</source><year>2024</year><volume>20</volume><fpage>1397</fpage><lpage>1408</lpage><pub-id pub-id-type="doi">10.2147/ndt.s466090</pub-id><pub-id pub-id-type="pmcid">PMC11268721</pub-id><pub-id pub-id-type="pmid">39049936</pub-id></element-citation></ref><ref id="b29"><label>[29]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Oliva</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>De Prisco</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Fico</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Possidente</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Fortea</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Montejo</surname><given-names>L</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Correlation between emotion dysregulation and mood symptoms in bipolar disorder: A systematic review and Bayesian network meta-analysis</article-title><source>
+<italic toggle="yes">Acta Psychiatrica Scandinavica</italic>
+</source><year>2023</year><volume>148</volume><fpage>427</fpage><lpage>490</lpage><pub-id pub-id-type="doi">10.1111/acps.13618</pub-id><pub-id pub-id-type="pmid">37740499</pub-id></element-citation></ref><ref id="b30"><label>[30]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Visted</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Sørensen</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Vøllestad</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Osnes</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Svendsen</surname><given-names>JL</given-names></name>
+<name name-style="western"><surname>Jentschke</surname><given-names>S</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>The Association Between Juvenile Onset of Depression and Emotion Regulation Difficulties</article-title><source>
+<italic toggle="yes">Frontiers in Psychology</italic>
+</source><year>2019</year><volume>10</volume><fpage>2262</fpage><pub-id pub-id-type="doi">10.3389/fpsyg.2019.02262</pub-id><pub-id pub-id-type="pmcid">PMC6816416</pub-id><pub-id pub-id-type="pmid">31695636</pub-id></element-citation></ref><ref id="b31"><label>[31]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Paul</surname><given-names>NA</given-names></name>
+<name name-style="western"><surname>Stanton</surname><given-names>SJ</given-names></name>
+<name name-style="western"><surname>Greeson</surname><given-names>JM</given-names></name>
+<name name-style="western"><surname>Smoski</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>L</given-names></name>
+</person-group><article-title>Psychological and neural mechanisms of trait mindfulness in reducing depression vulnerability</article-title><source>
+<italic toggle="yes">Social Cognitive and Affective Neuroscience</italic>
+</source><year>2012</year><volume>8</volume><fpage>56</fpage><lpage>64</lpage><pub-id pub-id-type="doi">10.1093/scan/nss070</pub-id><pub-id pub-id-type="pmcid">PMC3541493</pub-id><pub-id pub-id-type="pmid">22717383</pub-id></element-citation></ref><ref id="b32"><label>[32]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bojic</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Becerra</surname><given-names>R</given-names></name>
+</person-group><article-title>Mindfulness-Based Treatment for Bipolar Disorder: A Systematic Review of the Literature</article-title><source>
+<italic toggle="yes">Europe’s Journal of Psychology</italic>
+</source><year>2017</year><volume>13</volume><fpage>573</fpage><lpage>598</lpage><pub-id pub-id-type="doi">10.5964/ejop.v13i3.1138</pub-id><pub-id pub-id-type="pmcid">PMC5590538</pub-id><pub-id pub-id-type="pmid">28904603</pub-id></element-citation></ref><ref id="b33"><label>[33]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>El-Sayed</surname><given-names>MM</given-names></name>
+<name name-style="western"><surname>Elhay</surname><given-names>ESA</given-names></name>
+<name name-style="western"><surname>Taha</surname><given-names>SM</given-names></name>
+<name name-style="western"><surname>Khedr</surname><given-names>MA</given-names></name>
+<name name-style="western"><surname>Mansour</surname><given-names>FSA</given-names></name>
+<name name-style="western"><surname>EI-Ashry</surname><given-names>AM</given-names></name>
+</person-group><article-title>Efficacy of acceptance and commitment therapy on impulsivity and suicidality among clients with bipolar disorders: a randomized control trial</article-title><source>
+<italic toggle="yes">BMC Nursing</italic>
+</source><year>2023</year><volume>22</volume><fpage>271</fpage><pub-id pub-id-type="doi">10.1186/s12912-023-01443-1</pub-id><pub-id pub-id-type="pmcid">PMC10433608</pub-id><pub-id pub-id-type="pmid">37592290</pub-id></element-citation></ref><ref id="b34"><label>[34]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Murray</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Leitan</surname><given-names>ND</given-names></name>
+<name name-style="western"><surname>Thomas</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Michalak</surname><given-names>EE</given-names></name>
+<name name-style="western"><surname>Johnson</surname><given-names>SL</given-names></name>
+<name name-style="western"><surname>Jones</surname><given-names>S</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Towards recovery-oriented psychosocial interventions for bipolar disorder: Quality of life outcomes, stage-sensitive treatments, and mindfulness mechanisms</article-title><source>
+<italic toggle="yes">Clinical Psychology Review</italic>
+</source><year>2017</year><volume>52</volume><fpage>148</fpage><lpage>163</lpage><pub-id pub-id-type="doi">10.1016/j.cpr.2017.01.002</pub-id><pub-id pub-id-type="pmid">28129636</pub-id></element-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,489 @@
+Introduction
+Huntington disease (HD) is a progressive neurodegenerative disease caused by a cytosine-adenine-guanine (CAG) repeat expansion in the
+HTT
+gene, leading to widespread neuronal dysfunction and a predictable 10–20-year decline in functional independence that culminates in premature mortality.
+1-3
+Currently, only symptomatic treatments are available, including vesicular monoamine transporter-2 inhibitors (VMAT2is; i.e., tetrabenazine, deutetrabenazine, and valbenazine), approved for chorea in HD, and off-label use of antipsychotics (e.g., olanzapine, risperidone, aripiprazole, and quetiapine) frequently used in clinical practice for managing chorea and psychiatric symptoms, together called antidopaminergic medications (ADMs).
+4-10
+Other off-label agents include antidepressants and anxiolytics.
+11-13
+Emerging evidence suggests that ADM use in particular may be associated with worsening measures of outcomes used in HD clinical trials.
+14-19
+Clinically relevant measures, such as Total Functional Capacity (TFC)
+20,21
+and the composite Unified Huntington's Disease Rating Scale (cUHDRS),
+22
+which integrates motor, cognitive, and functional outcomes into a single global score, overlap with the side effect profiles of ADMs, potentially mimicking or masking disease symptoms in trials. Some reports suggest that, in practice, ADMs may improve chorea yet paradoxically worsen nonchorea Total Motor Score (TMS) subdomains (hand and eye movements, dysarthria, and bradykinesia).
+18,21
+Dose-dependent risks for cognitive impairment, sedation, and extrapyramidal symptoms (EPSs) including parkinsonism and bradykinesia may further affect clinical assessments. Pharmacokinetic factors (e.g., cytochrome P450 2D6 [CYP2D6] metabolism) and the strong D2 antagonism associated with many ADMs also complicate clinical care and interpretation of trial readouts.
+14,15,23,24
+Observational data from longitudinal cohorts (Enroll-HD, REGISTRY) support this concern, showing faster functional and cognitive decline with ADM exposure (e.g., TFC, Stroop Word Reading [SWR]).
+16,18,21
+A 12-week placebo-controlled randomized trial demonstrated that tetrabenazine improved chorea but worsened function and cognition vs placebo.
+25
+Yet, to date, no randomized controlled trial (RCT) has prospectively tested whether ADM use alters outcome trajectories or biases measures of clinical outcome.
+The phase 3 PROOF-HD placebo arm provided a well-controlled framework to explore the impact of ADM use on key clinical measures of HD progression. Building on published findings from observational studies,
+15,16,18,21
+we performed a post hoc analysis of placebo arm data to assess whether ADM exposure was associated with differences in longitudinal outcome scores across TFC, cUHDRS, Symbol Digit Modalities Test (SDMT), SWR, and TMS (including subdomains). This study is not intended to establish causal effects of ADMs on these outcomes but to characterize associations that are important for interpreting HD clinical trial results and informing future trial design.
+The primary research question was whether ADM exposure is associated with differences in the longitudinal trajectory of global, functional, cognitive, and motor clinical outcome measures in patients with Huntington disease.
+Methods
+Study Design, Participants, and Population Definitions
+This post hoc analysis was conducted using data from the placebo arm of the phase 3 PROOF-HD trial (
+NCT04556656
+; EudraCT 2020-002822-10), a multicenter, randomized, double-blind, placebo-controlled study designed to evaluate the efficacy and safety of pridopidine in patients with early-stage HD. Eligibility criteria are detailed in the published PROOF-HD protocol
+26
+and on
+ClinicalTrials.gov
+(
+NCT04556656
+). The study enrolled 499 participants across 59 international sites.
+26
+Participants were adults with early-stage manifest HD, defined by a TFC score of 7–13, CAG repeat length ≥36, and age 25 years or older, randomized to pridopidine 45 mg twice daily or placebo over 78 weeks; the primary end point (TFC at week 65) and key secondary end point (cUHDRS at week 65) were not met.
+26
+For primary analysis, participants were categorized based on ADM use:
+On-ADMs: Participants who received a VMAT2i and/or antipsychotics at any time during the double-blind treatment period, regardless of whether use began at baseline or postbaseline.
+Off-ADMs: Participants who were not prescribed VMAT2is or antipsychotics at any time during the double-blind treatment period, including at baseline and throughout follow-up.
+Dose thresholds for each ADM were defined based on regulatory (Food and Drug Administration [FDA]) labeling (half the daily dose) and established pharmacodynamic considerations. For all ADMs, “lower dose” followed recommended dose-reduction guidance when coadministered with strong CYP2D6 inhibitors. For antipsychotics, lower dose also corresponded to exposures below levels associated with ∼75%–80% D2 receptor occupancy, above which EPSs and cognitive impairment increase.
+8,24
+Doses above these cutoffs were classified as “higher dose.” Because this was a post hoc analysis of the PROOF-HD trial,
+26
+no separate sample size calculation was performed for this study; the overall sample size was fixed by the randomized parent trial. Sizes of the exposure and dose groups were determined by prescription practices beyond the control of the investigators.
+Clinical Outcome Measures
+We assessed HD outcome measures in placebo-arm PROOF-HD participants: TFC, SDMT, SWR, TMS, and the cUHDRS. TFC tracks loss of daily function.
+3,20,27
+SDMT and SWR index processing speed/executive function and attention; TMS captures motor signs and symptoms; cUHDRS integrates these outcomes and was selected based on its sensitivity and superior ability to detect clinical decline in early HD vs each of its subcomponents.
+22,28
+We additionally evaluated VMAT2i-only and antipsychotic-only exposure and dose effects.
+29-34
+Statistical Analyses
+All statistical analyses were performed using SAS version 9.4 or higher.
+26
+The primary analysis (unadjusted; unweighted) used a mixed-effects model for repeated measures (MMRMs) implemented using PROC MIXED to assess longitudinal changes in clinical outcomes between participants off-ADMs vs those on-ADMs in the modified intent-to-treat (mITT) populations. The MMRM approach was selected to account for within-subject correlations and to handle missing data under the assumption that data were missing at random.
+35
+Longitudinal changes from baseline in all end points were modeled as a function of ADM use (on vs off), visit (weeks 26, 39, 52, 65, and 78), baseline value of end point, region (Europe, North America), and HD stage as defined by randomization strata (per the main trial
+26
+), including an ADM use by visit interaction term. In subsequent analyses, ADM use was replaced by antipsychotic or VMAT2i use to evaluate their association with clinical outcomes using the same modeling framework.
+In the placebo arm of PROOF-HD, the dropout rate was ∼8.9%.
+26
+To account for the potential effect of baseline differences, we conducted a sensitivity analysis using a propensity score weighting (PSW) method which weighed participants on ADMs (weight PS/[1 − PS]) to resemble those off-ADMs (weight 1). PSW was applied to 10 covariates as described above to adjust for baseline differences between the on-ADM and off-ADM groups in key metrics related to HD progression. Covariate balance after weighting was evaluated using standardized mean differences (SMDs), with absolute SMD ≤0.10 considered indicative of acceptable balance. The primary MMRM did not use weighting and was adjusted for HD stage as the randomization stratification factor and region to limit model complexity and reduce the risk of overfitting.
+To assess exposure timing and postbaseline ADM initiation, we conducted a time-varying exposure analysis in which exposure was treated as time dependent, capturing actual ADM use at each visit, so participants could contribute off-ADM observations before initiation and on-ADM observations after. This variable replaced the fixed ADM exposure term in the primary MMRM, with remaining terms unchanged. To further address baseline and time-dependent confounding, we performed a stabilized inverse probability of treatment weighting (IPTW) analysis within a marginal structural model framework.
+36,37
+To evaluate dose-dependent effects of VMAT2i, an MMRM similar to the primary model was applied, replacing the binary VMAT2i variable with a 3-level categorical variable (recommended label dose range [lower or higher dose] and off-ADMs). Owing to small samples, these models were unadjusted (no PSW). For interpretability, the percent reduction in decline off-ADMs vs on-ADMs was derived from model estimates as 100% × (1 − R), where R is the ratio of baseline-adjusted decline between exposure groups; baseline adjustment was applied by scaling each group's least-squares (LS) mean change by its corresponding baseline mean. All tests were 2-sided (α = 0.05) with 95% CIs. No formal multiplicity adjustment was applied;
+p
+values are nominal.
+Standard Protocol Approvals, Registrations, and Patient Consents
+The PROOF-HD trial (
+NCT04556656
+; EudraCT 2020-002822-10) was conducted in accordance with the Declaration of Helsinki, Council for International Organizations of Medical Sciences International Ethical Guidelines, and International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use (ICH) Good Clinical Practice guidelines. The protocol and all amendments were approved by independent review boards and ethics committees at each site, including the Western Institutional Review Board (USA), Comité de Protection des Personnes Ile de France VI (France), Ethik-Kommission der Ärztekammer Hamburg (Germany), Comités de Ética de la Investigación con medicamentos del Hospital General Universitario Gregorio Marañón (Spain), Central Ethics Committee of the Czech Republic, Medical Ethics Committee of the University Medical Center Groningen (the Netherlands), and Comitati Etici per la Sperimentazione Clinica della Regione Toscana (Italy).
+26
+Written informed consent was obtained from all participants before any study-specific procedures. This post hoc analysis used deidentified data from the completed trial under the approved protocol; no additional Institutional Review Board review was required.
+Data Availability
+Deidentified participant data with data dictionaries, the protocol, SAP, and informed consent template will be available to qualified researchers from 6 months after publication for 5 years. Access is restricted to investigators at academic or nonprofit institutions with ethics-approved analyses aligned with the study aims. Data are not deposited in a public repository because of general data protection regulation (GDPR) and participant privacy constraints. Redacted versions of the PROOF-HD protocol and SAP are available at
+ghi-muenster.de/protocols/proof-hd
+and
+ghi-muenster.de/protocols/proof-hd-sap
+. Access requests should be directed to
+info@prilenia.com
+; decisions are provided within 90 days. Approved researchers enter a Data Use Agreement prohibiting reidentification and unauthorized sharing. No third-party proprietary data sets were used.
+Results
+Participant Characteristics and ADM Use in the PROOF-HD Placebo Arm
+In the PROOF-HD placebo arm (n = 247), 54.7% (135/247) of participants received at least 1 ADM anytime during the study, while 45.3% (112/247) were off-ADMs all the time during the study (
+Table 1
+and eTable 1). There were 87 (35.2%) subjects on antipsychotics only and 29 (11.7%) on VMAT2i only; 7.7% were using >1 ADMs at the same time (eTable 1). The most commonly used antipsychotics were olanzapine, risperidone, tiapride, aripiprazole, and quetiapine. VMAT2i exposure consisted of deutetrabenazine and tetrabenazine (eTable 2).
+Table 1. Baseline Characteristics of Placebo Participants On-ADMs vs Off-ADMs (mITT)
+Total (N = 247)
+Unadjusted
+PSW
+Absolute SMD (off-ADM vs on-ADM)
+Off-ADM (N = 112)
+On-ADM (N = 135)
+Off-ADM (N = 112)
+On-ADMa (N = 133)
+Before PSW
+After PSW
+Duration since symptoms onset (y), mean (SD)
+4.6 (4.6)
+4.1 (4)
+5.1 (5)
+—
+—
+—
+—
+HD1 (TFC 11–13), n (%)
+102 (41.3)
+57 (50.9)
+45 (33.8)
+—
+—
+—
+—
+HD2 (TFC 7–10), n (%)
+145 (58.7)
+55 (49.1)
+88 (66.2)
+—
+—
+—
+—
+Age (y), mean (SD)
+52.6 (11.4)
+52.3 (11.3)
+53.1 (11.5)
+52.3 (11.3)
+52.9 (10.5)
+0.064
+0.055
+Female, n (%)
+126 (51)
+62 (55.4)
+64 (48.1)
+62 (55.4)
+69 (51.9)
+0.16
+0.07
+CAG, mean (SD)
+43.6 (3.3)
+43.1 (3)
+44.1 (3.5)
+43.1 (3)
+43.2 (3.1)
+0.30
+0.03
+CAP (100), mean (SD)
+105.8 (15.4)
+101.5 (15.3)
+109.7 (14.5)
+101.5 (15.3)
+103.4 (15.3)
+0.53
+0.13
+TFC, mean (SD)
+9.9 (1.7)
+10.3 (1.6)
+9.5 (1.7)
+10.3 (1.6)
+10.3 (1.6)
+0.49
+0.05
+cUHDRS, mean (SD)
+8.9 (2.7)
+9.9 (2.4)
+8.0 (2.5)
+9.7 (2.2)
+9.7 (2.2)
+0.78
+0.08
+TMS, mean (SD)
+32.9 (10.9)
+30.3 (9.6)
+34.9 (11.6)
+30.3 (9.6)
+31.1 (9.9)
+0.44
+0.07
+SDMT, mean (SD)
+23.3 (9.4)
+26.8 (9.7)
+20.4 (8.2)
+26.7 (9.4)
+25.5 (7.5)
+0.72
+0.14
+SWR, mean (SD)
+61.9 (18.2)
+68.8 (16.6)
+56.3 (17.7)
+68.9 (16.4)
+68.7 (17.7)
+0.75
+0.01
+Abbreviations: ADM = antidopaminergic medication; CAG = cytosine-adenine-guanine; CAP = CAG-age product; cUHDRS = composite Unified Huntington's Disease Rating Scale; mITT = modified intent-to-treat; PSW = propensity score weighting; SDMT = Symbol Digit Modalities Test; SMD = standardized mean difference; SWR = Stroop Word Reading; TFC = Total Functional Capacity; TMS = Total Motor Score.Baseline demographic and clinical measures for placebo-arm participants categorized by ADM exposure. Values are shown unadjusted and after PSW. On-ADMs include participants exposed to an ADM at any time during the double-blind period; off-ADMs include participants with no ADM exposure during the double-blind period. Absolute SMDs are provided before and after weighting to assess covariate balance, with absolute values closer to 0 indicating improved balance.aTwo patients on-ADMs were trimmed as their PS scores were below fifth percentile.
+At baseline, participants on-ADM showed slightly more advanced disease as compared with off-ADMs (
+Table 1
+). To assess the impact of this imbalance, PSW was applied using 10 covariates (Methods). After PSW, most covariates achieved SMD ≤0.10, supporting adequate covariate balance; CAP (100) and SDMT showed residual imbalance (SMD 0.13 and 0.14, respectively), representing substantial improvement from preweighting values of 0.53 and 0.72.
+ADM Use on Worsening Measures of Clinical Outcome
+To evaluate the association between ADM exposure and longitudinal trajectory of clinical decline, we assessed the primary unadjusted change from baseline across outcome measures in the placebo arm of the PROOF-HD trial (on-ADM vs off-ADM) (
+Figure 1
+).
+Figure 1
+Longitudinal Changes in Clinical Outcomes by ADM Exposure
+Unadjusted LS mean change (Δ) from baseline with 95% CI for (A) cUHDRS, (B) TFC, (C) SWR, (D) SDMT, and (E) TMS in placebo participants on-ADMs vs off-ADMs. Positive Δ favors off-ADM except for TMS, where negative Δ favors off-ADM. *
+p
+< 0.05; **
+p
+< 0.01; ***
+p
+< 0.001; ****
+p
+< 0.0001. ADM = antidopaminergic medication; cUHDRS = composite Unified Huntington's Disease Rating Scale; LS = least-squares; SDMT = Symbol Digit Modalities Test; SWR = Stroop Word Reading; TFC = Total Functional Capacity; TMS = Total Motor Score.
+Multiple line graphs depict changes in clinical outcomes over time for two groups on and off antidopaminergic medications.
+In cUHDRS (
+Figure 1A
+), the on-ADM group demonstrated a faster decline as compared with off-ADMs. Between-group differences emerged by week 39 (
+p
+= 0.03) and persisted throughout, at week 52 (
+p
+= 0.0002), week 65 (
+p
+= 0.002), and week 78 (
+p
+= 0.0002). On-ADM decline worsened vs off-ADMs by 62.6% at week 65 and 69.1% at week 78.
+In TFC (
+Figure 1B
+), decline was worse among participants on-ADMs. Significant differences were observed at week 26 (
+p
+= 0.04), week 39 (
+p
+= 0.01), and peaked at week 52 (
+p
+< 0.0001); remaining significant through week 65 (
+p
+= 0.0008) and week 78 (
+p
+= 0.0001). On-ADM participants showed faster functional decline across all time points with a decline of 59.4% at week 65 and 67.6% at week 78.
+For SWR (
+Figure 1C
+), group separation trended but nonsignificant at weeks 26 through week 52 and reached significance at week 65 (
+p
+= 0.04) and week 78 (
+p
+= 0.03). Off-ADM use corresponded to less SWR decline: 91.8% at week 65 and 85.6% at week 78. In SDMT (
+Figure 1D
+), the off-ADM group had significantly less decline at week 39 (
+p
+= 0.0098), which strengthened at week 65 (
+p
+= 0.0026) and week 78 (
+p
+= 0.0004) vs on-ADMs. On-ADMs presented with greater decline by 117.4% at week 65 and 102.0% at week 78.
+For TMS (
+Figure 1E
+), on-ADM participants showed faster worsening of measures of motor function at later time points with significance appearing at week 52 (
+p
+= 0.0010), week 65 (
+p
+= 0.02), and week 78 (
+p
+= 0.01). On-ADM showed greater TMS worsening by 65.8% at week 65 and 66.9% at week 78.
+To address the possible effect of baseline imbalance, we conducted a separate PSW-adjusted sensitivity analysis (see baseline data shown in
+Table 1
+). The results were directionally consistent with the unadjusted findings, although PSW-adjusted estimates varied across outcomes. cUHDRS and TFC showed the most stable estimates before and after weighting; SDMT and TMS showed greater variability between unadjusted and adjusted estimates. Temporal patterns of between-group separation also differed by analytic framework for some outcomes. Full estimates are presented in eFigure 1, eTable 3, and eAppendix 1. Forest plots (eFigure 2) further show the magnitude and directionality of PSW-adjusted between-group differences, consistently favoring off-ADM over on-ADM across all visits and measured outcomes.
+To account for temporal changes in ADM exposure during the double-blind period, we performed an additional time-varying exposure analysis in which exposure status was based on observed ADM use at each visit (eFigure 3 and eTable 4). To address potential baseline and time-dependent confounding, we also performed a stabilized IPTW sensitivity analysis within a marginal structural model framework (eTable 5). The results from both additional analyses were broadly compatible with the primary and PSW analyses, with cUHDRS, TFC, and TMS showing directional differences indicating worse outcomes among participants on-ADMs, although CIs were wider and patterns were less consistent for SWR and SDMT. Interpretation of SDMT should remain cautious given baseline cognitive differences between groups and the borderline residual postweighting imbalance in SDMT.
+Effect of ADM Exposure on TMS Subdomains
+Given that ADMs are commonly prescribed for motor disturbances, particularly chorea, we evaluated ADM exposure across TMS subdomains (
+Figure 2
+). Effects favored off-ADMs across all subscores through week 52, with the clearest and most durable differences for hand movements, eye movements, bradykinesia, and dysarthria at weeks 52–78. Chorea scores showed a small, nonsignificant trend favoring on-ADM participants at weeks 65 and 78 (
+p
+> 0.05; additional data in eAppendix 1). Class-specific analyses (VMAT2 only in eFigure 4; antipsychotic only in eFigure 5) showed a similar nonsignificant directional trend for chorea at weeks 65–78; for nonchorea TMS subdomains, both ADM classes were generally associated with worse scores relative to the off-ADM cohort.
+Figure 2
+Effect of ADM Exposure on TMS Subdomains
+Unadjusted LS mean differences (Δ off-ADM minus on-ADM) with 95% CI across TMS subdomains. Negative Δ indicates less motor worsening off-ADMs. Class-specific subdomain analyses are shown in eFigures 4 and 5. ADM = antidopaminergic medication; LS = least-squares; TMS = Total Motor Score.
+Graphs depict the effect of ADM exposure on motor subdomains over time.
+Impact of ADM Class on Measures of Clinical Outcome: VMAT2is and Antipsychotics
+VMAT2i Impact
+As shown in
+Figure 3
+, analysis of ADM class-specific exposures was pairwise compared with off-ADM participants. In cUHDRS (
+Figure 3A
+), separation favored off-ADMs as compared with VMAT2i-only use and reached significance at week 52 (
+p
+= 0.044). Other visits showed a similar trend.
+Figure 3
+Class-Specific ADM Exposure and Clinical Progression
+Unadjusted LS mean change from baseline with 95% CI for (A) cUHDRS, (B) TFC, (C) SWR, (D) SDMT, and (E) TMS comparing VMAT2 inhibitor–only, antipsychotic-only, and off-ADM participants. eFigures 6 and 7 present class-specific forest plots. Statistical annotations denote pairwise contrasts vs off-ADM: asterisks (*) for off-ADM vs VMAT2 inhibitor–only and hash symbols (#) for off-ADM vs antipsychotic-only. Significance thresholds: *
+p
+< 0.05; **
+p
+< 0.01; ***
+p
+< 0.001; ****
+p
+< 0.0001; #
+p
+< 0.05; ##
+p
+< 0.01; ###
+p
+< 0.001; ####
+p
+< 0.0001. ADM = antidopaminergic medication; cUHDRS = composite Unified Huntington's Disease Rating Scale; LS = least-squares; SDMT = Symbol Digit Modalities Test; SWR = Stroop Word Reading; TFC = Total Functional Capacity; TMS = Total Motor Score; VMAT2 = vesicular monoamine transporter-2.
+Multiple line graphs showing clinical progression across different treatments.
+TFC showed a similar pattern vs off-ADMs (
+Figure 3B
+), with significant differences at weeks 39 (
+p
+= 0.015) and 52 (
+p
+= 0.00057) and directionally consistent but nonsignificant findings at other visits. For cognitive measures (SWR and SDMT;
+Figure 3, C and D
+), off-ADM participants showed smaller declines at all visits; a consistent directional pattern that did not reach statistical significance, with wider separation at later visits likely reflecting the smaller VMAT2i-only cohort. TMS motor function (
+Figure 3E
+) similarly favored off-ADMs across visits without reaching significance. Forest plots confirmed consistent favoring of off-ADMs vs VMAT2i only across all measures and visits (eFigure 6), with the largest separations at weeks 39–52; the progressively smaller VMAT2i-only subgroup at later visits should be considered when interpreting those mid-to-late time points.
+Antipsychotics Impact
+In cUHDRS (
+Figure 3A
+), participants on antipsychotic only showed greater decline as compared with off-ADM. Differences emerged at week 39, and later strengthened, significantly favoring off-ADM at week 52 (
+p
+= 0.0018), week 65 (
+p
+= 0.017), and week 78 (
+p
+= 0.00091). TFC showed a similar pattern (
+Figure 3B
+) with faster decline on antipsychotic vs off-ADMs. Effects were significant at week 52 (
+p
+= 0.0003), week 65 (
+p
+= 0.0049), and week 78 (
+p
+= 0.0008).
+Antipsychotic exposure was associated with greater cognitive decline on SDMT, with directionally similar, but nonsignificant differences on SWR (
+Figure 3, C and D
+; see eAppendix). In SDMT, significant separation favored off-ADM at week 39 (
+p
+= 0.037), week 65 (
+p
+= 0.015), and week 78 (
+p
+= 0.008). Motor decline was also faster on antipsychotics at later time points, with higher (worse) TMS scores vs off-ADMs (
+Figure 3E
+). Differences were significant at week 52 (
+p
+= 0.0022) and week 78 (
+p
+= 0.015), with a borderline effect at week 65 (
+p
+= 0.052).
+Antipsychotic-only participants showed consistent patterns favoring the off-ADM group across measures in forest plots (eFigure 7), with the most pronounced separations after week 26, persisting to study end. Together, both VMAT2i-only and antipsychotic-only exposures were associated with greater decline in global and functional outcomes as compared with off-ADM participants. Note that direct comparisons between ADM classes were not performed because of sample size limitations in the on-ADM cohorts and thus warrant cautious interpretation of these findings.
+Dose-Dependent Effects of ADMs on Clinical Outcomes
+ADM effects are dose dependent.
+8,21,38
+Higher- and lower-dose ADMs (i.e., tetrabenazine, deutetrabenazine, quetiapine, aripiprazole, olanzapine, and risperidone; thresholds in eTable 6) were compared with off-ADMs (
+Figure 4
+). In cUHDRS (
+Figure 4A
+), higher-dose ADMs showed significantly greater decline as compared with off-ADMs from week 39 (
+p
+= 0.0449) through weeks 52 (
+p
+= 0.0003), 65 (
+p
+= 0.0012), and 78 (
+p
+< 0.0001); lower-dose ADMs were not significantly different from off-ADMs at any visit. TFC followed the same pattern (
+Figure 4B
+): Higher-dose ADMs differed significantly from off-ADMs at all visits: week 26 (
+p
+= 0.0024), week 39 (
+p
+= 0.0007), week 52 (
+p
+< 0.0001), week 65 (
+p
+< 0.0001), and week 78 (
+p
+< 0.0001), while lower-dose ADM effect sizes remained small and nonsignificant.
+Figure 4
+Dose-Dependent Effects of ADM Exposure on Clinical Outcomes
+Unadjusted LS mean differences (Δ off-ADM minus on-ADM group) with 95% CI for (A) cUHDRS, (B) TFC, (C) SWR, (D) SDMT, and (E) TMS comparing higher-dose ADMs, lower-dose ADMs, and off-ADM. Dose thresholds are presented in eTable 6. Statistical annotations denote pairwise contrasts vs off-ADM: asterisks (*) for off-ADM vs lower-dose ADMs and hash symbols (#) for off-ADM vs higher-dose ADMs. Significance thresholds: *
+p
+< 0.05; **
+p
+< 0.01; ***
+p
+< 0.001; ****
+p
+< 0.0001; #
+p
+< 0.05; ##
+p
+< 0.01; ###
+p
+< 0.001; ####
+p
+< 0.0001. ADM = antidopaminergic medication; cUHDRS = composite Unified Huntington's Disease Rating Scale; LS = least-squares; SDMT = Symbol Digit Modalities Test; SWR = Stroop Word Reading; TFC = Total Functional Capacity; TMS = Total Motor Score.
+Multiple line graphs depict the dose-dependent effects of antidopaminergic medications on various clinical outcomes.
+For both cognitive measures, significance emerged later in the study for higher-dose ADMs as compared with off-ADMs. For SWR (
+Figure 4C
+), higher-dose ADMs became significant at week 78 (
+p
+= 0.0106), with a worsening trend from early visits through trial end; lower-dose ADMs showed variable, nonsignificant differences. For SDMT (
+Figure 4D
+), higher-dose ADMs showed significantly greater decline at weeks 65 (
+p
+= 0.0214) and 78 (
+p
+= 0.0094), while lower-dose ADMs reached significance only at week 78 (
+p
+= 0.0413).
+For TMS, where negative Δ indicates less motor worsening off-ADMs (
+Figure 4E
+), participants on higher-dose ADMs showed greater worsening vs off-ADM, with significance at weeks 52 (
+p
+= 0.0087) and week 78 (
+p
+= 0.0264). TMS scores for other visits were inconsistent and nonsignificant. Lower-dose ADMs showed no significant separation from off-ADMs at any visit.
+Overall, higher-dose ADM exposure was associated with greater worsening over time as compared with off-ADM. By contrast, lower-dose ADM exposure tracked closely with off-ADM across outcomes.
+Classification of Evidence
+This study provides Class II evidence that in patients with HD, the use of ADMs is associated with greater worsening across global, functional, cognitive, and motor outcome measures as compared with patients not on-ADMs.
+Discussion
+The impact of ADMs on the natural progression of HD is not well understood, despite their longstanding and widespread use in clinical practice. Up to now, evidence for an association of ADMs with clinical trajectories has been based almost exclusively on observational studies. This is the first study to our knowledge in which the placebo arm of an RCT has been used to examine this association.
+14-19
+In the present report, we investigated associations between ADM use and clinical outcomes over 78 weeks in the PROOF-HD placebo group. Here, ADM use was associated with greater decline in functional, cognitive, and motor outcomes, with the most persistent differences observed for cUHDRS and TFC. Larger differences emerged at week 26 for TFC, at week 39 for cUHDRS and SDMT, and at week 52 and week 65 for TMS and SWR, respectively, with later between-group differences generally maintained through week 78. Sensitivity analysis results from PSW, a time-varying ADM exposure analysis, and a stabilized IPTW analysis with time-varying ADM exposure were consistent with the primary findings, although the small number of exposure transitions along with the minor residual baseline imbalance limits the strength of inference from those analyses. In exploratory analyses of TMS subdomains, differences between off-ADM and on-ADM participants appeared to be driven mainly by nonchorea items, consistent with Geva et al.
+21
+Findings in VMAT2i-only and antipsychotic-only cohorts were similar to the overall on-ADM effect, although these class-specific cohorts had relatively small sample sizes for definitive inference. These observations are consistent with a RCT of tetrabenazine in HD, in which short-term improvement in chorea was accompanied by worsening on the UHDRS Functional Checklist, underscoring that ADM therapy can negatively affect functional outcomes even in a randomized setting.
+25
+The extent to which these outcome differences reflect ADM effects vs the clinical circumstances prompting ADM use also remains an important consideration. ADMs are often initiated for behavioral symptoms (e.g., agitation, psychosis, and irritability) that can reflect more advanced disease. To address possible confounding by indication—where ADMs are started or escalated for worsening symptoms—we used multiple disease severity indicators and PSW to reduce baseline imbalance (
+Table 1
+). Findings for TFC and cUHDRS remained directionally aligned with the unadjusted and baseline-adjusted findings, suggesting that confounding by baseline severity alone may not fully explain the observed differences between off-ADM and on-ADM participants. Participants were classified as on-ADM based on any use during the double-blind period, consistent with the study aim of characterizing the association between ADM use and outcome trajectory. We acknowledge that 25 participants (∼10%) who initiated ADMs postbaseline introduced some limited potential for misclassification. The on-ADM group therefore combines participants with full-duration exposure from baseline and those with shorter, postbaseline exposure durations. Inclusion of shorter duration postbaseline initiators in the on-ADM group introduces exposure heterogeneity; the net direction of its effect on between-group differences cannot be determined a priori. To further assess the potential influence of time-dependent confounding, we performed time-varying ADM exposure and stabilized IPTW sensitivity analyses (eAppendix 1). The association between ADM use and worsening outcome measures was preserved, with cUHDRS and TFC remaining directionally aligned with the primary findings,
+39
+supporting the robustness of the main associative findings under the simplified exposure definition.
+Across dose analyses, higher-dose ADMs were associated with greater worsening on cUHDRS and TFC. For cognition, the high-dose and low-dose groups performed similarly, and for TMS, the higher dose was worse than lower dose, both worse than off-ADMs. Prior causal modeling has shown dose-dependent associations between higher ADM exposure and greater functional and cognitive worsening as compared with lower-dose use and off-ADM.
+21
+The observed pattern is consistent with prior pharmacodynamic work indicating that small dose increases, particularly with high-affinity D2 antagonists, can produce disproportionately large clinical effects
+8
+; however, the dose-stratified analyses should be considered exploratory and underpowered. PET data have shown that lower endogenous striatal D
+2
+receptor availability in premanifest and early HD is associated with worse clinical status, suggesting that early dopaminergic vulnerability may heighten sensitivity to additional D
+2
+blockade.
+40
+Experimental and mechanistic studies likewise support a role for dopaminergic signaling across HD-relevant outcomes.
+41-43
+Together, our study adds clinical context that extends prior observations supporting an association between ADM exposure and worsening measures of outcome in HD.
+Our findings should be interpreted with caution given several caveats. Subgroup analyses had relatively small sample sizes and focused on commonly used ADMs. To simplify interpretation, participants simultaneously receiving both an antipsychotic and a VMAT2i were excluded from class-specific analyses. Multi-ADM use remains common in practice and has been associated with greater worsening; excluding these participants may have reduced the apparent magnitude of worsening in the class-specific analyses.
+14,19,44-46
+Even with these limitations, the overall pattern remains aligned with previous observational and causal modeling studies, which independently associate ADM exposure with worsening measures of clinical outcome.
+17,19
+In REGISTRY, ADM-treated participants declined faster in TFC and other functional measures, a pattern not fully explained by baseline severity.
+14
+Matched Enroll-HD analyses found that ADM exposure alleviated some behavioral symptoms but worsened functional and cognitive measures relative to off-ADM, with accelerated cognitive decline shortly after ADM initiation.
+15
+In the study by Ghazaleh et al.,
+16
+ADM use ranked among the strongest predictors of cognitive and functional decline across >1,600 Enroll-HD participants after adjustment for >100 baseline variables. Boareto et al.
+18
+likewise identified baseline ADM use as one of the strongest independent predictors of progression across TFC, TMS, SDMT, and SWR. A causal inference analysis in Enroll-HD, adjusting for 27 covariates, reported a dose-dependent association between ADM exposure and clinical worsening over 2 years, suggesting that baseline imbalance alone does not fully account for these findings.
+21,25
+Complementing these observational and causal inference data, a randomized, double-blind, placebo-controlled crossover study in healthy volunteers found that 7 days of clinically relevant doses of antipsychotics (i.e., amisulpride or aripiprazole) were associated with worse performance on a visuospatial working memory task as compared with placebo.
+41
+A mechanistic review by Allott et al.
+42
+indicates that antipsychotic-associated cognitive impairment likely reflects D2 receptor blockade together with anticholinergic and other downstream neurochemical and sedative-motor effects. Together, these observational, randomized, and mechanistic data support the plausible interpretation that higher cumulative ADM exposure may contribute to worsening cognitive trajectories.
+In routine practice, distinguishing medication effects from disease progression is challenging. This is reflected in the FDA label for both tetrabenazine and AUSTEDO, which states that “…it may be difficult to distinguish between adverse reactions and progression of the underlying disease; decreasing the dose or stopping the drug may help.”
+31,32
+Our findings suggest that ADM exposure may influence clinical outcomes in HD trials,
+26
+such that participants on ADMs show differential rates of worsening that could affect interpretation of overall trial effects.
+14,17,19,21,47
+For example, at week 52, worsening among participants on ADMs met or exceeded published minimally clinically important difference (MCID) thresholds
+48
+over a similar time frame for both cUHDRS and TFC, with LS mean changes from baseline of −1.04 and −1.11, respectively. By contrast, worsening in participants off-ADMs remained below those MCID thresholds (−0.38 and −0.27, respectively).
+Related interpretive challenges associated with ADM exposure have been described in other neuropsychiatric disorders, where it has been difficult to distinguish associations related to medication exposure from those related to the severity of the underlying illness. In large schizophrenia cohorts, Dickerson et al. and Lock et al. reported associations between antidopaminergic agents (e.g., clozapine, haloperidol, and quetiapine) and poorer cognitive performance. These ADM use associations were particularly observed in memory-related tasks, while no comparable associations were observed for antidepressants, consistent with previous findings.
+21
+This raises the biological possibility that dopaminergic blockade may carry a broader cognitive burden across disorders, although mechanistic and disease-specific factors likely differ.
+21,49,50
+Our study is not intended to inform changes to the current standard-of-care or guide clinical decision-making in HD. ADMs remain an important component of symptom management and should not be interpreted as a reason to exclude patients receiving ADMs from clinical trials. Taken together, the present findings and previous studies support consideration of ADM exposure in trial design. At the very least, these findings suggest that ADM-exposed and nonexposed subgroups may follow different clinical trajectories, and this distinction may be obscured in unconditional analyses that combine all participants. Future HD trials should prospectively stratify by ADM exposure status and report outcomes separately by subgroup, particularly where a treatment interaction is plausible.
+Overall, the results presented here do not establish that ADMs cause worsening in clinical measures; rather, they demonstrate an association consistent with previous studies, most of which were based on observational studies.
+14,17,19,21,47
+ADM use may serve as a marker of participants with intrinsically faster progression, may directly contribute to worsening in clinical measures, or both. Our results suggest that the observed association is not limited to prior observational research and may extend to clinical trial settings. These findings further emphasize the need to review drug labeling for regulatory guidance on periodically reassessing the continued need for ADM and whether dose reduction or discontinuation is warranted.

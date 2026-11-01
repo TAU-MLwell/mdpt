@@ -1,0 +1,18 @@
+{
+  "loop_id": "loop_llm-scorer_5iter_decision-1",
+  "started_at": "2026-10-29T13:43:28.670818+00:00",
+  "status": "completed",
+  "max_iterations": 5,
+  "min_improvement": 0.005,
+  "patience": null,
+  "baseline_version": "baseline",
+  "baseline_reused": false,
+  "scorer": "llm:decision-1",
+  "completed_at": "2026-10-29T14:04:25.291128+00:00",
+  "stop_reason": "max_iterations",
+  "iterations_run": 5,
+  "best_version": "v02",
+  "best_prompt_sha256": "b23018cae9b4d1edcb7eb7c7a2ae1476104868466dcd8af56906fac3bffd24d6",
+  "baseline_cell_f1": 0.822157,
+  "best_cell_f1": 0.859113
+}

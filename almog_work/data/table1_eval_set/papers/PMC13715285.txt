@@ -1,0 +1,751 @@
+Introduction
+Sepsis represents one of the most significant challenges in contemporary critical care medicine, affecting approximately 49 million individuals globally each year and accounting for approximately 20% of all worldwide mortality [
+1
+]. Among the numerous organ dysfunctions associated with sepsis, neurological complications have garnered increasing attention due to their profound impact on both short-term mortality and long-term functional outcomes. Sepsis-associated encephalopathy (SAE) constitutes the most prevalent neurological complication of sepsis, characterized by diffuse cerebral dysfunction occurring in the absence of direct central nervous system infection [
+2
+,
+3
+]. The clinical manifestations of SAE span a broad spectrum ranging from subtle cognitive impairment and delirium to profound coma, and the presence of encephalopathy in septic patients has been associated with increased mortality risk [
+4
+].
+The epidemiological burden of SAE has been consistently documented across multiple studies, with reported incidence rates ranging from 10% to 70% depending on diagnostic criteria, monitoring intensity, sedation practice, and patient populations examined [
+2
+,
+5
+]. Contemporary investigations using standardized delirium and coma assessments have demonstrated that SAE is common among patients admitted to intensive care units with sepsis, rendering it a major cause of encephalopathy in critically ill populations [
+5
+]. Survivors of sepsis and SAE may experience persistent cognitive impairments affecting memory, attention, and executive function, contributing to diminished quality of life and increased long-term healthcare utilization [
+6
+,
+7
+]. Recent clinical phenotyping work further emphasizes the heterogeneity of SAE and the need for physiologically grounded risk stratification [
+8
+].
+The pathophysiological mechanisms underlying SAE are multifactorial and incompletely understood, involving complex interactions between systemic inflammation, cerebrovascular dysfunction, neurotransmitter imbalances, blood-brain barrier disruption, and mitochondrial impairment [
+2
+,
+3
+,
+7
+]. Central to the development and progression of SAE is the disruption of cerebral autoregulation, the intrinsic capacity of the cerebral vasculature to maintain relatively constant cerebral blood flow across a range of systemic arterial pressures [
+9
+]. Under normal physiological conditions, cerebral autoregulation operates through coordinated adjustments in cerebrovascular resistance [
+10
+]. In septic patients, this protective mechanism may become impaired, rendering the brain vulnerable to fluctuations in systemic hemodynamics and oxygen delivery [
+11
+].
+The assessment of dynamic cerebral autoregulation (dCA) has undergone substantial methodological evolution, with transcranial Doppler ultrasonography emerging as a feasible bedside modality for critical care settings. Transfer function analysis of spontaneous fluctuations in arterial blood pressure and cerebral blood flow velocity enables quantification of autoregulatory function through parameters including phase difference, gain, and coherence, as summarized in contemporary CARNet recommendations [
+12
+]. The mean flow index (Mx), calculated as the correlation coefficient between mean arterial pressure and mean cerebral blood flow velocity, has been extensively used as a continuous measure of autoregulatory status, with values exceeding 0.3 commonly interpreted as impaired autoregulation in neurocritical care research [
+13
+].
+Jugular venous oxygen saturation (SjvO2) monitoring provides insight into the global balance between cerebral oxygen supply and consumption, offering complementary information to flow-based assessments of cerebral hemodynamics [
+14
+,
+15
+]. Normal SjvO2 values are generally considered to range from 55% to 75%, with values below this range indicating increased oxygen extraction, reduced delivery, or increased metabolic demand, while elevated values may suggest hyperemia, impaired extraction, or mitochondrial dysfunction [
+14
+–
+16
+]. Because SjvO2 is a global venous outflow measure and cannot exclude regional ischemia, interpretation requires integration with systemic hemodynamics, ventilation, hemoglobin concentration, temperature, and autoregulation data.
+Mean arterial pressure variability has emerged as an outcome-associated hemodynamic phenotype in critically ill patients, reflecting both disease severity and the dynamic effects of vasopressor titration, autonomic dysfunction, and inflammatory mediator release [
+17
+]. In the context of impaired cerebral autoregulation, pressure fluctuations may be transmitted more directly to the cerebral circulation, potentially contributing to alternating periods of relative hypoperfusion and hyperemia [
+18
+]. The coefficient of variation of mean arterial pressure (MAP-CV) provides a reproducible summary of pressure variability while preserving interpretability for critical care datasets [
+17
+].
+Despite the recognized importance of cerebral autoregulation in SAE pathophysiology, significant knowledge gaps persist regarding the interrelationships between cerebral oxygenation parameters, hemodynamic variability, and autoregulatory function in this population. Previous investigations have predominantly examined these parameters in isolation, limiting understanding of their integrated contributions to cerebral dysfunction in sepsis. Autoregulation-informed blood pressure assessment has been described in SAE, but prospective evidence remains limited and does not yet establish therapeutic thresholds for routine care [
+19
+].
+The present retrospective study was designed to examine the associations between SjvO2, MAP variability, and dCA indices in neurocritical care and intensive care patients with SAE. We hypothesized that abnormal SjvO2 and greater MAP variability would be associated with impaired autoregulation and worse short-term outcomes. The study was intended to support risk stratification and to generate hypotheses for prospective neuromonitoring-guided hemodynamic studies rather than to establish causal effects of SjvO2 or MAP variability.
+Materials and methods
+Study design and patient selection
+This retrospective observational cohort study was conducted in the neurocritical care unit and intensive care unit of Xiangyang Central Hospital, Affiliated Hospital of Hubei University of Arts and Science, between January 2022 and December 2025. The database was locked and retrospectively analyzed in January 2026. The study protocol was submitted to the Ethics Committee of Xiangyang Central Hospital, Affiliated Hospital of Hubei University of Arts and Science for review, and the requirements for ethics approval and individual written informed consent were waived by the committee. The study was conducted in accordance with the Declaration of Helsinki. The manuscript was prepared in accordance with the STROBE reporting recommendations for observational studies [
+20
+]. Because all monitoring procedures, including jugular bulb catheterization, invasive arterial pressure monitoring, and transcranial Doppler ultrasonography, were performed for clinical indications in critically ill patients, the retrospective analysis used de-identified data and the requirement for individual informed consent was waived by the ethics committee. No separate approval reference number was issued for this retrospective waiver.
+Patients were eligible for inclusion if they met the following criteria: (1) age > = 18 years; (2) diagnosis of sepsis according to Sepsis-3 criteria [
+21
+], defined as suspected or documented infection accompanied by an acute increase of > = 2 points in Sequential Organ Failure Assessment (SOFA) score [
+22
+]; (3) presence of SAE, defined as new-onset acute brain dysfunction manifested by Glasgow Coma Scale (GCS) score < 15 [
+23
+] or positive Confusion Assessment Method for ICU (CAM-ICU) screening [
+24
+] after sedation interruption or during minimal sedation, without evidence of direct central nervous system infection, acute structural brain injury, or major metabolic/toxic disturbance sufficient to explain the neurological status; (4) successful placement of a jugular bulb catheter for SjvO2 monitoring as part of clinical neuromonitoring; (5) adequate transcranial Doppler acoustic window for cerebral blood flow velocity assessment; and (6) continuous invasive arterial blood pressure monitoring. Alternative causes of altered mental status were assessed through medication review, sedation status, serial glucose, sodium, renal and liver function tests, arterial blood gas analysis including PaCO2, oxygenation status, and cranial CT, MRI, or electroencephalography when clinically indicated in doubtful cases. Exclusion criteria comprised: (1) pre-existing neurological conditions including stroke, traumatic brain injury, brain tumor, epilepsy, neurodegenerative disease, or active neurosurgical disease; (2) documented intracranial infection; (3) clinically relevant hypoglycemia, severe hypernatremia or hyponatremia, hepatic encephalopathy, uremic encephalopathy, severe hypercapnic or hypoxemic encephalopathy, or other metabolic encephalopathy judged by the treating team to be the primary cause of altered mental status; (4) SAE assessment performed under deep sedation or neuromuscular blockade without an interpretable neurological examination; (5) severe hemodynamic instability precluding reliable monitoring (MAP < 50 mmHg despite vasopressor support); (6) cardiac arrhythmias affecting blood pressure waveform analysis; (7) mechanical circulatory support devices; (8) severe hypercapnia (PaCO2 > 65 mmHg) or hypocapnia (PaCO2 < 25 mmHg); (9) inadequate data quality for transfer function analysis (coherence < 0.4); and (10) ICU stay < 24 h.
+The study cohort therefore represents medical neurocritical care and intensive care patients with SAE in whom invasive cerebral oxygenation monitoring and technically adequate transcranial Doppler assessment were clinically feasible. Jugular bulb catheterization and TCD were not universal screening procedures; they were requested when clinicians suspected clinically relevant cerebral oxygen supply-demand imbalance, severe or persistent SAE, marked hemodynamic instability, or a need for multimodal neuromonitoring. This indication-based selection was considered when interpreting generalizability, because patients without jugular bulb catheterization, without a usable acoustic window, with primary structural neurological disease, or with very short ICU stays were not represented in the final analytic cohort.
+The source population for this analysis was an indication-based advanced neuromonitoring screening registry rather than the complete institutional population of patients with sepsis or suspected SAE. The registry contained 347 patients for whom the treating team had considered or initiated advanced cerebral monitoring because of severe or persistent encephalopathy, marked hemodynamic instability, suspected cerebral oxygen supply-demand imbalance, or another neurocritical care indication. After application of the prespecified eligibility criteria, 200 patients had successful SjvO2 monitoring, continuous invasive MAP recordings, and technically valid TCD-dCA data obtained within the predefined temporally matched window. Accordingly, the 200/347 proportion represents the analytic yield of this clinically enriched registry and should not be interpreted as the institutional frequency of jugular bulb catheterization among all patients with sepsis or suspected SAE.
+Data collection and definitions
+Clinical data were extracted from the electronic medical record system, including demographics, admission diagnoses, infection source, comorbidities quantified using the Charlson Comorbidity Index, and illness severity scores calculated within 24 h of ICU admission. APACHE II and SOFA scores were admission-window scores rather than worst values over the entire hospitalization. The SOFA score, GCS score, CAM-ICU screening tool, and APACHE II score were standardized previously published instruments and were not developed for this study [
+22
+–
+25
+]. No study-specific questionnaire or scoring instrument was created. Laboratory parameters included complete blood count, comprehensive metabolic panel, arterial blood gases, lactate, procalcitonin, C-reactive protein, serum sodium, glucose, osmolality when available, and inflammatory biomarkers. Potential neurocritical confounders recorded at the time of the matched neuromonitoring window included temperature, hemoglobin concentration, PaCO2, oxygenation status, vasopressor and inotrope exposure, sedative exposure, mechanical ventilation status, positive end-expiratory pressure, osmotherapy, and additional neuromonitoring when available. Vasopressor exposure was recorded both during the matched monitoring session and at any point during the ICU admission; norepinephrine was the first-line vasopressor in local sepsis practice, with vasopressin, epinephrine, dopamine, or dobutamine recorded when used. Intracranial pressure was not routinely monitored in this SAE cohort and was therefore not included as an adjustment variable. The GCS score and CAM-ICU status were documented daily after sedation cessation when feasible. SAE severity was graded as Grade I (GCS 13–14 or positive CAM-ICU), Grade II (GCS 9–12), and Grade III (GCS 3–8). Septic shock was defined according to Sepsis-3 criteria as sepsis with persistent hypotension requiring vasopressor therapy to maintain MAP > = 65 mmHg and serum lactate > 2 mmol/L despite adequate fluid resuscitation.
+Jugular venous oxygen saturation monitoring
+SjvO2 monitoring was performed using a fiberoptic oximetry catheter (PreSep™, Edwards Lifesciences, Irvine, CA) placed in the dominant jugular bulb via retrograde catheterization of the internal jugular vein when treating physicians considered cerebral oxygenation monitoring clinically indicated because of severe or unexplained SAE, hemodynamic instability, suspected cerebral oxygen supply-demand mismatch, or multimodal neuromonitoring requirements. Catheter position was confirmed radiographically, with the tip positioned at or above the level of the mastoid process. In vivo calibration was performed against co-oximetry analysis of blood withdrawn from the catheter at baseline and every 8 h thereafter, with recalibration performed when the difference exceeded 4% saturation. For the primary analysis, the SjvO2 value was derived from the first valid 60-minute recording matched to the dCA assessment window within the first 24 h after SAE recognition and was not pooled across the entire ICU stay. Mean SjvO2 was calculated for each matched session, and each patient was classified once according to that predefined window as normal (55–75%), desaturation (< 55%), or elevated (> 75%). Episodes of jugular venous desaturation were defined as SjvO2 < 50% for > = 5 min. Bedside responses to desaturation, when documented, included confirmation of catheter function, optimization of oxygenation and ventilation, correction of hypocapnia or hypercapnia, MAP support, fever control, and correction of anemia according to clinical judgment; these responses were described as part of clinical context and were not analyzed as randomized interventions. Because SjvO2 reflects global cerebral oxygen supply-demand balance rather than regional cerebral perfusion, all interpretations were made in conjunction with hemodynamic and dCA measurements.
+Mean arterial pressure monitoring and variability analysis
+Continuous invasive arterial blood pressure monitoring was performed via radial artery catheterization using standard transducer systems. Mean arterial pressure was derived from the arterial waveform at 1-minute intervals. For variability analysis, MAP values from the same 24-hour period containing the first valid dCA assessment were used to preserve temporal alignment between systemic pressure variability and cerebral autoregulation assessment. MAP variability was quantified using the coefficient of variation (MAP-CV), calculated as the standard deviation divided by the mean and expressed as a percentage. Average real variability (ARV) was calculated as the average of absolute differences between consecutive MAP measurements. Time-weighted average MAP (TWA-MAP) was determined as the area under the MAP-versus-time curve divided by the monitoring duration and was interpreted as overall pressure exposure. A threshold hypotension descriptor, time below MAP 65 mmHg for more than 5 consecutive minutes, was reviewed in sensitivity descriptions, whereas MAP-CV remained the primary variability exposure. Patients were stratified into low (MAP-CV < = 10%), moderate (MAP-CV 10–15%), and high (MAP-CV > 15%) variability groups for clinically interpretable analysis, while MAP-CV was also retained as a continuous variable in sensitivity analyses.
+Dynamic cerebral autoregulation assessment
+dCA assessment was performed using transcranial Doppler ultrasonography (DWL Doppler Box, Compumedics, Germany) with simultaneous continuous arterial blood pressure recording. Cerebral blood flow velocity in the middle cerebral artery was measured using a 2-MHz probe fixed over the temporal bone window with a headframe to ensure a stable insonation angle. Bilateral middle cerebral arteries were examined when both acoustic windows were adequate; the side with the higher-quality recording and stable coherence was used for primary analysis, and bilateral averaged values were used in sensitivity checks when available. Measurements were obtained with patients in the supine position with standardized 30-degree head elevation after a minimum 20-minute stabilization period, with severe hypotension excluded by study criteria and clinically unstable resuscitation periods avoided. Simultaneous recordings of arterial blood pressure and middle cerebral artery blood flow velocity were obtained for at least 10 min at a sampling rate of 50 Hz during the same clinical monitoring window as SjvO2 analysis. The first technically valid TCD-dCA session after SAE recognition was used for the primary analysis; repeat sessions performed for clinical follow-up were not pooled. Signals were processed offline using transfer function analysis according to CARNet recommendations [
+12
+]. Gain, phase, and coherence were calculated in very low frequency (0.02–0.07 Hz), low frequency (0.07–0.20 Hz), and high frequency (0.20–0.50 Hz) ranges. The LF range was prespecified as the main transfer-function frequency band because of its established use in spontaneous dCA analysis, while VLF and HF indices were retained as secondary descriptors. The mean flow index (Mx) was calculated as the Pearson correlation coefficient between 30 consecutive 10-second averaged values of MAP and mean cerebral blood flow velocity. Mx > 0.3 was used to define impaired autoregulation and Mx > 0.5 to define severely impaired autoregulation.
+Outcome measures
+The primary outcome was impaired dCA, defined as Mx > 0.3. Secondary outcomes included 28-day all-cause mortality, ICU length of stay, duration of mechanical ventilation, development of new neurological deficits during hospitalization, and discharge disposition. New neurological deficits were defined as newly documented focal weakness, aphasia, persistent disorder of consciousness not attributable to sedatives or metabolic abnormalities, new seizures, or neuroimaging-confirmed ischemic or hemorrhagic injury occurring after enrollment.
+Statistical analysis
+Sample size calculation was performed based on an anticipated correlation coefficient of 0.35 between SjvO2 and Mx, with α = 0.05 and β = 0.20, yielding a required sample size of 62 patients; 200 patients were included to enable multivariable modeling and sensitivity analyses. Continuous variables were expressed as mean ± standard deviation for normally distributed data or median (interquartile range [IQR]) for non-normally distributed data, with distribution assessed using the Shapiro-Wilk test. Categorical variables were presented as frequencies and percentages. Comparisons between groups were performed using independent samples t-test or Mann-Whitney U test for continuous variables and chi-square test or Fisher exact test for categorical variables. Correlations between continuous variables were assessed using Pearson correlation coefficient for normally distributed data and Spearman rank correlation for non-normally distributed data. Multivariable models were constructed using prespecified clinically relevant covariates rather than automated stepwise selection. Multiple linear regression was used for continuous Mx values, binary logistic regression was used for impaired dCA, and Cox proportional hazards regression was used for 28-day mortality. Covariates were selected based on biological plausibility and univariate associations, including age, SOFA score, SAE severity, septic shock, lactate, PaCO2, hemoglobin, vasopressor use during the monitoring window, mechanical ventilation, PEEP, temperature, sedative exposure, SjvO2 category, and MAP-CV. Multicollinearity was evaluated using variance inflation factors, with values < 2.5 considered acceptable. Because Mx mathematically incorporates MAP, relationships between MAP-CV and non-Mx dCA parameters, including LF phase and gain, were also examined to evaluate whether the findings were driven solely by mathematical coupling. Sensitivity analyses examined SjvO2 and MAP-CV as continuous variables and repeated the models after excluding patients with SjvO2 > 75%. Survival analysis was performed using Kaplan-Meier curves with log-rank tests, and proportional hazards assumptions were evaluated using Schoenfeld residuals and log-minus-log plots. For the prespecified mortality model, impaired dCA (Mx > 0.3) and the combined monitoring phenotype of abnormal SjvO2 with high MAP-CV were entered simultaneously together with SOFA score, lactate > 4 mmol/L, age, and septic shock, allowing the association of the combined phenotype with 28-day mortality to be estimated after accounting for autoregulatory impairment. All statistical analyses were performed using SPSS version 26.0 (IBM Corporation, Armonk, NY) and R software version 4.2.0, with a two-sided p-value < 0.05 considered statistically significant.
+Results
+Patient characteristics
+During the study period, 347 patients entered the indication-based advanced neuromonitoring screening registry. This registry did not represent all patients with sepsis or suspected SAE treated at the institution. After application of the prespecified exclusion criteria, 200 patients constituted the final temporally matched analytic cohort. Forty-seven patients were excluded because of pre-existing neurological or active neurosurgical conditions, 38 because of inadequate transcranial Doppler acoustic windows, 29 because of cardiac arrhythmias affecting waveform analysis, 18 because of severe hemodynamic instability, and 15 because of an ICU stay shorter than 24 h. The patient selection process is summarized in Fig.
+1
+.
+Thus, 200/347 represents the complete-case analytic yield within a clinically referred, neuromonitoring-enriched population rather than the center-wide rate of SjvO2 monitoring. Patients were considered for this registry when SAE was severe, persistent, or unexplained, or when hemodynamic instability, suspected cerebral oxygen supply-demand mismatch, or another neurocritical care indication prompted multimodal monitoring.
+Fig. 1
+Flow diagram of the indication-based advanced neuromonitoring registry, prespecified exclusions, and final temporally matched analytic cohort classified according to dynamic cerebral autoregulation status
+The baseline characteristics of the study cohort are summarized in Table
+1
+. The cohort consisted of medical neurocritical care and intensive care patients with systemic infection and SAE rather than patients admitted for a primary neurosurgical lesion; acute structural brain injury and direct central nervous system infection were excluded by study design. The mean age was 64.7 ± 13.2 years, and 118 patients (59.0%) were male. The median APACHE II score was 22 (IQR: 17–28), and the median SOFA score was 9 (IQR: 7–12), both reflecting the admission-window assessment. Septic shock was present in 134 patients (67.0%). The most common infection sources were pulmonary (77 patients, 38.5%), abdominal (54 patients, 27.0%), and urinary (31 patients, 15.5%). Regarding SAE severity, 72 patients (36.0%) were classified as Grade I, 84 patients (42.0%) as Grade II, and 44 patients (22.0%) as Grade III. Patients with impaired dCA were significantly older (67.2 ± 13.1 vs. 61.3 ± 12.8 years,
+p
+= 0.002), had higher APACHE II scores (median 24 vs. 19,
+p
+< 0.001), higher SOFA scores (median 10 vs. 7,
+p
+< 0.001), and were more likely to have septic shock (76.7% vs. 53.6%,
+p
+< 0.001) compared to patients with preserved autoregulation. The proportion of patients with SAE Grade III was significantly higher in the impaired dCA group (29.3% vs. 11.9%,
+p
+< 0.001). Mechanical ventilation was required in 156 patients (78.0%), with higher prevalence in the impaired dCA group (84.5% vs. 69.0%,
+p
+= 0.009). Vasopressor use was documented in 148 patients (74.0%), also more common in patients with impaired autoregulation (82.8% vs. 61.9%,
+p
+= 0.001). Laboratory parameters revealed significantly higher procalcitonin levels (median 10.8 vs. 6.1 ng/mL,
+p
+= 0.003) and lactate levels (median 3.8 vs. 2.4 mmol/L,
+p
+< 0.001) in patients with impaired dCA.
+Table 1. Baseline demographic and clinical characteristics of study patients
+Variable
+Total (N = 200)
+Normal dCA (N = 84)
+Impaired dCA (N = 116)
+p-value
+Age (years), mean ± SD
+64.7 ± 13.2
+61.3 ± 12.8
+67.2 ± 13.1
+0.002
+Male sex, n (%)
+118 (59.0)
+48 (57.1)
+70 (60.3)
+0.649
+BMI (kg/m²), mean ± SD
+25.4 ± 4.8
+25.1 ± 4.5
+25.6 ± 5.0
+0.468
+Charlson Comorbidity Index, median (IQR)
+4 (2–6)
+3 (2–5)
+5 (3–7)
+0.008
+APACHE II score, median (IQR)
+22 (17–28)
+19 (15–24)
+24 (19–30)
+< 0.001
+SOFA score, median (IQR)
+9 (7–12)
+7 (5–10)
+10 (8–13)
+< 0.001
+Septic shock, n (%)
+134 (67.0)
+45 (53.6)
+89 (76.7)
+< 0.001
+Infection source, n (%)
+0.124
+Pulmonary
+77 (38.5)
+29 (34.5)
+48 (41.4)
+Abdominal
+54 (27.0)
+24 (28.6)
+30 (25.9)
+Urinary
+31 (15.5)
+16 (19.0)
+15 (12.9)
+Other
+38 (19.0)
+15 (17.9)
+23 (19.8)
+SAE Grade, n (%)
+< 0.001
+Grade I (GCS 13–14)
+72 (36.0)
+42 (50.0)
+30 (25.9)
+Grade II (GCS 9–12)
+84 (42.0)
+32 (38.1)
+52 (44.8)
+Grade III (GCS 3–8)
+44 (22.0)
+10 (11.9)
+34 (29.3)
+Mechanical ventilation, n (%)
+156 (78.0)
+58 (69.0)
+98 (84.5)
+0.009
+Vasopressor use, n (%)
+148 (74.0)
+52 (61.9)
+96 (82.8)
+0.001
+Procalcitonin (ng/mL), median (IQR)
+8.4 (3.2–21.6)
+6.1 (2.4–15.3)
+10.8 (4.1–26.4)
+0.003
+Lactate (mmol/L), median (IQR)
+3.2 (1.8–5.4)
+2.4 (1.5–4.1)
+3.8 (2.2–6.1)
+< 0.001
+Hemoglobin (g/dL), mean ± SD
+10.2 ± 2.1
+10.6 ± 1.9
+9.9 ± 2.2
+0.021
+Creatinine (mg/dL), median (IQR)
+1.8 (1.1–2.9)
+1.5 (0.9–2.4)
+2.1 (1.3–3.2)
+0.006
+Abbreviations: dCA dynamic cerebral autoregulation, BMI body mass index, APACHE II Acute Physiology and Chronic Health Evaluation II, SOFA Sequential Organ Failure Assessment, SAE sepsis-associated encephalopathy, GCS Glasgow Coma Scale, IQR interquartile range, SD standard deviation
+Cerebral oxygenation, hemodynamic variability, and autoregulation parameters
+Cerebral oxygenation, hemodynamic variability, and autoregulation monitoring data are presented in Table
+2
+. The mean SjvO2 was 62.4 ± 11.8%, with significant variation across the cohort. Sixty-nine patients (34.5%) demonstrated abnormal SjvO2 values, including 47 patients (23.5%) with desaturation (< 55%) and 22 patients (11.0%) with elevated values (> 75%). Episodes of severe jugular venous desaturation (SjvO2 < 50%) occurred in 38 patients (19.0%); chart review most commonly linked these episodes with systemic hypotension, hypocapnia or hypercapnia correction, fever or anemia increasing oxygen extraction, and vasopressor titration. Intracranial hypertension was not assigned as a confirmed precipitating factor because intracranial pressure monitoring was not routinely performed. The arterio-jugular venous oxygen content difference (AVDO2) was 5.8 ± 1.9 mL/dL overall, with significantly higher values in patients with impaired dCA (6.2 ± 2.0 vs. 5.2 ± 1.6 mL/dL,
+p
+< 0.001). Patients with impaired dCA demonstrated significantly lower mean SjvO2 (59.2 ± 12.4% vs. 66.8 ± 9.4%,
+p
+< 0.001) and higher prevalence of SjvO2 desaturation (33.6% vs. 9.5%,
+p
+< 0.001) compared to those with preserved autoregulation.
+MAP variability parameters demonstrated substantial variation across the cohort. The mean MAP-CV was 14.2 ± 5.6%, with 78 patients (39.0%) classified in the high variability group (MAP-CV > 15%), 68 patients (34.0%) in the moderate variability group, and 54 patients (27.0%) in the low variability group. Time-weighted average MAP was 74.3 ± 11.2 mmHg. Average real variability (ARV) was 4.8 ± 2.1 mmHg. Patients with impaired dCA demonstrated significantly higher MAP-CV compared to those with preserved autoregulation (16.1 ± 5.8% vs. 11.6 ± 4.3%,
+p
+< 0.001), as well as higher ARV (5.5 ± 2.2 vs. 3.9 ± 1.7 mmHg,
+p
+< 0.001) and lower TWA-MAP (72.3 ± 11.5 vs. 77.1 ± 10.3 mmHg,
+p
+= 0.003).
+Regarding dCA parameters, transfer function analysis yielded a mean LF phase difference of 38.4 ± 18.7 degrees and mean normalized gain of 1.12 ± 0.42%/mmHg. The mean Mx was 0.34 ± 0.21. Impaired autoregulation (Mx > 0.3) was present in 116 patients (58.0%), while severely impaired autoregulation (Mx > 0.5) was observed in 42 patients (21.0%). Mean cerebral blood flow velocity was 52.3 ± 16.8 cm/s, with pulsatility index of 1.08 ± 0.32. VLF and HF transfer-function outputs were reviewed as secondary descriptors, but interpretation focused on LF indices because LF coherence and methodological interpretability were most stable for spontaneous autoregulation assessment in this cohort.
+Table 2. Cerebral oxygenation, hemodynamic variability, and dynamic cerebral autoregulation parameters
+Parameter
+Total (N = 200)
+Normal dCA (N = 84)
+Impaired dCA (N = 116)
+p-value
+SjvO2 Parameters
+Mean SjvO2 (%), mean ± SD
+62.4 ± 11.8
+66.8 ± 9.4
+59.2 ± 12.4
+< 0.001
+SjvO2 < 55%, n (%)
+47 (23.5)
+8 (9.5)
+39 (33.6)
+< 0.001
+SjvO2 55–75%, n (%)
+131 (65.5)
+68 (81.0)
+63 (54.3)
+< 0.001
+SjvO2 > 75%, n (%)
+22 (11.0)
+8 (9.5)
+14 (12.1)
+0.564
+Desaturation episodes (< 50%), n (%)
+38 (19.0)
+6 (7.1)
+32 (27.6)
+< 0.001
+AVDO2 (mL/dL), mean ± SD
+5.8 ± 1.9
+5.2 ± 1.6
+6.2 ± 2.0
+< 0.001
+MAP Variability Parameters
+Mean MAP (mmHg), mean ± SD
+76.8 ± 12.4
+78.9 ± 11.1
+75.3 ± 13.2
+0.042
+TWA-MAP (mmHg), mean ± SD
+74.3 ± 11.2
+77.1 ± 10.3
+72.3 ± 11.5
+0.003
+MAP-CV (%), mean ± SD
+14.2 ± 5.6
+11.6 ± 4.3
+16.1 ± 5.8
+< 0.001
+MAP-ARV (mmHg), mean ± SD
+4.8 ± 2.1
+3.9 ± 1.7
+5.5 ± 2.2
+< 0.001
+Low variability (≤ 10%), n (%)
+54 (27.0)
+34 (40.5)
+20 (17.2)
+< 0.001
+Moderate variability (10–15%), n (%)
+68 (34.0)
+32 (38.1)
+36 (31.0)
+High variability (> 15%), n (%)
+78 (39.0)
+18 (21.4)
+60 (51.7)
+dCA Parameters
+LF Phase (degrees), mean ± SD
+38.4 ± 18.7
+51.6 ± 14.2
+28.8 ± 16.1
+< 0.001
+LF Normalized Gain (%/mmHg), mean ± SD
+1.12 ± 0.42
+0.94 ± 0.35
+1.25 ± 0.43
+< 0.001
+LF Coherence, mean ± SD
+0.58 ± 0.14
+0.56 ± 0.13
+0.59 ± 0.15
+0.138
+Mx, mean ± SD
+0.34 ± 0.21
+0.15 ± 0.09
+0.48 ± 0.14
+< 0.001
+MCA velocity (cm/s), mean ± SD
+52.3 ± 16.8
+54.8 ± 15.2
+50.5 ± 17.8
+0.074
+Pulsatility Index, mean ± SD
+1.08 ± 0.32
+0.98 ± 0.28
+1.15 ± 0.33
+< 0.001
+Abbreviations: dCA dynamic cerebral autoregulation, SjvO2 jugular venous oxygen saturation, AVDO2 arterio-jugular venous oxygen content difference, MAP mean arterial pressure, TWA-MAP time-weighted average MAP, CV coefficient of variation, ARV average real variability, LF low frequency, Mx mean flow index, MCA middle cerebral artery, SD standard deviation
+Correlation analysis
+Correlation analyses between SjvO2, MAP variability parameters, and dCA indices are presented in Table
+3
+. SjvO2 demonstrated significant negative correlation with Mx (
+r
+=-0.487,
+p
+< 0.001), indicating that lower SjvO2 values were associated with more impaired autoregulation. Conversely, SjvO2 showed significant positive correlation with LF phase difference (
+r
+= 0.412,
+p
+< 0.001), consistent with preserved autoregulation at normal SjvO2 levels. The correlation between SjvO2 and normalized gain was statistically significant but weak (
+r
+=-0.156,
+p
+= 0.027), and was therefore interpreted as supportive rather than independently clinically decisive.
+MAP-CV demonstrated significant positive correlation with Mx (
+r
+= 0.523,
+p
+< 0.001), indicating that greater pressure variability was associated with more impaired autoregulation. MAP-CV also showed significant negative correlation with LF phase difference (
+r
+=-0.394,
+p
+< 0.001) and positive correlation with normalized gain (
+r
+= 0.187,
+p
+= 0.008). Because Mx includes MAP in its calculation, the concordant association between higher MAP-CV and lower LF phase difference was considered important in reducing, although not eliminating, concern for mathematical coupling. The correlation between SjvO2 and MAP-CV was modest but significant (
+r
+=-0.286,
+p
+< 0.001), suggesting that patients with lower cerebral oxygenation tended to have greater hemodynamic instability.
+Additional correlations were observed between dCA parameters and clinical variables. Mx correlated positively with SOFA score (
+r
+= 0.398,
+p
+< 0.001), lactate level (
+r
+= 0.342,
+p
+< 0.001), and procalcitonin (
+r
+= 0.287,
+p
+< 0.001). LF phase difference correlated negatively with these same parameters. AVDO2 demonstrated significant positive correlation with Mx (
+r
+= 0.378,
+p
+< 0.001) and negative correlation with SjvO2 (
+r
+=-0.624,
+p
+< 0.001).
+Table 3. Correlation matrix between cerebral oxygenation, hemodynamic variability, and autoregulation parameters
+Variable
+Mx
+LF Phase
+LF N-Gain
+SjvO2
+MAP-CV
+AVDO2
+Mx
+1.000
+-0.724**
+0.312**
+-0.487**
+0.523**
+0.378**
+LF Phase
+-0.724**
+1.000
+-0.218**
+0.412**
+-0.394**
+-0.298**
+LF N-Gain
+0.312**
+-0.218**
+1.000
+-0.156*
+0.187**
+0.142*
+SjvO2
+-0.487**
+0.412**
+-0.156*
+1.000
+-0.286**
+-0.624**
+MAP-CV
+0.523**
+-0.394**
+0.187**
+-0.286**
+1.000
+0.224**
+AVDO2
+0.378**
+-0.298**
+0.142*
+-0.624**
+0.224**
+1.000
+Abbreviations: Mx mean flow index, LF low frequency, N-Gain normalized gain, SjvO2 jugular venous oxygen saturation, MAP-CV mean arterial pressure coefficient of variation, AVDO2 arterio-jugular venous oxygen content difference*p < 0.05, **p < 0.01
+Subgroup analysis revealed that patients with SjvO2 < 55% had significantly higher Mx values compared to those with normal SjvO2 (0.46 ± 0.19 vs. 0.29 ± 0.18,
+p
+< 0.001) and significantly lower LF phase difference (26.4 ± 15.8 vs. 42.3 ± 17.4 degrees,
+p
+< 0.001). Similarly, patients with MAP-CV > 15% demonstrated significantly higher Mx values compared to those with low variability (0.44 ± 0.20 vs. 0.24 ± 0.17,
+p
+< 0.001) and lower LF phase difference (29.1 ± 16.2 vs. 48.7 ± 18.3 degrees,
+p
+< 0.001).
+Predictors of impaired dynamic cerebral autoregulation
+Univariate and multivariate logistic regression analyses for predictors of impaired dCA (Mx > 0.3) are presented in Table
+4
+. In univariate analysis, significant predictors included age (OR = 1.03 per year, 95%CI: 1.01–1.06,
+p
+= 0.008), APACHE II score (OR = 1.08 per point, 95%CI: 1.04–1.12,
+p
+< 0.001), SOFA score (OR = 1.21 per point, 95%CI: 1.11–1.32,
+p
+< 0.001), septic shock (OR = 2.84, 95%CI: 1.56–5.17,
+p
+= 0.001), SAE Grade III (OR = 3.67, 95%CI: 1.73–7.78,
+p
+= 0.001), SjvO2 < 55% (OR = 4.82, 95%CI: 2.12–10.96,
+p
+< 0.001), MAP-CV > 15% (OR = 3.96, 95%CI: 2.08–7.54,
+p
+< 0.001), lactate level (OR = 1.19 per mmol/L, 95%CI: 1.07–1.32,
+p
+= 0.001), and procalcitonin level (OR = 1.02 per ng/mL, 95%CI: 1.01–1.04,
+p
+= 0.012). SjvO2 > 75% was not significantly associated with impaired dCA in univariate analysis (OR = 1.31, 95%CI: 0.52–3.31,
+p
+= 0.564).
+In multivariate analysis adjusting for potential confounders, independent predictors of impaired dCA were SjvO2 < 55% (OR = 3.24, 95%CI: 1.78–5.89,
+p
+< 0.001), MAP-CV > 15% (OR = 2.87, 95%CI: 1.56–5.28,
+p
+= 0.001), SOFA score (OR = 1.18 per point increase, 95%CI: 1.06–1.32,
+p
+= 0.003), and SAE Grade III (OR = 2.41, 95%CI: 1.08–5.38,
+p
+= 0.032). Age, APACHE II score, septic shock, and lactate level were not independently associated with impaired dCA after adjustment for other variables. The multivariate model demonstrated good discrimination with an area under the receiver operating characteristic curve (AUROC) of 0.823 (95%CI: 0.764–0.882) and adequate calibration assessed by the Hosmer-Lemeshow test (χ²=6.84,
+p
+= 0.554). No significant multicollinearity was identified among variables included in the final model, with all variance inflation factors below the prespecified threshold. Sensitivity analysis using continuous variables yielded consistent findings: each 5% decrease in SjvO2 was associated with higher odds of impaired dCA (adjusted OR = 1.42, 95%CI: 1.18–1.71,
+p
+< 0.001), and each 5% increase in MAP-CV was associated with higher odds of impaired dCA (adjusted OR = 1.51, 95%CI: 1.20–1.89,
+p
+< 0.001). Repeating the model after excluding patients with SjvO2 > 75% did not materially change the direction of association.
+Table 4. Univariate and multivariate logistic regression analysis for predictors of impaired dynamic cerebral autoregulation (Mx > 0.3)
+Variable
+Univariate OR (95% CI)
+p-value
+Multivariate OR (95% CI)
+p-value
+Age (per year)
+1.03 (1.01–1.06)
+0.008
+1.02 (0.99–1.05)
+0.183
+Male sex
+1.14 (0.64–2.03)
+0.649
+-
+-
+APACHE II score (per point)
+1.08 (1.04–1.12)
+< 0.001
+-
+-
+SOFA score (per point)
+1.21 (1.11–1.32)
+< 0.001
+1.18 (1.06–1.32)
+0.003
+Septic shock
+2.84 (1.56–5.17)
+0.001
+1.64 (0.82–3.28)
+0.162
+SAE Grade III (vs. Grade I-II)
+3.67 (1.73–7.78)
+0.001
+2.41 (1.08–5.38)
+0.032
+SjvO2 < 55%
+4.82 (2.12–10.96)
+< 0.001
+3.24 (1.78–5.89)
+< 0.001
+SjvO2 > 75%
+1.31 (0.52–3.31)
+0.564
+-
+-
+MAP-CV > 15%
+3.96 (2.08–7.54)
+< 0.001
+2.87 (1.56–5.28)
+0.001
+Lactate (per mmol/L)
+1.19 (1.07–1.32)
+0.001
+1.08 (0.95–1.23)
+0.241
+Procalcitonin (per ng/mL)
+1.02 (1.01–1.04)
+0.012
+1.01 (0.99–1.03)
+0.318
+Mechanical ventilation
+2.44 (1.23–4.84)
+0.011
+1.52 (0.71–3.26)
+0.282
+Vasopressor use
+2.94 (1.54–5.62)
+0.001
+1.48 (0.69–3.18)
+0.314
+Model performance: AUROC = 0.823 (95% CI: 0.764–0.882); Hosmer-Lemeshow test: χ² = 6.84, p = 0.554Abbreviations: OR odds ratio, CI confidence interval, APACHE II Acute Physiology and Chronic Health Evaluation II, SOFA Sequential Organ Failure Assessment, SAE sepsis-associated encephalopathy, SjvO2 jugular venous oxygen saturation, MAP-CV mean arterial pressure coefficient of variation, AUROC area under the receiver operating characteristic curve
+Clinical outcomes
+Clinical outcomes are summarized in Table
+5
+. Overall 28-day mortality was 32.0% (64/200), with in-hospital mortality of 39.5% (79/200). Patients with impaired dCA demonstrated significantly higher 28-day mortality compared to those with preserved autoregulation (41.4% vs. 19.0%,
+p
+< 0.001). Similarly, in-hospital mortality was significantly higher in the impaired dCA group (50.0% vs. 25.0%,
+p
+< 0.001). ICU length of stay was significantly longer in patients with impaired dCA (median 14 days, IQR 9–21 vs. median 9 days, IQR 6–14,
+p
+< 0.001), as was hospital length of stay (median 26 days vs. 18 days,
+p
+< 0.001). Duration of mechanical ventilation was also prolonged in the impaired dCA group (median 10 days vs. 5 days,
+p
+< 0.001). New neurological deficits during hospitalization were documented in 32 patients (16.0%), with significantly higher incidence in patients with impaired dCA (20.7% vs. 9.5%,
+p
+= 0.035). These events included persistent disorders of consciousness not attributable to sedatives or metabolic abnormalities, new seizures, focal deficits, and neuroimaging-confirmed ischemic or hemorrhagic lesions; no neurological complication was adjudicated as directly caused by jugular bulb catheterization or TCD monitoring.
+When patients were classified by the combination of SjvO2 status and MAP-CV level, those with both abnormal SjvO2 (< 55% or > 75%) and high MAP-CV (> 15%) demonstrated the worst outcomes. Twenty-eight-day mortality in this high-risk subgroup was 51.0% (26/51), compared to 22.1% (23/104) in patients with normal SjvO2 and low/moderate MAP-CV (
+p
+< 0.001). The intermediate-risk groups, defined as normal SjvO2 with high MAP-CV and abnormal SjvO2 with low/moderate MAP-CV, demonstrated mortality rates of 33.3% and 33.3%, respectively.
+In the adjusted Cox proportional hazards model, impaired dCA (Mx > 0.3), the combined abnormal SjvO2/high MAP-CV phenotype, SOFA score, and lactate > 4 mmol/L were associated with 28-day mortality after adjustment for the prespecified clinical covariates. The proportional hazards assumption was evaluated using residual-based diagnostics and did not show a clinically relevant violation. The full Cox model is presented in Table
+6
+, and the corresponding forest plot is shown in Fig.
+2
+. Impaired dCA and the combined monitoring phenotype were entered simultaneously. The combined abnormal SjvO2/high MAP-CV phenotype remained associated with 28-day mortality after accounting for impaired dCA (adjusted HR = 2.54, 95% CI: 1.42–4.55,
+p
+= 0.002), while impaired dCA was also associated with mortality in the same model (adjusted HR = 2.18, 95% CI: 1.24–3.84,
+p
+= 0.007). The mortality association was therefore interpreted as a combined oxygenation-variability signal that was not explained solely by autoregulatory impairment, rather than as an effect of abnormal SjvO2 alone.
+Table 5. Clinical outcomes stratified by dynamic cerebral autoregulation status and combined SjvO2/MAP-CV classification
+Outcome
+Total (N = 200)
+Normal dCA (N = 84)
+Impaired dCA (N = 116)
+p-value
+Primary Outcomes
+28-day mortality, n (%)
+64 (32.0)
+16 (19.0)
+48 (41.4)
+< 0.001
+In-hospital mortality, n (%)
+79 (39.5)
+21 (25.0)
+58 (50.0)
+< 0.001
+Secondary Outcomes
+ICU LOS (days), median (IQR)
+12 (7–18)
+9 (6–14)
+14 (9–21)
+< 0.001
+Hospital LOS (days), median (IQR)
+22 (14–34)
+18 (12–28)
+26 (17–38)
+< 0.001
+Ventilator days, median (IQR)
+7 (4–13)
+5 (3–9)
+10 (6–16)
+< 0.001
+New neurological deficit, n (%)
+32 (16.0)
+8 (9.5)
+24 (20.7)
+0.035
+Discharge to rehabilitation, n (%)
+48 (24.0)
+26 (31.0)
+22 (19.0)
+0.052
+28-day Mortality by Combined Classification
+Normal SjvO2 + Low/Moderate MAP-CV (n = 104)
+23 (22.1)
+-
+-
+< 0.001*
+Normal SjvO2 + High MAP-CV (n = 27)
+9 (33.3)
+-
+-
+Abnormal SjvO2 + Low/Moderate MAP-CV (n = 18)
+6 (33.3)
+-
+-
+Abnormal SjvO2 + High MAP-CV (n = 51)
+26 (51.0)
+-
+-
+Table 6. Full Cox proportional hazards model for 28-day mortality accounting for impaired dCA and the combined SjvO2/MAP-CV phenotype
+Variable
+Adjusted HR
+95% CI
+p-value
+Model role
+Impaired dCA (Mx > 0.3)
+2.18
+1.24–3.84
+0.007
+Primary autoregulation variable
+Abnormal SjvO2 + high MAP-CV
+2.54
+1.42–4.55
+0.002
+Combined monitoring classification
+SOFA score (per point)
+1.12
+1.04–1.21
+0.003
+Illness severity adjustment
+Lactate > 4 mmol/L
+1.87
+1.08–3.24
+0.026
+Perfusion/metabolic adjustment
+Age (per year)
+1.01
+0.99–1.04
+0.314
+Demographic adjustment
+Septic shock
+1.31
+0.74–2.33
+0.352
+Hemodynamic severity adjustment
+Abbreviations: HR hazard ratio, CI confidence interval, dCA dynamic cerebral autoregulation, SjvO2 jugular venous oxygen saturation, MAP-CV mean arterial pressure coefficient of variation, SOFA Sequential Organ Failure Assessment
+Fig. 2
+Forest plot of the adjusted Cox proportional hazards model for 28-day mortality. *
+p
+-value for trend across combined classification groups Abbreviations: dCA, dynamic cerebral autoregulation; SjvO2, jugular venous oxygen saturation; MAP-CV, mean arterial pressure coefficient of variation; LOS, length of stay; ICU, intensive care unit; IQR, interquartile range
+Discussion
+This retrospective cohort study examined the relationships between jugular venous oxygen saturation, mean arterial pressure variability, and dynamic cerebral autoregulation in 200 neurocritical care and intensive care patients with sepsis-associated encephalopathy. The principal findings indicate that lower SjvO2 and greater MAP-CV were statistically associated with impaired dCA, and that the combination of abnormal cerebral oxygenation and high hemodynamic variability identified a subgroup with poorer short-term outcomes. Because of the retrospective design, indication-based neuromonitoring, and residual confounding, these findings should be interpreted as associations and hypothesis-generating observations rather than evidence of causality or treatment efficacy.
+The prevalence of impaired dCA in our cohort (58.0%) aligns closely with previous investigations in septic populations. Schramm and colleagues reported impaired autoregulation in 60% of patients with severe sepsis during the first two days of illness, with autoregulatory dysfunction demonstrating significant association with sepsis-associated delirium [
+26
+]. Similarly, Crippa et al. documented impaired autoregulation in approximately 50% of septic ICU patients, establishing associations with brain dysfunction and mortality [
+27
+]. The pathophysiological basis for autoregulatory impairment in sepsis involves multiple mechanisms including nitric oxide-mediated vasodilation, endothelial dysfunction, blood-brain barrier disruption, inflammatory neurovascular injury, and autonomic dysregulation, collectively compromising the cerebrovascular responsiveness essential for maintaining stable cerebral perfusion [
+28
+].
+The significant negative correlation between SjvO2 and Mx observed in our study (
+r
+=-0.487) provides insight into the relationship between cerebral oxygenation status and autoregulatory function in SAE. Lower SjvO2 values, indicating increased cerebral oxygen extraction, were associated with more impaired autoregulation. This relationship may reflect the consequences of autoregulatory failure on cerebral perfusion, as impaired autoregulation permits transmission of systemic hypotension or pressure instability to the cerebral circulation, resulting in relative cerebral hypoperfusion and increased oxygen extraction to maintain metabolic demands. Robertson et al. demonstrated in head-injured patients that jugular venous desaturation episodes frequently coincided with periods of reduced cerebral perfusion pressure, supporting the physiological link between perfusion disturbances and cerebral oxygenation abnormalities [
+16
+]. In SAE, however, low SjvO2 should not be attributed only to MAP reduction; fever, anemia, hypoxemia, hypocapnia, microcirculatory dysfunction, and increased metabolic demand may also lower SjvO2, whereas mitochondrial oxygen-utilization failure may contribute to elevated SjvO2 in some septic patients.
+The positive correlation between MAP-CV and Mx (
+r
+= 0.523) is clinically relevant but requires cautious interpretation because Mx itself is derived from the relationship between MAP and cerebral blood flow velocity. Increased blood pressure variability in the setting of impaired autoregulation may result in greater fluctuations in cerebral blood flow, potentially contributing to alternating periods of relative hypoperfusion and hyperemia [
+18
+]. Yao et al. demonstrated that elevated MAP variability in ICU patients was independently associated with increased short-term mortality, with thresholds similar to those employed in our classification system [
+17
+]. The present study extends these findings by demonstrating concordant associations between MAP-CV and non-Mx autoregulation descriptors such as LF phase difference; nevertheless, mathematical coupling and unmeasured treatment intensity cannot be completely excluded as contributors to the observed relationship.
+Our multivariate analysis identified SjvO2 < 55% and MAP-CV > 15% as independent predictors of impaired dCA after adjustment for illness severity and other confounders. The odds ratios of 3.24 and 2.87, respectively, underscore the strength of these associations within the analytic model. Importantly, SOFA score remained independently associated with impaired dCA, consistent with the understanding that severity of systemic illness contributes to cerebrovascular dysfunction through inflammatory, endothelial, metabolic, and hemodynamic pathways [
+28
+]. These findings support the concept that cerebral autoregulation in SAE is associated with both local cerebral oxygen supply-demand factors reflected in SjvO2 and systemic hemodynamic disturbances reflected in MAP-CV.
+The clinical relevance of our findings is suggested by the association between combined abnormal SjvO2 and high MAP-CV and 28-day mortality. Patients demonstrating both abnormalities experienced a mortality rate of 51.0%, more than double that observed among patients with normal SjvO2 and low or moderate MAP-CV. This pattern may reflect the compounding association of cerebral oxygen supply-demand mismatch and unstable perfusion pressure in vulnerable brain tissue already affected by sepsis-induced inflammation. However, the present study cannot determine whether active correction of SjvO2 or MAP variability would improve outcomes, nor can it separate physiological derangement from the intensity of clinical interventions used to manage these derangements. In the simultaneous Cox model, the combined abnormal SjvO2/high MAP-CV phenotype remained associated with 28-day mortality after accounting for impaired dCA (adjusted HR = 2.54, 95% CI: 1.42–4.55,
+p
+= 0.002), while impaired dCA remained associated with mortality in the same model (adjusted HR = 2.18, 95% CI: 1.24–3.84,
+p
+= 0.007). These findings indicate that the combined monitoring phenotype provided risk-stratification information beyond Mx category alone, but they do not establish a causal effect or a treatment target.
+Our findings are consistent with emerging evidence supporting individualized hemodynamic assessment in critical care settings. Previous work has shown the feasibility of autoregulation-informed blood pressure assessment in SAE, but prospective interventional evidence remains limited [
+19
+]. The current results therefore support further investigation of integrated neuromonitoring strategies rather than immediate adoption of fixed therapeutic thresholds based on SjvO2, MAP-CV, or Mx alone.
+Several methodological considerations merit discussion. We employed the mean flow index (Mx) as our primary measure of dCA, which has been widely used in critical care populations and demonstrates correlation with transfer function analysis-derived parameters. However, recent evidence suggests that different autoregulation indices may not be interchangeable in septic patients, with Caldas et al. demonstrating only moderate agreement between Mx and autoregulation index (ARI) in this population [
+29
+]. Future studies employing multiple complementary measures of autoregulation, including LF phase, gain, ARI, and continuous time-varying indices, may provide more comprehensive characterization of cerebrovascular function in SAE.
+The pathophysiological mechanisms linking SjvO2 abnormalities, MAP variability, and impaired autoregulation in SAE likely involve several interrelated processes. Systemic inflammation in sepsis triggers release of cytokines including interleukin-6 and tumor necrosis factor-alpha, which disrupt blood-brain barrier integrity and impair endothelial-dependent vasodilation [
+28
+]. Simultaneously, autonomic dysfunction resulting from inflammatory cytokine effects on brainstem cardiovascular control centers contributes to both hemodynamic instability and impaired cerebrovascular regulation [
+30
+]. Mitochondrial dysfunction in cerebral tissue may further compromise the metabolic coupling between neuronal activity and blood flow that underlies normal autoregulatory responses and may explain why some septic patients develop elevated rather than low SjvO2 [
+31
+].
+Our study has several limitations. First, the retrospective single-center design introduces selection and information biases, and the cohort was restricted to patients who underwent clinically indicated SjvO2 monitoring and technically adequate transcranial Doppler assessment. Second, the source population was an indication-based advanced neuromonitoring registry enriched for severe, persistent, or unexplained SAE and for patients with suspected cerebral oxygen supply-demand imbalance or hemodynamic instability. The 200/347 proportion therefore represents the yield of complete temporally matched data within this selected registry and must not be interpreted as the center-wide rate of SjvO2 monitoring among all patients with sepsis or suspected SAE. Third, the diagnosis of SAE remained a diagnosis of exclusion, and residual diagnostic uncertainty from sedation, drug effects, metabolic disturbances, or subclinical neurological injury cannot be fully eliminated in a retrospective cohort despite predefined criteria. Fourth, dCA assessment was performed during matched monitoring windows rather than continuously, and repeated TCD sessions were not pooled, precluding causal or directional inference over time. Fifth, intracranial pressure was not routinely monitored, and unmeasured intracranial hypertension or altered cerebral compliance may have influenced cerebral perfusion and SjvO2. Sixth, residual confounding from sedation dose, ventilation strategy, PaCO2, fever, anemia, PEEP, vasopressor titration, osmotherapy, and disease trajectory cannot be completely excluded despite adjustment for available variables. Seventh, SjvO2 is a global measure of cerebral oxygenation and cannot detect regional ischemia or distinguish low delivery from high extraction without additional metabolic data. Finally, the sample size limited detailed subgroup analysis, particularly among patients with elevated SjvO2, and prospective multicenter studies are needed to validate these findings.
+In conclusion, lower SjvO2 and greater MAP variability were associated with impaired dynamic cerebral autoregulation in neurocritical care and intensive care patients with sepsis-associated encephalopathy. The combination of abnormal SjvO2 and elevated MAP-CV identified patients with higher short-term mortality risk in this retrospective cohort. These findings support the value of integrating cerebral oxygenation and hemodynamic variability assessment for observational risk stratification and provide a rationale for prospective studies testing whether autoregulation-informed hemodynamic strategies can improve outcomes.
+Supplementary Information
+Supplementary Material 1.
+Supplementary Material 2.

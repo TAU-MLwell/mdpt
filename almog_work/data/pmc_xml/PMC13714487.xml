@@ -1,0 +1,784 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Actas Esp Psiquiatr</journal-id><journal-id journal-id-type="iso-abbrev">Actas Esp Psiquiatr</journal-id><journal-id journal-id-type="pmc-domain-id">4213</journal-id><journal-id journal-id-type="pmc-domain">aep</journal-id><journal-id journal-id-type="nlm-id">100886502</journal-id><journal-id journal-id-type="publisher-id">stme</journal-id><journal-title-group><journal-title>Actas Españolas de Psiquiatría</journal-title></journal-title-group><issn pub-type="ppub">1139-9287</issn><issn pub-type="epub">1578-2735</issn><publisher><publisher-name>Fundación Juan José López-Ibor</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13714487</article-id><article-id pub-id-type="pmcid-ver">PMC13714487.1</article-id><article-id pub-id-type="pmcaid">13714487</article-id><article-id pub-id-type="pmcaiid">13714487</article-id><article-id pub-id-type="pmid">42928680</article-id><article-id pub-id-type="doi">10.62641/aep.2272</article-id><article-id pub-id-type="publisher-id">10.62641/aep.2272</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>The Association of a Mindfulness-Based Stress Reduction Nursing Model With Quality of Life in Patients With Chronic Tonsillitis Complicated by Anxiety Disorder: A Retrospective Study</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="X">Xiaodan</given-names></name><xref rid="aff1" ref-type="aff"><sup>1</sup>
+</xref><xref rid="cor1" ref-type="corresp"><sup>*</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="M">Miao</given-names></name><xref rid="aff1" ref-type="aff"><sup>1</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Fu</surname><given-names initials="Q">Qin</given-names></name><xref rid="aff1" ref-type="aff"><sup>1</sup>
+</xref></contrib></contrib-group><aff id="aff1"><sup>1</sup>Department of Otorhinolaryngology-Head and Neck Surgery, Yingshang County People's Hospital, 236200 Fuyang, Anhui, China
+</aff><author-notes><corresp id="cor1"><sup>*</sup>Corresponding author details: Xiaodan Zhang, Department of Otorhinolaryngology-Head and Neck Surgery, Yingshang County People's Hospital, 236200 Fuyang, Anhui, China. Email: <email>15956800405@163.com</email>
+</corresp></author-notes><pub-date pub-type="epub"><day>15</day><month>10</month><year>2026</year></pub-date><pub-date pub-type="collection"><season>Sep-Oct</season><year>2026</year></pub-date><volume>54</volume><issue>5</issue><issue-id pub-id-type="pmc-issue-id">524256</issue-id><fpage>1438</fpage><lpage>1449</lpage><history><date date-type="received"><day>26</day><month>3</month><year>2026</year></date><date date-type="rev-recd"><day>3</day><month>6</month><year>2026</year></date><date date-type="accepted"><day>1</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>15</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>29</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-29 00:07:49.460"><day>29</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>Copyright: © 2026 The Author(s).</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">
+CC BY 4.0 license</ext-link>.
+</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ActEsp-54-5-1438-1449.pdf"/><abstract><sec><title>Background:</title><p>To examine the association between a mindfulness-based stress reduction (MBSR) nursing model and changes in quality of life in patients with chronic tonsillitis complicated by anxiety disorder.</p></sec><sec><title>Methods:</title><p>This retrospective study analyzed propensity score-matched data from 110 patients (55 per group) with chronic tonsillitis and comorbid anxiety disorder treated at Yingshang County People’s Hospital from February 2023 to October 2025. Based on nursing records, patients received either routine nursing or the MBSR nursing model. Pharyngeal symptom scores, Generalized Anxiety Disorder-7 (GAD-7) scores, Mindful Attention Awareness Scale (MAAS) scores, Hamilton Anxiety (HAMA) Scale scores, Pittsburgh Sleep Quality Index (PSQI) scores, and World Health Organization Quality of Life Brief Version (WHOQOL-BREF) scores were extracted and compared. Polysomnography parameters were also analyzed. Exploratory encephalofluctuogram (EFG) data are presented in the Supplementary Material.</p></sec><sec><title>Results:</title><p>Post-nursing, both groups showed significantly lower scores for all eight pharyngeal symptoms and lower GAD-7, HAMA, and PSQI scores and higher MAAS scores compared to pre-nursing values (<italic toggle="yes">p</italic> &lt; 0.05). The MBSR group demonstrated significantly lower pharyngeal symptom scores, lower GAD-7, HAMA, and PSQI scores, and higher MAAS scores than the routine nursing group (<italic toggle="yes">p</italic> &lt; 0.05), along with significantly higher scores across all WHOQOL-BREF domains (<italic toggle="yes">p</italic> &lt; 0.05). Polysomnography revealed significantly shorter sleep latency, fewer micro-arousals, and a higher proportion of rapid eye movement sleep in the MBSR group (<italic toggle="yes">p</italic> &lt; 0.05). Exploratory EFG observations are presented in the Supplementary Material.
+</p></sec><sec><title>Conclusions:</title><p>In this retrospective analysis, the MBSR nursing model was associated with lower anxiety levels, higher mindful attention awareness, better sleep quality, and better overall quality of life in patients with chronic tonsillitis complicated by anxiety disorder. Exploratory EFG observations are hypothesis-generating only and require validation with established methods. These findings warrant further investigation in prospective studies.</p></sec></abstract><kwd-group kwd-group-type="author"><kwd>mindfulness</kwd><kwd>tonsillitis</kwd><kwd>anxiety disorders</kwd><kwd>quality of life</kwd><kwd>sleep quality</kwd></kwd-group><funding-group><funding-statement> This research received no external funding. </funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="S1"><title>Introduction</title><p id="S1.p1">Chronic tonsillitis is primarily characterized by persistent and recurrent pharyngeal 
+discomfort, with symptoms such as sore throat, foreign body sensation, halitosis, 
+and dysphagia often fluctuating in intensity [<xref rid="b1" ref-type="bibr">1</xref>]. These symptoms carry a 
+strong somatic focus, easily triggering threatening interpretations and hypervigilance, 
+thereby promoting worry, rumination, sleep impairment, and functional limitations. 
+This creates a cycle where physical symptoms and anxiety disorder mutually reinforce 
+each other [<xref rid="b2" ref-type="bibr">2</xref>]. Within standard nursing pathways, while basic support is provided 
+through health education, medication guidance, and symptom monitoring, there is often 
+insufficient attention to core psychological processes such as attentional bias, 
+decentering ability, and emotional non-reactivity [<xref rid="b3" ref-type="bibr">3</xref>]. The mindfulness-based 
+stress reduction (MBSR) nursing model, centered on present-moment awareness, 
+non-judgmental acceptance, and attentional regulation training, has been proposed 
+to alleviate symptom-related catastrophic interpretations and avoidance behaviors 
+by enhancing bodily awareness and cognitive defusion capabilities, potentially 
+improving sleep and quality of life [<xref rid="b4" ref-type="bibr">4</xref>]. Existing mindfulness-based approaches 
+predominantly target general populations or chronic conditions like cancer, with 
+relatively limited development of specialized nursing pathways and combined objective 
+outcome evaluations specifically for chronic tonsillitis with comorbid anxiety [<xref rid="b5" ref-type="bibr">5</xref>, <xref rid="b6" ref-type="bibr">6</xref>]. 
+Therefore, this study utilized a retrospective design to extract data on patients with 
+chronic tonsillitis and anxiety disorder, employed propensity score matching (PSM) to ensure 
+intergroup balance, and compared documented outcomes between MBSR nursing and routine 
+nursing. As an exploratory component, encephalofluctuogram (EFG) data were also 
+extracted and are presented in the Supplementary Material. EFG is not a validated 
+clinical tool for measuring neurotransmitter levels or brain activity; these data 
+are purely hypothesis-generating and should not be considered a main outcome.</p></sec><sec id="S2"><title>Materials and Methods</title><sec id="S2.SS1"><title>General Information</title><p id="S2.SS1.p1">This study employed a retrospective design. The sample size was estimated 
+based on the expected between-group difference in the Generalized Anxiety 
+Disorder-7 (GAD-7) score. Based on a systematic review and meta-analysis 
+of mindfulness-based treatments for anxiety disorders, which reported 
+effect sizes generally in the moderate range, a standardized mean difference 
+(Cohen’s d) in GAD-7 scores between the MBSR nursing group and the routine 
+nursing group was estimated to be approximately 0.60 [<xref rid="b7" ref-type="bibr">7</xref>]. With a two-sided 
+significance level of <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w1" alttext="\alpha" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.05 and a statistical power of 1-<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w2" alttext="\beta" display="inline" overflow="scroll"><mml:mi>β</mml:mi></mml:math></inline-formula> = 0.80, 
+the sample size calculation for comparing two independent means indicated that 
+45 patients were required per group.</p><p id="S2.SS1.p2">A review of the hospital electronic medical record system identified a total 
+of 237 patients with a recorded diagnosis of chronic tonsillitis complicated 
+by anxiety disorder between February 2023 and October 2025. Following a 
+case-by-case review based on predefined inclusion and exclusion criteria, 
+patients were excluded for the following documented reasons: severe comorbid 
+mental illness (n = 8), significant cognitive impairment (n = 8), severe comorbid 
+somatic disease affecting quality of life (n = 10), pregnancy or lactation (n = 5), 
+major life stress event within the past 3 months (n = 3), and other comorbid 
+pharyngeal diseases (n = 4). Ultimately, data from 199 eligible patients were 
+included in the analysis. Based on the nursing pathway, nursing records, and 
+related implementation documentation extracted from the electronic medical 
+record system, patients were categorized into two groups: 105 in the routine 
+nursing group and 94 in the MBSR nursing group. 
+PSM was performed to balance baseline characteristics between the two groups. 
+The propensity score was calculated using a logistic regression model that 
+included age, body mass index (BMI), disease duration, tonsil grade, smoking 
+status (yes/no), alcohol consumption (yes/no), and education level as covariates. 
+Nearest-neighbor matching without replacement was performed using a caliper 
+width set to 0.2 of the standard deviation of the logit of the propensity 
+score in a 1:1 ratio. After matching, the standardized mean differences (SMD) 
+for all covariates were <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w3" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.1, indicating adequate balance between the groups. 
+Following matching, 55 patients were included in each group. According to the 
+extracted records, the routine nursing group received the standard nursing model, 
+and the MBSR nursing group received the MBSR nursing model. This study was 
+approved by the Ethics Committee of Yingshang County People’s Hospital (Approval 
+No.: YS20260202603), and all study procedures were conducted in accordance 
+with the Declaration of Helsinki, with documentation of patients’ informed 
+consent and signed consent forms in the medical records.</p></sec><sec id="S2.SS2"><title>Inclusion and Exclusion Criteria</title><p id="S2.SS2.p1">Inclusion criteria: (1) Documented diagnosis meeting criteria for grade 
+II or III chronic tonsillitis according to Otorhinolaryngology 
+Head and Neck Surgery [<xref rid="b8" ref-type="bibr">8</xref>], with a recorded disease duration <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w4" alttext="\geq" display="inline" overflow="scroll"><mml:mo>≥</mml:mo></mml:math></inline-formula>1 
+year and acute exacerbations <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w5" alttext="\geq" display="inline" overflow="scroll"><mml:mo>≥</mml:mo></mml:math></inline-formula>5 times per year; (2) Documented diagnosis 
+meeting criteria for Generalized Anxiety Disorder according to the 
+Diagnostic and Statistical Manual of Mental Disorders (DSM-5) [<xref rid="b9" ref-type="bibr">9</xref>], 
+with a recorded disease duration <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w6" alttext="\geq" display="inline" overflow="scroll"><mml:mo>≥</mml:mo></mml:math></inline-formula>6 months and a GAD-7 score <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w7" alttext="\geq" display="inline" overflow="scroll"><mml:mo>≥</mml:mo></mml:math></inline-formula>10 in the medical record; the cutoff 
+score of <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w8" alttext="\geq" display="inline" overflow="scroll"><mml:mo>≥</mml:mo></mml:math></inline-formula>10 was used to indicate moderate or more severe anxiety, as 
+supported by the original validation study [<xref rid="b10" ref-type="bibr">10</xref>]; (3) Recorded age 18 
+to 65 years, regardless of gender; (4) Medical record documentation 
+indicating that the patient received a complete course of either the 
+“MBSR nursing model” or the “routine nursing model”; (5) Availability 
+of complete core evaluation data in the medical records. Exclusion criteria: 
+(1) Documented comorbid severe mental illnesses such as schizophrenia, 
+bipolar disorder, major depressive disorder, substance abuse disorder, 
+severe personality disorders; (2) Documented significant cognitive 
+impairment; (3) Documented comorbid other somatic diseases severely 
+affecting quality of life, such as malignant tumors, severe heart 
+failure, gastrointestinal diseases, chronic obstructive pulmonary 
+disease, liver or kidney insufficiency, rheumatoid arthritis; (4) 
+Documented pregnancy or breastfeeding women; (5) Documented major 
+life stress events within the past 3 months; (6) Documented comorbid 
+other pharyngeal diseases, such as chronic pharyngitis, diphtheria, 
+pharyngeal tumors.</p></sec><sec id="S2.SS3"><title>Nursing Models</title><p id="S2.SS3.p1">Based on the extracted records, the nursing period for both groups 
+was 4 weeks. All nursing measures were documented as being implemented 
+according to the established nursing pathways of the ward. For the MBSR 
+nursing group, the detailed intervention records (e.g., daily practices, 
+online sessions, specific techniques) were documented using program-specific 
+structured templates—such as teaching checklists, sign-in forms, WeChat 
+mini-program check-in records, and weekly interview forms—which were 
+stored together with the medical records. This allowed retrospective 
+extraction of granular intervention data beyond what is typically found 
+in routine clinical notes. Documentation of the nursing process included 
+nursing record sheets, specialized training sign-in forms, WeChat mini-program 
+check-in records, online group meeting records, and weekly interview 
+records. All records indicated that enrolled participants completed the 
+corresponding nursing period, and the completion rate of core training 
+modules was <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w9" alttext="\geq" display="inline" overflow="scroll"><mml:mo>≥</mml:mo></mml:math></inline-formula>80%.</p><p id="S2.SS3.p2">Routine Nursing Group: Extracted records indicated use of a standardized 
+nursing pathway for chronic tonsillitis [<xref rid="b11" ref-type="bibr">11</xref>, <xref rid="b12" ref-type="bibr">12</xref>, <xref rid="b13" ref-type="bibr">13</xref>]. (1) Upon admission, 
+records showed assessment of disease understanding and health education 
+were conducted, covering disease mechanisms, medication plans, and surgical 
+indications. (2) During hospitalization, records showed that vital signs and 
+changes in pharyngeal symptoms were monitored. Symptomatic treatments such 
+as anti-infective and analgesic therapies were administered per physician’s 
+orders. Guidance on a light diet and oral hygiene maintenance was provided. 
+(3) Upon discharge, records indicated medication instructions, reminders 
+for follow-up appointments, and routine psychological reassurance were given.</p><p id="S2.SS3.p3">MBSR Nursing Group: Extracted records indicated that the MBSR nursing model 
+was implemented. The following description of the nursing content is based 
+on the standardized pathway documented in the medical and nursing implementation 
+records. (1) Phase 1: Explanation of Core Mechanisms and Attention Anchoring 
+Training (Early Hospitalization) [<xref rid="b4" ref-type="bibr">4</xref>, <xref rid="b14" ref-type="bibr">14</xref>, <xref rid="b15" ref-type="bibr">15</xref>]. (a) Mindfulness Cognitive Introduction: 
+Records indicated structured mindfulness education was delivered using multimedia 
+presentations combined with experiential teaching to explain the core mechanisms 
+of mindfulness (attentional regulation, body awareness, decentering). Emphasis 
+was placed on explaining the neurobiological mechanisms of the anxiety-inflammation 
+interaction, guiding patients to establish awareness of the symptom-emotion-cognition 
+triangle. Distribution of a Mindfulness-Based Stress Reduction 
+Self-Practice Manual and establishment of a digital mindfulness check-in 
+platform based on a WeChat mini-program were documented. (b) Breath Anchoring 
+and Throat-Specific Body Scan: Records indicated guided mindfulness training 
+was conducted twice daily, 20 minutes per session. A modified self-developed 
+body scan was performed in the morning, adding a refined throat area awareness 
+segment (5 minutes) to the classic head-to-toe awareness process. Patients were 
+guided to observe the physical properties (temperature, texture, intensity changes) 
+of pharyngeal discomfort with a non-judgmental attitude, establishing a response 
+pattern of awareness, labeling, and acceptance to replace avoidance or catastrophic 
+cognition. Breath anchoring training was conducted in the evening using a 4-7-8 
+breathing rhythm (inhale for 4 seconds, hold breath for 7 seconds, exhale for 8 
+seconds). (c) Mindfulness Skills Training for Symptom Response: For acute symptoms 
+like sore throat and foreign body sensation, records indicated implementation of 
+the S.T.O.P. (Stop–Take a breath–Observe–Proceed) short practice derived 
+from mindfulness training was implemented. When symptoms occurred, patients 
+were instructed to pause their current activity, take three deep breaths, 
+then observe symptom-related thoughts, emotions, and physical sensations 
+from an observer’s perspective, labeling them as “this is a thought about 
+pain” rather than fact, thereby reducing symptom catastrophizing. Concurrently, 
+a mindfulness cold compress technique was documented as being introduced. While 
+applying a cold compress to the tonsil area, patients were guided to focus 
+attention on the physical attributes of the cold sensation (coolness, pressure, 
+diffusion range) to reduce sustained focus on the pain experience and decrease 
+pain sensitivity.</p><p id="S2.SS3.p4">(2) Phase 2: Integration of Mind-Body Awareness and Strengthened Contextual 
+Symptom Response (Mid-to-Late Hospitalization/Pre-Discharge) [<xref rid="b16" ref-type="bibr">16</xref>, <xref rid="b17" ref-type="bibr">17</xref>, <xref rid="b18" ref-type="bibr">18</xref>]: 
+(a) Digital Mindfulness Group: Records indicated a 90-minute online group mindfulness 
+session was held weekly (via Zoom/Tencent Meeting platform) using a co-facilitator 
+model (mindfulness instructor + otorhinolaryngology (ENT) specialist nurse). The session structure 
+included: 30 minutes of thematic mindfulness practice (mindful yoga, 
+loving-kindness meditation, sound awareness meditation), 40 minutes of 
+experience sharing and symptom discussion, and 20 minutes of Q&amp;A guidance. 
+A mindfulness partner pairing mechanism was documented, where patients paired 
+up to send each other daily voice messages with mindful greetings and share 
+their daily awareness experiences, strengthening social support networks. (b) 
+Mindful Eating and Swallowing Training: Aimed at swallowing discomfort and 
+halitosis, mindful eating training was documented as being implemented. Patients 
+were asked to designate one meal per day as a “mindful meal”, following a 
+five-step method: observe–smell–take a small bite/taste–chew with 
+awareness–sense swallowing, extending the total meal duration to 20–30 
+minutes. Special attention was given to sensing the tension in the throat 
+muscles during swallowing, guiding patients to consciously relax the pharyngeal 
+muscles to establish a new swallowing pattern. Simultaneously, mindful 
+gargling with warm saline was practiced, during which patients were guided 
+to be aware of the liquid’s temperature, taste layers, and tactile sensation 
+on the pharyngeal mucosa, extending gargling time to 3 minutes to replace 
+mechanical mouth rinsing. (c) Pre-Sleep Cognitive Defusion Techniques: Records 
+indicated patients were guided using the “thought train” metaphor (viewing 
+anxious thoughts as trains passing through a station, observing them without 
+boarding), accompanied by a body scan audio recording (specially recorded 
+with a slowed pace of 90 words per minute). A “digital sunset” rule was 
+documented, requiring electronic devices to be turned off one hour before 
+sleep, and mindful sitting by candlelight was practiced to promote sleep 
+onset through visual focusing training.</p><p id="S2.SS3.p5">(3) Phase 3: Consolidation of Routine Mindfulness Practice and Establishment of 
+a Relapse Prevention Plan (Completed Pre-Discharge) [<xref rid="b14" ref-type="bibr">14</xref>, <xref rid="b17" ref-type="bibr">17</xref>, <xref rid="b19" ref-type="bibr">19</xref>, <xref rid="b20" ref-type="bibr">20</xref>]. (a) Consolidation 
+of Self-Practice Ability and Establishment of a Post-Discharge Routine Implementation 
+Checklist: Records indicated dependence on guided audio was gradually reduced, and 
+unguided mindful walking and mindful daily activities (e.g., mindful brushing, mindful 
+showering) were encouraged. A mindfulness emergency card was documented as being 
+created, listing core skills like the STOP technique and the 3-minute breathing 
+space on a portable card for immediate reference during acute symptom flare-ups 
+or escalating anxiety. (b) Relapse Prevention and Self-Efficacy Enhancement: Records 
+indicated that integrated mindfulness-based cognitive therapy techniques were used 
+to identify individual early warning signs of anxiety recurrence and develop 
+personalized coping scripts. Weekly interviews were conducted to inquire about 
+symptom changes, check practice adherence, and reinforce practice points. A 
+patient-led mindfulness experience-sharing community was documented as being 
+established to encourage continued mutual support after the nursing period concluded.</p><p id="S2.SS3.p6">(4) Quality Control and Assurance: According to records, all mindfulness-based 
+nursing was delivered jointly by psychiatric specialist nurses with MBSR teacher 
+certification and ENT head nurses. All nursing staff involved had documentation 
+of receiving standardized training prior to the nursing period. A standardized 
+mindfulness teaching checklist and nursing implementation form were documented 
+as being used for each session to structurally record training content, duration, 
+patient attendance, home practice completion, and weekly interview completion, 
+ensuring consistency of delivery. During retrospective data extraction, two 
+researchers reviewed the aforementioned original records to verify nursing 
+fidelity, adherence, and exposure duration; patients with incomplete records 
+or those whose completion status could not be confirmed were not classified 
+as having received the MBSR nursing exposure. 
+</p></sec><sec id="S2.SS4"><title>Outcome Measures and Assessment Methods</title><sec id="S2.SS4.SSS1"><title>Baseline Data</title><p id="S2.SS4.SSS1.p1">Baseline data were extracted from inpatient medical records and admission 
+assessment forms. Extracted variables included gender, age, body mass index 
+(BMI), education level (junior high school or below, high school/vocational 
+school, bachelor’s degree or above), smoking history (yes/no), and alcohol 
+consumption history (yes/no). Disease-related data, including chronic 
+tonsillitis duration (years) and tonsil grading (grade II/III), were also extracted.</p></sec><sec id="S2.SS4.SSS2"><title>Scoring Criteria</title><p id="S2.SS4.SSS2.p1">All scale scores were extracted from the medical records; the scales had 
+been administered as part of routine care by uniformly trained 
+otorhinolaryngology nurses. The following describes the standardized, 
+validated instruments used for assessment. (1) Pharyngeal Symptom Score: 
+This scale was developed by our research team, referencing the symptom 
+assessment framework and item pool of the adult chronic pharyngitis 
+symptom scale developed by Müller <italic toggle="yes">et al</italic>. [<xref rid="b21" ref-type="bibr">21</xref>], to assess common 
+pharyngeal symptoms of chronic tonsillitis, including dry throat, itchy 
+throat, pharyngeal foreign body sensation, pharyngeal burning sensation, 
+halitosis, sore throat, expectoration, and expectoration of tonsillar 
+debris. Each item was scored from 0 to 6, with higher scores indicating 
+more severe symptoms. In the present sample, the scale demonstrated good 
+internal consistency (Cronbach’s <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w10" alttext="\alpha" display="inline" overflow="scroll"><mml:mi>α</mml:mi></mml:math></inline-formula> = 0.86) . 
+(2) GAD-7 Score [<xref rid="b22" ref-type="bibr">22</xref>]: Consists of 7 items, each scored from 0 to 3, 
+with a total score ranging from 0 to 21. The cut-off value was 10, with 
+higher scores indicating greater anxiety severity. (3) Hamilton Anxiety Scale (HAMA) 
+[<xref rid="b23" ref-type="bibr">23</xref>]: Consists of 14 items, with a total possible score 
+of 56. Scores <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w11" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula>7 suggest possible anxiety, <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w12" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula>14 indicates definite 
+anxiety, <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w13" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula>21 indicates significant anxiety, and <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w14" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula>29 indicates severe 
+anxiety [<xref rid="b24" ref-type="bibr">24</xref>]. (4) Pittsburgh Sleep Quality Index (PSQI) [<xref rid="b25" ref-type="bibr">25</xref>]: 
+Comprises 7 components, each scored from 0 to 3, with a total score 
+ranging from 0 to 21. Higher scores indicate poorer sleep quality. (5) 
+Mindful Attention Awareness Scale (MAAS) [<xref rid="b26" ref-type="bibr">26</xref>]: Consists of 15 items, 
+each scored from 1 to 6, with a total score ranging from 15 to 90. Higher 
+scores indicate higher levels of mindful attention awareness. (6) World 
+Health Organization Quality of Life Brief Version (WHOQOL-BREF) [<xref rid="b27" ref-type="bibr">27</xref>]: 
+Consists of 26 items; items 1 and 2 are global items assessing overall 
+quality of life and general health and are not included in domain 
+calculations. The scale comprises the physical (score range: 7–35), 
+psychological (score range: 6–30), social relationship (score range: 
+3–15), and environmental (score range: 8–40) domains. Items are scored 
+from 1 to 5 using raw scores, with higher scores indicating better 
+quality of life.</p></sec><sec id="S2.SS4.SSS3"><title>Encephalofluctuogram (EFG) Ultra-Slow Wave Relative Power Values</title><p id="S2.SS4.SSS3.p1">Data on EFG ultra-slow wave relative power values [<xref rid="b28" ref-type="bibr">28</xref>] were extracted from prior clinical 
+assessments documented in the medical records. It is important to note that EFG is 
+not a validated clinical tool for measuring neurotransmitter levels or brain activity. 
+The analysis was based on EEG ultra-slow fluctuation theory, and the corresponding 
+frequency bands are named according to conventions in this exploratory field; these 
+results should be interpreted purely as exploratory electrophysiological phenomena 
+and do not represent direct measurements of neurotransmitter concentrations. The 
+extracted data were derived from recordings made with sixteen-lead electrodes 
+placed according to the international 10/20 system. Patients were documented as 
+being awake, with eyes closed, in a quiet state, while EEG signals were continuously 
+recorded for 10 minutes. During acquisition, the environment was kept quiet and with 
+appropriate lighting, and potential interfering factors such as body movements and 
+eye blinks were recorded. After acquisition, raw signals underwent artifact rejection 
+and quality control (removing segments with significant electromyography, 
+electrooculography, and motion artifacts). Power spectrum analysis of ultra-slow 
+waves was performed on the validated signals to calculate the relative power values 
+for each target frequency band. This study examined extracted relative power values 
+for frequency bands designated in the relevant literature as 1 mHz, 2 mHz, 4 mHz, 
+5 mHz, 7 mHz, and 11 mHz. These designations are conventional labels used in 
+ultra-slow wave research and do not imply direct correspondence to specific 
+neurotransmitter systems. Given the exploratory nature of EFG and the lack 
+of validation as a clinical measurement tool, the EFG results are presented 
+only in the <bold>Supplementary Table 1</bold> and are not 
+discussed as primary findings. 
+</p></sec><sec id="S2.SS4.SSS4"><title>Polysomnography Results</title><p id="S2.SS4.SSS4.p1">Data on sleep latency, percentage of rapid eye movement (REM) sleep, and number of micro-arousals were 
+extracted from polysomnography reports performed before and after the nursing period 
+using an SF-A9 polysomnography system (Hunan Viamax Medical Technology Co., Ltd., 
+Xiangxiezhun 20192070393). Micro-arousals were defined as the number of micro-arousals 
+per hour of sleep, according to the American Academy of Sleep Medicine (AASM) 
+scoring criteria [<xref rid="b29" ref-type="bibr">29</xref>].</p></sec></sec><sec id="S2.SS5"><title>Statistical Methods</title><p id="S2.SS5.p1">SPSS 25.0 (IBM Corp., Armonk, NY, USA) was used to analyze data organized in Excel. The normality of continuous 
+data distribution was assessed using the Shapiro-Wilk test. Measurement data conforming 
+to normal distribution were expressed as mean <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w15" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> standard deviation (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w16" alttext="\bar{x}" display="inline" overflow="scroll"><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo stretchy="false">¯</mml:mo></mml:mover></mml:math></inline-formula>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w17" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> s). 
+Paired t-tests were used for both within-group comparisons (pre- vs. post-nursing) and 
+between-group comparisons (matched pairs after PSM). Non-normally distributed quantitative 
+data were described using median (interquartile range) [M (P25-P75)], and between-group 
+comparisons were performed using the paired-sample Wilcoxon signed-rank test. Count 
+data are expressed as n (%), and the McNemar test was used for comparison between 
+matched groups. All tests were two-sided, and a <italic toggle="yes">p</italic>-value <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w18" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05 was considered 
+statistically significant. Scale data entry was performed independently by two 
+individuals with cross-checking to ensure data accuracy.</p></sec></sec><sec id="S3"><title>Results</title><sec id="S3.SS1"><title>Comparison of Baseline Data Between the Two Groups</title><p id="S3.SS1.p1">No statistically significant differences were found in the extracted baseline 
+characteristics such as gender, age, smoking status, or alcohol consumption 
+status between the two groups after matching (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w19" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05). See Tables <xref rid="S3.T1" ref-type="table">1</xref> and <xref rid="S3.T2" ref-type="table">2</xref>.</p><table-wrap position="float" id="S3.T1" orientation="portrait"><label>Table 1.
+</label><caption><p><bold>Comparison of baseline data before matching between the two groups</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;border-bottom:1px solid #000;"><td colspan="2" rowspan="1">Baseline data</td><td rowspan="1" colspan="1">Routine nursing group (n = 105)</td><td rowspan="1" colspan="1">MBSR nursing group (n = 94)</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w20" alttext="\chi" display="inline" overflow="scroll"><mml:mi>χ</mml:mi></mml:math></inline-formula><sup>2</sup>/t value</td><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td></tr><tr><td colspan="2" rowspan="1">Gender [n(%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.009</td><td rowspan="1" colspan="1">0.926</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Male</td><td rowspan="1" colspan="1">61 (58.10)</td><td rowspan="1" colspan="1">54 (57.45)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Female</td><td rowspan="1" colspan="1">44 (41.90)</td><td rowspan="1" colspan="1">40 (42.55)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Age (years)</td><td rowspan="1" colspan="1">45.20 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w21" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 6.03</td><td rowspan="1" colspan="1">43.89 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w22" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 8.51</td><td rowspan="1" colspan="1">1.263</td><td rowspan="1" colspan="1">0.208</td></tr><tr><td colspan="2" rowspan="1">BMI(kg/m<sup>2</sup>)</td><td rowspan="1" colspan="1">23.56 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w23" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.33</td><td rowspan="1" colspan="1">23.41 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w24" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.61</td><td rowspan="1" colspan="1">0.428</td><td rowspan="1" colspan="1">0.669</td></tr><tr><td colspan="2" rowspan="1">Disease duration (years)</td><td rowspan="1" colspan="1">1.80 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w25" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.41</td><td rowspan="1" colspan="1">1.83 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w26" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.48</td><td rowspan="1" colspan="1">–0.475</td><td rowspan="1" colspan="1">0.635</td></tr><tr><td colspan="2" rowspan="1">Smoking [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">4.431</td><td rowspan="1" colspan="1">0.035</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Yes</td><td rowspan="1" colspan="1">37 (35.24)</td><td rowspan="1" colspan="1">47 (50.00)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">No</td><td rowspan="1" colspan="1">68 (64.76)</td><td rowspan="1" colspan="1">47 (50.00)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Alcohol consumption [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">4.237</td><td rowspan="1" colspan="1">0.040</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Yes</td><td rowspan="1" colspan="1">26 (24.76)</td><td rowspan="1" colspan="1">36 (38.30)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">No</td><td rowspan="1" colspan="1">79 (75.24)</td><td rowspan="1" colspan="1">58 (61.70)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Tonsil grading [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.303</td><td rowspan="1" colspan="1">0.582</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Grade II</td><td rowspan="1" colspan="1">72 (68.57)</td><td rowspan="1" colspan="1">61 (64.89)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Grade III</td><td rowspan="1" colspan="1">33 (31.43)</td><td rowspan="1" colspan="1">33 (35.11)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Education level [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.641</td><td rowspan="1" colspan="1">0.726</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Junior high school or below</td><td rowspan="1" colspan="1">18 (17.14)</td><td rowspan="1" colspan="1">18 (19.15)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">High school/Vocational school</td><td rowspan="1" colspan="1">54 (51.43)</td><td rowspan="1" colspan="1">43 (45.74)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Bachelor’s degree or above</td><td rowspan="1" colspan="1">33 (31.43)</td><td rowspan="1" colspan="1">33 (35.11)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn><p>Note: BMI, body mass index.</p></fn></table-wrap-foot></table-wrap><table-wrap position="float" id="S3.T2" orientation="portrait"><label>Table 2.
+</label><caption><p><bold>Comparison of baseline data after matching between the two groups</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;border-bottom:1px solid #000;"><td colspan="2" rowspan="1">Baseline characteristic</td><td rowspan="1" colspan="1">Routine nursing group (n = 55)</td><td rowspan="1" colspan="1">MBSR nursing group (n = 55)</td><td rowspan="1" colspan="1">Statistic</td><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td></tr><tr><td colspan="2" rowspan="1">Gender [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">McNemar exact <italic toggle="yes">p</italic></td><td rowspan="1" colspan="1">0.727</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Male</td><td rowspan="1" colspan="1">28 (50.91)</td><td rowspan="1" colspan="1">30 (54.55)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Female</td><td rowspan="1" colspan="1">27 (49.09)</td><td rowspan="1" colspan="1">25 (45.45)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Age (years)</td><td rowspan="1" colspan="1">42.12 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w27" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 5.23</td><td rowspan="1" colspan="1">41.87 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w28" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 5.39</td><td rowspan="1" colspan="1">0.309</td><td rowspan="1" colspan="1">0.758</td></tr><tr><td colspan="2" rowspan="1">BMI (kg/m<sup>2</sup>)</td><td rowspan="1" colspan="1">23.24 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w29" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.06</td><td rowspan="1" colspan="1">23.30 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w30" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.14</td><td rowspan="1" colspan="1">0.178</td><td rowspan="1" colspan="1">0.859</td></tr><tr><td colspan="2" rowspan="1">Disease duration (years)</td><td rowspan="1" colspan="1">1.85 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w31" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.36</td><td rowspan="1" colspan="1">1.81 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w32" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.42</td><td rowspan="1" colspan="1">0.597</td><td rowspan="1" colspan="1">0.553</td></tr><tr><td colspan="2" rowspan="1">Smoking [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">McNemar exact <italic toggle="yes">p</italic></td><td rowspan="1" colspan="1">0.388</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Yes</td><td rowspan="1" colspan="1">18 (32.73)</td><td rowspan="1" colspan="1">22 (40.00)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">No</td><td rowspan="1" colspan="1">37 (67.27)</td><td rowspan="1" colspan="1">33 (60.00)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Alcohol consumption [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">McNemar exact <italic toggle="yes">p</italic></td><td rowspan="1" colspan="1">0.508</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Yes</td><td rowspan="1" colspan="1">14 (25.45)</td><td rowspan="1" colspan="1">11 (20.00)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">No</td><td rowspan="1" colspan="1">41 (74.55)</td><td rowspan="1" colspan="1">44 (80.00)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Tonsil grading [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">McNemar exact <italic toggle="yes">p</italic></td><td rowspan="1" colspan="1">0.727</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Grade II</td><td rowspan="1" colspan="1">38 (69.09)</td><td rowspan="1" colspan="1">34 (61.82)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Grade III</td><td rowspan="1" colspan="1">17 (30.91)</td><td rowspan="1" colspan="1">21 (38.18)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td colspan="2" rowspan="1">Education level [n (%)]</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">McNemar exact <italic toggle="yes">p</italic></td><td rowspan="1" colspan="1">1.000</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Junior high school or below</td><td rowspan="1" colspan="1">9 (16.36)</td><td rowspan="1" colspan="1">10 (18.18)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">High school/Vocational school</td><td rowspan="1" colspan="1">27 (49.09)</td><td rowspan="1" colspan="1">25 (45.45)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Bachelor’s degree or above</td><td rowspan="1" colspan="1">19 (34.55)</td><td rowspan="1" colspan="1">20 (36.36)</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn><p>Note: BMI, body mass index. For categorical variables, the exact <italic toggle="yes">p</italic> value from McNemar’s test is provided.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS2"><title>Comparison of Pharyngeal Symptom Scores Between the Two Groups</title><p id="S3.SS2.p1">Analysis of extracted data showed no significant differences were observed 
+in pharyngeal symptom scores between the two groups before nursing (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w33" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05). 
+Following the nursing period, extracted data indicated that scores for dry throat, 
+itchy throat, pharyngeal foreign body sensation, pharyngeal burning sensation, 
+halitosis, sore throat, expectoration, and expectoration of tonsillar debris were 
+significantly lower in both groups compared to their respective pre-nursing 
+values (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w34" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05), and the MBSR nursing group had significantly 
+lower scores for these eight pharyngeal symptoms than the routine nursing 
+group (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w35" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05). See Table <xref rid="S3.T3" ref-type="table">3</xref>.</p><table-wrap position="float" id="S3.T3" orientation="portrait"><label>Table 3.
+</label><caption><p><bold>Comparison of pharyngeal symptom scores between the two groups (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w36" alttext="\bar{x}" display="inline" overflow="scroll"><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo mathvariant="normal" stretchy="false">¯</mml:mo></mml:mover></mml:math></inline-formula>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w37" alttext="\pm" display="inline" overflow="scroll"><mml:mo mathvariant="normal">±</mml:mo></mml:math></inline-formula> s) point</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;border-bottom:1px solid #000;"><td rowspan="1" colspan="1">Symptom</td><td rowspan="1" colspan="1">Time</td><td rowspan="1" colspan="1">Routine nursing group (n = 55)</td><td rowspan="1" colspan="1">MBSR nursing group (n = 55)</td><td rowspan="1" colspan="1">T value</td><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td></tr><tr><td rowspan="1" colspan="1">Dry throat</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">4.25 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w38" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.54</td><td rowspan="1" colspan="1">4.19 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w39" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.63</td><td rowspan="1" colspan="1">0.536</td><td rowspan="1" colspan="1">0.593</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">2.31 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w40" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.50*</td><td rowspan="1" colspan="1">1.73 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w41" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.45*</td><td rowspan="1" colspan="1">6.394</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w42" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr><tr><td rowspan="1" colspan="1">Itchy throat</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">4.11 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w43" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.48</td><td rowspan="1" colspan="1">4.20 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w44" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.46</td><td rowspan="1" colspan="1">–1.004</td><td rowspan="1" colspan="1">0.318</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">1.96 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w45" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.23*</td><td rowspan="1" colspan="1">1.55 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w46" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.50*</td><td rowspan="1" colspan="1">5.525</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w47" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr><tr><td rowspan="1" colspan="1">Pharyngeal foreign body sensation</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">4.30 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w48" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.52</td><td rowspan="1" colspan="1">4.25 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w49" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.56</td><td rowspan="1" colspan="1">0.485</td><td rowspan="1" colspan="1">0.628</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">2.07 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w50" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.33*</td><td rowspan="1" colspan="1">1.62 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w51" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.49*</td><td rowspan="1" colspan="1">5.649</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w52" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr><tr><td rowspan="1" colspan="1">Pharyngeal burning sensation</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">4.15 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w53" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.36</td><td rowspan="1" colspan="1">4.20 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w54" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.44</td><td rowspan="1" colspan="1">–0.652</td><td rowspan="1" colspan="1">0.516</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">1.96 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w55" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.28*</td><td rowspan="1" colspan="1">1.54 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w56" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.50*</td><td rowspan="1" colspan="1">5.436</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w57" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr><tr><td rowspan="1" colspan="1">Halitosis</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">4.26 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w58" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.44</td><td rowspan="1" colspan="1">4.32 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w59" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.47</td><td rowspan="1" colspan="1">–0.691</td><td rowspan="1" colspan="1">0.491</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">2.11 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w60" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.31*</td><td rowspan="1" colspan="1">1.61 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w61" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.52*</td><td rowspan="1" colspan="1">6.125</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w62" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr><tr><td rowspan="1" colspan="1">Sore throat</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">3.96 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w63" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.52</td><td rowspan="1" colspan="1">4.05 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w64" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.45</td><td rowspan="1" colspan="1">–0.971</td><td rowspan="1" colspan="1">0.334</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">1.87 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w65" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.30*</td><td rowspan="1" colspan="1">1.65 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w66" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.48*</td><td rowspan="1" colspan="1">2.882</td><td rowspan="1" colspan="1">0.005</td></tr><tr><td rowspan="1" colspan="1">Expectoration</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">4.56 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w67" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.51</td><td rowspan="1" colspan="1">4.51 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w68" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.58</td><td rowspan="1" colspan="1">0.480</td><td rowspan="1" colspan="1">0.632</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">2.23 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w69" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.45*</td><td rowspan="1" colspan="1">1.61 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w70" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.49*</td><td rowspan="1" colspan="1">6.911</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w71" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr><tr><td rowspan="1" colspan="1">Expectoration of tonsillar debris</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">3.47 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w72" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.50</td><td rowspan="1" colspan="1">3.51 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w73" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.50</td><td rowspan="1" colspan="1">–0.420</td><td rowspan="1" colspan="1">0.676</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">1.84 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w74" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.50*</td><td rowspan="1" colspan="1">1.57 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w75" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 0.51*</td><td rowspan="1" colspan="1">2.804</td><td rowspan="1" colspan="1">0.006</td></tr></tbody></table><table-wrap-foot><fn><p>Note: Compared with pre-nursing status, *<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w76" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS3"><title>Comparison of GAD-7, HAMA, and PSQI Scores Between the Two Groups</title><p id="S3.SS3.p1">Analysis of extracted data showed no significant differences were found in 
+GAD-7, HAMA, and PSQI scores between the two groups before nursing 
+(<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w77" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05). Following the nursing period, extracted data indicated that 
+GAD-7, HAMA, and PSQI scores were significantly lower in both groups compared 
+to before nursing (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w78" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05), and the MBSR nursing group had significantly 
+lower scores on all three scales compared to the routine nursing group (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w79" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05). See Table <xref rid="S3.T4" ref-type="table">4</xref>.</p><table-wrap position="float" id="S3.T4" orientation="portrait"><label>Table 4.
+</label><caption><p><bold>Comparison of GAD-7 scores, HAMA scores, and PSQI scores between the two groups (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w80" alttext="\bar{x}" display="inline" overflow="scroll"><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo mathvariant="normal" stretchy="false">¯</mml:mo></mml:mover></mml:math></inline-formula>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w81" alttext="\pm" display="inline" overflow="scroll"><mml:mo mathvariant="normal">±</mml:mo></mml:math></inline-formula> s) point</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Group</td><td rowspan="1" colspan="1">n</td><td colspan="2" align="center" style="border-bottom:1px solid #000;" rowspan="1">GAD-7 score</td><td colspan="2" align="center" style="border-bottom:1px solid #000;" rowspan="1">HAMA score</td><td colspan="2" align="center" style="border-bottom:1px solid #000;" rowspan="1">PSQI score</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td></tr><tr><td rowspan="1" colspan="1">Routine nursing group</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">14.58 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w82" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.17</td><td rowspan="1" colspan="1">11.02 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w83" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.08*</td><td rowspan="1" colspan="1">21.41 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w84" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 3.96</td><td rowspan="1" colspan="1">14.26 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w85" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.85*</td><td rowspan="1" colspan="1">12.20 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w86" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.86</td><td rowspan="1" colspan="1">9.64 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w87" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 1.87*</td></tr><tr><td rowspan="1" colspan="1">MBSR nursing group</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">14.63 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w88" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.53</td><td rowspan="1" colspan="1">8.73 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w89" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 1.47*</td><td rowspan="1" colspan="1">21.56 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w90" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 4.01</td><td rowspan="1" colspan="1">10.04 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w91" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.51*</td><td rowspan="1" colspan="1">12.11 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w92" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.93</td><td rowspan="1" colspan="1">7.84 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w93" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 1.51*</td></tr><tr><td rowspan="1" colspan="1">t value</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">–0.111</td><td rowspan="1" colspan="1">6.668</td><td rowspan="1" colspan="1">–0.197</td><td rowspan="1" colspan="1">8.241</td><td rowspan="1" colspan="1">0.163</td><td rowspan="1" colspan="1">5.554</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.912</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w94" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td><td rowspan="1" colspan="1">0.844</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w95" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td><td rowspan="1" colspan="1">0.871</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w96" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr></tbody></table><table-wrap-foot><fn><p>Note: Compared with pre-nursing status, *<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w97" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05; GAD-7, Generalized Anxiety Disorder-7; HAMA, Hamilton Anxiety Scale; PSQI, Pittsburgh Sleep Quality Index.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS4"><title>Comparison of MAAS Scores Between the Two Groups</title><p id="S3.SS4.p1">Analysis of extracted data showed no significant difference was found in 
+MAAS scores between the two groups before nursing (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w98" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05). Following 
+the nursing period, extracted data indicated that MAAS scores increased 
+significantly in both groups compared to before nursing (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w99" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05), 
+and the MBSR nursing group had a significantly higher MAAS score than 
+the routine nursing group (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w100" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05). See Table <xref rid="S3.T5" ref-type="table">5</xref>.</p><table-wrap position="float" id="S3.T5" orientation="portrait"><label>Table 5.
+</label><caption><p><bold>Comparison of MAAS scores between the two groups (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w101" alttext="\bar{x}" display="inline" overflow="scroll"><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo mathvariant="normal" stretchy="false">¯</mml:mo></mml:mover></mml:math></inline-formula>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w102" alttext="\pm" display="inline" overflow="scroll"><mml:mo mathvariant="normal">±</mml:mo></mml:math></inline-formula> s) point</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Group</td><td rowspan="1" colspan="1">n</td><td colspan="2" align="center" style="border-bottom:1px solid #000;" rowspan="1">MAAS score</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td></tr><tr><td rowspan="1" colspan="1">Routine nursing group</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">47.74 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w103" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 4.23</td><td rowspan="1" colspan="1">54.72 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w104" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 4.93*</td></tr><tr><td rowspan="1" colspan="1">MBSR nursing group</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">48.04 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w105" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 5.12</td><td rowspan="1" colspan="1">59.84 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w106" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 5.03*</td></tr><tr><td rowspan="1" colspan="1">t value</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">–0.335</td><td rowspan="1" colspan="1">–5.391</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.738</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w107" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr></tbody></table><table-wrap-foot><fn><p>Note: Compared with pre-nursing status, *<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w108" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05. MAAS, Mindful Attention Awareness Scale.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS5"><title>Comparison of WHOQOL-BREF Scores Between the Two Groups</title><p id="S3.SS5.p1">Analysis of extracted data showed no significant differences were observed in 
+WHOQOL-BREF domain scores between the two groups before nursing (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w109" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05). 
+Following the nursing period, extracted data indicated that scores in the 
+physical, psychological, environmental, and social relationship domains increased 
+significantly in both groups compared to before nursing (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w110" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05), and the 
+MBSR nursing group had significantly higher scores in all four domains compared 
+to the routine nursing group (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w111" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05). See Table <xref rid="S3.T6" ref-type="table">6</xref>. 
+</p><table-wrap position="float" id="S3.T6" orientation="portrait"><label>Table 6.
+</label><caption><p><bold>Comparison of WHOQOL-BREF scale scores between the two groups (<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w112" alttext="\bar{x}" display="inline" overflow="scroll"><mml:mover accent="true"><mml:mi>x</mml:mi><mml:mo mathvariant="normal" stretchy="false">¯</mml:mo></mml:mover></mml:math></inline-formula>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w113" alttext="\pm" display="inline" overflow="scroll"><mml:mo mathvariant="normal">±</mml:mo></mml:math></inline-formula> s) point</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Group</td><td rowspan="1" colspan="1">n</td><td colspan="2" align="center" style="border-bottom:1px solid #000;" rowspan="1">Physical domain</td><td colspan="2" align="center" style="border-bottom:1px solid #000;" rowspan="1">Psychological domain</td><td colspan="2" align="center" style="border-bottom:1px solid #000;" rowspan="1">Environmental domain</td><td colspan="2" align="center" style="border-bottom:1px solid #000;" rowspan="1">Social relationship domain</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td></tr><tr><td rowspan="1" colspan="1">Routine nursing group</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">15.21 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w114" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.52</td><td rowspan="1" colspan="1">17.56 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w115" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.63*</td><td rowspan="1" colspan="1">10.23 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w116" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.01</td><td rowspan="1" colspan="1">12.96 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w117" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.12*</td><td rowspan="1" colspan="1">8.12 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w118" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 1.53</td><td rowspan="1" colspan="1">10.72 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w119" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 1.75*</td><td rowspan="1" colspan="1">13.23 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w120" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.93</td><td rowspan="1" colspan="1">17.84 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w121" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 3.12*</td></tr><tr><td rowspan="1" colspan="1">MBSR nursing group</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">15.08 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w122" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.79</td><td rowspan="1" colspan="1">19.44 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w123" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.71*</td><td rowspan="1" colspan="1">10.31 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w124" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 1.95</td><td rowspan="1" colspan="1">15.63 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w125" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.25*</td><td rowspan="1" colspan="1">8.07 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w126" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 1.44</td><td rowspan="1" colspan="1">12.93 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w127" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 1.86*</td><td rowspan="1" colspan="1">13.14 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w128" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 3.02</td><td rowspan="1" colspan="1">20.33 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w129" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 3.25*</td></tr><tr><td rowspan="1" colspan="1">t value</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.256</td><td rowspan="1" colspan="1">–3.692</td><td rowspan="1" colspan="1">–0.212</td><td rowspan="1" colspan="1">–6.405</td><td rowspan="1" colspan="1">0.176</td><td rowspan="1" colspan="1">–6.418</td><td rowspan="1" colspan="1">0.159</td><td rowspan="1" colspan="1">–4.099</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.798</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w130" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td><td rowspan="1" colspan="1">0.833</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w131" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td><td rowspan="1" colspan="1">0.860</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w132" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td><td rowspan="1" colspan="1">0.874</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w133" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr></tbody></table><table-wrap-foot><fn><p>Note: Compared with pre-nursing status, *<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w134" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS6"><title>Comparison of Polysomnography Results Between the Two Groups</title><p id="S3.SS6.p1">Analysis of extracted data showed no significant differences were observed in 
+polysomnography parameters between the two groups before nursing (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w135" alttext="&gt;" display="inline" overflow="scroll"><mml:mo>&gt;</mml:mo></mml:math></inline-formula> 0.05). 
+Following the nursing period, extracted data indicated that both groups showed 
+significantly shorter sleep latency, fewer micro-arousals, and a higher percentage 
+of REM sleep compared to before nursing (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w136" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05). Furthermore, the MBSR 
+nursing group demonstrated significantly shorter sleep latency, fewer micro-arousals, 
+and a higher percentage of REM sleep than the routine nursing group (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w137" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05). See Table <xref rid="S3.T7" ref-type="table">7</xref>.</p><table-wrap position="float" id="S3.T7" orientation="portrait"><label>Table 7.
+</label><caption><p><bold>Comparison of the results of polysomnography between the two groups</bold>.</p></caption><table frame="hsides" rules="groups"><tbody><tr style="border-top:1px solid #000;"><td rowspan="1" colspan="1">Group</td><td rowspan="1" colspan="1">n</td><td colspan="2" style="border-bottom:1px solid #000;" align="center" rowspan="1">Sleep latency (min)</td><td colspan="2" style="border-bottom:1px solid #000;" align="center" rowspan="1">REM sleep proportion (%)</td><td colspan="2" style="border-bottom:1px solid #000;" align="center" rowspan="1">Micro-arousals (times/h)</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td><td rowspan="1" colspan="1">Before nursing</td><td rowspan="1" colspan="1">After nursing</td></tr><tr><td rowspan="1" colspan="1">Routine nursing group</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">74.85 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w138" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 13.63</td><td rowspan="1" colspan="1">56.96 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w139" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 14.02*</td><td rowspan="1" colspan="1">14.25 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w140" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.85</td><td rowspan="1" colspan="1">16.47 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w141" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.53*</td><td rowspan="1" colspan="1">38.52 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w142" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 4.12</td><td rowspan="1" colspan="1">27.74 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w143" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.86*</td></tr><tr><td rowspan="1" colspan="1">MBSR nursing group</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">75.08 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w144" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 14.16</td><td rowspan="1" colspan="1">50.11 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w145" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 10.25*</td><td rowspan="1" colspan="1">14.36 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w146" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.79</td><td rowspan="1" colspan="1">18.52 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w147" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.47*</td><td rowspan="1" colspan="1">39.01 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w148" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 4.33</td><td rowspan="1" colspan="1">23.86 <inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w149" alttext="\pm" display="inline" overflow="scroll"><mml:mo>±</mml:mo></mml:math></inline-formula> 2.41*</td></tr><tr><td rowspan="1" colspan="1">t value</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">–0.087</td><td rowspan="1" colspan="1">2.925</td><td rowspan="1" colspan="1">–0.205</td><td rowspan="1" colspan="1">–4.300</td><td rowspan="1" colspan="1">–0.608</td><td rowspan="1" colspan="1">7.694</td></tr><tr style="border-bottom:1px solid #000;"><td rowspan="1" colspan="1"><italic toggle="yes">p</italic> value</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">0.931</td><td rowspan="1" colspan="1">0.004</td><td rowspan="1" colspan="1">0.838</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w150" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td><td rowspan="1" colspan="1">0.544</td><td rowspan="1" colspan="1"><inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w151" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula>0.001</td></tr></tbody></table><table-wrap-foot><fn><p>Note: Compared with pre-nursing status, *<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w152" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05.</p></fn></table-wrap-foot></table-wrap></sec><sec id="S3.SS7"><title>Exploratory EFG Observations</title><p id="S3.SS7.p1">Exploratory encephalofluctuogram (EFG) data were also extracted. It must be 
+emphasized that EFG is not a validated tool for measuring neurotransmitter 
+levels or brain activity; these results are purely hypothesis-generating. 
+Detailed data are presented in <bold>Supplementary Table 1</bold>. In brief, the post-nursing 
+relative power value of the 1 mHz frequency band was higher in the MBSR nursing 
+group than in the routine nursing group (<italic toggle="yes">p </italic>
+<inline-formula><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="w153" alttext="&lt;" display="inline" overflow="scroll"><mml:mo>&lt;</mml:mo></mml:math></inline-formula> 0.05), while no significant 
+between-group differences were observed for the other frequency bands. These 
+observations warrant cautious interpretation and require validation with 
+established neurochemical or neuroimaging methods.</p></sec></sec><sec id="S4"><title>Discussion</title><p id="S4.p1">In clinical practice, pharyngeal foreign body sensation, sore throat, and the 
+degree of tonsil enlargement are intuitive indicators for assessing disease 
+progression. Their persistence often serves as a core trigger leading to 
+catastrophic associations and escalating anxiety in patients [<xref rid="b30" ref-type="bibr">30</xref>]. Analysis 
+of the data extracted in this study indicates that, following the nursing period, 
+patients in the MBSR nursing group had lower scores for eight pharyngeal symptoms, 
+including dry throat, sore throat, and foreign body sensation, compared to those 
+in the routine nursing group. Routine nursing primarily focuses on medication 
+adherence and environmental support. In contrast, the MBSR model utilizes techniques 
+such as the mindfulness-based cold compress which, by applying the principle of 
+sensory channel competition-enhancing awareness of temperature and tactile sensations 
+to inhibit pain transmission-and throat-specific body scan training, which have 
+been associated with lower muscle tension and better local circulation [<xref rid="b31" ref-type="bibr">31</xref>]. 
+Furthermore, through the mindful cold compress and S.T.O.P. short practice, the 
+MBSR model may be associated with changes in patients’ processing pathways for 
+pain signals. Under mindful guidance, patients anchor their attention to the 
+physical properties of coldness rather than the pain itself. This non-judgmental 
+awareness has been linked to a shift in attentional resources from pain-related 
+cues to neutral somatic cues, accompanied by lower subjective intensity of 
+pain-related experiences [<xref rid="b32" ref-type="bibr">32</xref>]. A randomized controlled trial by Higgins 
+<italic toggle="yes">et al</italic>. [<xref rid="b33" ref-type="bibr">33</xref>] in asthma patients demonstrated that MBSR training led 
+to clinically significant improvement in 32% of participants and reduced levels 
+of exhaled nitric oxide, a biomarker of airway inflammation. Although the 
+pathophysiology of chronic tonsillitis differs from that of asthma, these 
+findings support the hypothesis that mindfulness-based approaches may promote 
+local tissue repair by downregulating stress-related neuroimmune inflammatory responses. 
+</p><p id="S4.p2">Anxiety disorder is a common psychological comorbidity in patients with chronic 
+tonsillitis [<xref rid="b30" ref-type="bibr">30</xref>]. The data extracted in this study show that GAD-7 and HAMA 
+scores were significantly lower in the MBSR nursing group than in the routine 
+nursing group after the nursing period. A randomized non-inferiority trial by 
+Hoge <italic toggle="yes">et al</italic>. [<xref rid="b34" ref-type="bibr">34</xref>] found that a standardized 8-week MBSR program 
+was comparable in effect to the first-line antidepressant escitalopram in reducing 
+clinical global severity in patients with anxiety disorders, with a significantly 
+lower incidence of adverse events. Although the nursing protocol documented in 
+this study was an adapted version of the classic curriculum, it retained core 
+techniques such as body scanning and breath anchoring, and the observed associations 
+align with previous research findings. MBSR is 
+thought to enhance the regulatory function of the prefrontal cortex over the 
+amygdala, which is associated with reduced hyperreactivity to threatening 
+stimuli [<xref rid="b35" ref-type="bibr">35</xref>]. Simultaneously, it may cultivate a decentered cognitive mode, 
+allowing patients to perceive anxious experiences as temporary mental events rather 
+than core aspects of self, which may be associated with lower intensity of emotional 
+responses [<xref rid="b36" ref-type="bibr">36</xref>]. Changes in PSQI scores suggest an association between MBSR 
+nursing and better sleep quality. The digital sunset and pre-sleep body scan practices 
+documented in the MBSR nursing group may be associated with attenuated sympathetic 
+excitation through parasympathetic activation, shifting attention from rumination 
+to immediate bodily sensations, and lower pre-sleep somatic hyperarousal [<xref rid="b37" ref-type="bibr">37</xref>, <xref rid="b38" ref-type="bibr">38</xref>]. 
+The refined scanning of the throat area, in particular, could help patients 
+differentiate between physiological discomfort and psychological amplification, 
+which may contribute to lower pre-sleep somatic hyperarousal. Research by Ong 
+<italic toggle="yes">et al</italic> .[<xref rid="b39" ref-type="bibr">39</xref>] also found that a mindfulness training program was 
+associated with improved sleep quality in individuals with chronic insomnia, 
+with reduced pre-sleep cognitive arousal identified as a contributing factor. 
+The use of guided audio recordings in this study aligns with the convenience 
+of mobile health, ensuring patients had a means to consistently induce relaxation 
+responses through standardized practice even in a home environment, potentially 
+being associated with more favorable sleep microstructure.</p><p id="S4.p3">Research involving head and neck cancer patients suggests that MBSR is associated 
+with reductions in depression and anxiety and may also be associated with improvements 
+in overall quality of life through reduced stigma and social avoidance [<xref rid="b40" ref-type="bibr">40</xref>]. 
+In this study, the MBSR nursing group had higher scores than the routine nursing 
+group across the physiological, psychological, social relationship, and environmental 
+domains of the WHOQOL-BREF and also had significantly higher MAAS scores after the 
+nursing period. Chronic illness often leads to social withdrawal and low self-efficacy. 
+The MBSR nursing group addressed this by establishing an online mindfulness group 
+with a co-facilitator model and utilizing a mindfulness partner mechanism to build 
+new social support networks. Sharing experiences of awareness may help patients 
+reduce feelings of stigma and loneliness. This group dynamic, grounded in shared 
+experience, could effectively foster psychological resilience. Furthermore, 
+patients in the MBSR nursing group integrated disease management into their 
+daily lives through mindful daily activities (e.g., mindful brushing, showering), 
+potentially enhancing their sense of control over their health. This internal 
+empowerment may contribute to better quality of life [<xref rid="b41" ref-type="bibr">41</xref>].</p><p id="S4.p4">Regarding the exploratory EFG observations (<bold>Supplementary Table 1</bold>), the 1 mHz 
+frequency band relative power was higher in the MBSR group. However, EFG is not a 
+validated measurement tool, and these findings are hypothesis-generating only; 
+they cannot be interpreted as reflecting neurotransmitter changes and require 
+validation with established methods.</p><p id="S4.p5">The extracted polysomnography data also indicate that patients in the MBSR nursing 
+group had shorter sleep latency, fewer micro-arousals, and a higher percentage of 
+REM sleep, which is directionally consistent with more favorable sleep microstructure 
+parameters [<xref rid="b39" ref-type="bibr">39</xref>]. Physical discomfort caused by chronic tonsillitis often maintains 
+a central hyper-aroused state during the night, resulting in sleep fragmentation. 
+The pre-sleep cognitive defusion techniques and body scan practices documented in 
+the MBSR nursing model may effectively counter sympathetic excitation, interrupting 
+the vicious cycle of symptom focus, anxiety escalation, and superficial sleep. The 
+observed lower micro-arousal frequency and higher REM sleep duration suggest an 
+association with more stable sleep rhythms. While the mechanism remains speculative, 
+this trajectory is directionally aligned with the exploratory EFG observations in 
+the supplementary material, though no clinical conclusions can be drawn from the latter.</p><p id="S4.p6">However, the findings of this study must be interpreted with caution due to several 
+limitations. First, all primary outcomes were subjective measures, and the non-blinded 
+design may have introduced expectancy effects that inflated the observed associations; 
+no sensitivity analysis (e.g., E-value) was performed to assess robustness to unmeasured 
+confounding. Second, this single-center, retrospective study had a relatively small 
+sample, limiting generalizability. Third, although PSM was used, 
+residual confounding from factors such as education level, marital status, and income 
+cannot be fully excluded. Fourth, the retrospective design precludes causal inference. 
+Fifth, only immediate post-nursing outcomes were available, with no long-term follow-up 
+data to evaluate sustainability or relapse prevention. Sixth, MBSR intervention records 
+relied on program-specific structured templates without independent external audit, 
+which may limit transparency of fidelity assessment. Future prospective studies 
+should incorporate larger samples, blinded outcome assessment, objective measures, 
+long-term follow-up, sensitivity analyses, and independent fidelity monitoring to 
+verify these findings.</p></sec><sec id="S5"><title>Conclusions</title><p id="S5.p1">In summary, this retrospective analysis found that the MBSR nursing model 
+was associated with lower pharyngeal symptom scores, lower anxiety levels, 
+higher mindful attention awareness, better sleep quality, and better overall 
+quality of life in patients with chronic tonsillitis complicated by anxiety 
+disorder. Exploratory EFG observations are presented in the Supplementary 
+Material and are hypothesis-generating only. Polysomnography parameters 
+also showed more favorable values in the MBSR group. Given the limitations 
+of the EFG methodology and the study’s retrospective design, these exploratory 
+electrophysiological observations should be interpreted with extreme caution. 
+Further well-controlled, prospective studies are warranted to confirm these 
+preliminary associations and explore the potential value of this nursing 
+model in integrated mind-body care.</p></sec><sec sec-type="data-availability" id="S6"><title>Availability of Data and Materials</title><p id="S6.p1">All experimental data included in this study can be obtained by contacting the corresponding author if needed.</p></sec></body><back><ack id="S9"><title>Acknowledgment</title><p id="S9.p1">Not applicable.</p></ack><sec id="S7"><title>Author Contributions</title><p id="S7.p1">XDZ contributed to conceptualization, data curation, formal analysis, investigation, 
+methodology, software, visualization, writing the original draft, and writing-review 
+&amp; editing; MW was responsible for investigation, data curation, writing—review &amp; 
+editing; QF participated in writing—review &amp; editing, resources provision and validation. 
+All authors read and approved the final version of the manuscript. All authors have 
+participated sufficiently in the work and agreed to be accountable for all aspects 
+of the work, ensuring that questions related to the accuracy or integrity of any 
+part of the work are appropriately investigated and resolved.</p></sec><sec id="S8"><title>Ethics Approval and Consent to Participate</title><p id="S8.p1">This study was approved by the Ethics Committee of Yingshang County People’s Hospital 
+(Approval No: YS20260202603). All study procedures were conducted in accordance with 
+the Declaration of Helsinki (as revised in 2013), and all study procedures were 
+conducted with patients’ informed consent, with signed consent forms obtained.</p></sec><sec id="S10"><title>Funding</title><p id="S10.p1">This research received no external funding.</p></sec><sec sec-type="COI-statement" id="S11"><title>Conflict of Interest</title><p id="S11.p1">No conflicts of interest for this article.</p></sec><sec sec-type="supplementary-material" id="S12"><title>Supplementary Material</title><p id="S12.p1">Supplementary material associated with this article can be found, in the online version, at <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.62641/aep.2272">https://doi.org/10.62641/aep.2272</uri>.</p><supplementary-material id="suppl1" position="float" content-type="local-data" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ActEsp-54-5-1438-1449-s1.zip" position="float" orientation="portrait"/></supplementary-material></sec><ref-list><title>References</title><ref id="b1"><label>[1]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kostić</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Ivanov</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Babić</surname><given-names>SS</given-names></name>
+<name name-style="western"><surname>Tepavčević</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Radanović</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Soković</surname><given-names>M</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Analysis of Tonsil Tissues from Patients Diagnosed with Chronic Tonsillitis-Microbiological Profile, Biofilm-Forming Capacity and Histology</article-title><source>
+<italic toggle="yes">Antibiotics (Basel, Switzerland)</italic>
+</source><year>2022</year><volume>11</volume><fpage>1747</fpage><pub-id pub-id-type="doi">10.3390/antibiotics11121747</pub-id><pub-id pub-id-type="pmcid">PMC9774359</pub-id><pub-id pub-id-type="pmid">36551404</pub-id></element-citation></ref><ref id="b2"><label>[2]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Poluha</surname><given-names>RL</given-names></name>
+<name name-style="western"><surname>Canales</surname><given-names>GT</given-names></name>
+<name name-style="western"><surname>Ferreira</surname><given-names>DM</given-names></name>
+<name name-style="western"><surname>Stuginski-Barbosa</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Conti</surname><given-names>PCR</given-names></name>
+</person-group><article-title>Catastrophizing and Hypervigilance Influence Subjective Sleep Quality in Painful TMD Patients</article-title><source>
+<italic toggle="yes">Journal of oral &amp; facial pain and headache</italic>
+</source><year>2023</year><volume>37</volume><fpage>47</fpage><lpage>53</lpage><pub-id pub-id-type="doi">10.11607/ofph.3269</pub-id><pub-id pub-id-type="pmcid">PMC10586571</pub-id><pub-id pub-id-type="pmid">36917236</pub-id></element-citation></ref><ref id="b3"><label>[3]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Noda</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Shirotsuki</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Nakao</surname><given-names>M</given-names></name>
+</person-group><article-title>Low-intensity mindfulness and cognitive-behavioral therapy for social anxiety: a pilot randomized controlled trial</article-title><source>
+<italic toggle="yes">BMC Psychiatry</italic>
+</source><year>2024</year><volume>24</volume><fpage>190</fpage><pub-id pub-id-type="doi">10.1186/s12888-024-05651-0</pub-id><pub-id pub-id-type="pmcid">PMC10921717</pub-id><pub-id pub-id-type="pmid">38454396</pub-id></element-citation></ref><ref id="b4"><label>[4]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Spinhoven</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Hoogerwerf</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>van Giezen</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Greeven</surname><given-names>A</given-names></name>
+</person-group><article-title>Mindfulness-based cognitive group therapy for treatment-refractory anxiety disorder: A pragmatic randomized controlled trial</article-title><source>
+<italic toggle="yes">Journal of anxiety disorders</italic>
+</source><year>2022</year><volume>90</volume><fpage>102599</fpage><pub-id pub-id-type="doi">10.1016/j.janxdis.2022.102599</pub-id><pub-id pub-id-type="pmid">35777128</pub-id></element-citation></ref><ref id="b5"><label>[5]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Babak</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Motamedi</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Mousavi</surname><given-names>SZ</given-names></name>
+<name name-style="western"><surname>Ghasemi Darestani</surname><given-names>N</given-names></name>
+</person-group><article-title>Effects of Mindfulness-Based Stress Reduction on Blood Pressure, Mental Health, and Quality of Life in Hypertensive Adult Women: A Randomized Clinical Trial Study</article-title><source>
+<italic toggle="yes">The journal of Tehran Heart Center</italic>
+</source><year>2022</year><volume>17</volume><fpage>127</fpage><lpage>133</lpage><pub-id pub-id-type="doi">10.18502/jthc.v17i3.10845</pub-id><pub-id pub-id-type="pmcid">PMC10222936</pub-id><pub-id pub-id-type="pmid">37252082</pub-id></element-citation></ref><ref id="b6"><label>[6]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Jiang</surname><given-names>SS</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>XH</given-names></name>
+<name name-style="western"><surname>Han</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>HJ</given-names></name>
+<name name-style="western"><surname>Xie</surname><given-names>WX</given-names></name>
+<name name-style="western"><surname>Xie</surname><given-names>ZJ</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Effects of group mindfulness-based cognitive therapy and group cognitive behavioural therapy on symptomatic generalized anxiety disorder: a randomized controlled noninferiority trial</article-title><source>
+<italic toggle="yes">BMC Psychiatry</italic>
+</source><year>2022</year><volume>22</volume><fpage>481</fpage><pub-id pub-id-type="doi">10.1186/s12888-022-04127-3</pub-id><pub-id pub-id-type="pmcid">PMC9295460</pub-id><pub-id pub-id-type="pmid">35854250</pub-id></element-citation></ref><ref id="b7"><label>[7]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Haller</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Breilmann</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Schröter</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Dobos</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Cramer</surname><given-names>H</given-names></name>
+</person-group><article-title>A systematic review and meta-analysis of acceptance- and mindfulness-based interventions for DSM-5 anxiety disorders</article-title><source>
+<italic toggle="yes">Scientific reports</italic>
+</source><year>2021</year><volume>11</volume><fpage>20385</fpage><pub-id pub-id-type="doi">10.1038/s41598-021-99882-w</pub-id><pub-id pub-id-type="pmcid">PMC8516851</pub-id><pub-id pub-id-type="pmid">34650179</pub-id></element-citation></ref><ref id="b8"><label>[8]</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Huang</surname><given-names>XZ</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>JB</given-names></name>
+<name name-style="western"><surname>Kong</surname><given-names>WJ</given-names></name>
+</person-group><article-title>Practical Otorhinolaryngology Head and Neck Surgery</article-title><publisher-name>People’s Medical Publishing House</publisher-name><publisher-loc>Beijing</publisher-loc><year>2008</year></element-citation></ref><ref id="b9"><label>[9]</label><element-citation publication-type="book"><person-group person-group-type="author">
+<collab>American Psychiatric Association</collab>
+</person-group><article-title>Diagnostic and Statistical Manual of Mental Disorders: DSM-5. 5th ed</article-title><publisher-name>American Psychiatric Association</publisher-name><publisher-loc>Washington, DC</publisher-loc><year>2013</year></element-citation></ref><ref id="b10"><label>[10]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Löwe</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Decker</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Müller</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Brähler</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Schellberg</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Herzog</surname><given-names>W</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Validation and standardization of the Generalized Anxiety Disorder Screener (GAD-7) in the general population</article-title><source>
+<italic toggle="yes">Medical care</italic>
+</source><year>2008</year><volume>46</volume><fpage>266</fpage><lpage>274</lpage><pub-id pub-id-type="doi">10.1097/MLR.0b013e318160d093</pub-id><pub-id pub-id-type="pmid">18388841</pub-id></element-citation></ref><ref id="b11"><label>[11]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wagner</surname><given-names>EH</given-names></name>
+<name name-style="western"><surname>Austin</surname><given-names>BT</given-names></name>
+<name name-style="western"><surname>Davis</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Hindmarsh</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Schaefer</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Bonomi</surname><given-names>A</given-names></name>
+</person-group><article-title>Improving chronic illness care: translating evidence into action</article-title><source>
+<italic toggle="yes">Health affairs (Project Hope)</italic>
+</source><year>2001</year><volume>20</volume><fpage>64</fpage><lpage>78</lpage><pub-id pub-id-type="doi">10.1377/hlthaff.20.6.64</pub-id><pub-id pub-id-type="pmid">11816692</pub-id></element-citation></ref><ref id="b12"><label>[12]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Mitchell</surname><given-names>RB</given-names></name>
+<name name-style="western"><surname>Archer</surname><given-names>SM</given-names></name>
+<name name-style="western"><surname>Ishman</surname><given-names>SL</given-names></name>
+<name name-style="western"><surname>Rosenfeld</surname><given-names>RM</given-names></name>
+<name name-style="western"><surname>Coles</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Finestone</surname><given-names>SA</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Clinical Practice Guideline: Tonsillectomy in Children (Update). Otolaryngology–head and neck surgery: official journal of American Academy of Otolaryngology-Head and Neck Surgery</article-title><source>
+<italic toggle="yes">Otolaryngology–head and neck surgery: official journal of American Academy of Otolaryngology-Head and Neck Surgery</italic>
+</source><year>2019</year><volume>160</volume><fpage>S1</fpage><lpage>S42</lpage><pub-id pub-id-type="doi">10.1177/0194599818801757</pub-id><pub-id pub-id-type="pmid">30798778</pub-id></element-citation></ref><ref id="b13"><label>[13]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Jack</surname><given-names>BW</given-names></name>
+<name name-style="western"><surname>Chetty</surname><given-names>VK</given-names></name>
+<name name-style="western"><surname>Anthony</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Greenwald</surname><given-names>JL</given-names></name>
+<name name-style="western"><surname>Sanchez</surname><given-names>GM</given-names></name>
+<name name-style="western"><surname>Johnson</surname><given-names>AE</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>A reengineered hospital discharge program to decrease rehospitalization: a randomized trial</article-title><source>
+<italic toggle="yes">Annals of internal medicine</italic>
+</source><year>2009</year><volume>150</volume><fpage>178</fpage><lpage>187</lpage><pub-id pub-id-type="doi">10.7326/0003-4819-150-3-200902030-00007</pub-id><pub-id pub-id-type="pmcid">PMC2738592</pub-id><pub-id pub-id-type="pmid">19189907</pub-id></element-citation></ref><ref id="b14"><label>[14]</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Kabat-Zinn</surname><given-names>J</given-names></name>
+</person-group><article-title>Full Catastrophe Living: Using the Wisdom of Your Body and Mind to Face Stress, Pain, and Illness</article-title><publisher-name>Delacorte</publisher-name><publisher-loc>New York</publisher-loc><year>1990</year></element-citation></ref><ref id="b15"><label>[15]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Carmody</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Baer</surname><given-names>RA</given-names></name>
+</person-group><article-title>Relationships between mindfulness practice and levels of mindfulness, medical and psychological symptoms and well-being in a mindfulness-based stress reduction program</article-title><source>
+<italic toggle="yes">Journal of behavioral medicine</italic>
+</source><year>2008</year><volume>31</volume><fpage>23</fpage><lpage>33</lpage><pub-id pub-id-type="doi">10.1007/s10865-007-9130-7</pub-id><pub-id pub-id-type="pmid">17899351</pub-id></element-citation></ref><ref id="b16"><label>[16]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Spinhoven</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Hoogerwerf</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>van Giezen</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Greven</surname><given-names>A</given-names></name>
+</person-group><article-title>Mindfulness-based cognitive group therapy for treatment-refractory anxiety disorder: A pragmatic randomized controlled trial</article-title><source>
+<italic toggle="yes">J Anxiety Disord</italic>
+</source><year>2022</year><volume>90</volume><fpage>102599</fpage><pub-id pub-id-type="doi">10.1016/j.janxdis.2022.102599</pub-id><pub-id pub-id-type="pmid">35777128</pub-id></element-citation></ref><ref id="b17"><label>[17]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Alberts</surname><given-names>HJ</given-names></name>
+<name name-style="western"><surname>Thewissen</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Raes</surname><given-names>L</given-names></name>
+</person-group><article-title>Dealing with problematic eating behaviour. The effects of a mindfulness-based intervention on eating behaviour, food cravings, dichotomous thinking and body image concern</article-title><source>
+<italic toggle="yes">Appetite</italic>
+</source><year>2012</year><volume>58</volume><fpage>847</fpage><lpage>851</lpage><pub-id pub-id-type="doi">10.1016/j.appet.2012.01.009</pub-id><pub-id pub-id-type="pmid">22265753</pub-id></element-citation></ref><ref id="b18"><label>[18]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Teasdale</surname><given-names>JD</given-names></name>
+<name name-style="western"><surname>Segal</surname><given-names>ZV</given-names></name>
+<name name-style="western"><surname>Williams</surname><given-names>JM</given-names></name>
+<name name-style="western"><surname>Ridgeway</surname><given-names>VA</given-names></name>
+<name name-style="western"><surname>Soulsby</surname><given-names>JM</given-names></name>
+<name name-style="western"><surname>Lau</surname><given-names>MA</given-names></name>
+</person-group><article-title>Prevention of relapse/recurrence in major depression by mindfulness-based cognitive therapy</article-title><source>
+<italic toggle="yes">Journal of consulting and clinical psychology</italic>
+</source><year>2000</year><volume>68</volume><fpage>615</fpage><lpage>623</lpage><pub-id pub-id-type="doi">10.1037//0022-006x.68.4.615</pub-id><pub-id pub-id-type="pmid">10965637</pub-id></element-citation></ref><ref id="b19"><label>[19]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Spijkerman</surname><given-names>MPJ</given-names></name>
+<name name-style="western"><surname>Pots</surname><given-names>WTM</given-names></name>
+<name name-style="western"><surname>Bohlmeijer</surname><given-names>ET</given-names></name>
+</person-group><article-title>Effectiveness of online mindfulness-based interventions in improving mental health: A review and meta-analysis of randomised controlled trials</article-title><source>
+<italic toggle="yes">Clinical psychology review</italic>
+</source><year>2016</year><volume>45</volume><fpage>102</fpage><lpage>114</lpage><pub-id pub-id-type="doi">10.1016/j.cpr.2016.03.009</pub-id><pub-id pub-id-type="pmid">27111302</pub-id></element-citation></ref><ref id="b20"><label>[20]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kuyken</surname><given-names>W</given-names></name>
+<name name-style="western"><surname>Warren</surname><given-names>FC</given-names></name>
+<name name-style="western"><surname>Taylor</surname><given-names>RS</given-names></name>
+<name name-style="western"><surname>Whalley</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Crane</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Bondolfi</surname><given-names>G</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Efficacy of mindfulness-based cognitive therapy in prevention of depressive relapse: an individual patient data meta-analysis from randomized trials</article-title><source>
+<italic toggle="yes">JAMA Psychiatry</italic>
+</source><year>2016</year><volume>73</volume><fpage>565</fpage><lpage>574</lpage><pub-id pub-id-type="doi">10.1001/jamapsychiatry.2016.0076</pub-id><pub-id pub-id-type="pmcid">PMC6640038</pub-id><pub-id pub-id-type="pmid">27119968</pub-id></element-citation></ref><ref id="b21"><label>[21]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Müller</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Lindemann</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Shah-Hosseini</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Scherner</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Knop</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Bilstein</surname><given-names>A</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Efficacy and tolerability of an ectoine mouth and throat spray compared with those of saline lozenges in the treatment of acute pharyngitis and/or laryngitis: a prospective, controlled, observational clinical trial</article-title><source>
+<italic toggle="yes">European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS): affiliated with the German Society for Oto-Rhino-Laryngology-Head and Neck Surgery</italic>
+</source><year>2016</year><volume>273</volume><fpage>2591</fpage><lpage>2597</lpage><pub-id pub-id-type="doi">10.1007/s00405-016-4060-z</pub-id><pub-id pub-id-type="pmcid">PMC4974281</pub-id><pub-id pub-id-type="pmid">27126336</pub-id></element-citation></ref><ref id="b22"><label>[22]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Spitzer</surname><given-names>RL</given-names></name>
+<name name-style="western"><surname>Kroenke</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Williams</surname><given-names>JB</given-names></name>
+<name name-style="western"><surname>Löwe</surname><given-names>B</given-names></name>
+</person-group><article-title>A brief measure for assessing generalized anxiety disorder: the GAD-7</article-title><source>
+<italic toggle="yes">Archives of internal medicine</italic>
+</source><year>2006</year><volume>166</volume><fpage>1092</fpage><lpage>1097</lpage><pub-id pub-id-type="doi">10.1001/archinte.166.10.1092</pub-id><pub-id pub-id-type="pmid">16717171</pub-id></element-citation></ref><ref id="b23"><label>[23]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hamilton</surname><given-names>M</given-names></name>
+</person-group><article-title>The assessment of anxiety states by rating</article-title><source>
+<italic toggle="yes">The British journal of medical psychology</italic>
+</source><year>1959</year><volume>32</volume><fpage>50</fpage><lpage>55</lpage><pub-id pub-id-type="doi">10.1111/j.2044-8341.1959.tb00467.x</pub-id><pub-id pub-id-type="pmid">13638508</pub-id></element-citation></ref><ref id="b24"><label>[24]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zheng</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Jin</surname><given-names>Q</given-names></name>
+</person-group><article-title>Roy adaptation model-based nursing diagnosis and implementation reduces the sense of shame and enhances nursing outcomes in female patients with breast cancer</article-title><source>
+<italic toggle="yes">American journal of translational research</italic>
+</source><year>2022</year><volume>14</volume><fpage>5520</fpage><lpage>5528</lpage><pub-id pub-id-type="pmcid">PMC9452335</pub-id><pub-id pub-id-type="pmid">36105053</pub-id></element-citation></ref><ref id="b25"><label>[25]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Buysse</surname><given-names>DJ</given-names></name>
+<name name-style="western"><surname>Reynolds CF</surname><given-names>3rd</given-names></name>
+<name name-style="western"><surname>Monk</surname><given-names>TH</given-names></name>
+<name name-style="western"><surname>Berman</surname><given-names>SR</given-names></name>
+<name name-style="western"><surname>Kupfer</surname><given-names>DJ</given-names></name>
+</person-group><article-title>The Pittsburgh Sleep Quality Index: a new instrument for psychiatric practice and research</article-title><source>
+<italic toggle="yes">Psychiatry research</italic>
+</source><year>1989</year><volume>28</volume><fpage>193</fpage><lpage>213</lpage><pub-id pub-id-type="doi">10.1016/0165-1781(89)90047-4</pub-id><pub-id pub-id-type="pmid">2748771</pub-id></element-citation></ref><ref id="b26"><label>[26]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Brown</surname><given-names>KW</given-names></name>
+<name name-style="western"><surname>Ryan</surname><given-names>RM</given-names></name>
+</person-group><article-title>The benefits of being present: mindfulness and its role in psychological well-being</article-title><source>
+<italic toggle="yes">Journal of personality and social psychology</italic>
+</source><year>2003</year><volume>84</volume><fpage>822</fpage><lpage>848</lpage><pub-id pub-id-type="doi">10.1037/0022-3514.84.4.822</pub-id><pub-id pub-id-type="pmid">12703651</pub-id></element-citation></ref><ref id="b27"><label>[27]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<collab>The WHOQOL Group</collab>
+</person-group><article-title>Development of the World Health Organization WHOQOL-BREF quality of life assessment. The WHOQOL Group</article-title><source>
+<italic toggle="yes">Psychological medicine</italic>
+</source><year>1998</year><volume>28</volume><fpage>551</fpage><lpage>558</lpage><pub-id pub-id-type="doi">10.1017/s0033291798006667</pub-id><pub-id pub-id-type="pmid">9626712</pub-id></element-citation></ref><ref id="b28"><label>[28]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Tao</surname><given-names>DH</given-names></name>
+<name name-style="western"><surname>Ding</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Kong</surname><given-names>W</given-names></name>
+<name name-style="western"><surname>Lu</surname><given-names>ZZ</given-names></name>
+<name name-style="western"><surname>Shi</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Zou</surname><given-names>Y</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Changes of EEG ultra-slow wave information in patients with obsessive-compulsive disorder and generalized anxiety disorder and its correlation with clinical symptoms</article-title><source>
+<italic toggle="yes">Zhejiang Medical Journal</italic>
+</source><year>2020</year><volume>42</volume><fpage>660</fpage><lpage>665</lpage><comment>(In Chinese)</comment></element-citation></ref><ref id="b29"><label>[29]</label><element-citation publication-type="book"><person-group person-group-type="author">
+<name name-style="western"><surname>Berry</surname><given-names>RB</given-names></name>
+<name name-style="western"><surname>Brooks</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Gamaldo</surname><given-names>CE</given-names></name>
+<name name-style="western"><surname>Harding</surname><given-names>SM</given-names></name>
+<name name-style="western"><surname>Marcus</surname><given-names>CL</given-names></name>
+<name name-style="western"><surname>Vaughn</surname><given-names>BV</given-names></name>
+</person-group><article-title>The AASM Manual for the Scoring of Sleep and Associated Events: Rules, Terminology and Technical Specifications. Version 2.6</article-title><publisher-name>American Academy of Sleep Medicine</publisher-name><publisher-loc>Darien, IL</publisher-loc><year>2020</year><volume>2</volume></element-citation></ref><ref id="b30"><label>[30]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Chang</surname><given-names>HC</given-names></name>
+<name name-style="western"><surname>Lu</surname><given-names>HY</given-names></name>
+<name name-style="western"><surname>Guo</surname><given-names>YC</given-names></name>
+<name name-style="western"><surname>Lin</surname><given-names>CY</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>SJ</given-names></name>
+<name name-style="western"><surname>Gau</surname><given-names>SY</given-names></name>
+</person-group><article-title>Depression risk in chronic tonsillitis patients underwent tonsillectomy: a global federated health network analysis</article-title><source>
+<italic toggle="yes">International journal of medical sciences</italic>
+</source><year>2024</year><volume>21</volume><fpage>949</fpage><lpage>957</lpage><pub-id pub-id-type="doi">10.7150/ijms.93977</pub-id><pub-id pub-id-type="pmcid">PMC11008477</pub-id><pub-id pub-id-type="pmid">38616998</pub-id></element-citation></ref><ref id="b31"><label>[31]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Yildirim</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Çiriş Yildiz</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Ozdemir</surname><given-names>FA</given-names></name>
+<name name-style="western"><surname>Aras</surname><given-names>M</given-names></name>
+</person-group><article-title>Effects of a Mindfulness-Based Stress Reduction Program on Stress, Depression, and Psychological Well-being in Patients With Cancer: A Single-Blinded Randomized Controlled Trial</article-title><source>
+<italic toggle="yes">Cancer nursing</italic>
+</source><year>2024</year><volume>47</volume><fpage>E84</fpage><lpage>E92</lpage><pub-id pub-id-type="doi">10.1097/NCC.0000000000001173</pub-id><pub-id pub-id-type="pmid">36480346</pub-id></element-citation></ref><ref id="b32"><label>[32]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Huang</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Wang</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Zheng</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Li</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>X</given-names></name>
+</person-group><article-title>Anxiety disorder in menopausal women and the intervention efficacy of mindfulness-based stress reduction</article-title><source>
+<italic toggle="yes">American journal of translational research</italic>
+</source><year>2023</year><volume>15</volume><fpage>2016</fpage><lpage>2024</lpage><pub-id pub-id-type="pmcid">PMC10086901</pub-id><pub-id pub-id-type="pmid">37056841</pub-id></element-citation></ref><ref id="b33"><label>[33]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Higgins</surname><given-names>ET</given-names></name>
+<name name-style="western"><surname>Davidson</surname><given-names>RJ</given-names></name>
+<name name-style="western"><surname>Busse</surname><given-names>WW</given-names></name>
+<name name-style="western"><surname>Klaus</surname><given-names>DR</given-names></name>
+<name name-style="western"><surname>Bednarek</surname><given-names>GT</given-names></name>
+<name name-style="western"><surname>Goldman</surname><given-names>RI</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Clinically relevant effects of Mindfulness-Based Stress Reduction in individuals with asthma</article-title><source>
+<italic toggle="yes">Brain Behav Immun Health</italic>
+</source><year>2022</year><volume>25</volume><fpage>100509</fpage><pub-id pub-id-type="doi">10.1016/j.bbih.2022.100509</pub-id><pub-id pub-id-type="pmcid">PMC9513112</pub-id><pub-id pub-id-type="pmid">36177306</pub-id></element-citation></ref><ref id="b34"><label>[34]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hoge</surname><given-names>EA</given-names></name>
+<name name-style="western"><surname>Bui</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Mete</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Dutton</surname><given-names>MA</given-names></name>
+<name name-style="western"><surname>Baker</surname><given-names>AW</given-names></name>
+<name name-style="western"><surname>Simon</surname><given-names>NM</given-names></name>
+</person-group><article-title>Mindfulness-Based Stress Reduction vs Escitalopram for the Treatment of Adults With Anxiety Disorders: A Randomized Clinical Trial</article-title><source>
+<italic toggle="yes">JAMA Psychiatry</italic>
+</source><year>2023</year><volume>80</volume><fpage>13</fpage><lpage>21</lpage><pub-id pub-id-type="doi">10.1001/jamapsychiatry.2022.3679</pub-id><pub-id pub-id-type="pmcid">PMC9647561</pub-id><pub-id pub-id-type="pmid">36350591</pub-id></element-citation></ref><ref id="b35"><label>[35]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Tang</surname><given-names>YY</given-names></name>
+<name name-style="western"><surname>Hölzel</surname><given-names>BK</given-names></name>
+<name name-style="western"><surname>Posner</surname><given-names>MI</given-names></name>
+</person-group><article-title>The neuroscience of mindfulness meditation</article-title><source>
+<italic toggle="yes">Nature reviews. Neuroscience</italic>
+</source><year>2015</year><volume>16</volume><fpage>213</fpage><lpage>225</lpage><pub-id pub-id-type="doi">10.1038/nrn3916</pub-id><pub-id pub-id-type="pmid">25783612</pub-id></element-citation></ref><ref id="b36"><label>[36]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lwi</surname><given-names>SJ</given-names></name>
+<name name-style="western"><surname>Paulraj</surname><given-names>SR</given-names></name>
+<name name-style="western"><surname>Schendel</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Dempsey</surname><given-names>DG</given-names></name>
+<name name-style="western"><surname>Curran</surname><given-names>BC</given-names></name>
+<name name-style="western"><surname>Herron</surname><given-names>TJ</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>A Randomized, Controlled Pilot Study of Mindfulness-Based Stress Reduction in Healthy Older Adults</article-title><source>
+<italic toggle="yes">Clinical gerontologist</italic>
+</source><year>2023</year><volume>46</volume><fpage>330</fpage><lpage>345</lpage><pub-id pub-id-type="doi">10.1080/07317115.2022.2137075</pub-id><pub-id pub-id-type="pmid">36398589</pub-id></element-citation></ref><ref id="b37"><label>[37]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Winbush</surname><given-names>NY</given-names></name>
+<name name-style="western"><surname>Gross</surname><given-names>CR</given-names></name>
+<name name-style="western"><surname>Kreitzer</surname><given-names>MJ</given-names></name>
+</person-group><article-title>The effects of mindfulness-based stress reduction on sleep disturbance: a systematic review</article-title><source>
+<italic toggle="yes">Explore (New York, N.Y.)</italic>
+</source><year>2007</year><volume>3</volume><fpage>585</fpage><lpage>591</lpage><pub-id pub-id-type="doi">10.1016/j.explore.2007.08.003</pub-id><pub-id pub-id-type="pmid">18005910</pub-id></element-citation></ref><ref id="b38"><label>[38]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Rusch</surname><given-names>HL</given-names></name>
+<name name-style="western"><surname>Rosario</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Levison</surname><given-names>LM</given-names></name>
+<name name-style="western"><surname>Olivera</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Livingston</surname><given-names>WS</given-names></name>
+<name name-style="western"><surname>Wu</surname><given-names>T</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>The effect of mindfulness meditation on sleep quality: a systematic review and meta-analysis</article-title><source>
+<italic toggle="yes">Annals of the New York Academy of Sciences</italic>
+</source><year>2019</year><volume>1445</volume><fpage>5</fpage><lpage>16</lpage><pub-id pub-id-type="doi">10.1111/nyas.13996</pub-id><pub-id pub-id-type="pmcid">PMC6557693</pub-id><pub-id pub-id-type="pmid">30575050</pub-id></element-citation></ref><ref id="b39"><label>[39]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ong</surname><given-names>JC</given-names></name>
+<name name-style="western"><surname>Manber</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Segal</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Xia</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Shapiro</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Wyatt</surname><given-names>JK</given-names></name>
+</person-group><article-title>A randomized controlled trial of mindfulness meditation for chronic insomnia</article-title><source>
+<italic toggle="yes">Sleep</italic>
+</source><year>2014</year><volume>37</volume><fpage>1553</fpage><lpage>1563</lpage><pub-id pub-id-type="doi">10.5665/sleep.4010</pub-id><pub-id pub-id-type="pmcid">PMC4153063</pub-id><pub-id pub-id-type="pmid">25142566</pub-id></element-citation></ref><ref id="b40"><label>[40]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhang</surname><given-names>Z</given-names></name>
+<name name-style="western"><surname>Zhang</surname><given-names>Q</given-names></name>
+<name name-style="western"><surname>Lu</surname><given-names>P</given-names></name>
+<name name-style="western"><surname>Shari</surname><given-names>NI</given-names></name>
+<name name-style="western"><surname>Nik Jaafar</surname><given-names>NR</given-names></name>
+<name name-style="western"><surname>Mohamad Yunus</surname><given-names>MR</given-names></name>
+<etal>et al</etal>
+</person-group><article-title>Mindfulness-Based Stress Reduction Alleviates Depression, Anxiety, and Internalized Stigma Compared With Treatment-as-Usual Among Head and Neck Cancer Patients: Findings From a Randomized Controlled Trial</article-title><source>
+<italic toggle="yes">Depression and anxiety</italic>
+</source><year>2025</year><volume>2025</volume><fpage>7499120</fpage><pub-id pub-id-type="doi">10.1155/da/7499120</pub-id><pub-id pub-id-type="pmcid">PMC12446601</pub-id><pub-id pub-id-type="pmid">40979247</pub-id></element-citation></ref><ref id="b41"><label>[41]</label><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Shahidi</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Zargar</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Aghaee Khajelangi</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Tarrahi</surname><given-names>MJ</given-names></name>
+</person-group><article-title>The Effect of Internet-delivered Mindfulness Stress Reduction Combined with Acceptance and Commitment Therapy on Health Anxiety and Quality of Life of Caregiver of Patients Infected by COVID-19: A Randomized Clinical Trial</article-title><source>
+<italic toggle="yes">Int J Community Based Nurs Midwifery</italic>
+</source><year>2023</year><volume>11</volume><fpage>110</fpage><lpage>121</lpage><pub-id pub-id-type="doi">10.30476/IJCBNM.2023.97271.2172</pub-id><pub-id pub-id-type="pmcid">PMC10126443</pub-id><pub-id pub-id-type="pmid">37114098</pub-id></element-citation></ref></ref-list></back></article></pmc-articleset>

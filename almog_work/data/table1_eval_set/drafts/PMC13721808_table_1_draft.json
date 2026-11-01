@@ -1,0 +1,239 @@
+{
+  "paper_id": "PMC13721808",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of affected hips according to LACC morphology.",
+  "columns": [
+    "Variables",
+    "Total (n = 199)",
+    "Inverted LACC group (n = 146)",
+    "Everted LACC group (n = 53)",
+    "Statistics",
+    "P value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, months, M (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Total (n = 199)",
+      "value": "21.0 (15.0, 45.0)"
+    },
+    {
+      "row_label": "Age, months, M (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "21.0 (16.0, 36.8)"
+    },
+    {
+      "row_label": "Age, months, M (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "24.0 (15.0, 70.5)"
+    },
+    {
+      "row_label": "Age, months, M (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Statistics",
+      "value": "Z =－1.049"
+    },
+    {
+      "row_label": "Age, months, M (Q1, Q3)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.294"
+    },
+    {
+      "row_label": "Sex, n (%)",
+      "row_group": null,
+      "column_label": "Statistics",
+      "value": "χ² = 1.820"
+    },
+    {
+      "row_label": "Sex, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.177"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (n = 199)",
+      "value": "30 (15.1%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "19 (13.0%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "11 (20.8%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (n = 199)",
+      "value": "169 (84.9%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "127 (87.0%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "42 (79.2%)"
+    },
+    {
+      "row_label": "Laterality, n (%)",
+      "row_group": "Sex, n (%)",
+      "column_label": "Statistics",
+      "value": "χ² = 8.115"
+    },
+    {
+      "row_label": "Laterality, n (%)",
+      "row_group": "Sex, n (%)",
+      "column_label": "P value",
+      "value": "0.017"
+    },
+    {
+      "row_label": "Left",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Total (n = 199)",
+      "value": "86 (43.2%)"
+    },
+    {
+      "row_label": "Left",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "71 (48.6%)"
+    },
+    {
+      "row_label": "Left",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "15 (28.3%)"
+    },
+    {
+      "row_label": "Right",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Total (n = 199)",
+      "value": "75 (37.7%)"
+    },
+    {
+      "row_label": "Right",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "47 (32.2%)"
+    },
+    {
+      "row_label": "Right",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "28 (52.8%)"
+    },
+    {
+      "row_label": "Bilateral",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Total (n = 199)",
+      "value": "38 (19.1%)"
+    },
+    {
+      "row_label": "Bilateral",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "28 (19.2%)"
+    },
+    {
+      "row_label": "Bilateral",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "10 (18.9%)"
+    },
+    {
+      "row_label": "Acetabular index, degree, M (Q1, Q3)",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Total (n = 199)",
+      "value": "37.0 (32.0, 40.0)"
+    },
+    {
+      "row_label": "Acetabular index, degree, M (Q1, Q3)",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "38.0 (34.8, 42.0)"
+    },
+    {
+      "row_label": "Acetabular index, degree, M (Q1, Q3)",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "31.0 (27.5, 34.0)"
+    },
+    {
+      "row_label": "Acetabular index, degree, M (Q1, Q3)",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Statistics",
+      "value": "Z = 6.743"
+    },
+    {
+      "row_label": "Acetabular index, degree, M (Q1, Q3)",
+      "row_group": "Laterality, n (%)",
+      "column_label": "P value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Tönnis grade, n (%)",
+      "row_group": "Laterality, n (%)",
+      "column_label": "Statistics",
+      "value": "χ² = 22.337"
+    },
+    {
+      "row_label": "Tönnis grade, n (%)",
+      "row_group": "Laterality, n (%)",
+      "column_label": "P value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "I–II",
+      "row_group": "Tönnis grade, n (%)",
+      "column_label": "Total (n = 199)",
+      "value": "152 (76.4%)"
+    },
+    {
+      "row_label": "I–II",
+      "row_group": "Tönnis grade, n (%)",
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "99 (67.8%)"
+    },
+    {
+      "row_label": "I–II",
+      "row_group": "Tönnis grade, n (%)",
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "53 (100.0%)"
+    },
+    {
+      "row_label": "III–IV",
+      "row_group": "Tönnis grade, n (%)",
+      "column_label": "Total (n = 199)",
+      "value": "47 (23.6%)"
+    },
+    {
+      "row_label": "III–IV",
+      "row_group": "Tönnis grade, n (%)",
+      "column_label": "Inverted LACC group (n = 146)",
+      "value": "47 (32.2%)"
+    },
+    {
+      "row_label": "III–IV",
+      "row_group": "Tönnis grade, n (%)",
+      "column_label": "Everted LACC group (n = 53)",
+      "value": "0 (0.0%)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><colgroup span=\"1\"><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /></colgroup><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variables</th><th align=\"center\" colspan=\"1\" rowspan=\"1\">Total (<italic toggle=\"yes\">n</italic> = 199)</th><th align=\"center\" colspan=\"1\" rowspan=\"1\">Inverted LACC group (<italic toggle=\"yes\">n</italic> = 146)</th><th align=\"center\" colspan=\"1\" rowspan=\"1\">Everted LACC group (<italic toggle=\"yes\">n</italic> = 53)</th><th align=\"center\" colspan=\"1\" rowspan=\"1\">Statistics</th><th align=\"center\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">P</italic> value</th></tr></thead><tbody valign=\"top\"><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age, months, M (Q1, Q3)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">21.0 (15.0, 45.0)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">21.0 (16.0, 36.8)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">24.0 (15.0, 70.5)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\">Z =－1.049</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">0.294</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Sex, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\">χ² = 1.820</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">0.177</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Male</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">30 (15.1%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">19 (13.0%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">11 (20.8%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Female</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">169 (84.9%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">127 (87.0%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">42 (79.2%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Laterality, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\">χ² = 8.115</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">0.017</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Left</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">86 (43.2%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">71 (48.6%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">15 (28.3%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Right</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">75 (37.7%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">47 (32.2%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">28 (52.8%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Bilateral</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">38 (19.1%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">28 (19.2%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">10 (18.9%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Acetabular index, degree, M (Q1, Q3)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">37.0 (32.0, 40.0)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">38.0 (34.8, 42.0)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">31.0 (27.5, 34.0)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">Z</italic> = 6.743</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Tönnis grade, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\">χ² = 22.337</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">I–II</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">152 (76.4%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">99 (67.8%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">53 (100.0%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">III–IV</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">47 (23.6%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">47 (32.2%)</td><td align=\"char\" char=\".\" colspan=\"1\" rowspan=\"1\">0 (0.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"left\" colspan=\"1\" rowspan=\"1\"> </td></tr></tbody></table>"
+}

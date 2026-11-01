@@ -1,0 +1,589 @@
+Introduction
+Knee osteoarthritis (OA) is a common chronic joint condition worldwide and is one of the leading causes of pain, disability and reduced quality of life [
+1
+]. Generally regarded as a disease primarily characterised by progressive cartilage degeneration, OA is now recognised as a complex joint disorder affecting numerous tissues, including articular cartilage, subchondral bone, menisci, synovium, ligaments and periarticular adipose tissue [
+2
+,
+3
+]. Increasing evidence now suggests that the pathogenesis of OA extends beyond passive wear and tear, and that it is a disease involving inflammatory, metabolic and biomechanical mechanisms that contribute to the structural and functional deterioration of the joint [
+4
+,
+5
+]. Meniscal degeneration is increasingly recognised as a significant factor in the progression of OA. Meniscal injury or degeneration alters load transfer and joint biomechanics, leading to abnormal stress distribution and accelerated cartilage degradation [
+6
+]. Synovial inflammation (synovitis) also plays a significant role in the pathophysiology of OA by increasing the local production of inflammatory mediators and matrix-degrading enzymes, thereby contributing to the progression of the disease [
+7
+]. Furthermore, inflammation of the infrapatellar fat pad can be considered a potential source of cytokines, adipokines and pro-inflammatory mediators that may influence both local and systemic mechanisms [
+8
+]. These tissue interactions demonstrate that OA should be regarded as a disease affecting the entire joint rather than an isolated cartilage disorder. Nowadays, inflammation is increasingly being investigated as one of the key factors in the progression of OA. Cytokines such as interleukin-6 (IL-6) and tumour necrosis factor-alpha (TNF-α) play a role in the degradation of the extracellular matrix and in cartilage homeostasis [
+9
+]. Furthermore, biomarkers reflecting cartilage turnover and remodelling, such as chondrocyte oligomeric matrix protein (COMP) and the N-terminal propeptide of type II procollagen (PIINP), may provide insight into the structural changes occurring during the progression of the disease [
+10
+]. Today, metabolic peptides and molecules associated with ageing have become a focus of interest in OA research. Spexin and Asprosin are thought to be involved in metabolic regulation and inflammatory pathways [
+11
+,
+12
+]. Klotho, an anti-ageing protein that plays a role in the regulation of oxidative stress and tissue homeostasis, is also being investigated in OA. Previous studies suggest that changes in Klotho expression may contribute to cartilage degeneration and inflammatory responses [
+13
+]. Klotho, a multifunctional anti-aging protein involved in oxidative stress regulation, mineral metabolism, and tissue homeostasis, has increasingly attracted attention in OA research. Previous studies suggest that altered Klotho expression may contribute to cartilage degeneration, inflammatory responses, and age-related joint changes. However, studies simultaneously evaluating Klotho together with inflammatory cytokines, cartilage remodeling biomarkers, and metabolic peptides in both serum and synovial fluid remain limited. The biomarker panel evaluated in the present study was selected to represent complementary biological processes implicated in OA pathogenesis, including inflammation (IL-6 and TNF-α), cartilage degradation and remodeling (COMP and PIINP), and metabolic regulation (Spexin, Asprosin, and Klotho). By integrating biomarkers reflecting these distinct but interconnected pathways, we aimed to provide a more comprehensive characterization of the biological heterogeneity of advanced knee OA.
+Therefore, this study aimed to perform an integrated analysis of inflammatory cytokines, cartilage remodelling markers and metabolic peptides in serum and synovial fluid from patients with advanced OA and a surgical control group. We hypothesised that combining systemic and local biomarker profiles could reveal distinct inflammatory and remodelling signatures associated with advanced-stage disease.
+Materials and methods
+Study design and ethical approval
+Our study was approved by the Local Ethics Committee of Fırat University Faculty of Medicine in December 2022, in accordance with the Declaration of Helsinki and the World Medical Association, and was conducted at Fırat University Faculty of Medicine Hospital between November 2024 and November 2025. Patients were provided with detailed information about the study and written informed consent forms were obtained for their participation in this prospective study.
+Participants
+Patients meeting the inclusion criteria were prospectively enrolled during the study period and assigned to the OA or control group according to surgical indication.
+Radiographic assessment was performed to exclude OA in the control group, and only patients with Kellgren–Lawrence grade 0–1 were included to minimize the risk of subclinical degenerative changes.
+Although 45 participants were targeted for each group in the study design, individuals who did not meet the inclusion criteria, could not provide sufficient biological samples, or withdrew from the study before surgery were excluded. Analyses were performed on a total of 75 participants. The planned sample size was determined during the study design to provide an adequate number of participants for the planned exploratory biomarker analyses while accounting for potential exclusions, insufficient biological samples, and participant withdrawal. The final study population consisted of 75 participants (40 patients with OA and 35 controls), which was considered appropriate for the objectives of this exploratory study. Nevertheless, larger multicenter studies are required to validate the present findings and improve their generalizability.
+OA group
+Patients diagnosed with (OA) and scheduled for total knee arthroplasty.
+Availability of serum and synovial fluid samples.
+Age between 50 and 70 years.
+Provision of written informed consent.
+Control group
+Patients without clinical or radiographic evidence of (OA).
+Scheduled for arthroscopic surgery due to meniscal pathology.
+Age between 50 and 70 years.
+Provision of written informed consent.
+Exclusion criteria
+Patients with inflammatory arthritis, autoimmune disease, active infection, crystal arthropathy, malignancy, previous knee surgery, severe systemic disease, chronic renal failure, or BMI ≥ 30 kg/m² were excluded from the study [
+14
+]. Individuals receiving immunosuppressive therapy or presenting with insufficient biological samples or incomplete clinical data were also excluded.
+Sample collection and processing
+Blood samples were collected via the existing brachial venous access into tubes containing gel biochemistry and EDTA. Synovial fluid samples were obtained intraoperatively during surgery without additional intervention (1–2 mL). Samples were centrifuged at 4000 rpm for 15 min at 4 °C; serum, plasma, and synovial fluid fractions were separated and stored at − 80 °C until analysis [
+15
+,
+16
+]. Routine hematological and biochemical parameters were obtained from the hospital laboratory information system. Blood samples were collected during routine preoperative assessment procedures. Sample collection was not standardized according to fasting status. Although plasma samples were collected as part of the study protocol, only serum and synovial fluid samples were included in the present analyses.
+Biomarker measurements
+The following biomarkers were quantitatively evaluated in both serum and synovial fluid samples: tumor necrosis factor-alpha (TNF-α), interleukin-6 (IL-6), procollagen type II N-terminal propeptide (PIINP), cartilage oligomeric matrix protein (COMP), Klotho, Asprosin, and Spexin. Biomarker concentrations were measured using commercially available sandwich enzyme-linked immunosorbent assay (ELISA) kits according to the manufacturers’ instructions. Human TNF-α (Cat. No. RE1060H), IL-6 (Cat. No. RE3186H), PIINP (Cat. No. RE2968H), COMP (Cat. No. RE1363H), Klotho (Cat. No. RE2580H), Asprosin (Cat. No. RE3703H), and Spexin (Cat. No. RE2692H) ELISA kits (Reed Biotech Ltd., Wuhan, China) were used.
+All samples were thawed under standardized laboratory conditions and analyzed in duplicate. A four-fold dilution was applied to all samples prior to analysis. Absorbance was measured at 450 nm using a microplate reader (Epoch
+®
+, BioTek Instruments, Winooski, VT, USA), and washing procedures were performed using an automated plate washer (Bio-Tek ELX50, BioTek Instruments, Winooski, VT, USA). Biomarker concentrations were calculated from standard calibration curves according to the manufacturers’ protocols.
+TNF-α, IL-6, and Spexin concentrations were expressed as pg/mL, whereas PIINP, COMP, Klotho, and Asprosin concentrations were expressed as ng/mL. The analytical detection ranges were 3.13–200 pg/mL (TNF-α), 1.57–100 pg/mL (IL-6), 1.57–100 ng/mL (PIINP), 0.63–40 ng/mL (COMP), 0.32–20 ng/mL (Klotho), 0.16–10 ng/mL (Asprosin), and 78.13–5000 pg/mL (Spexin). The corresponding analytical sensitivities were 0.18 pg/mL, 0.94 pg/mL, 0.94 ng/mL, 0.38 ng/mL, 0.19 ng/mL, 0.10 ng/mL, and 46.88 pg/mL, respectively. According to the manufacturers’ specifications, the intra-assay and inter-assay coefficients of variation were both < 10% for all assays.
+Statistical analysis
+Statistical analyses were performed using IBM SPSS Statistics for Windows, Version 27.0 (IBM Corp., Armonk, NY, USA). Continuous variables were expressed as mean ± standard deviation (SD) or median (minimum–maximum), as appropriate. The normality of data distribution was assessed using the Shapiro–Wilk test. Between-group comparisons were performed using the Mann–Whitney U test, and correlations between biomarkers were evaluated using Spearman correlation analysis.
+The diagnostic performance of individual biomarkers was evaluated using univariable receiver operating characteristic (ROC) curve analysis. The area under the curve (AUC), sensitivity, specificity, and optimal cut-off values were determined using the Youden index.
+To identify biomarkers independently associated with osteoarthritis (OA), multivariable binary logistic regression analyses were performed. Separate regression models were constructed for serum and synovial fluid biomarkers. Because serum IL-6 and Spexin were associated, two separate regression models were constructed for serum biomarkers to avoid potential multicollinearity. Variables demonstrating statistically significant differences in the univariable analyses were entered into the multivariable models together with sex and body mass index (BMI) as covariates. Adjusted odds ratios (ORs), 95% confidence intervals (CIs), and p-values were calculated. Model calibration was evaluated using the Hosmer–Lemeshow goodness-of-fit test, and model explanatory performance was assessed using the Nagelkerke R² statistic. A two-sided p value < 0.05 was considered statistically significant.
+Results
+Baseline characteristics
+During the study period, patients were screened according to predefined eligibility criteria. After exclusion of ineligible participants, a total of 75 individuals were included in the final analysis, comprising 40 patients with advanced knee OA and 35 surgical controls.
+Baseline demographic and clinical characteristics of the study population are summarized in Table
+1
+. Participants in both groups met the predefined age (50–70 years) and BMI (< 30 kg/m²) eligibility criteria. Significant differences were observed in sex distribution and BMI between the groups, whereas age was comparable.
+Table 1. Demographic characteristics and comparison of baseline variables between study groups
+Variable
+Control (n = 35)
+OA (n = 40)
+p-value
+Age (years)
+Mean ± SD
+35.94 ± 10.67
+67.18 ± 4.43
+< 0.001
+Median (Min–Max)
+35 (20–65)
+66 (60–75)
+Gender, n (%)
+Male
+21 (60.0%)
+8 (20.0%)
+0.001
+Female
+14 (40.0%)
+32 (80.0%)
+Height (cm)
+Mean ± SD
+173.69 ± 7.82
+162.28 ± 5.45
+< 0.001
+Median (Min–Max)
+175 (160–184)
+160 (150–177)
+Weight (kg)
+Mean ± SD
+78.97 ± 8.22
+71.80 ± 4.48
+< 0.001
+Median (Min–Max)
+80 (64–98)
+71.5 (63–82)
+BMI (kg/m²)
+Mean ± SD
+26.22 ± 2.71
+27.31 ± 1.90
+0.020
+Median (Min–Max)
+25.78 (20.90–29.03)
+27.24 (22.86–29.83)
+Serum biomarker analysis
+Comparisons of serum biomarker levels between the OA and control groups are presented in Table
+2
+. Statistically significant differences were observed for IL-6, COMP, and Spexin. Serum IL-6 and Spexin levels were significantly higher in patients with OA, whereas serum COMP levels were significantly lower than those in the control group. No statistically significant differences were observed for TNF-α, PIINP, Klotho, or Asprosin.
+Table 2. Comparison of measured serum biomarkers between control and patient groups
+Variable
+Control (n = 35)
+Patient (n = 40)
+p-value
+TNF-α (pg/mL)
+Mean ± SD
+37.70 ± 16.67
+37.85 ± 15.65
+0.392
+Median (Min–Max)
+34.50 (25.24–100.69)
+35.06 (22.72–123.12)
+IL-6 (pg/mL)
+Mean ± SD
+48.21 ± 10.19
+78.05 ± 9.50
+< 0.001
+Median (Min–Max)
+45.47 (32.36–83.96)
+77.54 (54.66–96.30)
+PIINP (ng/mL)
+Mean ± SD
+21.90 ± 2.68
+21.44 ± 2.97
+0.702
+Median (Min–Max)
+22.00 (12.35–27.00)
+22.15 (13.88–25.38)
+COMP (ng/mL)
+Mean ± SD
+44.58 ± 6.84
+40.35 ± 8.28
+0.016
+Median (Min–Max)
+46.65 (29.26–53.16)
+41.99 (21.87–54.06)
+Klotho (ng/mL)
+Mean ± SD
+9.79 ± 10.17
+9.47 ± 8.75
+0.750
+Median (Min–Max)
+7.63 (3.75–63.57)
+7.39 (2.62–55.94)
+Asprosin (ng/mL)
+Mean ± SD
+6.50 ± 4.08
+8.70 ± 6.86
+0.401
+Median (Min–Max)
+4.94 (2.13–15.59)
+5.44 (1.55–24.88)
+Spexin (pg/mL)
+Mean ± SD
+2137.10 ± 593.29
+2810.85 ± 720.03
+< 0.001
+Median (Min–Max)
+2125.86 (1263.14–3731.18)
+2753.79 (1488.83–4309.97)
+Values are presented as Mean ± SD or Median (Min–Max)TNF-α Tumor Necrosis Factor-alpha, IL-6 Interleukin-6, PIINP Procollagen II N-terminal Propeptide, COMP Cartilage Oligomeric Matrix ProteinBold p-values indicate statistical significance (p < 0.05)Mann-Whitney U test was used for comparisons
+Synovial fluid biomarker analysis
+Comparisons of synovial fluid biomarkers are shown in Table
+3
+. Significant between-group differences were identified for IL-6, PIINP, and COMP. Compared with controls, OA patients demonstrated lower synovial IL-6 and COMP concentrations, whereas PIINP concentrations were significantly higher. TNF-α, Klotho, Asprosin, and Spexin did not differ significantly between the groups.
+Table 3. Comparison of measured synovial fluid biomarkers between control and patient groups
+Variable
+Control (n = 35)
+Patient (n = 40)
+p-value
+TNF-α (pg/mL)
+Mean ± SD
+69.56 ± 70.11
+50.94 ± 26.19
+0.129
+Median (Min–Max)
+43.95 (34.14–308.63)
+40.40 (25.69–142.31)
+IL-6 (pg/mL)
+Mean ± SD
+83.80 ± 45.37
+51.43 ± 34.64
+0.003
+Median (Min–Max)
+89.02 (4.85–174.43)
+43.23 (10.19–163.17)
+PIINP (ng/mL)
+Mean ± SD
+44.97 ± 46.64
+73.81 ± 53.11
+0.005
+Median (Min–Max)
+26.91 (5.23–165.01)
+60.78 (3.60–178.29)
+COMP (ng/mL)
+Mean ± SD
+32.70 ± 10.56
+27.60 ± 10.62
+0.001
+Median (Min–Max)
+32.00 (2.04–73.71)
+27.97 (4.96–70.29)
+Klotho (ng/mL)
+Mean ± SD
+7.02 ± 4.15
+7.76 ± 5.98
+0.878
+Median (Min–Max)
+6.21 (1.61–23.49)
+6.11 (1.27–28.53)
+Asprosin (ng/mL)
+Mean ± SD
+3.49 ± 5.66
+3.05 ± 5.39
+0.552
+Median (Min–Max)
+0.68 (0.52–22.27)
+0.71 (0.51–21.83)
+Spexin (pg/mL)
+Mean ± SD
+1133.67 ± 1949.37
+347.11 ± 126.18
+0.979
+Median (Min–Max)
+339.21 (227.69–7523.08)
+299.72 (246.28–827.12)
+Values are presented as Mean ± SD or Median (Min–Max)TNF-α Tumor Necrosis Factor-alpha, IL-6 Interleukin-6, PIINP Procollagen II N-terminal Propeptide, COMP Cartilage Oligomeric Matrix ProteinBold p-values indicate statistical significance (p < 0.05)Mann-Whitney U test was used for all comparisons
+Correlation analysis
+Correlations between serum and synovial biomarkers are summarized in Table
+4
+. Asprosin demonstrated significant positive correlations with serum IL-6 and COMP, as well as with synovial TNF-α, PIINP, and Klotho. Spexin showed significant negative correlations with serum COMP and synovial IL-6 and COMP. No other statistically significant correlations were identified.
+Table 4. Correlation analysis of asprosin and spexin with other biomarkers in serum and synovial fluid
+Serum
+TNF-α
+IL-6
+PIINP
+COMP
+Klotho
+Asprosin
+r
+-0.139
+0.421
+0.080
+0.347
+p
+0.392
+0.007
+0.626
+0.028
+0.758
+Spexin
+r
+0.179
+0.051
+-0.183
+-0.425
+-0.164
+p
+0.269
+0.755
+0.260
+0.006
+0.312
+Synovial Fluid
+Asprosin
+r
+0.361
+-0.025
+0.517
+0.311
+0.405
+p
+0.022
+0.879
+0.001
+0.051
+0.010
+Spexin
+r
+-0.187
+-0.387
+-0.179
+-0.371
+-0.237
+p
+0.248
+0.014
+0.270
+0.019
+0.141
+r: Spearman correlation coefficientTNF-α Tumor Necrosis Factor-alpha, IL-6 Interleukin-6, PIINP Procollagen II N-terminal Propeptide, COMP Cartilage Oligomeric Matrix ProteinBold values indicate statistical significance (p < 0.05)
+Diagnostic performance of serum biomarkers
+The diagnostic performance of serum biomarkers was evaluated using receiver operating characteristic (ROC) analysis (Fig.
+1
+). Serum IL-6 demonstrated the highest discriminatory performance (AUC = 0.962;
+p
+< 0.001), with a sensitivity of 97.5% and specificity of 94.3% at a cut-off value of > 60.02. Serum Spexin also showed significant discriminatory ability (AUC = 0.782;
+p
+< 0.001), whereas serum COMP demonstrated moderate diagnostic performance (AUC = 0.661;
+p
+= 0.011). TNF-α, PIINP, Klotho, and Asprosin did not demonstrate statistically significant diagnostic performance.
+Fig. 1
+Receiver operating characteristic (ROC) curves of serum biomarkers for discriminating patients with knee osteoarthritis (
+n
+= 40) from surgical controls (
+n
+= 35). ROC curves were generated using univariable (unadjusted) analyses. The area under the curve (AUC) and corresponding 95% confidence intervals are presented in Table
+3
+Diagnostic performance of synovial fluid biomarkers
+ROC analysis of synovial fluid biomarkers is presented in Fig.
+2
+. Synovial COMP demonstrated the strongest discriminatory performance (AUC = 0.733;
+p
+< 0.001), followed by synovial IL-6 (AUC = 0.701;
+p
+= 0.014) and PIINP (AUC = 0.687;
+p
+= 0.003). Synovial TNF-α, Klotho, Asprosin, and Spexin did not show statistically significant discriminatory performance.
+Fig. 2
+Receiver operating characteristic (ROC) curves of synovial fluid biomarkers for discriminating patients with knee osteoarthritis (
+n
+= 40) from surgical controls (
+n
+= 35). ROC curves were generated using univariable (unadjusted) analyses. The area under the curve (AUC) and corresponding 95% confidence intervals are presented in Table
+4
+Overall, serum IL-6 demonstrated the highest diagnostic performance among all evaluated biomarkers, whereas synovial COMP and PIINP provided moderate discriminatory value for distinguishing patients with advanced knee OA from surgical controls.
+Multivariable logistic regression analysis
+Multivariable binary logistic regression analyses were performed to evaluate the independent associations between the biomarkers and OA after adjustment for sex and BMI (Tables
+5
+,
+6
+and
+7
+). Because serum IL-6 and Spexin showed collinearity, two separate regression models were constructed for serum biomarkers. All three models were statistically significant (all
+p
+< 0.001), and the Hosmer–Lemeshow goodness-of-fit tests indicated acceptable model calibration (all
+p
+> 0.05). In Model 1, BMI (OR = 5.506, 95% CI: 1.305–23.241;
+p
+= 0.020) and serum IL-6 (OR = 1.389, 95% CI: 1.098–1.759;
+p
+= 0.006) were independently associated with OA, whereas serum COMP and sex were not significant predictors. In Model 2, BMI (OR = 1.915, 95% CI: 1.298–2.825;
+p
+= 0.001) and serum Spexin (OR = 1.002, 95% CI: 1.001–1.003;
+p
+= 0.004) remained independently associated with OA, while serum COMP and sex were not statistically significant. In Model 3, BMI (OR = 2.357, 95% CI: 1.481–3.752;
+p
+< 0.001), synovial IL-6 (OR = 0.977, 95% CI: 0.959–0.994;
+p
+= 0.010), and synovial PIINP (OR = 1.018, 95% CI: 1.003–1.034;
+p
+= 0.022) were independently associated with OA. Synovial COMP and sex were not significant after adjustment.
+Table 5. Multivariable binary logistic regression analysis identifying independent predictors of osteoarthritis based on serum and synovial biomarkers
+Model 1 for Serum Measurement
+Variables
+B
+S.E.
+Wald
+df
+p
+OR
+95% C.I.for OR (Lower)
+95% C.I.for OR (Upper)
+Sex (1)
+1,715
+2,832
+0,367
+1
+0,545
+5,556
+0,022
+1431,424
+BMI
+1,706
+0,735
+5,391
+1
+0,020
+5,506
+1,305
+23,241
+COMP
+0,096
+0,162
+0,352
+1
+0,553
+1,101
+0,802
+1,512
+IL6
+0,329
+0,120
+7,485
+1
+0,006
+1,389
+1,098
+1,759
+Constant
+-69,518
+28,901
+5,786
+1
+0,016
+0,000
+–
+–
+Variables in The Model 1 (Enter method): OA (dependent), Sex (1: ref. Male), BMI, COMP, IL6. (Nagelkerke R2= 0,930; p < 0,001), (Hosmer and Lemeshow Test p = 0,849)
+Table 6. Multivariable binary logistic regression analysis identifying independent predictors of osteoarthritis based on serum and synovial biomarkers
+Model 2 for Serum Measurement
+Variables
+B
+S.E.
+Wald
+df
+p
+OR
+95% C.I.for OR (Lower)
+95% C.I.for OR (Upper)
+Sex (1)
+-1,225
+0,895
+1,873
+1
+0,171
+0,294
+0,051
+1,698
+BMI
+0,650
+0,198
+10,729
+1
+0,001
+1,915
+1,298
+2,825
+COMP
+-0,035
+0,051
+0,481
+1
+0,488
+0,966
+0,874
+1,066
+Spexin
+0,002
+0,001
+8,410
+1
+0,004
+1,002
+1,001
+1,003
+Constant
+-20,095
+5,872
+11,712
+1
+0,001
+0,000
+–
+–
+Variables in The Model 2 (Enter method): OA (dependent), Sex (1: ref. Male), BMI, COMP, Spexin. (Nagelkerke R2= 0,678; p<0,001), (Hosmer and Lemeshow Test p=0,805)
+Table 7. Multivariable binary logistic regression analysis identifying independent predictors of osteoarthritis based on serum and synovial biomarkers
+Model 3 for Synovial Fluid Measurement
+Variables
+B
+S.E.
+Wald
+df
+p
+OR
+95% C.I.for OR (Lower)
+95% C.I.for OR (Upper)
+Sex (1)
+-0,242
+0,924
+0,069
+1
+0,793
+0,785
+0,128
+4,802
+BMI
+0,857
+0,237
+13,076
+1
+<0,001
+2,357
+1,481
+3,752
+IL6
+-0,024
+0,009
+6,692
+1
+0,010
+0,977
+0,959
+0,994
+COMP
+-0,030
+0,038
+0,620
+1
+0,431
+0,971
+0,901
+1,045
+PIINP
+0,018
+0,008
+5,247
+1
+0,022
+1,018
+1,003
+1,034
+Constant
+-21,032
+6,241
+11,355
+1
+0,001
+0,000
+Variables in The Model 3 (Enter method): OA (dependent), Sex (1: ref. Male), BMI, IL6, COMP, PIINP. (Nagelkerke R2= 0,687; p<0,001), (Hosmer and Lemeshow Test p=0,692).
+Overall, BMI was consistently identified as an independent predictor of OA across all three multivariable models.
+Discussion
+Biomarkers serve as fundamental tools for predicting disease and distinguishing between pathological and physiological events. Essentially, biomarkers can provide a means for the early detection and progression monitoring of OA. Proinflammatory cytokines, including IL-6 and TNF-α, have been shown to exert catabolic effects by reducing collagen synthesis or increasing matrix metalloproteinases. An imbalance in anabolic and catabolic processes in affected joints leads to cartilage damage and degeneration, which can be directly influenced by cytokine imbalance [
+17
+]. In OA, excessive proinflammatory cytokines are produced by joint tissue cells, including chondrocytes, and released into the synovial fluid, where they subsequently act on cells in an autocrine-paracrine manner, and these inflammatory processes cause deterioration in the structural and functional properties of cartilage [
+18
+]. Previous studies have reported increased cytokine levels in OA. Increased cytokine expression may enhance the production of chondrocyte-mediated catabolic proteases and inhibit anabolic processes, thereby promoting degradation and perpetuating the cycle of inflammation and cartilage deterioration [
+19
+,
+20
+]. In our study, serum IL-6 levels were significantly higher in the OA group, whereas synovial IL-6 levels demonstrated an opposite pattern and were lower than those observed in controls. Although previous studies generally report elevated cytokine activity in OA, differences in disease stage, control group characteristics, and local joint microenvironment may contribute to variability across studies. Because the present cohort consisted of advanced-stage OA patients undergoing arthroplasty, local biomarker dynamics may differ from those observed in earlier disease stages. An additional explanation for this unexpected finding may relate to the characteristics of the surgical control group. Patients undergoing arthroscopic surgery for meniscal pathology may exhibit increased local inflammatory activity, including elevated synovial cytokine concentrations, secondary to tissue injury and repair processes. Consequently, the relatively higher synovial IL-6 levels observed in the control group may not represent physiological baseline values but rather inflammation associated with meniscal pathology. Therefore, the lower synovial IL-6 concentrations observed in the OA group should be interpreted within the context of the selected control population and should not be interpreted as evidence against the established inflammatory role of IL-6 in osteoarthritis. Consistent with the literature, these findings suggest that inflammation may be associated with deterioration in the structural and functional properties of the cartilage matrix and cartilage. Cartilage oligomeric matrix protein (COMP), a byproduct of cartilage metabolism, is currently gaining research interest as a potential biomarker for the early diagnosis of OA [
+21
+]. In OA patients, particularly those with advanced OA, significant increases in serum and synovial fluid COMP levels have been observed, and these increases have shown a significant correlation with OA outcome parameters [
+22
+]. Contrary to the literature, in our study, COMP levels were found to be lower in serum and synovial fluid compared to the control group. Although the literature mostly reports increased COMP levels in patients with early-stage OA, in our study, COMP levels were found to be lower in both serum and synovial fluid in the sample consisting of patients with advanced-stage OA compared to the control group. This situation can be explained by the phenomenon of ‘cartilage matrix depletion’ described in the literature. In advanced OA, due to the extensive destruction of cartilage tissue, it is possible that COMP release is reduced or that it is rapidly cleared from the circulation prior to measurement. As cartilage destruction continues in OA, the body attempts to compensate by increasing chondrocyte proliferation and new collagen synthesis. Since PIINP is a byproduct of this new synthesis, increased PIINP indicates a high “repair response.” Previous studies have also reported that PIINP levels in synovial fluid positively correlate with OA severity. OA is a progressive process, and although destruction dominates in advanced stages, local “repair attempts” continue. This situation may lead to a decrease in some biomarkers (degradation markers such as COMP) and an increase in synthesis markers such as PIINP. This dual structure can be considered biochemical evidence of the “simultaneous synthesis and degradation” model in OA [
+23
+]. The finding in our study that PIINP levels in synovial fluid were significantly higher in the patient group may reflect the dynamic collagen remodeling process in the pathophysiology of OA. The increase in PIINP can be interpreted as an indicator not only of cartilage destruction but also of the compensatory repair response that continues even in the advanced stages of the disease. OA is known not only as a degenerative joint disease but also as a systemic pathology with metabolic and inflammatory components. In this context, there is suspicion that Spexin, which modulates metabolic and inflammatory processes, may be associated with the pathophysiology of OA [
+24
+]. In this sense, the fact that serum Spexin levels were found to be significantly higher in the OA group in our study suggests that Spexin may be a compensatory response to the metabolic response and inflammatory response that develops in OA. Since OA involves both systemic inflammatory responses and local joint-specific pathological processes [
+25
+], the more pronounced elevation of circulation-derived molecules such as IL-6 and Spexin in serum supports this notion. Thus, these findings indicate that IL-6 and Spexin may be biomarkers that better reflect systemic inflammation and metabolic response rather than local joint biology in OA. Asprosin is considered a systemic/acute metabolic response biomarker; given that OA is a chronic and heterogeneous process, these findings suggest there may be a complex and as yet unexplored relationship with asprosin. The literature indicates the serum–saliva correlation of asprosin using an appropriate epitope-sensitive ELISA and suggests that cartilage may be a possible source of serum asprosin. They also emphasized that glycosylation significantly affects asprosin measurements (the antibody/kit used may influence the results). Direct clinical evidence regarding the relationship between asprosin and OA is limited in the literature. Furthermore, the glycosylation profile of asprosin and the target epitopes of the antibodies used can significantly affect the measurement results [
+26
+]. In our study, the lack of differences in asprosin levels between groups in serum and synovial fluid suggests that asprosin may not be a universal marker in OA but rather a phenotype/stage-dependent marker. We consider that systemic levels may not differ when metabolic status is similar, and potential differences may not have been analytically detected due to sensitivity to measurement methodology.
+ROC analyses performed on serum samples revealed that IL-6, COMP, and Spexin demonstrated significant diagnostic performance, while IL-6, PIINP, and COMP were prominent in synovial fluid analyses. Thus, these findings indicate that systemic inflammation/metabolic response (IL-6, Spexin) and local matrix degradation and remodeling processes (PIINP, COMP) are effective in different biochemical pathways for the pathophysiology of OA. The significance of IL-6 in both assessments suggests that this cytokine may be a central marker reflecting not only local joint inflammation but also the accompanying systemic inflammatory burden. ROC analyses performed on serum samples revealed that IL-6, COMP, and Spexin demonstrated significant diagnostic performance, while IL-6, PIINP, and COMP were prominent in synovial fluid analyses. Thus, these findings indicate that systemic inflammation/metabolic response (IL-6, Spexin) and local matrix degradation and remodeling processes (PIINP, COMP) are effective in different biochemical pathways for the pathophysiology of OA. The significance of IL-6 in both assessments suggests that this cytokine may be a central marker reflecting not only local joint inflammation but also the accompanying systemic inflammatory burden.
+PIINP, which is significant for synovial fluid, may be an indicator of the local remodeling/collagen synthesis response in cartilage tissue.
+The significance of COMP in both serum and synovial fluid suggests that it has a bidirectional biomarker property and that cartilage destruction is a process that can be determined both locally in the joint and systemically in the circulation. When examining correlation profiles, Asprosin parallels catabolic/inflammatory and remodeling processes, while Spexin appears to act as a compensatory response marker inversely proportional to inflammation. Therefore, these two molecules may have opposing biological roles in OA. In our study, no significant difference was found between the control and gonarthrosis groups in terms of serum and synovial fluid Klotho levels. Our findings should be interpreted in the context of previous studies investigating Klotho in OA, although integrated systemic and local biomarker profiling remains limited. This result suggests that Klotho may act as a secondary/regulatory molecule rather than a primary marker in the pathophysiological process of OA. The identification of biomarkers that reflect both systemic inflammation and local cartilage remodeling may improve biological stratification of OA. Although IL-6 demonstrated strong discriminative performance in this advanced-stage cohort, its role relative to conventional inflammatory markers requires further investigation. The integration of serum and synovial biomarkers may contribute to future patient phenotyping approaches; however, validation in longitudinal and early-stage populations is necessary before clinical implementation.
+The multivariable logistic regression analysis further strengthened our findings by demonstrating that BMI remained an independent predictor of OA across all three models. Serum IL-6 and Spexin also retained independent associations with OA after adjustment, whereas synovial IL-6 demonstrated an inverse association. This difference may reflect distinct biological behavior of IL-6 in systemic and local joint compartments or interactions among biomarkers within the multivariable models. These findings should be interpreted cautiously and require confirmation in larger independent cohorts.
+Limitations and strengths
+The present study has several limitations that should be considered when interpreting the findings. First, the control group consisted of patients undergoing arthroscopic surgery for meniscal pathology rather than completely healthy individuals. Although participants with clinical or radiographic osteoarthritis were excluded, meniscal pathology may itself be associated with increased local inflammatory activity and elevated cytokine concentrations. Consequently, the surgical control group may not represent physiological baseline conditions and could have influenced synovial biomarker levels, particularly IL-6. However, the use of surgical controls was necessary because obtaining synovial fluid from completely healthy individuals is neither ethically nor practically feasible.
+Second, significant differences in sex distribution and BMI were observed between the study groups. As both factors may influence inflammatory cytokines, adipokines, and cartilage turnover biomarkers, residual confounding cannot be excluded despite the predefined age and BMI restrictions. Third, fasting status was not standardized during blood collection, and calcium crystal deposition in synovial fluid was not systematically evaluated. Both factors may have contributed to biological variability in the measured biomarkers.
+Fourth, the study population consisted exclusively of patients with advanced-stage knee OA undergoing total knee arthroplasty. Therefore, the observed biomarker profiles may reflect biological characteristics specific to late-stage disease and should not be generalized to patients with early or moderate OA. Furthermore, the relatively modest sample size, single-center design, and cross-sectional nature of the study limit generalizability and preclude assessment of temporal changes or causal relationships. External validation in an independent cohort was not performed.
+A significant difference in BMI was observed between the study groups. Because BMI may influence inflammatory, metabolic, and cartilage-related biomarkers, residual confounding cannot be excluded despite adjustment in the multivariable analyses. Therefore, these findings should be interpreted with appropriate caution.
+Finally, multiple biomarkers and statistical comparisons were evaluated without formal correction for multiple testing because this study was designed as an exploratory biomarker investigation. Consequently, the possibility of type I error cannot be excluded, and statistically significant findings should be interpreted with appropriate caution until confirmed in larger independent cohorts.
+Despite these limitations, the study has several important strengths. The prospective design, age-restricted cohort, simultaneous evaluation of serum and synovial fluid, and comprehensive assessment of inflammatory, metabolic, and cartilage remodeling biomarkers allowed an integrated characterization of systemic and local biological processes in advanced knee osteoarthritis. This dual-compartment approach provides a more comprehensive understanding of OA biology than studies evaluating a single biological compartment and offers a basis for future biomarker-based patient stratification.
+In conclusion, the integrated assessment of serum and synovial biomarkers demonstrated that advanced knee osteoarthritis is characterized by coordinated inflammatory, metabolic, and cartilage remodeling processes. Among the evaluated biomarkers, serum IL-6 showed the strongest overall discriminatory performance, whereas COMP and PIINP reflected stage-dependent cartilage turnover dynamics. These findings contribute to the biological characterization of advanced knee OA and support the potential value of combining systemic and local biomarkers for future biomarker-based patient stratification. Further validation in larger, multicenter, and stage-stratified cohorts is warranted before clinical application.
+Supplementary Information
+Supplementary Material 1.

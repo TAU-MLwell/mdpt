@@ -1,0 +1,482 @@
+[
+  {
+    "pmcid": "PMC13714789",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714789/",
+    "file": "table1_eval_set/papers/PMC13714789.txt",
+    "table1_char_count": 4525
+  },
+  {
+    "pmcid": "PMC13715244",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715244/",
+    "file": "table1_eval_set/papers/PMC13715244.txt",
+    "table1_char_count": 3722
+  },
+  {
+    "pmcid": "PMC13715213",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715213/",
+    "file": "table1_eval_set/papers/PMC13715213.txt",
+    "table1_char_count": 5647
+  },
+  {
+    "pmcid": "PMC13715154",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715154/",
+    "file": "table1_eval_set/papers/PMC13715154.txt",
+    "table1_char_count": 7927
+  },
+  {
+    "pmcid": "PMC13715200",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715200/",
+    "file": "table1_eval_set/papers/PMC13715200.txt",
+    "table1_char_count": 2716
+  },
+  {
+    "pmcid": "PMC13715198",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715198/",
+    "file": "table1_eval_set/papers/PMC13715198.txt",
+    "table1_char_count": 6511
+  },
+  {
+    "pmcid": "PMC13715117",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715117/",
+    "file": "table1_eval_set/papers/PMC13715117.txt",
+    "table1_char_count": 15016
+  },
+  {
+    "pmcid": "PMC13715236",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715236/",
+    "file": "table1_eval_set/papers/PMC13715236.txt",
+    "table1_char_count": 3803
+  },
+  {
+    "pmcid": "PMC13715209",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715209/",
+    "file": "table1_eval_set/papers/PMC13715209.txt",
+    "table1_char_count": 3083
+  },
+  {
+    "pmcid": "PMC13715285",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715285/",
+    "file": "table1_eval_set/papers/PMC13715285.txt",
+    "table1_char_count": 4365
+  },
+  {
+    "pmcid": "PMC13715101",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715101/",
+    "file": "table1_eval_set/papers/PMC13715101.txt",
+    "table1_char_count": 9319
+  },
+  {
+    "pmcid": "PMC13715256",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715256/",
+    "file": "table1_eval_set/papers/PMC13715256.txt",
+    "table1_char_count": 3044
+  },
+  {
+    "pmcid": "PMC13715277",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715277/",
+    "file": "table1_eval_set/papers/PMC13715277.txt",
+    "table1_char_count": 3910
+  },
+  {
+    "pmcid": "PMC13714056",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714056/",
+    "file": "table1_eval_set/papers/PMC13714056.txt",
+    "table1_char_count": 6610
+  },
+  {
+    "pmcid": "PMC13713999",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13713999/",
+    "file": "table1_eval_set/papers/PMC13713999.txt",
+    "table1_char_count": 12958
+  },
+  {
+    "pmcid": "PMC13714058",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714058/",
+    "file": "table1_eval_set/papers/PMC13714058.txt",
+    "table1_char_count": 2376
+  },
+  {
+    "pmcid": "PMC13713994",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13713994/",
+    "file": "table1_eval_set/papers/PMC13713994.txt",
+    "table1_char_count": 1056
+  },
+  {
+    "pmcid": "PMC13714016",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714016/",
+    "file": "table1_eval_set/papers/PMC13714016.txt",
+    "table1_char_count": 1846
+  },
+  {
+    "pmcid": "PMC13714025",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714025/",
+    "file": "table1_eval_set/papers/PMC13714025.txt",
+    "table1_char_count": 1770
+  },
+  {
+    "pmcid": "PMC13714660",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714660/",
+    "file": "table1_eval_set/papers/PMC13714660.txt",
+    "table1_char_count": 5988
+  },
+  {
+    "pmcid": "PMC13713921",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13713921/",
+    "file": "table1_eval_set/papers/PMC13713921.txt",
+    "table1_char_count": 20000
+  },
+  {
+    "pmcid": "PMC13714461",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714461/",
+    "file": "table1_eval_set/papers/PMC13714461.txt",
+    "table1_char_count": 2446
+  },
+  {
+    "pmcid": "PMC13714488",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714488/",
+    "file": "table1_eval_set/papers/PMC13714488.txt",
+    "table1_char_count": 1696
+  },
+  {
+    "pmcid": "PMC13714487",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714487/",
+    "file": "table1_eval_set/papers/PMC13714487.txt",
+    "table1_char_count": 896
+  },
+  {
+    "pmcid": "PMC13714468",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714468/",
+    "file": "table1_eval_set/papers/PMC13714468.txt",
+    "table1_char_count": 7720
+  },
+  {
+    "pmcid": "PMC13714465",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714465/",
+    "file": "table1_eval_set/papers/PMC13714465.txt",
+    "table1_char_count": 3362
+  },
+  {
+    "pmcid": "PMC13715343",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715343/",
+    "file": "table1_eval_set/papers/PMC13715343.txt",
+    "table1_char_count": 2424
+  },
+  {
+    "pmcid": "PMC13715908",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715908/",
+    "file": "table1_eval_set/papers/PMC13715908.txt",
+    "table1_char_count": 6050
+  },
+  {
+    "pmcid": "PMC13714897",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714897/",
+    "file": "table1_eval_set/papers/PMC13714897.txt",
+    "table1_char_count": 15005
+  },
+  {
+    "pmcid": "PMC13714033",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714033/",
+    "file": "table1_eval_set/papers/PMC13714033.txt",
+    "table1_char_count": 2720
+  },
+  {
+    "pmcid": "PMC13714074",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714074/",
+    "file": "table1_eval_set/papers/PMC13714074.txt",
+    "table1_char_count": 4209
+  },
+  {
+    "pmcid": "PMC13714137",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714137/",
+    "file": "table1_eval_set/papers/PMC13714137.txt",
+    "table1_char_count": 10077
+  },
+  {
+    "pmcid": "PMC13715232",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715232/",
+    "file": "table1_eval_set/papers/PMC13715232.txt",
+    "table1_char_count": 3490
+  },
+  {
+    "pmcid": "PMC13714895",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714895/",
+    "file": "table1_eval_set/papers/PMC13714895.txt",
+    "table1_char_count": 9608
+  },
+  {
+    "pmcid": "PMC13715973",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715973/",
+    "file": "table1_eval_set/papers/PMC13715973.txt",
+    "table1_char_count": 3055
+  },
+  {
+    "pmcid": "PMC13714891",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714891/",
+    "file": "table1_eval_set/papers/PMC13714891.txt",
+    "table1_char_count": 2047
+  },
+  {
+    "pmcid": "PMC13714900",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13714900/",
+    "file": "table1_eval_set/papers/PMC13714900.txt",
+    "table1_char_count": 9869
+  },
+  {
+    "pmcid": "PMC13715540",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13715540/",
+    "file": "table1_eval_set/papers/PMC13715540.txt",
+    "table1_char_count": 5049
+  },
+  {
+    "pmcid": "PMC13713674",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13713674/",
+    "file": "table1_eval_set/papers/PMC13713674.txt",
+    "table1_char_count": 10127
+  },
+  {
+    "pmcid": "PMC13713727",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13713727/",
+    "file": "table1_eval_set/papers/PMC13713727.txt",
+    "table1_char_count": 2356
+  },
+  {
+    "pmcid": "PMC13722679",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13722679/",
+    "file": "table1_eval_set/papers/PMC13722679.txt",
+    "table1_char_count": 3824,
+    "cells": 47,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13723234",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13723234/",
+    "file": "table1_eval_set/papers/PMC13723234.txt",
+    "table1_char_count": 1917,
+    "cells": 54,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13723248",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13723248/",
+    "file": "table1_eval_set/papers/PMC13723248.txt",
+    "table1_char_count": 1690,
+    "cells": 52,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13719548",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13719548/",
+    "file": "table1_eval_set/papers/PMC13719548.txt",
+    "table1_char_count": 10008,
+    "cells": 32,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13719645",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13719645/",
+    "file": "table1_eval_set/papers/PMC13719645.txt",
+    "table1_char_count": 2064,
+    "cells": 30,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13719595",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13719595/",
+    "file": "table1_eval_set/papers/PMC13719595.txt",
+    "table1_char_count": 2944,
+    "cells": 56,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13719339",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13719339/",
+    "file": "table1_eval_set/papers/PMC13719339.txt",
+    "table1_char_count": 1601,
+    "cells": 42,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721640",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721640/",
+    "file": "table1_eval_set/papers/PMC13721640.txt",
+    "table1_char_count": 846,
+    "cells": 44,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721895",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721895/",
+    "file": "table1_eval_set/papers/PMC13721895.txt",
+    "table1_char_count": 1501,
+    "cells": 27,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721406",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721406/",
+    "file": "table1_eval_set/papers/PMC13721406.txt",
+    "table1_char_count": 2680,
+    "cells": 28,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721403",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721403/",
+    "file": "table1_eval_set/papers/PMC13721403.txt",
+    "table1_char_count": 1081,
+    "cells": 25,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721246",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721246/",
+    "file": "table1_eval_set/papers/PMC13721246.txt",
+    "table1_char_count": 1776,
+    "cells": 60,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721442",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721442/",
+    "file": "table1_eval_set/papers/PMC13721442.txt",
+    "table1_char_count": 2362,
+    "cells": 51,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721277",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721277/",
+    "file": "table1_eval_set/papers/PMC13721277.txt",
+    "table1_char_count": 1853,
+    "cells": 28,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721313",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721313/",
+    "file": "table1_eval_set/papers/PMC13721313.txt",
+    "table1_char_count": 14604,
+    "cells": 42,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721266",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721266/",
+    "file": "table1_eval_set/papers/PMC13721266.txt",
+    "table1_char_count": 20000,
+    "cells": 39,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721344",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721344/",
+    "file": "table1_eval_set/papers/PMC13721344.txt",
+    "table1_char_count": 6881,
+    "cells": 41,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721422",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721422/",
+    "file": "table1_eval_set/papers/PMC13721422.txt",
+    "table1_char_count": 10144,
+    "cells": 15,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721485",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721485/",
+    "file": "table1_eval_set/papers/PMC13721485.txt",
+    "table1_char_count": 1740,
+    "cells": 48,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13719733",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13719733/",
+    "file": "table1_eval_set/papers/PMC13719733.txt",
+    "table1_char_count": 1923,
+    "cells": 48,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721808",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721808/",
+    "file": "table1_eval_set/papers/PMC13721808.txt",
+    "table1_char_count": 1566,
+    "cells": 37,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13722454",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13722454/",
+    "file": "table1_eval_set/papers/PMC13722454.txt",
+    "table1_char_count": 2051,
+    "cells": 39,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13720021",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13720021/",
+    "file": "table1_eval_set/papers/PMC13720021.txt",
+    "table1_char_count": 9070,
+    "cells": 18,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13720686",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13720686/",
+    "file": "table1_eval_set/papers/PMC13720686.txt",
+    "table1_char_count": 6001,
+    "cells": 41,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721104",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721104/",
+    "file": "table1_eval_set/papers/PMC13721104.txt",
+    "table1_char_count": 3918,
+    "cells": 42,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13720931",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13720931/",
+    "file": "table1_eval_set/papers/PMC13720931.txt",
+    "table1_char_count": 1681,
+    "cells": 60,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13720946",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13720946/",
+    "file": "table1_eval_set/papers/PMC13720946.txt",
+    "table1_char_count": 2947,
+    "cells": 60,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13721921",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13721921/",
+    "file": "table1_eval_set/papers/PMC13721921.txt",
+    "table1_char_count": 6611,
+    "cells": 18,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13722410",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13722410/",
+    "file": "table1_eval_set/papers/PMC13722410.txt",
+    "table1_char_count": 1267,
+    "cells": 28,
+    "added": "2026-11-01"
+  },
+  {
+    "pmcid": "PMC13720993",
+    "pmc_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13720993/",
+    "file": "table1_eval_set/papers/PMC13720993.txt",
+    "table1_char_count": 1986,
+    "cells": 48,
+    "added": "2026-11-01"
+  }
+]

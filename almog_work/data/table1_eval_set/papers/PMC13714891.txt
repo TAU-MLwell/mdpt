@@ -1,0 +1,631 @@
+Introduction
+Rotator cuff tears with concomitant shoulder stiffness represent a common and challenging clinical scenario, with the reported prevalence of stiffness ranging from 12.3% to 41.7% [
+7
+,
+10
+,
+11
+,
+31
+,
+41
+]. Management of these patients is clinically challenging because restoration of shoulder motion often requires early rehabilitation, whereas protection of the repair during early tendon healing often involves temporary immobilization [
+42
+]. This tension creates uncertainty regarding expected postoperative recovery after one-stage rotator cuff repair. Previous studies have suggested that synovial or subacromial bursa inflammation and secondary capsular fibrosis may contribute to shoulder stiffness in this setting [
+18
+,
+27
+,
+28
+,
+30
+]. However, these mechanisms do not fully explain why shoulder stiffness develops in some patients but not others despite apparently similar rotator cuff tear severity on imaging.
+This unexplained heterogeneity raises the possibility that the development of shoulder stiffness is related to biological variation in the torn tendon; however, the specific tendon-related biological differences have not been established. Our group recently reported that rotator cuff disease may include two molecular subtypes: one characterized predominantly by inflammatory activity and the other by hypoxia-related atrophic changes [
+39
+]. Whether these tendon phenotypes differ between patients with and without shoulder stiffness, and whether such biological variation in the torn tendon is associated with stiffness, has not been established. At the same time, the clinical implications of preoperative stiffness also remain controversial. Although preoperative stiffness traditionally has been considered a negative prognostic factor [
+6
+,
+7
+,
+43
+], recent studies have suggested that it may not be associated with worse outcomes and may even be associated with a lower risk of postoperative retear [
+17
+,
+26
+]. Accordingly, whether patients with preoperative stiffness differ from those without stiffness in postoperative functional recovery after rotator cuff repair remains unclear [
+8
+,
+13
+,
+36
+,
+46
+].
+We therefore asked: (1) Do a greater proportion of patients with preoperative shoulder stiffness achieve improvements in functional outcomes that exceed the minimum clinically important difference (MCID) at 3, 6, 12, and 24 months? (2) Do supraspinatus tendons from patients with shoulder stiffness show molecular and histologic features consistent with greater inflammation than tendons from patients without stiffness?
+Patients and Methods
+Study Design and Setting
+This study was a single-center, prospective, observational cohort study conducted at the Second Affiliated Hospital of Zhejiang University School of Medicine in Zhejiang Province, PR China, which serves both urban and rural patients from across the province. Patients who presented to the Sports Medicine Shoulder Pain Specialty Clinic between March 2020 and December 2023 with a diagnosis of unilateral rotator cuff tear and who were scheduled for arthroscopic rotator cuff repair were evaluated for enrollment. As part of this cohort, supraspinatus tendon tissue samples were collected intraoperatively for histologic and molecular analyses. Clinical data and postoperative outcomes were prospectively recorded at 3, 6, 12, and 24 months.
+Patient Selection
+Between March 2020 and December 2023, 474 patients with a unilateral rotator cuff tear who needed arthroscopic rotator cuff repair were evaluated. The inclusion criteria were as follows: (1) full-thickness unilateral supraspinatus tendon tears measuring 3 cm or less in the AP dimension confirmed on T2-weighted MRI and (2) radiographs and MRI demonstrating no other shoulder pathology, including fracture, arthritis, dislocation, or glenoid labrum tear. The exclusion criteria were (1) symptom (shoulder pain) for more than 12 months; (2) a tear size larger than 3 cm or a partial-thickness tear; (3) isolated subscapularis tendon tears or rotator cuff three-tendon tears; (4) any history of prior shoulder surgery; (5) declining the follow-up MRI; (6) systemic comorbidities that could influence the tendon biology and postoperative recovery, such as rheumatoid arthritis, osteoporosis, thyroid disorders, or diabetes; and (7) a history of more than three prior corticosteroid or other therapeutic injections in the affected shoulder. Symptom duration and injury characteristics were assessed during the screening process. Eligible patients were categorized into two groups: patients with stiffness and patients without stiffness. Preoperative shoulder stiffness was defined according to previously validated criteria: passive shoulder ROM less than 120° in forward flexion, less than 30° in external rotation at the side, or internal rotation lower than the L3 spinal level. Patients meeting at least one of these criteria were assigned to the stiffness group [
+17
+,
+31
+].
+Following a strict eligibility assessment, 28% (135 of 474) of patients were excluded because their symptom duration exceeded 12 months, 1% (2 of 474) were excluded because of missing MRI data, and 4% (20 of 474) were excluded for having received more than three glucocorticoid injections. In addition, 18% (84 of 474) of patients were excluded because of systemic comorbidities or a history of surgery on the affected shoulder. These included 1% (2 of 474) of patients with rheumatoid arthritis, 3% (12 of 474) with thyroid disorders, 9% (43 of 474) with diabetes, 1% (1 of 474) with gout, 1% (5 of 474) with osteoporosis, 4% (17 of 474) with hyperlipidemia, 1% (3 of 474) with previous shoulder surgery, and 1% (1 of 474) with concomitant upper limb fracture. Among the remaining patients, preoperative MRI evaluation by two experienced orthopaedic surgeons (XJW, CLW) resulted in the exclusion of 1% (5 of 474) of patients with labral lesions, 1% (3 of 474) with calcific tendinitis, 4% (21 of 474) with massive tears, and 4% (18 of 474) with partial-thickness tears. Ultimately, 39% (186 of 474) of patients met all inclusion criteria and were enrolled into either the stiffness group (92 patients) or the without stiffness group (94 patients) based on predefined criteria. Among the overall enrolled cohort, the mean age was 62 ± 7 years, the mean BMI was 24.1 ± 2.8 kg/m
+2
+, and 68% (127 of 186) were women. At the final follow-up, 82% (75 of 92) of patients with stiffness and 81% (76 of 94) of patients without stiffness completed the study and were included in the study analysis (Fig.
+1
+). At baseline, patients lost to follow-up did not differ from those with stiffness, those without stiffness, or the overall enrolled cohort with respect to demographic or clinical characteristics (Supplemental Tables 1-3;
+http://links.lww.com/CORR/B548
+).
+Fig. 1
+Flow chart of the study population.
+Patient Characteristics
+Baseline demographic and clinical characteristics were recorded at enrollment, including age, sex, symptom duration, BMI, injury mechanism, injured side, smoking status, medication use, history of physical therapy, subacromial injection frequency, and history of preoperative rehabilitation. Surgical variables, including subacromial decompression, biceps tenodesis/tenotomy, acromioplasty, and concomitant subscapularis tendon tears, were also documented. The two groups were similar in most baseline demographic, clinical, and surgical characteristics (Table
+1
+).
+Table 1. Preoperative characteristics and surgical variables of study population
+Patient characteristic or surgical variables
+Patients with stiffness (n = 75)
+Patients without stiffness (n = 76)
+p value
+Age in years
+62 ± 7
+62 ± 6
+0.97
+Female sex
+67 (50)
+68 (52)
+0.82
+Duration of symptoms (pain) in months
+6 ± 5
+6 ± 5
+0.97
+BMI in kg/m2
+24.17 ± 2.71
+24.06 ± 2.82
+0.80
+Follow-up duration in months
+26 ± 1
+26 ± 1
+0.09
+Labor-intensive work
+24 (18)
+26 (20)
+0.74
+Injured side, left
+39 (29)
+32 (24)
+0.36
+Injury, traumatic
+55 (41)
+34 (26)
+0.02
+Smoker
+7 (5)
+11 (8)
+0.58
+Medication
+32 (24)
+29 (22)
+0.82
+Physical therapy
+27 (20)
+21 (16)
+0.53
+Subacromial decompression
+3 (2)
+3 (2)
+0.99
+Biceps tendonectomy/tenodesis
+35 (26)
+38 (29)
+0.66
+Acromioplasty
+93 (70)
+97 (74)
+0.28
+Subscapularis tendon tear
+11 (8)
+8 (6)
+0.56
+Subacromial injection frequency, number
+0.67
+0
+73 (55)
+76 (58)
+1-2
+19 (14)
+12 (9)
+3
+8 (6)
+12 (9)
+History of preoperative rehabilitation
+32 (24)
+28 (21)
+0.68
+Data presented as % (n) or mean ± SD.
+The baseline demographic and clinical characteristics were generally similar between groups, except that traumatic tears were more common in patients with stiffness (55% [41 of 75] versus 34% [26 of 76], OR 2.3 [95% CI 1.2 to 4.4]; p = 0.02) (Table
+1
+). Therefore, injury type was included as a covariate in subsequent mixed-effects models. Before surgery, patients with stiffness had worse shoulder function and ROM than those without stiffness, including a lower Constant-Murley Score (CMS) (55 ± 10 versus 71 ± 11, mean difference -16 [95% CI -20 to -13]; p < 0.001), a worse Oxford shoulder score (OSS) (36 ± 6 versus 30 ± 7, mean difference 7 [95% CI 5 to 9]; p < 0.001) (mean difference appears incorrect because of rounding), and more restricted ROM in all directions (Table
+2
+). Movement-related pain also was greater in patients with stiffness (4.1 ± 1.5 versus 3.5 ± 1.4, mean difference 0.6 [95% CI 0.1 to 1.0]; p = 0.01), whereas we found no differences in the other baseline patient-reported measures or MRI characteristics (Table
+2
+).
+Table 2. Preoperative clinical characteristics of included patients
+Clinical characteristic
+Patients with stiffness (n = 75)
+Patients without stiffness (n = 76)
+Mean difference (95% CI)
+p value
+CMS
+55 ± 10
+71 ± 11
+-16 (-20 to -13)
+< 0.001
+OSS
+36 ± 6
+30 ± 7
+7 (5 to 9)
+< 0.001
+VAS score for pain
+Rest
+2.3 ± 1.3
+2.2 ± 1.3
+0.1 (-0.3 to 0.5)
+0.60
+Movement
+4.1 ± 1.5
+3.5 ± 1.4
+0.6 (0.1 to 1.0)
+0.01
+Sleep
+4.6 ± 1.4
+4.5 ± 1.5
+0.2 (-0.3 to 0.7)
+0.59
+Passive ROM under anesthesia in °
+Forward flexion
+108 ± 26
+160 ± 12
+-51 (-58 to 45)
+< 0.001
+Abduction
+82 ± 29
+146 ± 33
+-64 (-74 to -54)
+< 0.001
+External rotation
+32 ± 23
+66 ± 17
+-34 (-40 to-28)
+< 0.001
+Internal rotation
+57 ± 26
+69 ± 19
+-12 (-19 to -5)
+0.001
+Active ROM in °
+Forward flexion
+89 ± 33
+144 ± 33
+-54 (-65 to -44)
+< 0.001
+Abduction
+68 ± 28
+129 ± 44
+-61 (-73 to -50)
+< 0.001
+External rotation
+31 ± 22
+63 ± 17
+-31 (-38 to -25)
+< 0.001
+Internal rotation
+50 ± 25
+62 ± 20
+-12 (-19 to -4)
+0.002
+ISI
+9 ± 6
+8 ± 6
+1 (-1 to 3)
+0.33
+HADS
+6 ± 5
+7 ± 5
+-1 (-2 to 1)
+0.56
+SF-36
+536 ± 65
+558 ± 85
+-21 (-46 to 3)
+0.09
+Tear size in mm
+Mediolateral
+17 ± 12
+14 ± 9
+3 (-1 to 7)
+0.15
+AP
+15 ± 11
+13 ± 8
+2 (-1 to 5)
+0.20
+Acromiohumeral interval in mm
+8 ± 2
+8 ± 2
+-0.1 (-0.7 to 0.5)
+0.69
+Fatty infiltrationa
+Stage 0
+72 (54)
+71 (54)
+0.99
+Stage 1-2
+27 (20)
+29 (22)
+Stage 3-4
+1 (1)
+0 (0)
+Data presented as mean ± SD or % (n). CMS = Constant-Murley score (0-100, higher scores indicate better function; MCID was 10); OSS = Oxford shoulder score (12-60, higher scores indicate worse symptoms; MCID was 3); VAS (0-10, higher scores indicate greater pain; MCID was 1.4); ISI = Insomnia Severity Index (0-28, higher scores indicate more severe insomnia); HADS = Hospital Anxiety and Depression Scale (0-42, higher scores indicate greater anxiety/depression); SF-36 (0-900, higher scores indicating better health status, includes nine domains [each 0-100]: physical functioning, bodily pain, role limitations due to physical health problems, role limitations due to emotional problems, mental health, social functioning, vitality, general health perceptions, and health transition). Some mean differences appear incorrect due to rounding.aThe degree of fatty infiltration was assessed using the Goutallier classification, and the data were presented as the number and percentage of patients in Stages 0 to 4.
+Surgical Procedures
+All surgical procedures were performed by the same experienced senior surgeon (WLS) with the patient under general anesthesia in the beach-chair position. Standard anterior and posterior portals were established for diagnostic arthroscopy of the glenohumeral joint. For patients with stiffness, passive ROM was first assessed under anesthesia. A punch device introduced through the anterior portal was used to release the rotator interval and middle glenohumeral ligament, extending posteriorly as far as visualization allowed. A posterior capsular release was then completed through the posterior portal under anterior portal visualization. After circumferential release, gentle manipulation was performed to evaluate restoration of passive ROM and confirm adequate capsular release. For rotator cuff repair, a lateral working portal and a posterolateral viewing portal were created. Tenodesis or tenotomy of the long head of the biceps was performed when indicated. The rotator cuff footprint was prepared, and the torn supraspinatus tendon was debrided using basket forceps, during which fresh tendon tissue was collected for histologic and molecular analysis.
+Tear configuration dictated the repair technique. For small tears (< 2 cm), a single-row repair using one 4.5-mm anchor (Arthrex; DePuy) with vertical mattress sutures was performed. For larger tears (2 to 3 cm), a double-row, transosseous-equivalent suture bridge technique was used, consisting of two medial anchors (4.5 or 5.5 mm, Arthrex; DePuy) and two lateral anchors (3.5 mm, Arthrex; DePuy), also secured with vertical mattress sutures. Acromioplasty was routinely performed in all patients, including debridement of hypertrophic subacromial bursal tissue and resection of anterior acromial spurs. Concomitant full-thickness subscapularis tendon tears, when present, were repaired using a single-row technique with one anchor.
+Sample Collection
+During the surgical procedure, approximately 200 mg of discarded supraspinatus tendon tissue obtained during tendon edge debridement was collected for subsequent RNA extraction and histological analysis. When the residual supraspinatus tendon was insufficient, tissue collection was not performed. Fresh tissue was rinsed with sterile saline to remove residual blood and then either collected into Corning® 2 mL cryogenic vials and placed in liquid nitrogen for RNA sequencing (RNA-seq) or immersed in 10% neutral buffered formalin for histology analysis. If the total amount of residual tendon tissue was inadequate to meet the requirements for RNA-seq, the sample was excluded from subsequent RNA-seq analysis. Ultimately, 35% (53 of 151) of patients had supraspinatus tendon samples that met the quality criteria for bulk RNA sequencing and histologic analysis, including 21 without stiffness and 32 with stiffness (Fig.
+2
+). At baseline, patients who underwent sequencing (n = 53) had a slightly shorter follow-up duration than those who did not (n = 98) (26 ± 2 versus 26 ± 1 months; p = 0.001); we observed no other baseline demographic or clinical differences between these groups (Supplemental Table 4;
+http://links.lww.com/CORR/B548
+). In addition, between the patients with and without stiffness, baseline characteristics were not different among those who underwent sequencing and those who did not with (Supplemental Tables 5 and 6;
+http://links.lww.com/CORR/B548
+).
+Fig. 2
+This is the workflow for supraspinatus tendon bulk RNA sequencing. Supraspinatus tendon samples were collected intraoperatively from patients undergoing rotator cuff repair, including patients with preoperative shoulder stiffness (n = 32) and patients without preoperative shoulder stiffness (n = 21).
+Rehabilitation
+All patients were instructed to wear an abduction sling postoperatively. On the second day, they began passive shoulder flexion, external rotation, and isometric strengthening exercises. Patients performed passive ROM exercises twice daily for 15 minutes each, continuing until the sling was removed at 6 weeks. Following this, active motion exercises, including forward elevation using wall sliding and strengthening exercises against the wall, were introduced. During hospitalization, a physical therapist instructed the patients on the rehabilitation exercises, and a printed, standardized rehabilitation plan, outlining guidance for each stage, was provided. After discharge, patients primarily conducted self-guided home rehabilitation exercises. Patients were instructed to attend clinic visits for exercise guidance at 2 weeks, 1 month, 3 months, and 6 months postoperatively. At each visit, the surgeon evaluated the progression of rehabilitation and adjusted the plan based on the patient’s condition. After 6 months, all activities were permitted.
+Primary and Secondary Study Outcomes
+Our primary study goal was to determine whether a greater proportion of patients with preoperative shoulder stiffness achieved improvements in functional outcomes that exceed the MCID at follow-up timepoints. To assess this, functional and ROM outcomes were collected during follow-up and the proportion of patients who achieved MCID-level improvements was compared between groups. The primary clinical outcomes of the study were the proportion of patients who achieved the MCID in the CMS (scored from 0 to 100, with higher scores indicating better shoulder function; MCID = 10 [
+19
+]), the OSS (scored from 12 to 60, with higher scores indicating worse shoulder pain and functional limitation; MCID = 6 [
+14
+]), and the VAS (range 0 to 10; MCID = 1.4 [
+40
+]) at the 3, 6, 12, and 24-month follow-up, as well as passive ROM at the 12-month follow-up. The VAS was assessed under three conditions: pain at rest (VAS-rest), pain during movement (VAS-movement), and pain during sleep (VAS-sleep). For each condition, patients were asked to rate their pain from 0 to 10, with 0 indicating no pain and 10 indicating the worst pain imaginable. The clinical outcome evaluations were standardized and conducted by two independent research coordinators (YNW, the other individual was not a study author) to ensure effective auditing of the procedural results. With the patient in a supine position, passive ROM—comprising forward flexion, abduction, as well as internal and external rotation at 90° of abduction—was assessed by two experienced surgeons (XJW, the other individual was not a study author) [
+17
+,
+22
+]. The Insomnia Severity Index (ISI, scored from 0 to 28, with higher scores indicating more severe insomnia symptoms) [
+4
+], the Hospital Anxiety and Depression Scale (HADS, scored from 0 to 42, with higher scores indicating greater anxiety and depressive symptoms) [
+48
+], and the SF-36 (including nine domains, each domain ranges from 0 to 100, with higher scores indicating better health status) [
+44
+] were collected preoperatively to assess sociopsychological factors influencing shoulder function and early-stage recovery, with or without shoulder stiffness. The prespecified clinical assessment items were collected at each follow-up timepoint (Supplemental Table 7;
+http://links.lww.com/CORR/B548
+). All preoperative and postoperative measurement of outcomes and ROM were collected in a blinded manner.
+Our secondary study goal was to determine whether supraspinatus tendons from patients with shoulder stiffness showed more pronounced inflammatory molecular and histologic features than tendons from patients without stiffness. To address this question, tendon samples obtained at the time of surgery were analyzed using RNA-seq and histology scoring. Total RNA was extracted from supraspinatus tendon samples, and bulk RNA sequencing libraries were prepared and sequenced on an Illumina NovaSeq platform. After quality control, reads were aligned to the human reference genome, and gene-level expression was quantified for downstream differential expression and pathway enrichment analyses [
+5
+,
+15
+,
+21
+,
+33
+]. We collected additional details of library preparation and bioinformatic processing (Supplemental Digital Content 1; h
+ttp://links.lww.com/CORR/B548
+). For histology analysis, tendon specimens from both groups were fixed in 10% neutral buffered formalin for 24 hours, followed by graded ethanol dehydration, clearing, and paraffin embedding. We prepared 6-μm-thick sections using a microtome, which were stained with hematoxylin and eosin (H&E) and imaged with a Pannoramic MIDI digital slide scanner (3DHISTECH). Histologic evaluation was performed independently by two investigators (CQT, JCL) who were blinded to group assignment. Scoring was based on a revised Bonar scoring system, which assesses fiber structure and arrangement, cellularity, nuclear morphology, inflammation, and vascularity [
+35
+,
+39
+,
+47
+]. Each subdomain is scored from 0 to 3, with higher scores indicating worse histologic changes.
+MRI Study
+All enrolled patients underwent MRI examinations preoperatively and at the 2-year postoperative follow-up. Mediolateral and AP tear dimensions were measured on T2-weighted coronal and sagittal images using a curvilinear line drawn from the torn tendon edge to the superior aspect of the greater tuberosity. The acromiohumeral interval was measured on T2-weighted images as the shortest distance between the dense cortical bone of the inferior acromial surface and the subchondral plate of the humeral head. Fatty infiltration of the rotator cuff muscles was graded according to the Goutallier classification (Stages 0 to 4) [
+38
+]. Retears were assessed using the Sugaya classification at final follow-up, with Types IV and V defined as postoperative retear. All MRI examinations were independently reviewed in a blinded manner by two experienced musculoskeletal radiologists (neither of these individuals were study authors).
+Ethical Approval
+We obtained ethical approval for this study from the Ethics Committee of the Second Affiliated Hospital of Zhejiang University School of Medicine (approval number: 2020LSYD080).
+Statistical Analysis
+An a priori power analysis was performed using the 6-month CMS score, which was predefined as the early recovery primary endpoint. Based on an MCID of 7 points [
+44
+] and an assumed SD of 15 [
+13
+], a two-tailed α of 0.05, and 80% power, 72 patients per group were required (n = 144 total). Allowing for an anticipated 15% attrition rate, the target enrollment was 170 patients. The achieved cohort (n = 186, including 35 patients lost to follow-up) exceeded this threshold, ensuring > 80% statistical power. Sensitivity analyses varying the SD (13 to 17) and MCID (6 to 10) yielded required sample sizes of 31 to 148 per group, further supporting adequacy. For clinical outcome analyses, anchor-based MCID values were applied based on previously assessed studies [
+14
+,
+19
+,
+40
+], yielding thresholds of 10 for CMS, 6 for OSS, and 1.4 for VAS-rest, VAS-sleep, and VAS-movement. Chi-square analyses were applied to compare the MCID achievement proportions between groups.
+We compared continuous variables between groups using independent t-tests. Repeated-measures ANOVA was used to assess group, time, and group-by-time interaction effects for the CMS and OSS across five timepoints (preoperative, 3, 6, 12, and 24 months). Greenhouse-Geisser corrections were applied when sphericity assumptions were violated, and effect sizes were reported as generalized eta-squared. Mixed-effects models were used to evaluate postoperative trajectories over time. The primary model, which included group, time, and their interaction, was adjusted for injury type (traumatic versus nontraumatic) and sex as potential confounders. Because preoperative scores were lower in the group of patients with stiffness and may reflect part of the clinical phenotype rather than a conventional confounder, the primary model was not adjusted for baseline score. An additional model adjusted for baseline score was performed as a sensitivity analysis to explore whether the observed between-group differences over time were influenced by baseline imbalance. To compare the postoperative pattern of clinically meaningful improvement, we analyzed the first scheduled follow-up visit at which each patient was observed to meet the MCID threshold relative to baseline. Kaplan-Meier curves were generated for each group, and between-group differences were tested using the log-rank and Gehan-Breslow-Wilcoxon tests. Because outcomes were assessed at discrete follow-up visits (3, 6, 12, and 24 months), the exact time at which the MCID was achieved between visits could not be determined. Within-group longitudinal changes were assessed using paired t-tests for preoperative versus 24-month CMS and OSS scores. Categorical variables (sex, injury side, tear rate, fatty infiltration) were analyzed with chi-square or Fisher exact tests. Ordinal or nonnormally distributed variables (pathologic scores, VAS rest/movement/sleep) were analyzed using the Mann-Whitney U test. Statistical analyses were performed using SPSS (v29.0.1.0) and R (v4.3), with significance set at α = 0.05.
+Bioinformatic Analysis
+All transcriptomic analyses were performed in R. After filtering genes with zero counts, differential expression between those with and without stiffness was evaluated using DESeq2, with differentially expressed genes (DEGs), defined as genes with an absolute log
+2
+fold change ≥ 1.5 and adjusted p < 0.05. Functional enrichment, including Gene Ontology and the Kyoto Encyclopedia of Genes and Genomes (KEGG) pathways, was performed using ClusterProfiler [
+45
+]. Gene set enrichment (GSEA) was conducted to determine the molecular subtype of each group based on the tendinopathy signatures described by Tang et al. [
+39
+], which classify tendon pathology into the hypoxic atrophic subtype with white appearance (Hw subtype), inflammatory proliferative with red appearance subtypes (Ir subtype), and inflammatory proliferative with white appearance subtypes (Iw subtype). To estimate immune and stromal cell composition in tendon tissue, cellular deconvolution was performed using the xCell algorithm [
+2
+]. The detailed downstream analytical procedures and the specific marker genes used for tendinopathy classification were noted (Supplemental Digital Content 1 and Supplemental Table 8;
+http://links.lww.com/CORR/B548
+).
+Results
+Achievement of Outcome Score Improvements
+At each postoperative follow-up timepoint, we found no differences between groups in the CMS, OSS, VAS scores, or ROM in any plane, although both groups showed progressive improvement over time (Fig.
+3
+and Supplemental Tables 9-12;
+http://links.lww.com/CORR/B548
+). At 3 months, a greater proportion of patients with stiffness achieved clinically meaningful improvement in the CMS (43% [32 of 75] versus 13% [10 of 76], OR 4.9 [95% CI 2.2 to 11.0]; p < 0.001), the OSS (59% [44 of 75] versus 21% [16 of 76], OR 5.3 [95% CI 2.6 to 10.9]; p < 0.001), and the VAS-movement (33% [25 of 75] versus 17% [13 of 76], OR 2.4 [95% CI 1.1 to 5.2]; p = 0.02) (Fig.
+4
+and Supplemental Table 13;
+http://links.lww.com/CORR/B548
+). Similar patterns were observed at 6 and 12 months, with higher proportions of MCID achievement in patients with stiffness for the CMS, OSS, and VAS-movement. For example, at 6 months, more patients with stiffness achieved MCID improvement in the CMS (91% [68 of 75] versus 37% [28 of 76], OR 16.7 [95% CI 6.7 to 41.2]; p < 0.001), the OSS (81% [61 of 75] versus 49% [37 of 76], OR 4.6 [95% CI 2.2 to 9.6]; p < 0.001), and the VAS-movement (56% [42 of 75] versus 29% [22 of 76], OR 3.1 [95% CI 1.6 to 6.1]; p < 0.001). By 24 months, patients with stiffness continued to show higher MCID achievement proportions for the CMS (100% [75 of 75] versus 83% [63 of 76], OR 32.1 [95% CI 1.9 to 550.8]; p < 0.001), the OSS (99% [74 of 75] versus 88% [67 of 76], OR 9.9 [95% CI 1.2 to 80.6]; p = 0.02), and the VAS-movement (83% [62 of 75] versus 68% [52 of 76], OR 2.2 [95% CI 1.0 to 4.7]; p = 0.04). We found no differences between groups in MCID achievement for VAS-rest or VAS-sleep at 3, 6, 12, or 24 months.
+Fig. 3
+Temporal changes in shoulder function and symptoms before and after surgery in the groups of patients with and without stiffness are shown in these graphs. The results of (
+A
+) the CMS and (
+B
+) the OSS scores showed that both groups improved over time, although the changes over time differed between groups. These graphs demonstrate passive ROM in (
+C
+) forward flexion, (
+D
+) external rotation, (
+E
+) internal rotation, and (
+F
+) abduction. Pain intensity was assessed using the VAS for (
+G
+) movement, (
+H
+) sleep, and (
+I
+) rest.
+a
+p < 0.001;
+b
+p < 0.01;
+c
+p < 0.05. CMS = Constant-Murley score.
+Fig. 4
+These graphs demonstrate the time to achievement of the MCID for postoperative functional and pain outcomes in the patients with and without stiffness. Kaplan-Meier curves show the cumulative proportion of patients achieving the MCID for the (
+A
+) CMS, (
+B
+) OSS, (
+C
+) VAS-movement, (
+D
+) VAS-rest, and (
+E
+) VAS-sleep over the 3-, 6-, 12-, and 24-month postoperative follow-up. Patients with preoperative stiffness more frequently achieved the MCID in the CMS, OSS, and VAS-movement during the early postoperative period.
+a
+p < 0.001;
+b
+p < 0.01;
+c
+p < 0.05.
+In multivariable logistic regression adjusting for injury type and sex, preoperative stiffness remained associated with the CMS MCID achievement at 3 months (OR 4.5 [95% CI 2.0 to 10.2]; p < 0.001), whereas injury type and sex were not associated with outcome (Supplemental Table 14;
+http://links.lww.com/CORR/B548
+). Similar findings were observed in the sensitivity analyses using other timepoints and outcome definitions, including the CMS and OSS. Repeated-measures ANOVA showed improvement over time in both groups for the CMS (ges = 0.66; p < 0.001) and OSS (ges = 0.655; p < 0.001), with group-by-time interactions for the CMS (ges = 0.121; p < 0.001) and OSS (ges = 0.075; p < 0.001), indicating that postoperative improvement patterns differed between groups (Fig.
+3
+A-B). In the mixed-effects models adjusted for sex and injury type, the group-by-time interaction remained for the CMS (β 3.5 [95% CI 2.6 to 4.4]; p < 0.001) and OSS (β -0.2 [95% CI -0.3 to -0.1]; p < 0.001), whereas sex and injury type were not associated with these trajectories (Supplemental Table 15;
+http://links.lww.com/CORR/B548
+). However, in additional models adjusted for baseline score, the group-by-time interaction was no longer observed (for example, CMS: β 0.1 [95% CI -0.1 to 0.2]; p = 0.63) (Supplemental Table 16;
+http://links.lww.com/CORR/B548
+).
+By final follow-up, we found no differences between groups in absolute functional scores, pain scores, ROM, Sugaya scores, or retear rates (13% [10 of 75] versus 12% [9 of 76], OR 1.1 [95% CI 0.4 to 2.8]; p = 0.78) (Table
+3
+). For example, the CMS was 94 ± 6 in patients with stiffness and 93 ± 7 in those without stiffness (mean difference 1 [95% CI -1 to 3]; p = 0.53), and forward flexion was 164° ± 12° versus 165° ± 11° (mean difference -1° [95% CI -5° to 3°]; p = 0.57).
+Table 3. Clinical and functional outcomes at the 24-month follow-up
+Outcome
+Patients with stiffness (n = 75)
+Patients without stiffness (n = 76)
+Mean difference/OR between groups (95% CI)
+p value
+CMS
+94 ± 6
+93 ± 7
+1 (-1 to 3)
+0.53
+Sugaya score
+2.7 ± 0.9
+2.6 ± 0.8
+0.1 (-0.2 to 0.4)
+0.46
+Retear
+13 (10)
+12 (9)
+1.1 (0.4 to 2.8)
+0.78
+OSS
+15 ± 3
+15 ± 4
+-1 (-2 to 1)
+0.32
+VAS score for pain
+Rest
+0.4 ± 0.8
+0.4 ± 0.7
+0.1 (-0.2 to 0.3)
+0.73
+Movement
+1.0 ± 1.2
+1.2 ± 1.3
+-0.2 (-0.6 to 0.2)
+0.43
+Sleep
+0.4 ± 0.9
+0.4 ± 0.8
+0.1 (-0.2 to 0.3)
+0.90
+Active ROM in °a
+Forward flexion
+164 ± 12
+165 ± 11
+-1 (-5 to 3)
+0.57
+Abduction
+163 ± 16
+164 ± 14
+-1 (-6 to 4)
+0.62
+External rotation
+68 ± 13
+70 ± 13
+-2 (-6 to 2)
+0.35
+Internal rotation
+76 ± 12
+75 ± 13
+0.4 (-4 to 4)
+0.87
+Data presented as mean ± SD or % (n). CMS = Constant-Murley score (0-100, higher scores indicate better function; MCID was 10); OSS = Oxford shoulder score (0-60, higher scores indicate worse symptoms; MCID was 3); VAS (0-10, higher scores indicate greater pain; MCID was 1.4). Some mean differences appear incorrect because of rounding.aROM values represent measurements obtained at the 12-month follow-up.
+Patients With Preoperative Stiffness Showed Distinct Inflammatory Tendon Features
+Patients with and without preoperative stiffness showed distinct tendon molecular and histologic features, with the stiffness group demonstrating a more inflammation-associated profile. Principal component analysis showed clear separation of the two groups, indicating different global gene expression patterns (Fig.
+5
+A). Compared to patients without stiffness, those with stiffness had 254 upregulated genes and 554 downregulated genes. The most highly upregulated genes in the stiffness group included
+PAEP, CXCR1, MYF5, MYF6, AREG, AQP9, CCL11, S100A12, CXCL8,
+and
+C5orf46
+, whereas the patients without stiffness showed higher expression of
+TNNC1, SOX10, FGFBP2, ALDH1L1, CIDEC, SYT4, KIF12, YBX2, RXRG,
+and
+MYH7
+(Fig.
+5
+B). Using the tendinopathy molecular classification proposed by Tang et al. [
+39
+], the GSEA analysis showed that patients with stiffness were enriched in the inflammation-red subtype (NES 2.6; adjusted p < 0.01), whereas those without stiffness were enriched in the hypoxia-white subtype (NES -2.8; adjusted p < 0.01) (Fig.
+5
+C). Histologically, tendons from those with stiffness showed more inflammatory cell infiltration on H&E staining and had higher revised Bonar inflammation scores than tendons from patients without stiffness (Fig.
+5
+D-E).
+Fig. 5
+Transcriptomic and histological analyses indicate a more pronounced inflammatory tendon in the patients with stiffness. (
+A
+) The principal component analysis of transcriptomic profiles from both groups is shown here. Dim1 and Dim2 represent the first and second principal components, respectively. (
+B
+) A volcano plot shows differentially expressed genes (DEGs) between the patients with and without stiffness, with 254 upregulated and 554 downregulated genes in those with stiffness. The top 10 up- and downregulated genes are labeled. (
+C
+) The GSEA of stiffness-related DEGs mapped to three molecular subtypes of tendinopathy: Hw (hypoxia-white), Ir (inflammation-red), and Iw (inflammation-white). (
+D
+) The representative H&E staining of supraspinatus tendons is shown here. (
+E
+) This graph shows the modified Bonar scores based on histology, with higher inflammation scores in the stiffness group.
+a
+p < 0.05.
+Pathway-level and immune-deconvolution analyses further supported these differences. Genes upregulated in patients with stiffness were enriched in inflammation- and immune activation–related pathways, especially chemokine- and cytokine-related responses, as well as nuclear division and cell-cycle regulation (Fig.
+6
+A). This enrichment was driven largely by the CXCL family genes (
+CXCL2, CXCL3, CXCL6
+), CCL cytokines (CCL1, CCL3, CCL5), and adhesion-related genes such as
+ITGA4
+and
+SPP1
+(Fig.
+6
+B). Similarly, the GSEA showed enrichment of chemotaxis, immune response, and cell-adhesion programs in patients with stiffness, whereas the those without stiffness had enrichment in pathways related to muscle development, muscle contraction, and neurodevelopment (Fig.
+6
+C). The KEGG analysis showed upregulation of rheumatoid arthritis, chemokine signaling, IL-17 signaling, and Toll-like receptor pathways in patients with stiffness, whereas patients without stiffness showed enrichment of metabolic pathways, including cytochrome P450 metabolism, tyrosine metabolism, fat absorption, retinol metabolism, and cytoskeletal assembly in muscle cells (Fig.
+6
+D). Consistent with these pathway findings, tendons from patients with stiffness showed higher expression of collagens, proteoglycan-related genes (
+FN1, TNC, LOX, ACAN
+), several tendon biology and growth factor markers, and fibrosis-related cytokines (TGFB1, TGFB2, TGFB3) (Supplemental Fig. 1 A-C;
+http://links.lww.com/CORR/B548
+), whereas patients without stiffness more strongly expressed genes associated with muscle development and neuronal differentiation. Immune cell deconvolution further showed higher estimated proportions of B cells, CD4+ T cells, M1 macrophages, γδ T cells, and Th2 cells in the stiffness group, supporting a more immune-activated tendon microenvironment in these patients (Fig.
+6
+E).
+Fig. 6
+The gene enrichment analysis reveals expansion of inflammatory cell populations and activation of multiple inflammatory pathways in stiff tendons. (
+A
+) Clustering of enriched pathways derived from upregulated genes in the group of patients with stiffness is shown here. (
+B
+) This Cnetplot shows enrichment in inflammatory and proliferative pathways; node size reflects the number of enriched genes, and blue intensity corresponds to log
+2
+fold change. (
+C
+) These GSEA results are based on Gene Ontology terms. (
+D
+) These GSEA results are based on KEGG pathways. (
+E
+) The predicted proportions of major immune cell types in tendon tissues using xCell are shown here.
+a
+p < 0.001;
+b
+p < 0.01;
+c
+p < 0.05. GO = Gene Ontology; NES = normalized enrichment score.
+Discussion
+Preoperative shoulder stiffness is a clinically important comorbidity in patients with rotator cuff tears because it is associated with substantial limitation in daily function and work capacity, yet its relationship with postoperative recovery after arthroscopic rotator cuff repair and its underlying tendon biology have remained unclear. In this study, although the groups of patients with and without stiffness did not differ in terms of functional outcomes and retear rates at the 2-year follow-up, those with stiffness were more likely to achieve clinically meaningful improvement in function and pain during the early postoperative period. This pattern may in part reflect their worse baseline function and greater room for improvement. Histological and transcriptomic analyses further showed that supraspinatus tendons from the patients with stiffness had more prominent inflammatory features and molecular characteristics, consistent with a previously reported inflammatory-proliferative tendinopathy subtype. Taken together, these findings suggest that preoperative stiffness does not preclude satisfactory outcomes after arthroscopic rotator cuff repair, while also indicating that this clinical presentation may reflect a distinct biologic context.
+Limitations
+This study has several limitations. First, although the prospective design and strict inclusion and exclusion criteria improved biological homogeneity, they also limit the generalizability of our findings. To reduce biological confounding, we excluded patients with systemic comorbidities such as thyroid disorders and diabetes, restricted tear size to less than 3 cm, capped the number of preoperative injections to fewer than three, and limited symptom duration to 12 months or less, because longer-standing rotator cuff tears are more likely to show advanced tendon degeneration, fatty infiltration, and muscle atrophy that may irreversibly alter healing potential and recovery patterns [
+9
+,
+16
+,
+20
+,
+24
+]. As a result, the recovery patterns we observed may not apply to patients with chronic tears, larger tears, or systemic conditions such as diabetes, in whom fibrosis, fatty infiltration, and chronic inflammation may alter both tendon biology and postoperative recovery. In addition, because this was a prospective study, data from excluded patients were not systematically recorded, which may have introduced selection bias. The single-center design and relatively modest sample size may further limit external validity.
+Second, several methodologic issues should be considered when interpreting the clinical recovery findings. The proportion of traumatic tears differed between groups, and all patients with stiffness underwent capsular release and manipulation, representing a systematic cointervention that may independently influence early pain relief and functional recovery. Patients with stiffness also had worse baseline functional status, which likely contributed to their greater early improvement and greater likelihood of achieving MCID thresholds. Because worse preoperative function is inherent to the clinical definition and phenotype of stiffness in this study, the baseline functional score could not be treated as a conventional confounder in the primary models without risking overadjustment. Although repeated-measures ANOVA and mixed-effects models yielded generally consistent results, and sex and injury type did not alter the group-by-time interaction in the adjusted models, additional sensitivity analyses adjusting for baseline score attenuated these interactions. This suggests that some of the observed differences in recovery trajectory may reflect baseline imbalance, regression to the mean, or greater room for improvement rather than an independent effect of stiffness itself.
+Third, the biologic findings should be interpreted as descriptive and hypothesis-generating rather than explanatory. Our biologic evidence was based primarily on histologic and transcriptomic analyses, and we did not perform complementary mechanistic validation using cell-based or animal experiments, nor did we include additional immune-characterization techniques such as flow cytometry or immunohistochemistry. Moreover, tendon specimens were obtained intraoperatively from the tear edge and, therefore, reflected only the biologic state at the time of surgery rather than the healing process over time. The analyses also were performed at the group level, without direct linkage between individual molecular profiles and individual clinical outcomes. In addition, because the adequacy of residual tendon tissue for RNA sequencing and histology could not be determined preoperatively, the final number of sequenced samples was smaller than the overall enrolled cohort. Nonetheless, the baseline characteristics of patients who were sequenced and those who were not sequenced were generally comparable both overall and within the subgroups of patients with and without stiffness (Supplemental Tables 8 and 9;
+http://links.lww.com/CORR/B548
+), supporting the representativeness of the sequencing cohort.
+Finally, this was a single-center prospective study of moderate size conducted in an Asian population, and longer-term clinical and structural outcomes beyond 2 years, such as those at 5 or 10 years, remain unknown. These features may limit the external validity of our findings. Nonetheless, we believe the study design was sufficient to support the conclusions we drew within a relatively well-defined clinical context. We applied strict enrollment criteria and achieved good control of important prognostic factors, particularly tear size, tendon involvement, comorbidities, preoperative treatment exposures, and surgical variables, which allowed a more focused assessment of the association between preoperative stiffness and postoperative outcomes after rotator cuff repair. In addition, to our knowledge, this is the largest prospective study to date involving patients with rotator cuff tears and concomitant preoperative stiffness [
+36
+,
+46
+], including 75 patients in the stiffness group. The study was further strengthened by standardized follow-up at prespecified postoperative timepoints, 2-year MRI-based structural assessment, and complementary tendon biologic analyses, providing both clinical and biologic context for the observed findings. Accordingly, we believe these findings are most applicable to patients similar to those in our cohort, namely those with nonchronic, small to medium, full-thickness supraspinatus tears treated in specialized shoulder practices using a one-stage surgical strategy and rehabilitation protocols. Extrapolation to patients with chronic tears, larger or more complex tears, substantial systemic comorbidity, or populations with different ancestral backgrounds should be done cautiously.
+Achievement of Outcome Score Improvements
+Patients with rotator cuff tears and concomitant preoperative shoulder stiffness were more likely to achieve clinically meaningful improvement during the early postoperative period, although absolute functional outcomes and retear rates were similar to those of patients without stiffness at 2 years. Clinically, these findings suggest that preoperative stiffness should not necessarily be regarded as a negative prognostic factor for long-term outcome after arthroscopic rotator cuff repair, nor does it necessarily justify delaying surgical repair. In appropriately selected patients, a one-stage strategy combining rotator cuff repair with capsular release may therefore be a reasonable treatment option. This interpretation is generally consistent with prior studies showing that patients with stiffness ultimately achieve functional outcomes and retear rates comparable to those of patients without stiffness, with some reports even noting slightly lower retear rates in those with stiffness [
+13
+,
+17
+,
+46
+]. In our cohort, retear rates at 2 years also were similar between groups. Differences among studies may relate in part to variations in baseline tear characteristics and follow-up protocols. For example, in the study by Kim et al. [
+17
+], baseline tear size was smaller in patients with stiffness than in those without stiffness, whereas tear-related variables were more tightly controlled in our cohort. In addition, prior studies often did not report the timing of final MRI assessment, whereas our retear analysis was based on MRIs obtained at 2 years. More importantly, most previous studies evaluated only a single postoperative timepoint or did not quantify recovery trajectories. Thus, the main contribution of our study is not to challenge the existing conclusion that long-term outcomes are similar, but rather to extend it by showing that the pattern and tempo of postoperative recovery may differ, particularly during the early postoperative phase.
+Several factors may help explain this finding. First, patients with stiffness started with worse preoperative shoulder function, which likely increased their capacity to demonstrate clinically meaningful improvement after surgery. This interpretation is supported by our sensitivity analyses, in which adjustment for baseline scores attenuated the group-by-time interaction. Second, all patients with stiffness underwent a one-stage procedure that included capsular release, and all patients followed a standardized rehabilitation program. Prior studies have shown that in small- to medium-sized tears, early rehabilitation can facilitate recovery of motion and function [
+25
+,
+32
+,
+37
+]. Because our study excluded very small and massive tears and used a standardized postoperative rehabilitation protocol, the favorable early recovery observed in both groups may in part reflect a relatively controlled mechanical and rehabilitative context. The biologic findings provide an additional perspective. Tendon healing proceeds through overlapping inflammatory, proliferative, and remodeling phases, with maturation continuing for more than 1 year [
+23
+]. Consistent with this framework, both groups in our study had similar outcomes at 2 years, a timepoint corresponding to the late maturation phase. However, patients with stiffness demonstrated a more inflammation-associated tendon signature at the time of surgery, including upregulation of chemokine-related pathways and increased immune cell infiltration. Although our study does not establish a mechanistic link between this inflammatory profile and early postoperative improvement, it does suggest that patients with and without preoperative stiffness may differ in the pattern of postoperative improvement despite having similar long-term outcomes.
+Patients With Preoperative Stiffness Showed Distinct Inflammatory Tendon Features
+Our transcriptomic analysis revealed that supraspinatus tendons from patients with stiffness showed marked upregulation of immune-related genes, including cytokines and chemokines, indicating a localized inflammatory niche. Such an environment may be associated with the greater early improvements observed in these patients, as early inflammatory activation is recognized as a key initiator of regenerative signaling [
+23
+]. From a clinical perspective, these findings suggest that inflammatory activation may not necessarily be detrimental, and instead, it may represent part of the early healing response. Prior studies have shown that cytokines contribute to extracellular matrix remodeling and promote tendon regeneration in both human tissues and animal models [
+3
+,
+12
+,
+27
+]. Ko et al. [
+18
+] similarly reported elevated interleukin (IL)-6, IL-1β, and transforming growth factor–alpha levels in synovial fluid and subacromial bursa tissue from patients with rotator cuff tears and stiffness. Moreover, CCR2-CCL2 signaling has been shown to activate resident tendon macrophages, recruit circulating macrophages, and establish a proregenerative milieu that facilitates early healing [
+29
+,
+34
+]. Consistent with these findings, we observed increased expression of genes involved in tendon matrix biology, growth factor signaling, and collagen synthesis in the stiffness group, suggesting that an inflammation-primed environment may be related to early collagen deposition and matrix reorganization after repair.
+Immune deconvolution further demonstrated increased infiltration of B cells and CD4
++
+T cells in patients with stiffness. These findings are consistent with our previously proposed tendinopathy subtypes (Hw, Ir, and Iw), in which the Ir and Iw subtypes were characterized by enriched immune-pathway signatures and poorer baseline function [
+39
+]. In the present study, the patients with stiffness exhibited transcriptomic features most consistent with the Ir subtype, suggesting a distinct biological environment of healing. These observations also parallel findings in frozen shoulder pathology, where immune cell infiltration and cytokine production—such as IL-17A secreted by CD4
++
+and CD8
++
+T cells—have been implicated in capsular fibrosis [
+1
+,
+30
+]. Our tendon-level data extend these insights, demonstrating that activated immune pathways and cytokine signaling remain prominent even after structural tendon injury, supporting their potential relevance to tissue remodeling. Although we identified an enhanced inflammatory and proliferative activation profile in the injured tendons of patients with shoulder stiffness, the potential biological crosstalk between the tendon and the joint capsule remains unclear. It is not yet known whether tendon-derived inflammatory signals trigger capsular fibrosis, or whether the inflammatory phenotype observed in the tendon represents a downstream consequence of capsular contracture and fibrosis. The causal relationship between these processes remains unresolved, and the direct linkage between tendon molecular features and postoperative healing also warrants further investigation in future studies.
+Conclusion
+Patients with rotator cuff tears and concomitant preoperative shoulder stiffness had long-term functional outcomes and retear rates similar to those of patients without stiffness after arthroscopic rotator cuff repair. Although patients with stiffness were more likely to achieve clinically meaningful improvement during the early postoperative period, this pattern likely reflects worse baseline function and greater room for improvement rather than superior ultimate recovery. In addition, supraspinatus tendons from patients with stiffness demonstrated distinct inflammatory molecular and histologic features, suggesting that this clinical presentation may reflect a different biologic context. Taken together, these findings suggest that preoperative stiffness should not necessarily be viewed as a negative prognostic factor for long-term outcome, and they support the use of timely one-stage surgical management in appropriately selected patients.

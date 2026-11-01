@@ -140,7 +140,7 @@ def main():
     parser.add_argument("--exclude", default=None, help="Comma-separated PMCIDs to skip (e.g. already-kept ones)")
     args = parser.parse_args()
 
-    output_dir = Path(args.output_dir) if args.output_dir else DEFAULT_OUTPUT_DIR
+    output_dir = (Path(args.output_dir) if args.output_dir else DEFAULT_OUTPUT_DIR).resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
 
     exclude_pmcids = {p.strip() for p in args.exclude.split(",")} if args.exclude else set()

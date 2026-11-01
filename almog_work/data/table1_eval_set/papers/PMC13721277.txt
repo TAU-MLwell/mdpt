@@ -1,0 +1,273 @@
+Background
+Ventilator-associated pneumonia (VAP) is a common and costly complication of invasive mechanical ventilation. Contemporary estimates place VAP incidence between approximately 7 and 43 episodes per 1,000 ventilator-days across ICUs worldwide, reflecting variations in case-mix, diagnostic criteria, and prevention practices [
+1
+]. VAP carries measurable excess risk: a meta-analysis of randomized prevention trials estimated an overall attributable mortality of approximately 13%, and multiple cohorts have associated VAP with prolonged mechanical ventilation, longer ICU stay, and higher costs [
+2
+]. These data justify continued emphasis on standardized oral-care practices as part of VAP-prevention bundles.
+Oral colonization and dental plaque biofilms are central to the pathogenesis of VAP, making oropharyngeal decontamination biologically plausible. Chlorhexidine (CHX) has been widely adopted because of its broad antimicrobial activity and ease of use, yet the clinical evidence supporting routine use is inconsistent. In cardiac-surgery populations, chlorhexidine reduces lower-respiratory-tract infections (relative risk 0.56; 95% CI 0.41–0.77), but in mixed medical–surgical ICU populations the effect on VAP is small or uncertain and patient-centered outcomes appear unchanged [
+3
+]. A Cochrane systematic review concluded that chlorhexidine probably reduces VAP (relative risk 0.67, 95% CI 0.47–0.97) without affecting mortality or duration of ventilation and ICU stay [
+4
+], whereas a 2024 systematic review and network meta-analysis of randomized trials found no reduction in VAP, mortality, ventilator days, or ICU length of stay at any chlorhexidine concentration and concluded that its routine use could not be recommended [
+5
+].
+Safety and net-benefit concerns have compounded this uncertainty. Reappraisal meta-analyses have reported a non-significant but consistently elevated mortality signal with chlorhexidine in non-cardiac-surgery patients (relative risk 1.13, 95% CI 0.99–1.29) [
+3
+], a network meta-analysis reported an excess mortality odds ratio of 1.25 (95% CI 1.05–1.50) versus control [
+6
+], and a large observational cohort identified increased hospital mortality in non-cardiac-surgery patients exposed to chlorhexidine [
+7
+]. Proposed mechanisms include oral mucosal disruption with subsequent bloodstream translocation of multidrug-resistant organisms [
+8
+]. The multicenter stepped-wedge CHORAL trial subsequently de-adopted chlorhexidine in six Canadian ICUs and replaced it with a standardized oral-care bundle; the de-adoption strategy did not reduce ICU mortality or time to infection-related ventilator-associated complications but was not associated with harm either [
+9
+]. Notably, CHORAL also reported worse oral-health scores among patients who continued to receive chlorhexidine; our finding of no BOAS advantage with chlorhexidine is directionally consistent with the absence of any oral-health benefit. These signals have motivated several professional bodies to reconsider routine chlorhexidine recommendations and have renewed interest in whether the mechanical and nursing components of an oral-care bundle — rather than chlorhexidine — deliver the observed protective effect [
+10
+].
+Against this evolving background, we hypothesized that in mechanically ventilated adults receiving a standardized oral-care bundle, adding 0.12% chlorhexidine would provide no clinically significant incremental benefit over an identical bundle without chlorhexidine. The objectives of this study were (i) to compare the two strategies in routine ICU practice by estimating their relative effectiveness in preventing VAP on the incidence-density scale, (ii) to quantify the downstream effects on duration of ventilation and ICU resource utilization, (iii) to characterize tolerability and adverse oral events using bedside assessments, and (iv) to explore whether any effects varied by baseline severity or admission diagnosis.
+Methods
+Study design and setting
+We conducted a prospective, pragmatic, cluster-randomized crossover (AB/BA) trial in six adult medical ICUs of the Institute of Medical Sciences and SUM Hospital, a tertiary-care academic center in Bhubaneswar, Odisha, India. The unit of randomization was the ICU. A computer-generated allocation sequence assigned three ICUs to Sequence AB (bundle without chlorhexidine in Period 1, bundle with chlorhexidine in Period 2) and three to Sequence BA (bundle with chlorhexidine in Period 1, bundle without chlorhexidine in Period 2). Each treatment period lasted approximately 9 months. A 1-month wash-in and re-training interval separated the two 9-month treatment periods. During this interval, nursing staff received protocol re-training, bundle audits were intensified, and Period-2 supplies were rolled out. No study data were collected during the wash-in interval, and no patients from this interval were included in the analytic cohort. The study is reported in accordance with the CONSORT 2010 statement and relevant extensions for cluster-randomized and crossover trials [
+11
+,
+12
+]. A schematic of the design is shown in Fig.
+1
+. The study was reviewed and approved by the Institutional Ethics Committee of IMS and SUM Hospital (reference IEC/IMS.SH/SOA/2023/595, dated 27 September 2023).
+Participants
+Consecutive adults aged 18 years or older who required invasive mechanical ventilation for 48 h or longer during either Period 1 or Period 2 in any participating ICU were eligible. Exclusion criteria were known chlorhexidine hypersensitivity; participation in another interventional oral-care trial; severe oral trauma or recent oral surgery; pregnancy; expected survival of less than 48 h; pre-existing tracheostomy at screening; edentulous state; and clinically established pulmonary infection at ICU admission. Written informed consent was obtained from the legally authorized representative of each eligible patient, with reaffirmation from the patient if cognitive recovery permitted during follow-up.
+Interventions
+Bundle A (No CHX) consisted of twice-daily oral care comprising mechanical tooth-brushing, oral and lip moisturization, oropharyngeal suctioning, and removal of pooled subglottic secretions. Bundle B (CHX) consisted of the identical bundle plus application of 0.12% chlorhexidine oral rinse twice daily after tooth-brushing. All ICUs concurrently followed standard VAP-prevention care during both periods, including head-of-bed elevation to 30–45°, daily sedation assessment with spontaneous awakening trials, stress-ulcer prophylaxis as clinically indicated, thromboprophylaxis, and subglottic secretion suctioning where endotracheal tubes supporting subglottic suctioning were in use.
+Bundle training and audit
+All oral-care bundle components, including mechanical tooth-brushing, were delivered by the bedside ICU nurses twice daily, and the mechanical components were identical in both arms. Nursing staff received standardized training delivered as structured one-hour sessions covering all bundle concepts at the start of each period and again during the 1-month wash-in. Bundle delivery was audited weekly by unit-level supervisors using a structured checklist covering the component elements of each bundle (tooth-brushing, moisturization, suctioning, secretion removal, and — in Period 2 for the CHX arm — chlorhexidine application); formal quantitative compliance rates were not recorded; unit-level re-training was triggered whenever audit-based concerns arose.
+Outcomes and definitions
+The primary outcome was ventilator-associated pneumonia, ascertained by the treating team using the Clinical Pulmonary Infection Score (CPIS); a CPIS greater than 6 defined VAP. VAP was analyzed on the incidence-density scale, with time at risk beginning at intubation and ending at first VAP, extubation, death, or day 28, whichever occurred first, and with ventilator-days as the denominator. We acknowledge that the United States Centers for Disease Control and Prevention / National Healthcare Safety Network has moved toward the Ventilator-Associated Event (VAE) algorithm for epidemiological surveillance; CPIS was selected here to reflect how VAP is typically diagnosed and managed in our practice environment. Secondary outcomes were 28-day all-cause mortality; ICU length of stay; duration of mechanical ventilation; ventilator-free days to day 28 (VFD-28; deaths assigned zero VFDs); oral-health status assessed by the Beck Oral Assessment Scale (BOAS; range 5–20, higher scores indicating worse oral health); and procedural pain during oral care assessed by the Critical-Care Pain Observation Tool (CPOT; range 0–8).
+Data capture and analytic unit
+Demographic data (age, sex), baseline illness severity (APACHE II and SOFA scores), admission diagnostic category, and documented comorbidities were abstracted from the electronic medical record. BOAS and CPOT were recorded once daily by trained assessors during scheduled audits. Repeated bedside BOAS and CPOT measures were reduced to one patient-level summary value per patient, calculated as the within-patient median across all assessments within the first week of ventilation or up to extubation, whichever came first. This patient-level summary was the single unit of analysis for all BOAS and CPOT between-group comparisons (totals and subcomponents); individual care-episode assessments were not compared directly. Documentation of chronic comorbidities was substantially incomplete in the analytic dataset; to avoid introducing bias through imputation of a large proportion of missing values, comorbidities were not included as covariates in the adjusted models, and baseline severity (APACHE II, SOFA) — which integrates acute physiological derangement with chronic-health status — was used for severity adjustment instead. This missingness is revisited in the Discussion.
+Sample size and precision
+No formal a-priori sample-size calculation was performed. Enrolment was pragmatic and time-bounded over two consecutive 9-month treatment periods, and we therefore report precision rather than power. With 10,024 ventilator-days (5,918 without and 4,106 with chlorhexidine) and 177 VAP events (100 vs. 77), the resulting two-sided 95% confidence interval for the adjusted incidence rate ratio (0.84–1.38) allowed us to exclude large relative effects (both large reductions and large increases in VAP with chlorhexidine) but was underpowered to exclude small differences. The asymmetry in ventilator-day exposure between the two periods may have reflected differential ICU throughput and case-mix between the two calendar windows.
+Statistical analysis
+General principles
+All analyses used a two-sided α of 0.05, 95% confidence intervals, cluster-robust (sandwich) standard errors with the ICU as the clustering unit, and pre-specified covariate adjustment. Because only six clusters contributed to the analysis, we applied a small-sample correction to generalized estimating equation (GEE) standard errors (Mancl–DeRouen type) to reduce Type I error inflation. Analyses used patient-level data with exposure time appropriately accounted for. No imputation was performed for missing comorbidities owing to very high missingness. Effect sizes are reported with measures of uncertainty (incidence rate ratio [IRR], odds ratio [OR], mean differences, and ratio measures) rather than as dichotomous significance tests alone.
+Primary analysis: VAP incidence density
+Group-specific VAP incidence densities per 1,000 ventilator-days were calculated with exact Poisson 95% confidence intervals. The primary between-group effect estimate was derived from a population-averaged Poisson generalized estimating equation with a log link and log(ventilator-days) as an offset, with ICU-level clustering and a Mancl–DeRouen small-sample correction. The model included treatment arm (CHX vs. No CHX), treatment period (Period 1 vs. Period 2), randomized sequence (AB vs. BA), age, sex, APACHE II, and SOFA as fixed-effect covariates. Inclusion of period and sequence in the primary model is recommended for AB/BA cluster-crossover designs to account for temporal trends and cluster-level allocation.
+Mortality
+Twenty-eight-day all-cause mortality was analyzed using a cluster-robust logistic GEE with the same covariate set and is reported as an adjusted odds ratio with 95% confidence interval.
+Length of stay and duration outcomes
+ICU length of stay and duration of mechanical ventilation were right-skewed and were analyzed using two complementary models: (i) log-normal regression and (ii) gamma regression with a log link, each with the same covariate set as the primary model. Effects are expressed both as absolute mean differences (in days, derived from marginal predictions) and on the ratio scale (geometric mean ratio for log-normal; gamma log-ratio). VFD-28 was analyzed with a linear model using cluster-robust standard errors and the same covariates, with deaths assigned zero ventilator-free days by definition.
+Oral health and pain assessments
+Patient-level BOAS and CPOT summary scores (within-patient medians across repeated assessments, as defined above) were compared between groups using Wilcoxon rank-sum tests. BOAS and CPOT subcomponents were compared with multiple-testing control using the Benjamini–Hochberg false-discovery-rate procedure across the five BOAS and four CPOT subcomponents, respectively.
+Subgroups and effect modification
+Prespecified exploratory heterogeneity by baseline severity was assessed by adding a treatment × APACHE II tertile interaction term to the adjusted Poisson GEE (cut-points derived from the whole-cohort APACHE II distribution). Tertile-specific incidence rates and crude incidence rate ratios are reported. These analyses were pre-specified as hypothesis-generating and are interpreted accordingly.
+Sensitivity analyses
+Predefined sensitivity analyses included (i) a negative binomial GEE for VAP incidence to address possible over-dispersion; (ii) restriction to patients ventilated for 72 h or longer, applying a stricter at-risk window than the 48-hour inclusion threshold; (iii) leave-one-ICU-out analyses to assess the influence of any single cluster; and (iv) addition of a treatment × period interaction term to the primary model to test for differential effect over time.
+Rationale for analytic choices.
+Poisson and negative-binomial models with an offset appropriately quantify event counts accrued over unequal exposure time while accounting for within-ICU correlation and correspond directly to the infection-prevention question defined in ventilator-day denominators. A GEE for mortality yields marginal (population-average) effects that are robust to misspecification of the working correlation. Log-normal and gamma models address right-skew in length-of-stay and ventilation-duration outcomes and allow both absolute and multiplicative effects to be reported. False-discovery-rate control limits false-positive findings across multiple BOAS and CPOT subcomponents.
+Results
+Participants and exposure
+Across the six ICUs over the two 9-month treatment periods, 1,035 adults receiving invasive mechanical ventilation for 48 h or longer were included in the analysis: 637 received the oral-care bundle without chlorhexidine (No CHX) and 398 received the same bundle with 0.12% chlorhexidine twice daily (CHX). No patients from the 1-month wash-in and re-training interval were enrolled or analyzed. The cumulative exposure amounted to 10,024 ventilator-days, of which 5,918 (59.0%) accrued in the No CHX group and 4,106 (41.0%) in the CHX group. The asymmetric ventilator-day exposure between the two intervention arms, despite equal numbers of ICUs and nominally equal period lengths, may have reflected differences in ICU throughput and case-mix between the two calendar windows. Follow-up was complete to ICU discharge, death, or day 28 for all included patients; no patients were lost to follow-up for the primary outcome.
+Baseline characteristics
+The two groups were comparable at baseline (Table
+1
+). Mean age was 55.9 ± 16.6 years in the No CHX group and 55.1 ± 16.5 years in the CHX group (
+p
+= 0.35); 66.1% and 64.8% were male, respectively (
+p
+= 0.73). Baseline severity of illness was similar, with APACHE II scores of 19.7 ± 8.8 versus 19.5 ± 8.8 (
+p
+= 0.52) and SOFA scores of 13.4 ± 4.5 versus 13.4 ± 4.6 (
+p
+= 0.66). The distribution of admission diagnoses did not differ significantly between groups (
+p
+= 0.58); central-nervous-system and respiratory-system diagnoses together accounted for approximately two-thirds of admissions in each arm. Documentation of chronic comorbidities was incomplete in the analytic dataset, and these variables were not used for adjustment; baseline severity scores (APACHE II, SOFA), which integrate acute physiological derangement with chronic-health status, were retained for adjustment instead.
+Table 1. Baseline characteristics and ventilator-day exposure by treatment group
+Variable
+No CHX (n = 637)
+CHX (n = 398)
+p-value
+Age, years, mean ± SD
+55.9 ± 16.6
+55.1 ± 16.5
+0.35
+Male sex, n (%)
+421 (66.1)
+258 (64.8)
+0.73
+APACHE II score, mean ± SD
+19.7 ± 8.8
+19.5 ± 8.8
+0.52
+SOFA score, mean ± SD
+13.4 ± 4.5
+13.4 ± 4.6
+0.66
+Admission diagnosis, n (%)
+0.58
+Central nervous system
+257 (40.4)
+152 (38.2)
+Respiratory system
+167 (26.2)
+102 (25.6)
+Renal
+88 (13.8)
+66 (16.6)
+Cardiovascular
+64 (10.0)
+38 (9.5)
+Gastrointestinal
+42 (6.6)
+33 (8.3)
+Other
+18 (2.8)
+7 (1.8)
+Ventilator-days, total
+5,918
+4,106
+—
+Between-group comparisons used Wilcoxon rank-sum tests for continuous variables and the chi-square test for categorical variables. APACHE II, Acute Physiology and Chronic Health Evaluation II; CHX, chlorhexidine; ICU, intensive care unit; SOFA, Sequential Organ Failure Assessment
+Primary outcome: incidence of ventilator-associated pneumonia
+A total of 177 first VAP events were recorded: 100 in the No CHX group and 77 in the CHX group. The corresponding incidence densities were 16.90 per 1,000 ventilator-days (95% CI 13.69–20.28) without chlorhexidine and 18.75 per 1,000 ventilator-days (95% CI 14.61–23.14) with chlorhexidine. The crude incidence rate ratio for chlorhexidine versus no chlorhexidine was 1.11 (95% CI 0.83–1.50;
+p
+= 0.48) (Table
+2
+). In the prespecified population-averaged Poisson GEE including treatment, period, sequence, age, sex, APACHE II, and SOFA, with ICU-level clustering and small-sample correction, the adjusted incidence rate ratio was 1.08 (95% CI 0.84–1.38;
+p
+= 0.56). Over-dispersion was modest (dispersion parameter ≈ 0.74), and a negative binomial GEE yielded concordant inferences. Adding chlorhexidine to the oral-care bundle did not reduce VAP incidence density on either the crude or the adjusted rate scale.
+Table 2. Primary and secondary outcomes by treatment group
+Outcome
+No CHX (n = 637)
+CHX (n = 398)
+Effect estimate (95% CI); p
+VAP events, n
+100
+77
+-
+VAP rate per 1,000 ventilator-days (95% CI)
+16.90 (13.69–20.28)
+18.75 (14.61–23.14)
+Crude IRR 1.11 (0.83–1.50); p = 0.48
+VAP — adjusted Poisson GEE*
+-
+-
+Adj. IRR 1.08 (0.84–1.38); p = 0.56
+28-day all-cause mortality, n (%)
+183 (28.7)
+105 (26.4)
+Adj. OR 0.87 (0.65–1.15); p = 0.33
+Duration of mechanical ventilation, days, mean ± SD
+9.3 ± 4.8
+10.3 ± 5.1
+Adj. Δ + 0.78 (− 0.05 to + 1.61); p = 0.065
+ICU length of stay, days, mean ± SD
+10.7 ± 5.2
+11.6 ± 5.3
+Adj. Δ + 0.89 (+ 0.19 to + 1.58); p = 0.013
+Ventilator-free days to day 28, mean
+-
+-
+Δ − 0.58 (− 1.55 to + 0.39); p = 0.24
+BOAS total — patient-level summary, mean ± SD†
+8.19 ± 1.82
+8.32 ± 1.84
+Wilcoxon p > 0.05; all subcomponents pₒ₀ > 0.80
+CPOT total — patient-level summary, median [IQR]†
+2 [1–2]
+2 [1–2]
+Wilcoxon p = 0.83
+*Adjusted for treatment, period, sequence, age, sex, APACHE II, and SOFA with ICU-level clustering and a Mancl–DeRouen small-sample correction. †BOAS total and CPOT total are reported at the patient-level unit of analysis: repeated bedside measures during the first week of ventilation (or up to extubation, whichever came first) were reduced to one within-patient median per patient before between-group comparison. BOAS, Beck Oral Assessment Scale; CHX, chlorhexidine; CI, confidence interval; CPOT, Critical-Care Pain Observation Tool; GEE, generalized estimating equation; ICU, intensive care unit; IQR, interquartile range; IRR, incidence rate ratio; OR, odds ratio; VAP, ventilator-associated pneumonia; p_BH, Benjamini–Hochberg adjusted p-value
+Secondary clinical outcomes
+Twenty-eight-day all-cause mortality was 28.7% (183/637) in the No CHX group and 26.4% (105/398) in the CHX group. In the cluster-robust logistic GEE, the adjusted odds ratio for chlorhexidine versus no chlorhexidine was 0.87 (95% CI 0.65–1.15;
+p
+= 0.33), indicating no statistically significant effect of chlorhexidine on mortality. Ventilator-free days to day 28 did not differ significantly between groups (mean difference CHX minus No CHX, − 0.58 days; 95% CI − 1.55 to + 0.39;
+p
+= 0.24).
+ICU length of stay was, on average, 10.7 ± 5.2 days in the No CHX group and 11.6 ± 5.3 days in the CHX group. In the adjusted analysis this corresponded to an increase of + 0.89 days in the chlorhexidine arm (95% CI + 0.19 to + 1.58;
+p
+= 0.013). The finding was consistent across distribution-appropriate models, with a log-normal geometric-mean ratio of 1.08 (95% CI 1.02–1.14;
+p
+= 0.005) and a gamma log-link ratio of 1.08 (95% CI 1.02–1.15;
+p
+= 0.012). The duration of mechanical ventilation was numerically longer in the chlorhexidine arm (10.3 ± 5.1 days vs. 9.3 ± 4.8 days; adjusted mean difference + 0.78 days, 95% CI − 0.05 to + 1.61;
+p
+= 0.065) but did not reach statistical significance (Table
+2
+).
+Oral health and procedural pain
+Patient-level summary BOAS scores (within-patient medians across repeated assessments) were similar between groups (No CHX 8.19 ± 1.82; CHX 8.32 ± 1.84; Wilcoxon
+p
+> 0.05 on patient-level summaries), and no BOAS subcomponent differed significantly after Benjamini–Hochberg adjustment (all p_BH > 0.80). Patient-level summary CPOT scores were similar between groups (median 2 [IQR 1–2] in both arms; Wilcoxon
+p
+= 0.83), and no CPOT subcomponent differed after Benjamini–Hochberg adjustment (all p_BH > 0.98). Chlorhexidine therefore did not demonstrably improve patient-level oral health or alter procedural pain during oral care (Table
+2
+).
+Subgroups and effect modification
+Prespecified exploratory stratification by APACHE II tertile showed numerically heterogeneous effects (Table
+3
+; Fig. 3). Crude tertile-specific incidence rate ratios were 1.56 in the low-severity tertile (21.2 vs. 13.6 per 1,000 ventilator-days with vs. without chlorhexidine), 0.91 in the mid tertile (19.0 vs. 20.9 per 1,000), and 0.97 in the high-severity tertile (15.5 vs. 16.0 per 1,000). A treatment-by-APACHE II-tertile interaction term added to the adjusted Poisson GEE had an interaction p-value of 0.023. These analyses were pre-specified as hypothesis-generating; given the modest stratum-specific event counts, multiple comparisons, and the absence of a single stratum showing benefit, they do not support a practice change and should not drive clinical decisions in individual patients.
+Table 3. VAP incidence stratified by APACHE II tertile
+APACHE II tertile
+No CHX: events/vent-days (rate per 1,000)
+CHX: events/vent-days (rate per 1,000)
+Crude tertile-specific IRR (CHX ÷ No CHX)
+Low
+27 / 1,986 (13.6)
+30 / 1,418 (21.2)
+1.56
+Mid
+43 / 2,054 (20.9)
+29 / 1,526 (19.0)
+0.91
+High
+30 / 1,878 (16.0)
+18 / 1,162 (15.5)
+0.97
+Tertile cut-points were derived from the whole-cohort APACHE II distribution. Estimates are crude and presented as hypothesis-generating. CHX, chlorhexidine; IRR, incidence rate ratio; VAP, ventilator-associated pneumonia
+Sensitivity and robustness
+The conclusions of the primary analysis were stable across sensitivity analyses. A negative binomial GEE gave an adjusted IRR of 1.08 (95% CI 0.84–1.38), matching the primary model. Restriction to patients ventilated for 72 h or longer — a stricter at-risk window than the 48-hour inclusion threshold — did not materially change the estimate. Leave-one-ICU-out analyses showed that no single cluster was responsible for the overall finding, and a treatment × period interaction term added to the primary model was not statistically significant.
+Discussion
+Principal findings
+In this prospective, pragmatic, cluster-randomized crossover trial of more than 1,000 mechanically ventilated adults managed in six medical ICUs of a single tertiary-care hospital, adding 0.12% chlorhexidine to a standardized multicomponent oral-care bundle did not reduce the incidence density of ventilator-associated pneumonia (adjusted IRR 1.08, 95% CI 0.84–1.38) or 28-day all-cause mortality (adjusted OR 0.87, 95% CI 0.65–1.15). ICU length of stay was modestly but consistently longer in the chlorhexidine arm (adjusted mean difference + 0.89 days, 95% CI + 0.19 to + 1.58;
+p
+= 0.013), with a concordant non-significant numerical increase in the duration of mechanical ventilation. Patient-level summary Beck Oral Assessment Scale and Critical-Care Pain Observation Tool scores did not differ between groups.
+Relation to existing evidence
+Our findings are broadly consistent with the current state of the evidence, which has progressively moved away from uncritical endorsement of routine chlorhexidine. The Cochrane systematic review reported that chlorhexidine probably reduces VAP but does not affect mortality, duration of ventilation, or ICU length of stay [
+4
+]. A 2024 systematic review and network meta-analysis of randomized trials found no reduction in VAP, mortality, ventilation duration, or ICU length of stay at any chlorhexidine concentration and explicitly did not recommend routine use [
+5
+]. Our null incidence-density estimate for chlorhexidine in a non-cardiac-surgery ICU population aligns with this synthesis. The multicenter stepped-wedge CHORAL trial, in which six Canadian academic ICUs de-adopted chlorhexidine and adopted an oral-care bundle, likewise found no reduction in ICU mortality, time to infection-related ventilator-associated complications, or time to extubation with the chlorhexidine-free approach, but also no increase in harm [
+9
+]. Our data differ in one respect: we observed a small increase in ICU length of stay associated with chlorhexidine, in the direction that reappraisal meta-analyses have flagged as a cautionary signal in non-cardiac-surgery populations [
+3
+,
+6
+,
+7
+]. The most robust benefit of chlorhexidine continues to be reported in cardiac-surgery populations, whose shorter ICU stay, lower baseline severity, and different pathogen epidemiology distinguish them from the mixed medical population studied here [
+3
+]. This cardiac-surgery signal should nonetheless be interpreted with caution, as it rests on relatively few trials, some at high risk of bias, several with short ventilation durations, and several that counted post-extubation respiratory infections alongside true ventilator-associated pneumonia.
+Interpretation of the length-of-stay signal
+An adjusted increase of approximately one day of ICU stay associated with chlorhexidine is small in absolute terms but was stable across distribution-appropriate models and sensitivity analyses and is directionally consistent with cautionary signals in prior reappraisals [
+3
+,
+7
+]. Possible explanations include mucosal irritation or low-grade oral mucositis [
+8
+], micro-aspiration of chlorhexidine rinse producing direct chemical lung injury, altered oropharyngeal microbial ecology, or residual confounding by period or unmeasured patient factors; with the present data we cannot adjudicate among these. We therefore report the finding as an observed signal in this cohort rather than as a mechanistic claim.
+Subgroup heterogeneity
+The prespecified APACHE II tertile analysis was exploratory and hypothesis-generating only. The tertile-specific estimates should not drive clinical decisions in individual patients or support a stratified policy shift from this single-center, six-cluster trial. Any replication in independent cohorts with prespecified statistical analysis plans would be required before such signals can be considered actionable. The lower VAP incidence density in the highest-severity tertile than in the mid tertile is most plausibly an artefact of the incidence-density metric in a high-mortality stratum: the sickest patients died or were extubated earlier, truncating their time at risk and ventilator-day denominators, and severe baseline pulmonary pathology reduces the specificity of CPIS-based ascertainment in this group. This pattern therefore reinforces, rather than undermines, the hypothesis-generating status of the tertile analysis.
+Strengths and limitations
+Strengths of this study include a randomized allocation of clusters to sequence with an AB/BA crossover that allows each ICU to serve as its own control, a prespecified analysis plan with appropriate handling of clustering, unequal exposure, and right-skewed secondary outcomes, inclusion of period and sequence in the primary effect estimate, complete follow-up to ICU discharge, death, or day 28, and concurrent bedside assessment of oral health and procedural pain reduced to a patient-level unit of analysis.
+Several limitations temper the interpretation. First, the study was conducted at a single tertiary-care center, and although six ICUs contributed, all operated within a shared institutional culture and staffing model; generalizability to other settings is uncertain. Second, with only six clusters, GEE-based inference is vulnerable to small-sample anti-conservative bias; we applied a small-sample correction, but residual uncertainty remains. Third, VAP was ascertained using the Clinical Pulmonary Infection Score rather than the CDC/NHSN Ventilator-Associated Event algorithm, which may misclassify a proportion of events. Fourth, documentation of chronic comorbidities was incomplete, and these variables were therefore not used for adjustment; although APACHE II and SOFA partially capture chronic health, residual confounding from unmeasured comorbidity cannot be fully excluded. Fifth, no formal a-priori sample-size calculation was performed, and the study was not powered to exclude small between-group differences. Sixth, ventilator-day exposure was asymmetric between the two arms (5,918 vs. 4,106 ventilator-days); we examined this through period and sequence adjustment in the primary model and found no evidence that it drove the estimate; however, period-stratified case-mix data were not available to characterize the source of this asymmetry directly, so residual confounding by unmeasured period-level factors cannot be fully excluded. Seventh, blinding of clinical staff to treatment period was not feasible and a performance-bias contribution cannot be fully excluded; relatedly, although bundle delivery was audited weekly, formal quantitative compliance rates were not recorded, so differential adherence between arms or periods cannot be excluded, and equally rigorous mechanical tooth-brushing in both arms may itself have attenuated any incremental effect of chlorhexidine. Eighth, no patient enrolment or outcome data collection occurred during the 1-month wash-in interval; accordingly, the analytic cohort was restricted to Period 1 and Period 2 only. Finally, the analysis focused on the incidence-density scale that is most directly policy-relevant for an infection-prevention question defined in ventilator-day denominators; we did not undertake complementary time-to-event analyses, which would have required a prespecified competing-risk framework to account for extubation and death as competing events. For the same reason, the modestly longer ICU length of stay in the chlorhexidine arm may partly reflect its numerically higher survival, since survivors necessarily accrue more ICU-days; we did not compute ICU-free days alive or a competing-risk (e.g. Fine–Gray) model to disentangle this, and the length-of-stay signal should be interpreted with this caveat.
+Clinical and research implications
+Our findings, taken together with the 2024 network meta-analysis [
+5
+] and the CHORAL trial [
+9
+], are consistent with a broader pattern of limited incremental benefit from routine chlorhexidine when a standardized mechanical oral-care bundle is delivered, at least in non-cardiac-surgery ICU populations. Research priorities include adequately powered multicenter trials in low- and middle-income ICUs, where case-mix and antibiotic-resistance patterns differ materially from those in the trials that have shaped current evidence, and prospective evaluation of whether the exploratory subgroup signals observed here replicate independently.
+Conclusion
+In this single-center cluster-randomized crossover trial, 0.12% chlorhexidine added twice daily to a standardized oral-care bundle did not reduce VAP incidence density and did not reduce 28-day all-cause mortality, and ICU length of stay was modestly longer in the chlorhexidine arm. These findings do not demonstrate a clear incremental benefit of chlorhexidine over the bundle alone in this mixed medical ICU setting.
+Fig. 1
+Cluster-randomized crossover (AB/BA) design. Six medical ICUs were randomized 1:1 to Sequence AB (Period 1 without chlorhexidine, Period 2 with chlorhexidine) or Sequence BA (the reverse sequence). A 1-month wash-in and re-training interval separated the two 9-month treatment periods; no patient data were collected during this interval. CHX, chlorhexidine; ICU, intensive care unit
+Fig. 2
+Forest plot of VAP incidence rate ratios (chlorhexidine versus no chlorhexidine) stratified by APACHE II tertile, with the adjusted overall estimate shown for reference. Tertile-specific IRRs are crude and are presented with approximate log-scale 95% confidence intervals; the overall estimate is the adjusted Poisson GEE IRR (see main text). IRR, incidence rate ratio

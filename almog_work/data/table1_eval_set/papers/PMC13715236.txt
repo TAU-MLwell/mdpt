@@ -1,0 +1,415 @@
+Introduction
+Breast cancer represents the most common malignancy among women worldwide, accounting for approximately 2.3 million new cases annually [
+1
+]. The etiology of breast cancer involves a complex interplay between genetics, hormones, and environmental factors, with obesity (Obesity) emerging as a significant modifiable risk factor [
+2
+,
+3
+]. Epidemiological evidence consistently indicates that overweight and obesity are associated with an increased risk of postmenopausal breast cancer, with a hazard ratio ranging from 1.13 to 1.58, depending on the degree of obesity [
+4
+,
+5
+].
+Body mass index (BMI) has traditionally been the primary anthropometric measure for assessing obesity in clinical and research settings. However, BMI has several limitations: it cannot distinguish between fat mass and lean body mass, fails to account for body fat distribution, and may misclassify individuals with normal weight obesity or metabolically healthy obesity [
+6
+,
+7
+]. Increasing evidence suggests that central obesity, particularly the accumulation of visceral fat, may be more strongly associated with metabolic dysfunction and cancer risk than overall obesity [
+8
+,
+9
+].
+To address these limitations, several new obesity indices have been developed to better describe body composition and fat distribution. The waist-to-height ratio (WHtR) provides a simple, height-independent measure for assessing central obesity [
+10
+]. Body Shape Index (ABSI) was proposed by Krakauer and Krakauer, combining waist circumference, Body Mass Index (BMI), and body height to assess body shape independent of Body Mass Index (BMI) [
+11
+,
+12
+]. The relative fat mass (RFM) uses height and waist circumference to estimate body fat percentage [
+13
+]. The conicity index (CI) assesses the similarity of body shape to a cone, reflecting the accumulation of abdominal fat [
+14
+]. The reciprocal ponderal index (RPI) represents the inverse of BMI multiplied by height [
+15
+].
+Previous studies have compared the predictive ability of these indicators for various health outcomes, including cardiovascular and cerebrovascular diseases, diabetes mellitus, and mortality [
+16
+–
+18
+]. However, limited studies have systematically evaluated their comparative performance in predicting breast cancer risk. Furthermore, the relationship between these obesity indices and all-cause mortality in women with breast cancer risk remains inadequately described.
+Using data from the National Health and Nutrition Examination Survey (NHANES), which is a nationally representative sample of the U.S. population, this study aims to: (1) examine the independent associations of five obesity indices (RFM, WHtR, ABSI, RPI, and CI) with breast cancer incidence; (2) assess their associations with all-cause mortality in breast cancer; (3) compare their predictive performance using receiver operating characteristic (ROC) curve analysis; and (4) explore the relationship between breast cancer and different indexes by quantitative response relationship.
+Methods
+Study population
+This study utilized data from the 2005 to 2016 cycles of the National Health and Nutrition Examination Survey (NHANES). The National Health and Nutrition Examination Survey (NHANES) employs a complex, multi-stage probability sampling design to obtain nationally representative data on the health and nutritional status of the non-institutionalized civilian population in the United States. Detailed information on the National Health and Nutrition Examination Survey (NHANES) methodology is available elsewhere [
+19
+]. All raw data can be downloaded for free from the official website.
+We included female participants aged 20 to 85 years with complete anthropometric data (body height, body weight, waist circumference) and follow-up information. Participants with missing key covariate data were excluded. Patients with a history of other cancers were excluded. The final analytical sample consisted of 12,829 women. Participants ‘obesity indices were measured by professionals and patients’ disease status was self-reported. Figure
+1
+presents the participant inclusion process.
+Fig. 1
+Participant inclusion process
+Assessment of adiposity indices
+Six adiposity indices were calculated using standardized formulas:
+Relative Fat Mass (RFM) = 76 - (20 × height/waist circumference)
+Waist-to-Height Ratio (WHtR) = waist circumference (cm) / height (cm)
+A Body Shape Index (ABSI) = waist circumference (m) / (BMI^(2/3) × height^(1/2) (m^(1/2)))
+Reciprocal Ponderal Index (RPI) = height (cm) / weight^(1/3) (kg^(1/3))
+Conicity Index (CI) = waist circumference (m) / (0.109 × √(weight (kg) / height (m)))
+Outcome assessment
+Breast cancer incidence was determined based on self-reported physician diagnosis during the NHANES interview. All-cause mortality was ascertained through probabilistic linkage with the National Death Index (NDI) through December 31, 2019. Follow-up time was calculated as the interval from the examination date to the date of death, loss to follow-up, or the end of the follow-up period.
+Covariates
+The following covariates were included in multivariable models: age (continuous), race/ethnicity (Non-Hispanic White, Non-Hispanic Black, Mexican American, Other), education level (less than college, college or above), hypertension (yes/no), coronary heart disease (yes/no), diabetes (yes/no), smoking status (current/past/never), and alcohol consumption (yes/no).
+Statistical Analysis
+All analyses utilized the complex sampling design of the National Health and Nutrition Examination Survey (NHANES), and appropriate sampling weights, stratification, and primary sampling units (PSU) were applied in accordance with the recommendations of the National Center for Health Statistics [
+20
+]. Baseline characteristics are summarized as mean and standard deviation for continuous variables, and frequency and percentage for categorical variables. Intergroup comparisons were performed using t-tests for continuous variables and chi-square tests for categorical variables.
+Logistic regression models were used to assess the association between obesity indices and outcome measures, calculating odds ratios and their 95% confidence intervals (CIs). To facilitate direct comparison of effect sizes, all obesity indices were standardized (Z-scores). We constructed a multivariate model, with the multivariate model adjusting for confounding factors such as age, race/ethnicity, public health (education/education), hypertension, coronary heart disease, diabetes mellitus, cigarette smoking, and drinking.
+The relationship between different indicators and all-cause mortality in breast cancer was investigated using Cox proportional hazards regression. Receiver operating characteristic (ROC) curves were constructed to evaluate the discriminative performance of each obesity index, and the area under the curve (AUC) was compared. Kaplan-Meier survival curves were generated to visualize the survival probabilities across tertiles of each obesity index, with differences assessed using the log-rank test. Dose-response relationship shows the relationship between different indicators and breast cancer. Sensitivity analysis is used to test the stability of results.
+All statistical analyses were performed using R 4.4.3. Two-sided p-values < 0.05 were considered statistically significant.
+Results
+Baseline characteristics
+Table
+1
+presents the baseline characteristics of the study population stratified by breast cancer status. Among the 12,829 women included in the analysis, 367 (2.86%) developed breast cancer during the follow-up period, and 1,132 (8.82%) died. Compared to women without breast cancer, those who developed breast cancer were significantly older (56.7 years vs. 48.5 years,
+p
+< 0.001) and had higher ABSI (8.27 vs. 8.09,
+p
+< 0.001), CI (13.29 vs. 13.00,
+p
+< 0.001), RFM (43.04 vs. 42.02,
+p
+< 0.001), and WHtR (0.62 vs. 0.61,
+p
+< 0.01). All P values are weighted accordingly.
+Table 1. Baseline characteristics by breast cancer status
+Characteristic
+Non-Breast Cancer (n = 12,462)
+Breast Cancer (n = 367)
+P-value
+Age, years
+48.45 ± 17.25
+56.69 ± 12.73
+< 0.001
+Height, cm
+160.56 ± 7.19
+159.35 ± 6.94
+0.002
+Weight, kg
+76.22 ± 20.62
+75.03 ± 18.59
+0.274
+Waist circumference, cm
+97.16 ± 16.65
+98.89 ± 15.07
+0.049
+RFM
+42.02 ± 5.76
+43.04 ± 5.15
+< 0.001
+BMI, kg/m²
+29.51 ± 7.46
+29.51 ± 6.90
+0.999
+WHtR
+0.61 ± 0.10
+0.62 ± 0.10
+0.005
+ABSI
+8.09 ± 0.50
+8.27 ± 0.52
+< 0.001
+RPI
+18.42 ± 4.72
+18.56 ± 4.43
+0.572
+CI
+13.00 ± 0.92
+13.29 ± 0.88
+< 0.001
+Race, n (%)
+< 0.001
+Non-Hispanic White
+5,082 (40.8%)
+209 (56.9%)
+Non-Hispanic Black
+2,763 (22.2%)
+66 (18.0%)
+Mexican American
+2,079 (16.7%)
+39 (10.6%)
+Other
+2,538 (20.4%)
+53 (14.4%)
+Education, n (%)
+0.844
+Less than college
+5,787 (46.4%)
+168 (45.8%)
+College or above
+6,675 (53.6%)
+199 (54.2%)
+Hypertension, n (%)
+< 0.001
+No
+7,428 (59.6%)
+133 (36.2%)
+Yes
+5,034 (40.4%)
+234 (63.8%)
+Diabetes, n (%)
+< 0.001
+No
+9,357 (75.1%)
+221 (60.2%)
+Yes
+3,105 (24.9%)
+146 (39.8%)
+Smoking, n (%)
+0.051
+No
+8,038 (64.5%)
+218 (59.4%)
+Yes
+4,424 (35.5%)
+149 (40.6%)
+Data are presented as mean ± standard deviation or n (%)P-values from t-test for continuous variables and chi-square test for categorical variablesRFM relative fat mass, BMI body mass index, WHtR waist-to-height ratio, ABSI a body shape index, RPI reciprocal ponderal index, CI conicity index
+Significant differences were also observed in racial distribution, with Non-Hispanic White women having higher breast cancer incidence (56.9% vs. 40.8%,
+p
+< 0.001). Women with breast cancer had higher prevalence of hypertension (63.8% vs. 40.4%,
+p
+< 0.001), coronary heart disease (16.3% vs. 8.1%,
+p
+< 0.001), and diabetes (39.8% vs. 24.9%,
+p
+< 0.001).
+The correlation matrix heatmap (Fig.
+2
+) shows that traditional obesity indicators (RFM, BMI, WHtR, RPI) are highly collinear with each other, while ABSI shows weak correlation with the other indicators, suggesting that ABSI may reflect body shape characteristics independent of body weight and body fat. In addition, waist circumference and body weight are strongly correlated with all obesity indicators, and age has the highest correlation with ABSI, indicating that different obesity indicators have unique predictive value and potential independent application prospects in epidemiological studies.
+Fig. 2
+Heatmap of correlation matrix for obesity indices and associated variables
+Adiposity indices and breast cancer odds
+Table
+2
+presents the associations between adiposity indices and breast cancer incidence. After multivariable adjustment for age, race, education, hypertension, coronary heart disease, diabetes, smoking, and alcohol consumption, in the overall population, ABSI (body shape index) was significantly positively associated with breast cancer odds (OR = 1.21, 95% CI: 1.02–1.44,
+P
+= 0.03), while RFM (relative fat mass), WHtR (waist to height ratio), RPI (relative pelvic index), and CI (cone index) were not significantly associated. However, the results differed significantly when stratified by age: in women under 50 years of age, none of the measures showed a significant association with breast cancer odds; However, in women aged 50 years and older, except CI, the other four indicators showed significant association-RFM (OR = 0.84,
+p
+= 0.04,WHtR (OR = 0.81,
+p
+= 0.02,ABSI (OR = 1.20,
+p
+= 0.003), and RPI (OR = 0.71,p < < 0.001), among which RPI had the strongest and most significant association. It should be noted that RFM, WHtR, and RPI were negatively correlated (protective association) in this age group, while ABSI was still positively correlated (odds association), suggesting that different obesity indicators may have different clinical significance in breast cancer odds assessment in middle-aged and elderly women.
+Table 2. Associations between adiposity indices and breast cancer incidence
+Index
+Overall OR (95% CI)
+P-value
+Age < 50 OR (95% CI)
+P-value
+Age ≥ 50 OR (95% CI)
+P-value
+RFM
+0.96 (0.82–1.12)
+0.57
+1.06(0.81–1.39)
+0.67
+0.84(0.71–0.99)
+0.04
+WHtR
+0.93 (0.80–1.08)
+0.32
+1.03(0.80–1.32)
+0.84
+0.81(0.68–0.97)
+0.02
+ABSI
+1.21 (1.02–1.44)
+0.03
+1.00(0.80–1.26)
+0.98
+1.37(1.11–1.70)
+0.003
+RPI
+0.87 (0.74–1.01)
+0.07
+1.03(0.81–1.32)
+0.82
+0.71(0.59–0.85)
+< 0.001
+CI
+1.09 (0.93–1.29)
+0.28
+1.00(0.79–1.27)
+0.99
+1.11(0.90–1.36)
+0.32
+Multivariate models adjusted for age, race/ethnicity, education, hypertension, coronary heart disease, diabetes, smoking, and alcohol consumption. All adiposity indices are standardized (per SD increase)HR hazard ratio, CI confidence interval
+Table
+3
+shows the associations between adiposity indices and all-cause mortality. After adjusting all variables, ABSI (body type index) and CI (cone index) were significantly positively associated with all-cause mortality in the overall population, with ABSI having the strongest association (HR = 1.22, 95%CI: 1.12–1.34, P < < 0.001) and CI (HR = 1.12, 95%CI: 1.03–1.22,
+P
+= 0.01), while RFM, WHtR, and RPI did not reach statistical significance. Stratified analysis by age showed that ABSI and CI were significantly positively associated with the risk of death in the population under 50 years of age (ABSI: HR = 1.36,
+P
+= 0.005; CI: HR = 1.27,
+P
+= 0.02), while no significant association was found for the rest of the parameters. ABSI remained strongly positively correlated (HR = 1.18, 95%CI: 1.08–1.30, P < < 0.001) and CI was marginally significantly positively correlated (HR = 1.09, 95%CI: 1.00-1.18,
+P
+= 0.05) among people aged 50 years and older, while RFM, WHtR and RPI were also not statistically significant in this age group. ABSI was the most stable and strongest predictor of all-cause mortality, with consistent and significant risk predictive value across age groups.
+Table 3. Associations between adiposity indices and all-cause mortality
+Index
+Overall HR (95% CI)
+P-value
+Age < 50 h (95% CI)
+P-value
+Age ≥ 50 h (95% CI)
+P-value
+RFM
+0.93(0.84–1.03)
+0.17
+1.04(0.78–1.39)
+0.80
+0.93(0.85–1.02)
+0.11
+WHtR
+0.97(0.88–1.07)
+0.52
+1.09(0.84–1.41)
+0.52
+0.96(0.88–1.06)
+0.41
+ABSI
+1.22(1.12–1.34)
+< 0.001
+1.36(1.10–1.68)
+0.005
+1.18(1.08–1.30)
+< 0.001
+RPI
+0.91(0.81–1.02)
+0.09
+1.02(0.76–1.36)
+0.91
+0.90(0.80–1.01)
+0.09
+CI
+1.12(1.03–1.22)
+0.01
+1.27(1.04–1.56)
+0.02
+1.09(1.00-1.18)
+0.05
+Multivariate models adjusted for age, race/ethnicity, education, hypertension, coronary heart disease, diabetes, smoking, and alcohol consumption. All adiposity indices are standardized (per SD increase)HR hazard ratio, CI confidence interval
+Comprehensive comparison of all indicators ( Fig.
+3
+), ABSI was the only indicator that was significantly positively correlated with breast cancer (≥ 50 years) and all-cause mortality (all age groups), suggesting that central obesity (especially abdominal fat accumulation) may be an important predictor of women’s health risk, while pelvic related indicators such as RPI were negatively correlated with breast cancer in women ≥ 50 years old, reflecting the differential impact of different fat distribution patterns on disease risk.
+Fig. 3
+Comprehensive comparison between models
+The association of all parameters with all-cause mortality was assessed using Kaplan-Meier survival curves (Fig.
+4
+) after all parameters were grouped into tertiles, and the Log-rank test for all parameters reached the very significant level (
+P
+< 0.001). Survival curves for RFM, BMI, and WHtR showed similar patterns: The survival probabilities of T1, T2 and T3 were similar, but the overall survival probability decreased with the increase of the index, but the differentiation between the groups was not obvious. The curves of ABSI were most clearly differentiated: T3 had the lowest and fastest decline in survival probability, followed by T2 and T1, showing a clear dose-response relationship, i.e., the higher the ABSI, the greater the risk of death, and the difference between groups was significant.
+Fig. 4
+Comparison of K-M survival curves among breast cancer patients
+The RPI showed the opposite trend: T3 had the highest probability of survival and T1 the lowest, suggesting that a higher relative pelvic index may be associated with a lower risk of death, i.e., a wider pelvis/more buttock fat may have a protective effect. The survival curves of the CI showed that T3 had the lowest probability of survival and T2 and T1 were close, suggesting that a high conic index (reflecting overall obesity) was associated with an increased risk of death. Taken together, ABSI showed the strongest dose-response relationship and resolution of survival curves, and was the most sensitive predictor of all-cause mortality.
+Predictive performance comparison
+ROC curves and AUC values of five obesity markers (RFM, WHtR, ABSI, RPI, CI) for predicting breast cancer were stratified into three subgroups: overall (
+n
+= 12,829),<50 years (
+n
+= 6,742), and ≥ 50 years (
+n
+= 6,087). In the overall population ( Fig.
+5
+), ABSI had the highest predictive power (AUC = 0.606), followed by CI (AUC = 0.597), RFM and WHtR side-by-side (AUC = 0.553), and RPI the lowest (AUC = 0.514). AUC of all indexes were at low level (0.5–0.6), suggesting that single obesity index has limited discrimination ability for breast cancer. In < 50 years group, the predictive power of each index was generally improved, RPI was the best (AUC = 0.566), followed by RFM (AUC = 0.574) and WHtR (AUC = 0.573), ABSI was the lowest (AUC = 0.546), and the overall discriminatory power was still low. ABSI was the index with the highest predictive power (AUC = 0.580), CI was the second (AUC = 0.552), while AUC of RFM, WHtR and RPI were close to or lower than 0.5 (0.497, 0.497 and 0.461 respectively), suggesting that these indexes had very low discriminative value in this age group, or even no predictive significance.
+Fig. 5
+ROC curves for breast cancer prediction
+Dose-response relationships
+The quantitative response relationship between ABSI and breast cancer probability (Fig.
+6
+) showed that ABSI had a significant positive dose-response relationship with breast cancer probability in the general population, and the OR values of other indexes (RFM, WHtR, RPI, CI) fluctuated around 1.0 without significant trend, and the confidence interval was wide. In the population younger than 50 years old, no significant dose-response relationship was found for all the indicators, and the OR values of each quartile fluctuated around 1.0, with wide confidence intervals, suggesting that there was no significant linear association between obesity indicators and breast cancer risk in this age group. The most significant age-specific pattern was observed in people older than 50 years. ABSI showed a strong positive dose-response relationship, and the trend was significantly increased; WHtR showed a significant negative dose-response relationship, RPI also showed a significant negative dose-response relationship, RFM and CI had no significant trend in this age group.
+Fig. 6
+Dose-response relationship between adiposity indices and breast cancer incidence across quintiles
+Quantitative responses between different indicators and breast cancer all-cause mortality showed that ABSI was the only index with consistently significant positive dose-response relationship in all three age groups, and was the most stable predictor of all-cause mortality, while RPI was negatively correlated in all age groups, suggesting that higher relative pelvic index had protective effect. The negative correlation between WHtR and RPI was particularly prominent in ≥ 50 years old group, while the positive risk of ABSI and CI was more significant in < 50 years old group, reflecting the heterogeneity of obesity indicators on mortality risk in different age stages (Fig.
+7
+).
+Fig. 7
+Dose-response relationship between adiposity indices and all-cause mortality across quintiles
+Analysis of interaction between obesity index and covariates
+To test for an interaction between covariates and obesity measures, we performed interaction tests ( Fig.
+8
+). The interaction between age and RFM, WHtR and RPI was significant, suggesting that the interaction between age and RFM, WHtR and RPI significantly affected breast cancer probability, while ABSI and CI had no significant interaction with age. There was significant interaction between CHD and all the indexes except RPI, and CI had the strongest interaction (
+P
+= 0.002*), suggesting that CHD status significantly moderated the association between these four obesity indexes and breast cancer. Alcohol consumption only interacted significantly with ABSI. These findings suggest that in assessing breast cancer risk using these measures, particular attention should be paid to the interpretation of obesity measures in women aged ≥ 50 years and in CHD patients, as well as to the ABSI-related risk in alcohol drinkers.
+Fig. 8
+Interaction tests
+Sensitivity analysis
+To test the robustness of our results, we compared them to the main analysis by excluding subhealthy people with hypertension (HTN), diabetes mellitus (DM), and coronary heart disease (CHD). The results (Fig.
+9
+) showed that the association pattern between ABSI and breast cancer in the sensitivity analysis (overall and ≥ 50 years of age significantly positively correlated, < 50 years of age no association) was basically consistent with the results of the main analysis. This suggests that the ABSI association with breast cancer is not driven by these co-morbidities and that the results are rob.
+Fig. 9
+Association patterns between ABSI and breast cancer in sensitivity analysis
+Discussion
+In this nationally representative cohort of 12,829 U.S. women with a median follow-up of 101.4 months, we systematically evaluated and compared the predictive performance of five adiposity indices—RFM, WHtR, ABSI, RPI, and CI—for breast cancer incidence and all-cause mortality. Our findings demonstrate that ABSI emerged as the most robust and consistent predictor across both outcomes and all age groups.
+Comparison with previous studies
+Our findings are consistent with previous studies that have demonstrated the importance of central obesity in the etiology of breast cancer [
+21
+,
+22
+] The positive correlation between ABSI and the odds of breast cancer aligns with the results of studies by Dhana et al. and Krakauer et al., which indicate that ABSI is a stronger predictor of mortality than BMI and other traditional anthropometric measures [
+11
+,
+16
+]. The Rotterdam Study showed that in individuals aged 55 and above, the A Body Shape Index (ABSI) had a stronger correlation with all-cause mortality, cardiovascular mortality, and cancer mortality compared to Body Mass Index (BMI), waist circumference (WC), and waist-to-height ratio (WHtR) [
+16
+].The Women’s Health Initiative clinical trial reported that obesity is associated with an increased risk of invasive breast cancer, particularly for estrogen receptor-positive tumors [
+23
+]. However, our study extends these findings by demonstrating that measures of abdominal obesity may provide additional prognostic information.
+Previous studies have shown that body mass index (BMI) is associated with menstrual status for breast cancer, with BMI negatively associated with breast cancer risk in premenopausal women and positively associated with breast cancer risk in postmenopausal women [
+24
+,
+25
+] The obesity paradox can be explained by a variety of factors [
+26
+] In the premenopausal state, high BMI leads to more androgen conversion to estrogen in peripheral fat, but ovarium-dominated negative feedback inhibition can make overall estrogen levels relatively stable or slightly lower. In menopause, adipose tissue becomes the main source of estrogen, and significantly elevated estrogen levels continue to stimulate mammary epithelial cells, resulting in lesions. In premenopausal women, high BMI tends to reflect more muscle mass/exercise habits (athlete size) than fat alone; low BMI may be associated with diet, malnutrition, and metabolic disorders. BMI in postmenopausal women is a more accurate indicator of fat mass, which is the estrogen factory. The high BMI in premenopausal women may be more due to subcutaneous fat (a more benign metabolism). Higher BMI after menopause is associated with increased visceral fat (pro-inflammatory, insulin resistance, higher aromatase activity). In contrast, ABSI remained positively correlated with both morbidity and mortality, suggesting that abdominal fat distribution may be more closely associated with mortality risk than overall obesity and better reflect a patient’s metabolic status.
+Biological mechanisms
+The observed stronger association with ABSI may be attributed to its ability to capture the accumulation of visceral adipose tissue, which is more metabolically active than subcutaneous fat. Visceral fat releases pro-inflammatory cytokines, adipokines, and free fatty acids, which can lead to insulin resistance, chronic inflammation, and hormonal dysregulation [
+27
+,
+28
+]. These metabolic alterations create a tumor-promoting environment through multiple pathways, including elevated circulating estrogen levels due to aromatization in adipose tissue, enhanced insulin and insulin-like growth factor-I signaling, and activation of pro-inflammatory pathways [
+29
+–
+31
+].
+The body shape index (ABSI) specifically incorporates waist circumference and is adjusted based on body mass index (BMI) and height, enabling it to identify individuals with disproportionate central obesity regardless of overall body size [
+11
+,
+12
+]. This characteristic may explain its superior predictive performance compared to body mass index (BMI), as body mass index (BMI) cannot differentiate between central and peripheral fat distribution [
+6
+,
+7
+] The conicity index, by assessing the degree of deviation of body shape from a cylinder, also captures central obesity patterns that may not be identified by body mass index (BMI) alone [
+14
+].
+Clinical implications
+Our findings have significant clinical implications for breast cancer risk assessment and prevention. Current clinical practice primarily relies on body mass index (BMI) for obesity assessment and risk stratification. However, our results indicate that incorporating measures of abdominal obesity, particularly the Abdominal Obesity Index (ABSI), may improve the accuracy of risk assessment and identify high-risk women who might be missed by BMI-based screening.
+Women with normal BMI but elevated ABSI or CI may represent a “normal-weight obese” phenotype with increased metabolic risk [
+32
+,
+33
+]. Our findings suggest that the risk of breast cancer may also be elevated in these women, highlighting the need for comprehensive body composition assessment beyond body mass index (BMI). However, the current study is only preliminary exploration and cannot be applied to clinical practice. Future studies should evaluate whether lifestyle interventions targeting the reduction of central obesity can lower the risk of breast cancer in this population.
+Strengths and limitations
+This study has several advantages. The use of data from the National Health and Nutrition Examination Survey (NHANES) provides a large, nationally representative sample, along with rigorous standardized measurements and long-term follow-up. A comprehensive assessment of multiple obesity indices enables direct comparison of their predictive performance. The application of appropriate sampling weights ensures that the results are generalizable to the broader U.S. population.
+Some limitations should also be acknowledged. The diagnosis of breast cancer was based on self-report, which may be subject to recall bias or under-reporting [
+34
+,
+35
+] Due to data limitations, we were unable to distinguish between premenopausal and postmenopausal breast cancer cases or stratify by hormone receptor status. The cross-sectional measurement of obesity indices at baseline failed to capture changes in body composition during follow-up. Residual confounding from unmeasured factors (such as physical activity, diet, and reproductive history) cannot be excluded.
+In addition, although we adjusted for multiple covariates, the possibility of reverse causality cannot be completely ruled out, especially in risk analysis [
+36
+,
+37
+] Women with undiagnosed cancer or other serious diseases at baseline may have altered their body composition, thereby affecting obesity indices and the risk of morbidity.
+Conclusion
+In summary, among the five adiposity indices evaluated, ABSI demonstrated the strongest and most consistent associations with both breast cancer incidence and all-cause mortality, with stable predictive value across age groups. These findings support the utility of body shape assessment beyond traditional obesity index in breast cancer risk evaluation and highlight central obesity as a critical modifiable risk factor in women’s health. However, due to current limitations, this study is intended as a preliminary exploration and does not demonstrate any causal relationship. Future need for larger prospective cohort studies continues to explore.

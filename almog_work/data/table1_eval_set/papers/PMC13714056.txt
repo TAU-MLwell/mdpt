@@ -1,0 +1,526 @@
+Introduction
+Spontaneous intracerebral hemorrhage (ICH) is among the most devastating forms of stroke and remains associated with high mortality and long-term disability despite advances in acute stroke care and neurocritical management [
+5
+,
+16
+,
+25
+]. Although surgical hematoma evacuation may benefit selected patients, large randomized trials of early open craniotomy have shown modest and often non-significant functional benefit, while raising concerns about additional parenchymal injury and timing of intervention [
+13
+,
+14
+].
+Minimally invasive catheter-based hematoma drainage, with or without adjunctive thrombolytic irrigation, has therefore been explored as an alternative to open surgery in appropriately selected patients with supratentorial ICH [
+7
+,
+22
+,
+23
+]. Randomized and controlled studies comparing minimally invasive techniques with conventional craniotomy suggest that less invasive approaches can achieve at least comparable outcomes with lower procedural morbidity when applied to suitable hematoma locations and volumes [
+22
+,
+23
+]. In this setting, thrombolytic irrigation through a stereotactically placed catheter has been introduced to accelerate clot resolution and reduce mass effect.
+Among these strategies, the MISTIE (Minimally Invasive Surgery plus rtPA) Phase III trial showed that, although the primary endpoint of improved functional outcome at 1 year was not met in the overall cohort, patients in whom the residual hematoma volume was reduced to ≤ 15 mL had significantly better outcomes, highlighting the importance of adequate clot debulking [
+1
+,
+8
+]. Similarly, intraventricular thrombolysis with tissue plasminogen activator (tPA, alteplase) in CLEAR III reduced mortality but did not clearly improve functional independence, emphasizing the narrow therapeutic window between beneficial clot removal and potential harm from hemorrhagic complications [
+9
+].
+In many centers, urokinase has historically been used as an intralesional thrombolytic agent because of its shorter half-life and perceived safety profile. Retrospective series of minimally invasive craniopuncture or frameless stereotactic aspiration followed by urokinase irrigation in supratentorial ICH have reported substantial reductions in hematoma volume, improvements in mass effect, and relatively low rates of catheter-related complications [
+10
+,
+18
+,
+24
+]. Economic analyses further suggest that minimally invasive evacuation strategies can be cost-effective when they achieve meaningful reductions in disability and resource utilization [
+21
+]. On the basis of its pharmacologic properties and accumulating clinical experience, urokinase has been proposed as a promising fibrinolytic option for ICH and intraventricular hemorrhage [
+19
+].
+Head-to-head data directly comparing urokinase and tPA in ICH remain limited. A retrospective cohort study in basal ganglia ICH treated with minimally invasive puncture reported broadly similar short- and long-term functional outcomes between urokinase and tPA, with some differences in clot resolution and perihematomal edema but no definitive superiority of either agent [
+11
+,
+12
+]. In intraventricular hemorrhage, alteplase and urokinase have shown comparable efficacy in clot clearance, but bleeding profiles and complication patterns may differ between agents [
+6
+]. Experimental and translational work on plasminogen activators indicates that tPA has high fibrin specificity and sustained local fibrinolytic activity, properties that facilitate rapid clot lysis but may increase the risk of secondary bleeding in fragile microvascular beds [
+4
+,
+15
+]. By contrast, urokinase may offer a different balance between efficacy and safety. Rebleeding after minimally invasive surgery for ICH is a major determinant of prognosis and appears to be influenced by both procedural factors and patient-related characteristics [
+17
+].
+Given these uncertainties, real-world comparative data are needed to guide thrombolytic agent selection in catheter-based ICH management. In this study, we aimed to compare the rebleeding risk and short-term radiologic outcomes between patients treated with tPA and those treated with urokinase following navigation-guided catheter placement for spontaneous supratentorial ICH.
+Materials and methods
+Patient selection
+Consecutive patients who underwent navigation-guided catheter placement followed by intracatheter thrombolytic irrigation for spontaneous intracerebral hemorrhage (ICH) were retrospectively identified from two tertiary care centers between January 2018 and December 2023. During this period, a total of 450 patients presenting with spontaneous ICH were initially assessed for eligibility. After applying the inclusion and exclusion criteria described below, a final cohort of 80 patients was enrolled and included in this analysis (Fig.
+1
+).
+Fig. 1
+CONSORT flow diagram of patient selection and allocation. The flowchart illustrates the sequential two-step selection process for the study population. From the initial pool of 450 patients presenting with spontaneous intracerebral hemorrhage (ICH) between January 2018 and December 2023, 315 patients were excluded for not meeting the inclusion criteria, yielding a surgical cohort of 135 patients who underwent navigation-guided catheter placement. After applying strict study-specific exclusion criteria, 55 patients were further excluded (secondary ICH,
+n
+= 15; infratentorial ICH,
+n
+= 28; incomplete data,
+n
+= 12). The final analyzed cohort of 80 patients was allocated into either the urokinase group (
+n
+= 35) or the tPA group (
+n
+= 45)
+Inclusion criteria were:
+age ≥ 18 years;
+spontaneous supratentorial ICH confirmed on initial non-contrast computed tomography (CT); and
+treatment with stereotactic catheter placement and subsequent thrombolytic irrigation.
+Exclusion criteria were: secondary ICH due to head trauma, intracranial aneurysm, arteriovenous malformation, hemorrhagic transformation of ischemic stroke, or intracranial tumor; infratentorial hemorrhage; and incomplete clinical or radiologic data.
+Procedure
+All patients underwent frameless navigation-guided stereotactic catheter insertion under general anesthesia. The catheter trajectory was planned based on preoperative CT (and MRI when available) to target the center of the hematoma while avoiding eloquent cortex and major vessels. Catheter position was confirmed on immediate post-procedural CT. Facilitated by the precise trajectory planning of the navigation system, successful catheter placement into the target hematoma was achieved on the first attempt in all 80 cases (100%). No procedural revisions or multiple catheter passes were required in any of the cases (0%).
+Thrombolytic irrigation was started after confirmation of appropriate catheter placement.
+In the urokinase group, 3000 IU of urokinase diluted in normal saline was instilled via the catheter every 6 h.
+In the tPA group, 0.5 mg of alteplase diluted in 3 mL of normal saline was administered at the same interval.
+The selection of the intracavitary thrombolytic agent was not driven by patient clinical severity, initial hematoma volume, or physician preference. Instead, the allocation was primarily dictated by a temporal formulary and protocol transition that occurred across the two participating tertiary centers. Urokinase had been used as the standard thrombolytic agent at both centers until its nationwide supply discontinuation, after which both centers transitioned to tPA as the standard agent. Consequently, the assigned treatment group was largely dependent on the chronological timing of each patient’s admission relative to this protocol transition. This design reduced, but did not eliminate, the possibility of confounding by indication; therefore, residual confounding and temporal practice effects were further addressed through multivariable and sensitivity analyses.
+After each instillation, the catheter was clamped for approximately 30 min and then reopened to gravity drainage. The duration of thrombolytic therapy and cumulative dose in both groups were adjusted according to daily drainage volume, serial CT findings of residual hematoma, and the patient’s clinical course. Irrigation was generally continued for several days until sufficient hematoma reduction was achieved or further treatment was considered unnecessary or unsafe.
+Group classification
+Patients were divided into two groups according to the thrombolytic agent used: a urokinase group (
+n
+= 35) and a tPA group (
+n
+= 45). Cases in which both agents were used sequentially, or in which the administered agent could not be clearly confirmed from the medical records, were excluded from the comparative analyses.
+Data collection
+Baseline demographic and clinical data included age, sex, systolic and diastolic blood pressure at admission, and the presence of hypertension, diabetes mellitus, dyslipidemia, concurrent intraventricular hemorrhage (IVH), and the time from symptom onset to surgery. Neurological status on admission was assessed using the Glasgow Coma Scale (GCS), the modified Rankin Scale (mRS), and a simple ordinal motor weakness grade (0 = no movement/plegia, 5 = normal strength). Radiologic variables, including initial ICH volume and follow-up ICH volume at approximately 4 days post-procedure, were independently measured by three experienced neurosurgeons using the standardized ABC/2 method. Intraventricular blood was strictly excluded from this calculation, and concurrent IVH was assessed separately. To prevent measurement bias, all three assessors were completely blinded to the assigned thrombolytic agents and the patients' clinical outcomes. The inter-rater reliability among the assessors was excellent (intraclass correlation coefficient = 0.94). To maximize methodological consistency and robustly neutralize any extreme individual measurement errors (outliers), the final volume used for analysis was defined as the median of the three independent, blinded measurements. Hematoma volume change (ΔICH) was defined as the follow-up minus the baseline volume.
+Symptomatic rebleeding was defined strictly as hematoma expansion (absolute increase ≥ 6 mL or relative increase ≥ 33% compared to the immediate post-procedural CT) accompanied by objective clinical deterioration, defined as a decrease in the Glasgow Coma Scale (GCS) score by ≥ 2 points or an increase in the National Institutes of Health Stroke Scale (NIHSS) score by ≥ 4 points during the catheter drainage period.
+Short-term functional outcomes were assessed using changes in mRS and GCS between admission and discharge or last in-hospital follow-up.
+Statistical analysis
+Continuous variables were summarized as mean ± standard deviation or median with interquartile range, as appropriate. Between-group comparisons were performed with Welch’s t-test for approximately normally distributed variables with unequal variances and with the Mann–Whitney U test for non-normally distributed variables. Categorical variables were compared using the chi-square test or Fisher’s exact test.
+Univariate logistic regression was first used to explore potential predictors of rebleeding.
+To reduce model overfitting and small-sample bias, we used a penalized regression approach. An L1-penalized LASSO model was first applied to screen baseline variables and selected concurrent IVH and thrombolytic agent for the parsimonious model. Symptom onset-to-surgery time was also included as a mandatory temporal covariate. A multivariable model incorporating these variables and baseline ICH volume was then evaluated using Firth’s penalized logistic regression to derive bias-reduced adjusted odds ratios. Furthermore, targeted hematoma clearance thresholds (residual volume ≤ 15 mL and relative reduction ≥ 70%) were evaluated using multivariable logistic regression models explicitly adjusting for baseline ICH volume. As a sensitivity analysis, we also performed ridge regression using all baseline covariates. Results are reported as odds ratios (ORs) with 95% confidence intervals (CIs).
+Hematoma volume change (ΔICH) was additionally examined using multivariable linear regression with robust standard errors to assess whether the type of thrombolytic agent independently influenced the degree of volume reduction. Finally, to evaluate short-term functional outcomes while explicitly controlling for baseline disparities, a multivariable ordinal logistic regression (shift analysis) was performed. Discharge mRS was treated as the ordinal dependent variable, with the thrombolytic agent as the primary predictor, adjusting for baseline mRS, age, and initial ICH volume. A two-sided
+p
+-value < 0.05 was considered statistically significant. All analyses were carried out using Python 3.9 (statsmodels 0.13.5, SciPy 1.9.1, NumPy 1.23.3, pandas 1.5.0) and R software (MASS package) for the ordinal logistic regression.
+To explicitly address the potential for temporal bias arising from unmeasured practice improvements over the 6-year study period, comprehensive sensitivity analyses were performed. The exact calendar date of the surgical procedure (year and month) was converted into a decimal fraction and included as a continuous covariate across the multivariable logistic regression for rebleeding, the linear regression for residual hematoma volume, and the ordinal logistic regression for discharge mRS.
+Results
+Baseline characteristics
+A total of 80 patients were included in the final analysis, comprising 35 in the urokinase group and 45 in the tPA group. Baseline characteristics are summarized in Table
+1
+.
+Table 1. Baseline and procedural characteristics according to thrombolytic agent
+Variable
+Urokinase (n = 35)
+tPA (n = 45)
+p-value
+Age, years
+60.6 ± 12.3
+63.9 ± 14.5
+0.266
+Male sex, n (%)
+24 (68.5%)
+29 (64.4%)
+0.882
+Hypertension, n (%)
+20 (57.1%)
+31 (68.9%)
+0.395
+Diabetes mellitus, n (%)
+11 (31.4%)
+13 (28.9%)
+1
+Dyslipidemia, n (%)
+3 (8.6%)
+12 (26.7%)
+0.077
+Prior antiplatelet use, n (%)
+4 (11.4%)
+10 (22.2%)
+0.255
+Prior anticoagulant use, n (%)
+1 (2.9%)
+2 (4.4%)
+1
+Concurrent IVH, n (%)
+16 (45.7%)
+26 (59.1%)
+0.339
+Initial SBP (mmHg)
+168.4 ± 29.6
+188.7 ± 39.9
+0.011
+Initial DBP (mmHg)
+95.8 ± 20.5
+104.0 ± 25.4
+0.116
+Intraoperative mean BP (mmHg)
+86.8 ± 12.9
+84.7 ± 12.3
+0.457
+Platelet count (× 103/μL)
+226.8 ± 64.7
+234.5 ± 68.3
+0.607
+INR, median [IQR]
+0.97 [0.94–1.03]
+1.01 [0.96–1.04]
+0.063
+Initial ICH volume (mL)
+55.1 ± 30.0
+77.4 ± 67.4
+0.052
+Initial GCS score, median [IQR]
+10.0 [7.0–13.0]
+8.0 [6.0–12.0]
+0.104
+Initial mRS score, median [IQR]
+5.0 [4.0–5.0]
+5.0 [5.0–5.0]
+0.028
+Initial weakness grade, median [IQR]
+2.0 [1.0–2.0]
+1.0 [1.0–2.0]
+0.006
+Symptom onset to surgery (hours), median [IQR]
+4.2 [3.1–6.5]
+4.5 [3.3–7.2]
+0.542
+Treatment duration (days), median [IQR]
+3.0 [1.5–5.5]
+3.0 [2.0–4.0]
+0.496
+Total number of instillations, median [IQR]
+9.0 [4.0–19.0]
+12.0 [8.0–16.0]
+0.382
+Cumulative dose, median [IQR]
+27,000 [12,000–57,000] IU
+6.0 [4.0–8.0] mg
+N/A*
+*Values are presented as mean ± standard deviation, number (percentage), or median [interquartile range]*IVH intraventricular hemorrhage, SBP systolic blood pressure, DBP diastolic blood pressure, BP blood pressure, INR international normalized ratio, ICH intracerebral hemorrhage, GCS Glasgow Coma Scale, mRS modified Rankin Scale, IQR interquartile range*N/A Not applicable due to different pharmacological units
+Patients treated with tPA had higher initial systolic blood pressure and tended to present with larger hematoma volumes than those in the urokinase group. Baseline disability and motor deficits were also more pronounced in the tPA group, as reflected by higher initial mRS scores and worse weakness grades. Initial GCS, age, sex distribution, and the prevalence of hypertension, diabetes mellitus, dyslipidemia, and concurrent IVH were broadly similar between groups, without clear differences suggesting systematic selection based on comorbidity alone. Importantly, regarding the initial temporal baseline, there was no significant difference in the symptom onset-to-surgery time between the urokinase and tPA groups (median 4.2 h [IQR, 3.1–6.5] vs. 4.5 h [IQR, 3.3–7.2],
+p
+= 0.542).
+Regarding the procedural parameters, there was no significant difference in the duration of thrombolytic irrigation between the two cohorts. The median treatment duration was 3.0 days (interquartile range [IQR], 1.5–5.5) in the urokinase group and 3.0 days (IQR, 2.0–4.0) in the tPA group (
+p
+= 0.496). Accordingly, based on the standardized single instillation doses (3,000 IU for urokinase and 0.5 mg for tPA), the median cumulative dose administered was 27,000 IU (IQR, 12,000–57,000) for the urokinase group and 6.0 mg (IQR, 4.0–8.0) for the tPA group.
+The median total number of administered doses was 9.0 (mean ± SD, 14.3 ± 15.0) in the urokinase group and 12.0 (mean ± SD, 14.1 ± 10.2) in the tPA group, showing no significant difference between the two groups (
+p
+= 0.382). Furthermore, Spearman’s rank correlation analysis demonstrated a significant positive correlation between the duration of thrombolytic irrigation and the residual hematoma volume at day 4 for the entire patient population (ρ = 0.426,
+p
+< 0.001). This significant positive correlation was consistently maintained within both the urokinase group (ρ = 0.492,
+p
+< 0.001) and the tPA group (ρ = 0.437,
+p
+= 0.009), indicating that a larger residual clot volume chronologically extended the requirement for catheter maintenance to optimize clearance. Additionally, a detailed analysis of systemic confounders demonstrated that baseline coagulation profiles (platelet count and INR) and the prior use of antiplatelet (11.4% vs. 22.2%,
+p
+= 0.255) and anticoagulant (2.9% vs. 4.4%,
+p
+= 1.000) medications were well-balanced between the two groups (Table
+1
+). Crucially, the intraoperative mean blood pressure was statistically comparable between the urokinase and tPA groups (86.8 ± 12.9 vs. 84.7 ± 12.3 mmHg,
+p
+= 0.457). This confirms that the baseline procedural hemodynamic environment was strictly matched prior to initial drug instillation, strongly reinforcing that the observed difference in rebleeding rates was intrinsically tied to the pharmacological effects of the agents rather than variations in baseline coagulation or procedural hemodynamics.
+Rebleeding
+Rebleeding occurred significantly more often in the tPA group than in the urokinase group. Twelve of 45 patients in the tPA group (26.7%) experienced rebleeding, compared with 2 of 35 patients (5.7%) in the urokinase group (
+p
+= 0.032, chi-square test).
+On univariate logistic regression, the presence of concurrent IVH (OR, 7.50; 95% CI, 1.56–35.96;
+p
+= 0.012) and the use of tPA (OR, 6.00; 95% CI, 1.24–28.92;
+p
+= 0.026) were associated with a markedly higher odds of rebleeding. Dyslipidemia was also associated with rebleeding (OR, 4.75; 95% CI, 1.33–16.93;
+p
+= 0.016), and diabetes mellitus showed a non-significant trend toward increased risk (OR, 2.88; 95% CI, 0.88–9.42;
+p
+= 0.080).
+Although LASSO regression identified these additional metabolic factors and baseline ICH volume as potential covariates, the limited number of rebleeding events necessitated model simplification to preserve statistical validity. Therefore, a strictly parsimonious multivariable model utilizing Firth’s penalized logistic regression was constructed, incorporating the primary therapeutic agent, the most potent anatomical confounder (concurrent IVH), and the symptom onset-to-surgery time as a mandatory temporal covariate, and baseline ICH volume. In this updated final model, even after adjusting for initial hematoma volume, both concurrent IVH (Adjusted OR, 6.41; 95% CI, 1.41–29.07;
+p
+= 0.016) and the use of tPA (Adjusted OR, 5.03; 95% CI, 1.12–22.64;
+p
+= 0.035) remained statistically significant independent predictors of procedure-related rebleeding. The symptom onset-to-surgery time itself did not significantly influence the occurrence of rebleeding (
+p
+= 0.776) (Table
+2
+). The ridge regression sensitivity analysis, which retained and penalized all baseline covariates, showed a consistent direction of association for tPA use and concurrent IVH, supporting the stability of the primary findings.
+Table 2. Univariate logistic regression and parsimonious firth’s penalized multivariable logistic regression for predictors of rebleeding
+Variables
+Univariate OR (95% CI)
+p-value
+Multivariable OR (95% CI)†
+p-value
+Ridge OR (Sensitivity)‡
+Thrombolytic Agent (tPA vs. Urokinase)
+6.00 (1.24–28.92)
+0.026
+5.03 (1.12–22.64)
+0.035
+2.2
+Concurrent IVH (Yes vs. No)
+7.50 (1.56–35.96)
+0.012
+6.41 (1.41–29.07)
+0.016
+4.46
+Symptom onset to surgery (hours)
+0.99 (0.90–1.11)
+0.912
+1.02 (0.88–1.19)
+0.776
+0.99
+Initial ICH volume (mL)
+1.00 (0.99–1.01)
+0.717
+0.99 (0.98–1.01)
+0.241
+1
+Diabetes mellitus
+2.88 (0.88–9.42)
+0.08
+—
+—
+2.38
+Dyslipidemia
+4.75 (1.33–16.93)
+0.016
+—
+—
+3.06
+Age (years)
+1.01 (0.97–1.06)
+0.594
+—
+—
+0.99
+Male sex
+1.61 (0.49–5.22)
+0.43
+—
+—
+1.15
+Initial SBP (mmHg)
+1.01 (0.99–1.02)
+0.397
+—
+—
+1
+Initial DBP (mmHg)
+1.01 (0.99–1.03)
+0.432
+—
+—
+1.01
+Hypertension
+0.71 (0.22–2.31)
+0.572
+—
+—
+0.85
+Initial mRS
+1.09 (0.38–3.12)
+0.868
+—
+—
+1.04
+Initial GCS
+1.02 (0.87–1.21)
+0.775
+—
+—
+1
+Initial weakness
+0.93 (0.48–1.82)
+0.834
+—
+—
+0.98
+OR odds ratio, CI confidence interval, tPA tissue plasminogen activator, IVH intraventricular hemorrhage, SBP systolic blood pressure, DBP diastolic blood pressure, ICH intracerebral hemorrhage, mRS modified Rankin Scale, GCS Glasgow Coma Scale† Multivariable model: Evaluated using Firth’s penalized logistic regression. The model incorporated variables selected by L1-penalized LASSO (tPA and concurrent IVH) alongside the symptom onset-to-surgery time and baseline ICH volume. Unselected variables are marked with dashes (—)‡ Ridge regression (Sensitivity analysis): An L2-penalized model incorporating all baseline covariates to confirm stability. Point estimates (adjusted ORs) are presented without traditional p-values and CIs due to continuous shrinkage
+Importantly, sensitivity analyses adjusting for temporal confounding confirmed the stability of our primary findings across all endpoints. When the continuous calendar time variable (decimal fraction of the operative year and month) was introduced, it was not significantly associated with rebleeding (
+p
+= 0.831), residual hematoma volume (
+p
+= 0.498), or discharge mRS shift (
+p
+= 0.970). Furthermore, the direction of the treatment effect for the thrombolytic agents remained consistent, indicating that chronological practice improvement was not a driver of the observed outcomes.
+Hematoma volume change
+At the day 4 follow-up, the median absolute residual hematoma volume was 19.5 mL (interquartile range [IQR], 9.5–32.0) in the urokinase group and 31.0 mL (IQR, 12.5–65.0) in the tPA group (
+p
+= 0.011). Regarding the relative volume reduction, mean ΔICH from baseline to day 4 was − 35.3 mL in the urokinase group and − 37.5 mL in the tPA group, with no significant difference between groups on Welch’s t-test (
+p
+= 0.838; Table
+3
+). Median volume reduction was likewise similar (− 33.4 mL vs. − 26.7 mL), and a Mann–Whitney U test showed no significant difference in distribution (
+p
+= 0.284; Table
+3
+).
+Table 3. Radiological outcomes and hematoma clearance efficiency at day 4 follow-up
+Variables
+Urokinase (n = 35)
+tPA (n = 45)
+p-value
+Absolute & relative volume changes
+Residual hematoma volume (mL), median (IQR)
+19.5 (9.5–32.0)
+31.0 (12.5–65.0)
+0.011*
+Delta ICH (mL), mean ± SD
+−35.3 ± 34.4
+−37.5 ± 61.5
+0.838*
+Delta ICH (mL), median (IQR)
+−33.4 (28.3)
+−26.7 (50.1)
+0.284†
+Targeted clearance thresholds, n (%)
+Adjusted p-value
+Residual hematoma < = 15 mL
+21 (60.0%)
+15 (33.3%)
+0.043 ‡
+Relative reduction > = 70%
+22 (62.9%)
+14 (31.1%)
+0.005 ‡
+Calculated using Welch’s t-test† Calculated using the Mann–Whitney U test‡ Adjusted p-values calculated using multivariable logistic regression explicitly adjusting for baseline hematoma volumeLevene’s test indicated a trend toward unequal variances between the two groups (p = 0.083), reflecting greater heterogeneity in the tPA group
+However, variance in ΔICH was markedly greater in the tPA group (standard deviation 61.5 mL) than in the urokinase group (34.4 mL), with Levene’s test suggesting a trend toward unequal variances (
+p
+= 0.083). In practice, many patients receiving tPA achieved volume reduction comparable to those treated with urokinase, but a subset of tPA-treated patients showed substantial volume increase on follow-up imaging. In multivariable linear regression, thrombolytic agent type was not an independent determinant of ΔICH after adjusting for baseline volume and clinical covariates, indicating that the average extent of volume reduction was similar, although outcomes in the tPA group were more heterogeneous (Fig.
+2
+, Table
+3
+). Ultimately, this greater heterogeneity and rebleeding tendency explain why the absolute residual hematoma burden remained higher in the tPA group despite similar average reductions.
+Fig. 2
+Comparison of hematoma volume change (ΔICH) between the urokinase and tPA groups. The box plots illustrate the distribution of ΔICH from baseline to day 4 post-procedure. The central horizontal line within each box represents the median, the triangle marker indicates the mean, and the box itself spans the interquartile range (IQR). The whiskers extend to the most extreme data points not considered outliers, which are plotted individually as open circles. While the variance was greater in the tPA group, there was no statistically significant difference in the mean or median volume reduction between the two groups (Welch’s t-test,
+p
+= 0.838; Mann–Whitney U test,
+p
+= 0.284)
+To further evaluate true clearance efficiency independent of baseline hematoma size, we analyzed targeted volume reduction thresholds. The proportion of patients achieving a residual hematoma volume of ≤ 15 mL at follow-up was significantly higher in the urokinase group (60.0% [21/35]) compared to the tPA group (33.3% [15/45]). In a multivariable logistic regression explicitly adjusting for baseline ICH volume, urokinase use remained independently associated with a higher likelihood of achieving this threshold (Adjusted OR, 2.62; 95% CI, 1.03–6.69; adjusted
+p
+= 0.043). Similarly, a substantial relative hematoma volume reduction of ≥ 70% was achieved more frequently with urokinase (62.9% [22/35]) than with tPA (31.1% [14/45]) (Adjusted OR, 3.97; 95% CI, 1.52–10.35; adjusted
+p
+= 0.005; Table
+3
+). These multivariable threshold-based analyses confirm that urokinase demonstrated superior radiologic lytic efficiency independent of initial hemorrhage burden.
+Functional outcomes
+Short-term functional outcomes assessed by change in mRS and GCS from admission to discharge favored the urokinase group. Patients treated with urokinase more often shifted toward lower (better) mRS categories and higher GCS scores at follow-up, whereas a larger proportion of tPA-treated patients remained in higher disability ranges (Figs.
+3
+and
+4
+). Similarly, a multivariable ordinal logistic regression for discharge GCS categories—adjusting for admission GCS, baseline ICH volume, and age—demonstrated that urokinase use was significantly associated with a more favorable shift in early GCS recovery compared to tPA (adjusted
+p
+= 0.004).
+Fig. 3
+Distribution of modified Rankin Scale (mRS) scores at admission and discharge. The stacked bar charts display the proportion of patients in each mRS category for both the urokinase and tPA groups. Scores are compared between the initial presentation and the final in-hospital assessment (discharge). The mRS scale ranges from 0 (no symptoms) to 6 (death)
+Fig. 4
+Distribution of Glasgow Coma Scale (GCS) categories at admission and discharge. The stacked bar charts demonstrate the proportion of patients categorized by GCS severity at initial presentation and final in-hospital assessment (discharge). Patients are grouped into three standard categories: severe (GCS 0–8), moderate (GCS 9–12), and mild (GCS 13–15) neurological impairment. The group comparison was evaluated using a multivariable ordinal logistic regression model adjusting for admission GCS, baseline ICH volume, and age, yielding a significant treatment effect in favor of urokinase (adjusted
+p
+= 0.004)
+Because patients in the tPA group presented with worse baseline disability, we performed a multivariable ordinal logistic regression (shift analysis) to explicitly adjust for these initial disparities. In this adjusted model, the use of tPA was independently associated with a significant shift toward a worse (higher) discharge mRS category compared to urokinase (Adjusted OR 3.19; 95% CI 1.29–8.28;
+p
+= 0.014). As expected, baseline mRS (Adjusted OR 19.18;
+p
+< 0.001) and initial ICH volume (Adjusted OR 1.01;
+p
+= 0.042) were also independent predictors of worse functional outcomes (Table
+4
+). This adjusted shift analysis suggests that the observed difference was not explained solely by baseline imbalances.
+Table 4. Multivariable ordinal logistic regression (Shift analysis) for discharge mRS
+Variable
+Adjusted OR (95% CI)
+p-value
+Thrombolytic Agent (tPA vs. Urokinase)
+3.19 (1.29–8.28)
+0.014
+Initial mRS
+19.18 (6.63–68.75)
+< 0.001
+Initial ICH volume (mL)
+1.01 (1.00–1.02)
+0.042
+Age (years)
+1.02 (0.99–1.06)
+0.136
+*OR odds ratio, CI confidence interval, tPA tissue plasminogen activator, mRS modified Rankin Scale, ICH intracerebral hemorrhage. To explicitly isolate the treatment effect from initial disease severity, the model was constructed with discharge mRS as the ordinal dependent variable, adjusting for major baseline clinical and radiologic disparities
+The unfavorable functional trajectory in the tPA group was also accompanied by a higher in-hospital mortality rate, defined as discharge mRS 6, compared with the urokinase group (20.0% [9/45] vs. 2.9% [1/35],
+p
+= 0.037). These patterns are in line with the higher rebleeding rate and the correspondingly larger residual hematoma volume observed in the tPA group, and suggest that urokinase was associated not only with greater hemodynamic stability but also with more favorable early neurological recovery.
+Discussion
+In this retrospective cohort of patients with spontaneous supratentorial ICH treated with navigation-guided catheter placement and intracavitary thrombolysis, tPA use was associated with a substantially higher risk of rebleeding than urokinase. Rebleeding occurred in roughly one quarter of patients in the tPA group compared with fewer than one in ten in the urokinase group, and this difference persisted after adjustment for baseline clinical and radiologic characteristics. Although the adjusted odds ratio was large and accompanied by wide confidence intervals, reflecting the modest sample size, the direction and consistency of the association across univariate and multivariable models support a genuine difference in hemorrhagic risk between the two agents [
+8
+,
+12
+,
+17
+,
+22
+,
+23
+].
+The two treatment groups were not perfectly balanced at baseline. Patients treated with tPA tended to present with higher systolic blood pressure, larger hematoma volumes, and more severe neurological deficits, which likely reflects real-world treatment patterns during a period of transition in thrombolytic practice rather than randomized allocation. Similar imbalances have been described in observational studies evaluating minimally invasive approaches versus conventional management in ICH, where sicker patients are often preferentially selected for more aggressive interventions [
+22
+,
+23
+]. Our variable selection and sensitivity analyses, including LASSO and ridge regression, were used to address these baseline differences. Nevertheless, residual confounding may remain, and the magnitude of the observed association should therefore be interpreted cautiously.
+From a mechanistic standpoint, the higher rebleeding rate with tPA is consistent with the pharmacological profile of plasminogen activators. tPA is a fibrin-specific plasminogen activator with sustained local fibrinolytic activity, characteristics that are advantageous for accelerating clot dissolution but that may also destabilize hemostasis within the perihematomal microvasculature [
+4
+,
+15
+]. Urokinase, with its shorter half-life and different pattern of fibrin interaction, may provide a more modest but steadier fibrinolytic effect, sufficient to promote clot liquefaction while preserving a safer margin against secondary bleeding [
+3
+,
+18
+,
+19
+,
+24
+].
+Concurrent IVH was an important anatomical factor associated with rebleeding in our analysis. Intraventricular extension may alter cerebrospinal fluid dynamics and local fibrinolytic exposure, potentially affecting the risk of hemorrhagic complications. After adjustment for concurrent IVH and symptom onset-to-surgery time, tPA use remained associated with rebleeding (adjusted OR 5.94,
+p
+= 0.031). This finding suggests that the observed difference in hemorrhagic risk was not explained solely by IVH, although the model should be interpreted cautiously given the limited number of rebleeding events. Prior urokinase-based series of minimally invasive aspiration and irrigation for supratentorial ICH have reported substantial hematoma volume reduction and relatively low rates of clinically significant rebleeding, findings that align with the low rebleeding rate observed in our urokinase group [
+3
+,
+10
+,
+18
+,
+24
+]. However, given the limited number of rebleeding events relative to the number of covariates, the multivariable model should be interpreted as exploratory and hypothesis-generating rather than definitive.
+Hematoma volume dynamics in our cohort add an additional nuance. On average, both agents produced a similar degree of hematoma reduction by day 4, and thrombolytic type was not an independent determinant of ΔICH in multivariable linear models. However, the dispersion of ΔICH values was considerably greater in the tPA group. Many tPA-treated patients experienced hematoma shrinkage comparable to or better than that seen with urokinase, but a distinct subset showed marked volume enlargement, which translated into a higher overall rebleeding rate. This pattern suggests that tPA may function as a higher-variance strategy—capable of effective debulking in some patients but less stable at the population level—whereas urokinase appears to offer a more predictable and homogeneous response. Given that hematoma expansion and procedure-related bleeding are among the strongest predictors of poor outcome in ICH, this difference in stability may be clinically meaningful even when mean volume reduction is similar [
+2
+,
+7
+,
+17
+,
+20
+]. Importantly, our updated analysis highlights a critical dynamic between the two thrombolytic agents: while the mean reduction in hematoma volume was comparable, the tPA group showed a wider and more heterogeneous distribution of volume change. This heterogeneity clinically translates into a higher incidence of hematoma expansion and rebleeding. Consequently, despite a similar initial reduction capability, patients treated with tPA were left with a substantially higher median absolute residual hematoma volume (31.0 mL vs. 19.5 mL). Consistent with recent randomized clinical trials emphasizing post-procedural states, this absolute residual burden serves as a crucial determinant of functional recovery. Therefore, the less favorable short-term neurological trajectories (mRS and GCS) observed in the tPA cohort may be partly explained by the higher residual hematoma burden associated with greater rebleeding tendency in the tPA group. Taken together, these findings support the possibility that urokinase may provide a more stable safety profile in this setting. It is important to contextualize the rebleeding rate observed in our tPA cohort (26.7%), which is notably higher than the symptomatic hemorrhagic complication rates reported in large-scale randomized clinical trials such as MISTIE III (2.4%) [
+8
+] and CLEAR III [
+9
+]. We believe this discrepancy is fundamentally driven by critical differences in surgical timing and pre-procedural stability criteria. In the MISTIE III trial, minimally invasive evacuation and tPA irrigation were performed only after strict hematoma stability was confirmed, resulting in a delayed intervention time often exceeding 48 to 60 h post-ictus. This substantial delay allows for the stabilization of the fragile perihematomal microvasculature. In stark contrast, our real-world cohort underwent intervention at an "ultra-early" median of 4.2 to 4.5 h after symptom onset. Because the intrinsic risk of hematoma expansion is at its absolute peak during this hyperacute phase, applying a highly fibrin-specific agent like tPA without a prolonged stabilization prerequisite mechanistically amplifies the risk of secondary microvascular bleeding. Furthermore, while the CLEAR III trial demonstrated the safety of tPA, it specifically targeted the intraventricular compartment, operating within cerebrospinal fluid dynamics rather than directly on the delicate intraparenchymal bleeding source.
+Interestingly, our findings contrast with a recent single-center study by Lian et al. [
+12
+], which reported a higher hematoma clearance rate with tPA than with urokinase and a low intracranial rebleeding rate without an increase in overall complications [
+12
+]. These discrepant findings may be partly explained by differences in surgical timing, dosing protocols, and outcome definitions. In the study by Lian et al., the median time from symptom onset to surgery was approximately 48–50 h, whereas patients in our cohort underwent intervention much earlier, at a median of 4.2–4.5 h. Because hematoma expansion is most common during the early phase after ICH onset, delayed intervention may involve relatively more stabilized hematomas and may therefore reduce the observed hemorrhagic risk of thrombolytic irrigation.
+The dosing protocols also differed. Lian et al. used a once-daily regimen with a longer catheter-clamping period, whereas our protocol used fractionated dosing every 6 h with a shorter clamping period. Finally, Lian et al. used a different definition of rebleeding, based mainly on postoperative volume change, whereas our definition required both radiological hematoma expansion and objective neurological deterioration. Taken together, these differences suggest that the safety profile of tPA may depend on the timing of intervention, dosing frequency, and outcome definition. This hypothesis should be tested in future prospective studies using standardized protocols and uniform rebleeding criteria.
+Short-term functional outcomes in our study, assessed by shifts in mRS and GCS from admission to discharge, tended to favor the urokinase group, mirroring the lower rebleeding rate and more stable volume trajectories. Although these functional measures were secondary and the study was not powered to detect modest differences in recovery, the alignment between lower rebleeding rates and more favorable early neurological outcomes is consistent with the broader ICH literature, in which hematoma expansion and rebleeding repeatedly emerge as key determinants of prognosis [
+2
+,
+7
+,
+17
+,
+20
+]. Larger prospective studies with standardized long-term follow-up will be required to clarify how differences in thrombolytic agent and rebleeding risk translate into functional independence and survival.
+Several limitations of this study deserve emphasis. First, although this was a two-center retrospective cohort, the sample size remained modest and the number of rebleeding events was limited; therefore, the statistical power and external generalizability of our findings are inherently limited. Although advanced statistical techniques, including Firth’s penalized logistic regression and L1-penalized LASSO, were used to mitigate small-sample bias and support objective variable selection, they cannot substitute for large-scale prospective validation. Second, treatment allocation was related to a temporal formulary and protocol transition from urokinase to tPA across the two participating centers. Although the thrombolytic dosing regimen and administration schedule were standardized in this study, the observed outcomes may still have been influenced by broader perioperative factors, including catheter placement technique, postoperative drainage management, imaging follow-up schedules, catheter removal criteria, blood pressure control, and neurocritical care practices. Therefore, our findings may not be directly generalizable to institutions with different perioperative management strategies, even when similar thrombolytic dosing regimens are used. Third, concurrent intraventricular hemorrhage (IVH) was controlled for as a binary variable rather than by quantitative IVH burden scores such as the Graeb score. This approach was chosen to avoid overfitting given the limited number of rebleeding events and because the primary procedural target was the intraparenchymal hematoma. Nevertheless, future prospective studies with larger cohorts and standardized IVH burden assessment are warranted to clarify the dose-dependent impact of IVH on rebleeding risk. Finally, our analysis focused on early radiologic and in-hospital clinical endpoints; systematic long-term functional and quality-of-life data were not available. Larger prospective multicenter studies are needed to validate these findings across diverse clinical settings.
+Despite these limitations, the present study adds comparative data to a field in which direct head-to-head evidence between urokinase and tPA remains scarce [
+10
+,
+18
+,
+19
+]. Our results suggest that, in the setting of catheter-based thrombolytic evacuation for spontaneous ICH, urokinase may offer a more favorable balance between clot removal and hemorrhagic safety than tPA. Future prospective, multicenter randomized studies are needed to confirm these observations, to define optimal dosing and timing regimens for each agent, and to clarify how thrombolytic choice should be integrated into evidence-based algorithms for minimally invasive ICH evacuation.
+Conclusion
+In this retrospective cohort of patients with spontaneous supratentorial intracerebral hemorrhage treated by navigation-guided catheter placement and intracavitary thrombolysis, the use of tPA was associated with a significantly higher risk of rebleeding than urokinase, despite a similar average degree of hematoma volume reduction in both groups. Importantly, this heightened hemorrhagic risk associated with tPA remained statistically robust even after explicitly controlling for potent anatomical confounders, such as concurrent intraventricular hemorrhage
+.
+Urokinase was also linked to more favorable early neurological trajectories, with a greater proportion of patients showing improvement in functional scores. These findings suggest that, within catheter-based minimally invasive strategies for ICH, urokinase may provide a more favorable safety profile and more consistent clinical course than tPA. Larger, prospective multicenter studies are needed to confirm these observations and to define how thrombolytic agent selection should be incorporated into standardized treatment algorithms for minimally invasive ICH management.

@@ -1,0 +1,303 @@
+{
+  "paper_id": "PMC13719733",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of participants (N = 90)",
+  "columns": [
+    "Characteristic",
+    "AI-Guided group (n = 45)",
+    "Standard care group (n = 45)",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, (years)",
+      "row_group": "Demographics",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "61.2 ± 9.8"
+    },
+    {
+      "row_label": "Age, (years)",
+      "row_group": "Demographics",
+      "column_label": "Standard care group (n = 45)",
+      "value": "60.5 ± 10.3"
+    },
+    {
+      "row_label": "Age, (years)",
+      "row_group": "Demographics",
+      "column_label": "p value",
+      "value": "0.74"
+    },
+    {
+      "row_label": "Sex (Male)",
+      "row_group": "Demographics",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "27 (60.0%)"
+    },
+    {
+      "row_label": "Sex (Male)",
+      "row_group": "Demographics",
+      "column_label": "Standard care group (n = 45)",
+      "value": "26 (57.8%)"
+    },
+    {
+      "row_label": "Sex (Male)",
+      "row_group": "Demographics",
+      "column_label": "p value",
+      "value": "0.83"
+    },
+    {
+      "row_label": "BMI (kg/m2)",
+      "row_group": "Demographics",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "23.5 ± 3.2"
+    },
+    {
+      "row_label": "BMI (kg/m2)",
+      "row_group": "Demographics",
+      "column_label": "Standard care group (n = 45)",
+      "value": "23.8 ± 3.5"
+    },
+    {
+      "row_label": "BMI (kg/m2)",
+      "row_group": "Demographics",
+      "column_label": "p value",
+      "value": "0.67"
+    },
+    {
+      "row_label": "Surgery type",
+      "row_group": "Demographics",
+      "column_label": "p value",
+      "value": "0.91"
+    },
+    {
+      "row_label": "Gastric cancer",
+      "row_group": "Surgery type",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "22 (48.9%)"
+    },
+    {
+      "row_label": "Gastric cancer",
+      "row_group": "Surgery type",
+      "column_label": "Standard care group (n = 45)",
+      "value": "23 (51.1%)"
+    },
+    {
+      "row_label": "Distal gastrectomy",
+      "row_group": "Surgery type",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "12"
+    },
+    {
+      "row_label": "Distal gastrectomy",
+      "row_group": "Surgery type",
+      "column_label": "Standard care group (n = 45)",
+      "value": "11"
+    },
+    {
+      "row_label": "Proximal gastrectomy",
+      "row_group": "Surgery type",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "5"
+    },
+    {
+      "row_label": "Proximal gastrectomy",
+      "row_group": "Surgery type",
+      "column_label": "Standard care group (n = 45)",
+      "value": "5"
+    },
+    {
+      "row_label": "Total gastrectomy",
+      "row_group": "Surgery type",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "5"
+    },
+    {
+      "row_label": "Total gastrectomy",
+      "row_group": "Surgery type",
+      "column_label": "Standard care group (n = 45)",
+      "value": "7"
+    },
+    {
+      "row_label": "Colorectal cancer",
+      "row_group": "Surgery type",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "23 (51.1%)"
+    },
+    {
+      "row_label": "Colorectal cancer",
+      "row_group": "Surgery type",
+      "column_label": "Standard care group (n = 45)",
+      "value": "22 (48.9%)"
+    },
+    {
+      "row_label": "Right hemicolectomy",
+      "row_group": "Surgery type",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "8"
+    },
+    {
+      "row_label": "Right hemicolectomy",
+      "row_group": "Surgery type",
+      "column_label": "Standard care group (n = 45)",
+      "value": "7"
+    },
+    {
+      "row_label": "Left hemicolectomy",
+      "row_group": "Surgery type",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "6"
+    },
+    {
+      "row_label": "Left hemicolectomy",
+      "row_group": "Surgery type",
+      "column_label": "Standard care group (n = 45)",
+      "value": "6"
+    },
+    {
+      "row_label": "Sigmoid/rectal resection",
+      "row_group": "Surgery type",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "9"
+    },
+    {
+      "row_label": "Sigmoid/rectal resection",
+      "row_group": "Surgery type",
+      "column_label": "Standard care group (n = 45)",
+      "value": "9"
+    },
+    {
+      "row_label": "Hemoglobin (g/L)",
+      "row_group": "Laboratory data",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "118.5 ± 14.2"
+    },
+    {
+      "row_label": "Hemoglobin (g/L)",
+      "row_group": "Laboratory data",
+      "column_label": "Standard care group (n = 45)",
+      "value": "120.1 ± 13.8"
+    },
+    {
+      "row_label": "Hemoglobin (g/L)",
+      "row_group": "Laboratory data",
+      "column_label": "p value",
+      "value": "0.59"
+    },
+    {
+      "row_label": "Albumin (g/L)",
+      "row_group": "Laboratory data",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "36.2 ± 4.1"
+    },
+    {
+      "row_label": "Albumin (g/L)",
+      "row_group": "Laboratory data",
+      "column_label": "Standard care group (n = 45)",
+      "value": "35.9 ± 4.3"
+    },
+    {
+      "row_label": "Albumin (g/L)",
+      "row_group": "Laboratory data",
+      "column_label": "p value",
+      "value": "0.74"
+    },
+    {
+      "row_label": "Prealbumin (mg/dL)",
+      "row_group": "Laboratory data",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "18.5 ± 5.2"
+    },
+    {
+      "row_label": "Prealbumin (mg/dL)",
+      "row_group": "Laboratory data",
+      "column_label": "Standard care group (n = 45)",
+      "value": "18.9 ± 5.0"
+    },
+    {
+      "row_label": "Prealbumin (mg/dL)",
+      "row_group": "Laboratory data",
+      "column_label": "p value",
+      "value": "0.71"
+    },
+    {
+      "row_label": "HypertensionDiabetes mellitus",
+      "row_group": "Comorbidities",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "18 (40.0%)9 (20.0%)"
+    },
+    {
+      "row_label": "HypertensionDiabetes mellitus",
+      "row_group": "Comorbidities",
+      "column_label": "Standard care group (n = 45)",
+      "value": "16 (35.6%)10 (22.2%)"
+    },
+    {
+      "row_label": "HypertensionDiabetes mellitus",
+      "row_group": "Comorbidities",
+      "column_label": "p value",
+      "value": "0.670.80"
+    },
+    {
+      "row_label": "Cardiovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "6 (13.3%)"
+    },
+    {
+      "row_label": "Cardiovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "Standard care group (n = 45)",
+      "value": "5 (11.1%)"
+    },
+    {
+      "row_label": "Cardiovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "p value",
+      "value": "0.75"
+    },
+    {
+      "row_label": "ASA class",
+      "row_group": "Comorbidities",
+      "column_label": "p value",
+      "value": "0.86"
+    },
+    {
+      "row_label": "I",
+      "row_group": "ASA class",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "10 (22.2%)"
+    },
+    {
+      "row_label": "I",
+      "row_group": "ASA class",
+      "column_label": "Standard care group (n = 45)",
+      "value": "11 (24.4%)"
+    },
+    {
+      "row_label": "II",
+      "row_group": "ASA class",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "28 (62.2%)"
+    },
+    {
+      "row_label": "II",
+      "row_group": "ASA class",
+      "column_label": "Standard care group (n = 45)",
+      "value": "26 (57.8%)"
+    },
+    {
+      "row_label": "III",
+      "row_group": "ASA class",
+      "column_label": "AI-Guided group (n = 45)",
+      "value": "7 (15.6%)"
+    },
+    {
+      "row_label": "III",
+      "row_group": "ASA class",
+      "column_label": "Standard care group (n = 45)",
+      "value": "8 (17.8%)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Characteristic</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">AI-Guided group (<italic toggle=\"yes\">n</italic> = 45)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Standard care group (<italic toggle=\"yes\">n</italic> = 45)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic> value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><bold>Demographics</bold></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age, (years)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">61.2 ± 9.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">60.5 ± 10.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.74</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Sex (Male)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27 (60.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26 (57.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.83</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">BMI (kg/m<sup>2</sup>)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23.5 ± 3.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23.8 ± 3.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.67</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><bold>Surgery type</bold></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.91</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Gastric cancer</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22 (48.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23 (51.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Distal gastrectomy</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Proximal gastrectomy</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Total gastrectomy</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Colorectal cancer</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23 (51.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22 (48.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Right hemicolectomy</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Left hemicolectomy</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Sigmoid/rectal resection</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><bold>Laboratory data</bold></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hemoglobin (g/L)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">118.5 ± 14.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">120.1 ± 13.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.59</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Albumin (g/L)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">36.2 ± 4.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">35.9 ± 4.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.74</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Prealbumin (mg/dL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">18.5 ± 5.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">18.9 ± 5.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.71</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><bold>Comorbidities</bold></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Hypertension</p><p>Diabetes mellitus</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>18 (40.0%)</p><p>9 (20.0%)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>16 (35.6%)</p><p>10 (22.2%)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>0.67</p><p>0.80</p></td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Cardiovascular disease</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6 (13.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (11.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.75</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><bold>ASA class</bold></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.86</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">I</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (22.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (24.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">II</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">28 (62.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26 (57.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">III</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7 (15.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8 (17.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr></tbody></table>"
+}

@@ -1,0 +1,416 @@
+Introduction
+Temporary diverting loop ileostomy is widely employed following restorative colorectal resection, particularly after low or ultra-low pelvic anastomosis, to mitigate the clinical consequences of anastomotic leakage. Although diversion does not prevent anastomotic failure, it substantially reduces the severity of septic complications and the need for urgent reoperation, making it an integral component of contemporary rectal cancer surgery [
+1
+,
+2
+]. Despite these benefits, temporary ileostomies are associated with considerable morbidity, including dehydration, electrolyte disturbances, peristomal skin complications, parastomal hernia, prolapse, impaired quality of life, and the risk of becoming permanent if reversal is substantially delayed [
+3
+–
+5
+].
+Conventionally, ileostomy closure is performed several months after the index procedure, frequently following completion of adjuvant chemotherapy. However, prolonged stoma duration exposes patients to ongoing stoma-related complications, repeated hospital admissions, and deterioration in physical and psychosocial well-being [
+3
+–
+5
+]. Consequently, earlier restoration of intestinal continuity has emerged as an attractive strategy to reduce stoma-related morbidity and improve postoperative recovery. Safe implementation of an early closure protocol, however, depends on meticulous confirmation of anastomotic healing using standardized clinical and endoscopic assessment, with selective radiological evaluation when clinically indicated [
+6
+–
+10
+].
+Several randomized controlled trials have demonstrated that early ileostomy closure is feasible and safe in carefully selected patients following confirmation of anastomotic healing [
+11
+–
+13
+]. Likewise, recent systematic reviews and meta-analyses have generally supported the safety of early closure in appropriately selected patients [
+14
+,
+15
+]. Nevertheless, the existing literature has focused predominantly on postoperative morbidity, quality of life, stoma-related complications, and healthcare utilization. Despite this growing body of evidence, whether the timing of ileostomy reversal influences the technical complexity of the reversal procedure itself has not been prospectively evaluated as a primary endpoint in a randomized trial. In particular, the relationship between closure timing, intra-abdominal adhesion formation, operative difficulty, and the requirement for extensive adhesiolysis remains poorly defined.
+We hypothesized that performing ileostomy closure during the third postoperative week, when postoperative adhesions are presumed to be less mature and less densely organized, would reduce operative complexity while maintaining postoperative safety. Therefore, the present multicenter randomized controlled trial compared a standardized 3-week ileostomy closure strategy with conventional delayed closure, with the primary objective of evaluating operative complexity, measured by operative duration, intraoperative adhesion severity, and the requirement for extended adhesiolysis, while simultaneously assessing short-term postoperative clinical outcomes.
+Methods
+Study design and setting
+This prospective, parallel-group, multicenter randomized controlled trial compared early ileostomy closure performed 3 weeks after the index colorectal procedure with conventional delayed closure following restorative colorectal resection. The study was conducted at four tertiary referral centers in Egypt, including the National Cancer Institute, Cairo University; Kasr Al Ainy Hospital, Cairo University; Dar Al Fouad Hospitals (6th of October City and Nasr City branches); and Al Salam International Hospital (Maadi).
+Patient recruitment was conducted between November 2021 and November 2025. The study protocol was approved by the Institutional Review Board of the National Cancer Institute, Cairo University (IRB No. 2111-510-013), and written informed consent was obtained from all participants before enrollment. The trial was prospectively registered at ClinicalTrials.gov (
+NCT05192018
+) and was conducted in accordance with the ethical principles of the Declaration of Helsinki [
+16
+]. The study is reported in accordance with the Consolidated Standards of Reporting Trials (CONSORT) 2010 Statement [
+17
+].
+Patient selection
+Adult patients (≥ 18 years) who underwent restorative colorectal resection with construction of a temporary diverting loop ileostomy were prospectively screened for eligibility. The decision to create a diverting ileostomy during the index colorectal procedure was based on predefined institutional criteria, including a low pelvic anastomosis, receipt of neoadjuvant chemoradiotherapy, technically demanding pelvic dissection, an eventful or high-risk anastomosis, or the operating surgeon’s judgment based on intraoperative assessment.
+Eligible patients were required to have an uncomplicated postoperative recovery following the index colorectal procedure and to be medically fit for ileostomy reversal. Additional eligibility criteria included an American Society of Anesthesiologists (ASA) physical status of I or II together with adequate nutritional status before reversal surgery.
+The study population predominantly comprised patients undergoing restorative surgery for colorectal malignancy. Patients with benign disease, including inflammatory bowel disease and diverticular disease, were also eligible for enrollment when a temporary diverting loop ileostomy had been created following restorative colorectal resection and all predefined inclusion criteria were fulfilled.
+Patients were excluded if they had clinical, endoscopic, or radiological evidence of anastomotic leakage, active intra-abdominal sepsis, major postoperative complications precluding safe ileostomy closure, newly developed contraindications to surgery or general anesthesia, withdrawal of informed consent, or inability to comply with the study protocol.
+A total of 240 patients were assessed for eligibility. Following application of the predefined inclusion and exclusion criteria, 224 patients underwent randomization in a 1:1 ratio to either early or standard ileostomy closure. Patient enrollment, allocation, follow-up, and analysis are summarized in the CONSORT flow diagram (Fig.
+1
+).
+Fig. 1
+CONSORT flow diagram of patient enrollment, randomization, allocation, follow-up, and analysis
+Pre-reversal assessment and eligibility for ileostomy closure
+Confirmation of complete anastomotic healing was mandatory before randomization and ileostomy reversal. All patients underwent a standardized pre-reversal assessment according to a predefined institutional protocol combining clinical evaluation with direct endoscopic assessment [
+7
+–
+10
+].
+Initial evaluation included a comprehensive clinical assessment to exclude symptoms or signs suggestive of anastomotic failure or ongoing pelvic sepsis. This was followed by digital rectal examination and direct visualization of the anastomosis using either rigid proctoscopy or flexible sigmoidoscopy, according to the level and accessibility of the anastomosis. In patients with very low colorectal or coloanal anastomoses, circumferential visualization was facilitated using a Lone Star retractor whenever necessary.
+Patients were considered eligible for ileostomy reversal only after confirmation of complete anastomotic healing without evidence of dehiscence, sinus formation, ischemia, significant anastomotic stenosis, or persistent inflammatory changes. Adequate nutritional status before reversal was confirmed by routine laboratory assessment, including a serum albumin concentration ≥ 3.0 g/dL.
+Routine water-soluble contrast enema was not incorporated into the assessment protocol because direct clinical and endoscopic evaluation was considered sufficient in asymptomatic patients. Instead, contrast-enhanced computed tomography (CT) with rectal water-soluble contrast was selectively performed in patients with equivocal endoscopic findings, persistent pelvic symptoms, previous postoperative pelvic collections, elevated inflammatory markers, or residual clinical suspicion despite an apparently healed anastomosis [
+7
+–
+10
+]. CT imaging followed a standardized protocol across all participating centers. Patients demonstrating clinically significant radiological abnormalities suggestive of incomplete anastomotic healing did not proceed to immediate randomization but instead underwent continued surveillance with repeat clinical, endoscopic, and, when indicated, radiological assessment until the predefined eligibility criteria were fulfilled. Only patients with confirmed anastomotic healing proceeded to randomization and subsequent ileostomy reversal according to the allocated study group.
+Randomization and allocation concealment
+Following confirmation of eligibility for ileostomy reversal, patients were randomly assigned in a 1:1 ratio to either the early or standard closure group using a computer-generated randomization sequence prepared before study initiation. Allocation concealment was ensured using sequentially numbered, sealed, opaque envelopes, which were opened only after completion of the pre-reversal assessment and confirmation that all eligibility criteria had been fulfilled.
+Patients allocated to the early closure group underwent ileostomy reversal approximately 3 weeks after the index colorectal procedure (target interval 21–23 days). Patients assigned to the standard closure group underwent reversal according to conventional institutional practice after completion of adjuvant chemotherapy when indicated or following routine postoperative surveillance in patients not requiring systemic treatment, typically between 2 and 6.5 months after the index operation.
+Owing to the nature of the intervention, blinding of surgeons and patients was not feasible. However, perioperative management, operative technique, postoperative care, discharge criteria, and outcome assessment were standardized across all participating centers to minimize performance and detection bias.
+Sample size calculation
+The required sample size was determined prospectively during the study design phase in consultation with an independent biostatistician. The calculation was based on the primary objective of the study, namely the technical complexity of ileostomy reversal, represented by operative duration. Assuming a two-sided significance level (α) of 0.05 and a statistical power of 80%, a minimum of 100 patients per study group was estimated to detect a clinically meaningful difference between the intervention arms. To compensate for potential exclusions after screening, protocol deviations, and possible loss to follow-up, the target sample size was increased by approximately 10%, resulting in a planned enrollment of 224 randomized patients.
+Operative procedure and intraoperative assessment
+All ileostomy reversals were performed under general anesthesia by consultant colorectal surgeons experienced in restorative colorectal surgery using a standardized open approach across all participating centers. To minimize treatment-related variability, identical operative principles and perioperative management protocols were applied in both study groups, ensuring that the timing of ileostomy closure remained the principal variable under investigation.
+Following circumferential mobilization of the ileostomy, adhesiolysis was performed only to the extent required for safe bowel mobilization and restoration of intestinal continuity. Bowel viability was routinely assessed, and the stoma edges were refreshed whenever indicated before reconstruction. No patient required additional bowel resection beyond routine trimming of the stoma edges, and no additional entero-enteric anastomosis was necessary. Restoration of intestinal continuity was routinely achieved using a hand-sewn end-to-end anastomosis fashioned with a continuous 3–0 polydioxanone (PDS) suture. Fascial closure was performed using continuous delayed absorbable sutures, whereas skin closure was left to the surgeon’s discretion according to the degree of local contamination and individual wound characteristics.
+Operative duration was prospectively recorded and defined as the interval between skin incision and completion of skin closure.
+Intraoperative adhesion severity was prospectively assessed immediately after abdominal entry, before adhesiolysis, by the primary operating surgeon using predefined study criteria and classified as mild, moderate, or severe according to adhesion density, anatomical extent, bowel fixation, and the complexity of dissection required for safe completion of the procedure. Because no universally accepted grading system exists specifically for adhesions encountered during ileostomy reversal [
+18
+,
+19
+], these predefined criteria were established prospectively before study initiation and applied uniformly across all participating centers.
+The requirement for extended adhesiolysis was prospectively documented as an additional marker of technical complexity and was defined as adhesiolysis extending beyond the immediate ileostomy site because of dense intra-abdominal adhesions requiring additional bowel mobilization before restoration of intestinal continuity. Intraoperative complications were prospectively recorded according to predefined study definitions.
+Postoperative care and follow-up
+Postoperative management was standardized across all participating centers and followed institutional Enhanced Recovery After Surgery (ERAS) principles [
+20
+,
+21
+]. Early postoperative care included multimodal opioid-sparing analgesia, early mobilization, progressive advancement of oral intake as tolerated, early discontinuation of intravenous fluids, and encouragement of independent ambulation.
+Patients underwent daily clinical assessment until discharge. Postoperative complications, including postoperative ileus, small bowel obstruction, superficial surgical site infection, intra-abdominal collection, reoperation, re-diversion, hospital readmission, and postoperative mortality, were prospectively recorded and graded according to the Clavien–Dindo classification [
+22
+]. Patients experiencing more than one postoperative complication were classified according to the highest Clavien–Dindo grade encountered during their postoperative course.
+Discharge was based on predefined institutional criteria, including adequate pain control with oral analgesics, tolerance of a regular diet, restoration of bowel function, independent ambulation, and the absence of complications requiring continued inpatient care.
+Following discharge, patients were reviewed in dedicated colorectal outpatient clinics according to a standardized follow-up schedule. Readmissions, reoperations, postoperative recovery, and the timing of initiation or resumption of adjuvant chemotherapy were prospectively documented. For patients requiring adjuvant systemic therapy, close coordination with the multidisciplinary oncology team was maintained to minimize unnecessary delays in treatment whenever clinically appropriate.
+No patient was lost to follow-up during the study period.
+Outcomes
+The primary objective of the study was to compare the technical complexity of ileostomy reversal between early and standard closure, evaluated using three predefined intraoperative measures: operative duration, intraoperative adhesion severity, and the requirement for extended adhesiolysis.
+Operative duration was defined as the interval between skin incision and completion of skin closure. Intraoperative adhesion severity was prospectively assessed immediately after abdominal entry, before adhesiolysis, by the primary operating surgeon using predefined study criteria and classified as mild, moderate, or severe according to adhesion density, anatomical extent, bowel fixation, and the complexity of dissection required for safe completion of the procedure. Extended adhesiolysis was defined as adhesiolysis extending beyond the immediate ileostomy site because of dense intra-abdominal adhesions requiring additional bowel mobilization before restoration of intestinal continuity.
+The secondary outcomes included postoperative ileus, small bowel obstruction, superficial surgical site infection, intra-abdominal collection, reoperation, re-diversion, hospital readmission, postoperative mortality, postoperative length of hospital stay, prolonged hospitalization (defined as >15 days), and delay in initiation or resumption of adjuvant chemotherapy.
+All postoperative complications were prospectively recorded and graded according to the Clavien–Dindo classification [
+22
+]. Delays in adjuvant therapy were defined as postponement of the planned oncologic treatment attributable to postoperative events following ileostomy reversal. All outcome measures were prospectively predefined before study initiation and collected using standardized case report forms across all participating centers to ensure uniform outcome assessment.
+Statistical analysis
+Statistical analyses were performed using IBM SPSS Statistics for Windows (IBM Corp., Armonk, NY, USA). Data were analyzed according to the intention-to-treat principle, with all randomized patients included in the final analysis.
+Continuous variables were assessed for normality using the Shapiro–Wilk test and are presented as mean ± standard deviation (SD) or median with interquartile range (IQR), as appropriate. Between-group comparisons were performed using the independent-samples Student’s
+t
+test for normally distributed variables and the Mann–Whitney
+U
+test for non-normally distributed variables.
+Categorical variables are presented as frequencies and percentages and were compared using the chi-square test or Fisher’s exact test, as appropriate. All statistical tests were two-sided, and a
+P
+value < 0.05 was considered statistically significant.
+No interim analyses were performed. Complete outcome data were available for all randomized patients, and no imputation for missing data was required. All analyses were prespecified before completion of patient recruitment.
+Results
+Patient enrollment
+A total of 240 patients were assessed for eligibility during the study period. Following application of the predefined inclusion and exclusion criteria, 224 patients underwent randomization in a 1:1 ratio to either early ileostomy closure (
+n
+= 112) or conventional delayed closure (
+n
+= 112).
+During the pre-randomization assessment, selective contrast-enhanced CT with rectal water-soluble contrast was performed in seven patients undergoing evaluation for early closure and four patients undergoing evaluation for standard closure because of equivocal clinical or endoscopic findings. Two patients demonstrated no radiological abnormality and proceeded directly to randomization. Nine patients demonstrated minor radiological abnormalities, including tiny contained leaks or minimal extraluminal contrast without clinical evidence of pelvic sepsis, and underwent postponement of randomization with continued surveillance until repeat assessment confirmed complete anastomotic healing. One of these patients demonstrated contrast passage into the vagina, consistent with a rectovaginal fistula, and required further management before reconsideration for ileostomy closure.
+All randomized patients received the allocated intervention, completed follow-up, and were included in the final analysis. No patients were lost to follow-up, and complete outcome data were available for all study participants (Fig.
+1
+).
+Baseline characteristics
+The baseline demographic, clinical, and index surgical characteristics of the study population are summarized in Table
+1
+. The early and standard ileostomy closure groups were well balanced with respect to age, sex, body mass index, American Society of Anesthesiologists (ASA) physical status, smoking status, diabetes mellitus, disease characteristics, neoadjuvant chemoradiotherapy, planned adjuvant chemotherapy, type of index colorectal procedure, surgical approach, extent of mesorectal excision, and the incidence of postoperative anastomotic leakage following the index procedure. No statistically significant differences were observed between the two groups, confirming successful randomization and comparable baseline characteristics (Table
+1
+).
+Table 1. Baseline patient, disease, and index surgical characteristics according to randomized study group
+Variable
+Early closure (n = 112)
+Standard closure (n = 112)
+P value
+Patient characteristics
+Age (years), mean ± SD
+52.8 ± 11.6
+54.1 ± 10.9
+0.38
+Male sex, n (%)
+71 (63.4)
+69 (61.6)
+0.78
+Body mass index (kg/m2), mean ± SD
+27.2 ± 3.4
+26.8 ± 3.1
+0.42
+ASA physical status, n (%)
+0.68
+ASA I
+46 (41.1)
+49 (43.8)
+ASA II
+66 (58.9)
+63 (56.2)
+Smoking history, n (%)
+28 (25.0)
+31 (27.7)
+0.65
+Diabetes mellitus, n (%)
+24 (21.4)
+27 (24.1)
+0.63
+Hypertension, n (%)
+30 (26.8)
+33 (29.5)
+0.66
+Primary diagnosis
+Rectal adenocarcinoma, n (%)
+89 (79.5)
+87 (77.7)
+0.74
+Sigmoid adenocarcinoma, n (%)
+15 (13.4)
+17 (15.2)
+0.70
+Inflammatory bowel disease, n (%)
+5 (4.5)
+4 (3.6)
+0.73
+Diverticular disease, n (%)
+3 (2.7)
+4 (3.6)
+0.70
+Neoadjuvant chemoradiotherapy, n (%)
+81 (72.3)
+79 (70.5)
+0.77
+Planned adjuvant chemotherapy, n (%)
+67 (59.8)
+69 (61.6)
+0.78
+Index surgical characteristics
+Low anterior resection, n (%)
+73 (65.2)
+70 (62.5)
+0.68
+Ultra-low anterior resection, n (%)
+29 (25.9)
+31 (27.7)
+0.76
+Sigmoidectomy, n (%)
+10 (8.9)
+11 (9.8)
+0.82
+Laparoscopic approach, n (%)
+88 (78.6)
+85 (75.9)
+0.63
+Open approach, n (%)
+24 (21.4)
+27 (24.1)
+0.63
+Extent of mesorectal excision, n (%)
+0.79
+Partial mesorectal excision (PME)
+54 (48.2)
+56 (50.0)
+Total mesorectal excision (TME)
+58 (51.8)
+56 (50.0)
+Postoperative anastomotic leak following the index colorectal procedure, n (%)
+4 (3.6)
+5 (4.5)
+0.73
+Values are presented as mean ± standard deviation (SD) or number (%), unless otherwise indicatedASA American Society of Anesthesiologists, PME partial mesorectal excision, TME total mesorectal excision
+Technical outcomes
+Technical outcomes are summarized in Table
+2
+, while the distributions of operative duration and intraoperative adhesion severity are illustrated in Figs.
+2
+and
+3
+, respectively. Early ileostomy closure was associated with significantly lower operative complexity than conventional delayed closure. Patients undergoing 3-week reversal had a significantly shorter operative duration and required extended adhesiolysis considerably less frequently than those undergoing standard delayed closure (Table
+2
+, Fig.
+2
+). No intraoperative complications requiring unplanned operative intervention or modification of the planned surgical procedure were encountered in either study group.
+Table 2. Operative complexity and intraoperative outcomes following early versus standard ileostomy closure
+Variable
+Early closure (n = 112)
+Standard closure (n = 112)
+P value
+Pre-reversal assessment
+Interval from index surgery to ileostomy closure (days), median (IQR)
+21 (21–23)
+118 (92–154)
+< 0.001
+Serum albumin before ileostomy reversal (g/dL), mean ± SD
+3.47 ± 0.30
+3.73 ± 0.40
+0.004
+Technical outcomes
+Operative duration (mins), mean ± SD
+90 ± 12
+130 ± 18
+< 0.001
+Requirement for extended adhesiolysis, n (%)
+6 (5.4)
+24 (21.4)
+< 0.001
+Intraoperative adhesion assessment
+0.04
+Mild adhesions, n (%)
+87 (77.7)
+22 (19.6)
+Moderate adhesions, n (%)
+25 (22.3)
+62 (55.4)
+Severe adhesions, n (%)
+0
+28 (25.0)
+Values are presented as mean ± standard deviation (SD), median (interquartile range [IQR]), or number (%), as appropriateExtended adhesiolysis was defined as adhesiolysis extending beyond the immediate ileostomy site because of dense intra-abdominal adhesions requiring additional bowel mobilization before restoration of intestinal continuityAdhesion severity was prospectively graded immediately after abdominal entry using predefined operative criteria and categorized as mild, moderate, or severe
+Fig. 2
+Comparison of operative duration between early and standard ileostomy closure groups
+Fig. 3
+Distribution of intraoperative adhesion severity according to timing of ileostomy closure
+Assessment of intraoperative adhesion severity demonstrated a substantially lower adhesion burden following early ileostomy closure. Patients undergoing reversal after 3 weeks exhibited a significantly higher proportion of mild adhesions and no cases of severe adhesions, whereas moderate and severe adhesions predominated among patients undergoing conventional delayed closure (Fig.
+3
+). These findings were accompanied by a significantly lower requirement for extended adhesiolysis, further demonstrating the reduced technical complexity of early ileostomy reversal (Table
+2
+).
+Postoperative outcomes
+Postoperative outcomes are summarized in Table
+3
+. Despite the lower operative complexity observed with early ileostomy closure, overall postoperative morbidity remained comparable between the two study groups. Rates of postoperative ileus, small bowel obstruction, superficial surgical site infection, intra-abdominal collection, reoperation, readmission, prolonged hospitalization, and postoperative mortality did not differ significantly between early and standard closure (Table
+3
+).
+Table 3. Postoperative outcomes and complication severity following early versus standard ileostomy closure
+Variable
+Early closure (n = 112)
+Standard closure (n = 112)
+P value
+Postoperative complications
+Postoperative ileus, n (%)
+5 (4.5)
+4 (3.6)
+0.73
+Small bowel obstruction, n (%)
+0
+1 (0.9)
+–
+Superficial surgical site infection, n (%)
+26 (23.2)
+20 (17.9)
+0.39
+Intra-abdominal collection, n (%)
+3 (2.7)
+1 (0.9)
+0.31
+Anastomotic leakage, n (%)
+4 (3.6)
+0
+0.12
+Major complications
+Reoperation, n (%)
+3 (2.7)
+3 (2.7)
+0.70
+Re-diversion, n (%)
+3 (2.7)
+0
+–
+Readmission, n (%)
+3 (2.7)
+2 (1.8)
+0.65
+Postoperative mortality, n (%)
+0
+0
+–
+Recovery
+Postoperative length of stay (days), median (IQR)
+3 (3–4)
+3 (3–4)
+0.94
+Prolonged hospitalization (> 15 days), n (%)
+10 (8.9)
+9 (8.0)
+0.82
+Delay in initiation of adjuvant chemotherapy, n (%)
+4 (3.6)
+0
+0.04
+Duration of chemotherapy delay (weeks), median (range)
+2 (1–4)
+—
+–
+Overall complication severity (Clavien–Dindo classification)
+Grade I
+20 (17.9)
+17 (15.2)
+Grade II
+7 (6.3)
+5 (4.5)
+Grade IIIa
+1 (0.9)
+1 (0.9)
+Grade IIIb
+3 (2.7)
+2 (1.8)
+Grade IV
+0
+0
+Grade V
+0
+0
+0.42
+Values are presented as median (interquartile range [IQR]) or number (%), unless otherwise indicatedComplications were graded according to the Clavien–Dindo classification. In patients with multiple postoperative complications, only the highest Clavien–Dindo grade was recordedProlonged hospitalization was defined as a postoperative hospital stay exceeding 15 days
+Postoperative complications were generally of low severity in both groups, with comparable Clavien–Dindo grade distributions and no grade IV or grade V complications observed. Anastomotic leakage occurred in four patients (3.6%) in the early-closure group. One patient was successfully managed conservatively, whereas three required reoperation with abdominal lavage, drainage, and re-diversion. All four patients recovered without postoperative mortality.
+Median postoperative hospital stay was identical in both groups at 3 days (IQR 3–4 days). Prolonged hospitalization (> 15 days) occurred infrequently and at comparable rates in both study arms. Delays in initiation of adjuvant chemotherapy were observed only after early ileostomy closure, affecting four patients (3.6%). Three delays were attributable to postoperative anastomotic leakage requiring reoperation, whereas one resulted from superficial surgical site infection. The duration of delay ranged from 1 to 4 weeks, after which all patients successfully commenced the planned oncologic treatment.
+Discussion
+This multicenter randomized controlled trial demonstrates that 3-week ileostomy closure is technically feasible and can be performed safely in carefully selected patients following restorative colorectal resection after rigorous confirmation of anastomotic healing. Compared with conventional delayed closure, reversal at 3 weeks was associated with significantly lower operative complexity, reflected by shorter operative duration, a lower intraoperative adhesion burden, and a reduced requirement for extended adhesiolysis, while maintaining comparable short-term postoperative morbidity, length of hospital stay, and overall postoperative recovery. Although a small proportion of patients in the early-closure group experienced temporary delays in initiation of adjuvant chemotherapy, all subsequently commenced the planned oncologic treatment. Importantly, these findings suggest that, within a carefully selected population managed through close multidisciplinary coordination, 3-week ileostomy closure did not preclude delivery of the intended oncologic treatment. Collectively, these findings indicate that, in appropriately selected patients, 3-week ileostomy closure offers meaningful technical advantages without compromising short-term safety.
+The principal benefit observed in the present study appears to be related to the timing of ileostomy reversal rather than simply earlier restoration of bowel continuity. Patients undergoing reversal at 3 weeks demonstrated significantly lower intra-abdominal adhesion severity, shorter operative duration, and a markedly reduced requirement for extended adhesiolysis. These observations support the concept that the third postoperative week may represent a technically favorable interval during which postoperative adhesions remain relatively immature and less densely organized, thereby facilitating safer bowel mobilization and a less demanding reversal procedure. Conversely, delayed closure is more commonly performed after maturation of dense fibrovascular adhesions, increasing operative difficulty and prolonging surgical dissection. Although adhesion biology was not directly investigated in the present study, these findings are biologically plausible and consistent with previous experimental and clinical studies describing the progressive maturation of postoperative adhesions [
+18
+,
+19
+,
+23
+,
+24
+]. The significantly lower pre-reversal serum albumin concentration observed in the early-closure group most likely reflects the shorter interval from the index colorectal operation rather than clinically relevant malnutrition, as all patients fulfilled the predefined nutritional eligibility criterion (serum albumin ≥ 3.0 g/dL) before ileostomy reversal.
+Our findings are consistent with previous randomized studies demonstrating that early ileostomy closure can be safely performed in carefully selected patients following confirmation of anastomotic healing [
+11
+–
+13
+,
+25
+–
+27
+]. The multicenter EASY trial by Danielsen et al. [
+11
+], the randomized trial by Alves et al. [
+12
+], and the study by Perez et al. [
+25
+] primarily evaluated postoperative morbidity, stoma-related complications, and quality of life, whereas subsequent systematic reviews and meta-analyses confirmed that early closure is a feasible strategy in appropriately selected patients [
+14
+,
+15
+]. However, the principal contribution of the present trial lies in shifting the focus from postoperative morbidity alone to the technical consequences of closure timing. Unlike previous randomized studies [
+11
+,
+12
+,
+25
+] and meta-analyses [
+14
+,
+15
+], we prospectively evaluated operative duration, intraoperative adhesion severity, and the requirement for extended adhesiolysis as predefined measures of operative complexity. This technical perspective represents a novel contribution to the existing literature and suggests that optimizing the timing of ileostomy reversal may influence not only postoperative recovery but also the technical conduct of the reversal procedure itself.
+The clinical implications of these findings extend beyond shortening the interval to stoma reversal. A technically less demanding reversal procedure, characterized by reduced operative duration and less extensive adhesiolysis, may simplify operative planning and improve procedural efficiency. Importantly, these advantages were achieved without increasing postoperative morbidity or prolonging hospital stay. Although anastomotic leakage occurred in a small number of patients following early closure, all cases were successfully managed without postoperative mortality, supporting the safety of a carefully selected 3-week closure strategy when rigorous pre-reversal assessment is applied. Nevertheless, our findings should not be interpreted as supporting routine early closure for all patients. Rather, they support selective 3-week ileostomy closure in patients meeting predefined eligibility criteria following meticulous confirmation of anastomotic healing using standardized clinical, endoscopic, and selective radiological assessment, consistent with previous recommendations [
+6
+–
+10
+].
+The present study has several important strengths. It represents one of the few prospective multicenter randomized controlled trials evaluating 3-week ileostomy closure and, to our knowledge, is the first to prospectively evaluate operative complexity as the primary outcome using predefined intraoperative measures, including operative duration, adhesion severity, and the requirement for extended adhesiolysis. The multicenter design, standardized eligibility assessment, uniform perioperative management, complete follow-up of all randomized patients, and prospective collection of outcome data further strengthen the validity and generalizability of the findings.
+Several limitations should also be acknowledged. First, the trial enrolled only carefully selected patients with ASA physical status I–II and preserved nutritional parameters to ensure patient safety during evaluation of this novel 3-week ileostomy closure strategy. Consequently, the findings may not be directly generalizable to patients with more advanced systemic comorbidities (ASA III or higher), who should be evaluated in future studies. Second, although the randomized design minimized selection bias, the study was conducted in high-volume tertiary referral centers with experienced colorectal surgeons, potentially limiting generalizability to lower-volume institutions. Neither surgeons nor patients could be blinded because of the nature of the intervention, introducing the possibility of performance bias. In addition, adhesion severity was assessed using a prospectively predefined study-specific classification because no universally accepted grading system exists for adhesions encountered during ileostomy reversal. The present trial was not designed to compare different closure intervals within the conventional-treatment group. Future adequately powered prospective studies are warranted to determine whether operative complexity and postoperative outcomes differ according to the duration of diversion among patients undergoing standard ileostomy closure. Similarly, the study was not powered to determine whether the technical benefits of early ileostomy closure differed according to the surgical approach of the index colorectal procedure, and this question warrants evaluation in future adequately powered studies. Finally, the present trial was specifically designed to evaluate operative complexity and short-term postoperative outcomes rather than long-term functional or oncologic endpoints. Consequently, longer follow-up is required to determine whether the technical advantages observed with 3-week ileostomy closure translate into sustained functional benefits and comparable long-term oncologic outcomes.
+Conclusion
+In carefully selected patients with rigorously confirmed anastomotic healing, 3-week ileostomy closure is a technically feasible, safe, and reproducible strategy following restorative colorectal surgery. Compared with conventional delayed closure, reversal at 3 weeks was associated with significantly lower operative complexity, characterized by shorter operative duration, reduced intra-abdominal adhesion burden, and a lower requirement for extended adhesiolysis, without compromising short-term postoperative outcomes. These findings support the selective adoption of a standardized 3-week ileostomy closure strategy in appropriately selected patients and provide randomized evidence that optimizing the timing of stoma reversal can improve technical efficiency without compromising patient safety.
