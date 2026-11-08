@@ -1,0 +1,328 @@
+{
+  "paper_id": "PMC13723248",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline Characteristics of the Study Population According to Conversion Surgery Status",
+  "columns": [
+    "Characteristic",
+    "Overall (n = 216)",
+    "Conversion Surgery (n = 47)",
+    "No Conversion Surgery (n = 169)",
+    "Absolute SMD"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, y",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "54.0 (44.8–61.0)"
+    },
+    {
+      "row_label": "Age, y",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "52.0 (41.0–59.5)"
+    },
+    {
+      "row_label": "Age, y",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "54.0 (45.0–61.0)"
+    },
+    {
+      "row_label": "Age, y",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.21"
+    },
+    {
+      "row_label": "Age ≥ 60 y",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "62 (28.7)"
+    },
+    {
+      "row_label": "Age ≥ 60 y",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "12 (25.5)"
+    },
+    {
+      "row_label": "Age ≥ 60 y",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "50 (29.6)"
+    },
+    {
+      "row_label": "Age ≥ 60 y",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.09"
+    },
+    {
+      "row_label": "Female sex",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "24 (11.1)"
+    },
+    {
+      "row_label": "Female sex",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "6 (12.8)"
+    },
+    {
+      "row_label": "Female sex",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "18 (10.7)"
+    },
+    {
+      "row_label": "Female sex",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.07"
+    },
+    {
+      "row_label": "Maximum tumor diameter, cm",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "9.4 (6.9–12.5)"
+    },
+    {
+      "row_label": "Maximum tumor diameter, cm",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "9.0 (7.1–11.3)"
+    },
+    {
+      "row_label": "Maximum tumor diameter, cm",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "9.9 (6.5–13.1)"
+    },
+    {
+      "row_label": "Maximum tumor diameter, cm",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.25"
+    },
+    {
+      "row_label": "Maximum tumor diameter > 5 cm",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "181 (83.8)"
+    },
+    {
+      "row_label": "Maximum tumor diameter > 5 cm",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "43 (91.5)"
+    },
+    {
+      "row_label": "Maximum tumor diameter > 5 cm",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "138 (81.7)"
+    },
+    {
+      "row_label": "Maximum tumor diameter > 5 cm",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.29"
+    },
+    {
+      "row_label": "Multifocal tumor",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "123 (56.9)"
+    },
+    {
+      "row_label": "Multifocal tumor",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "10 (21.3)"
+    },
+    {
+      "row_label": "Multifocal tumor",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "113 (66.9)"
+    },
+    {
+      "row_label": "Multifocal tumor",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "1.03"
+    },
+    {
+      "row_label": "AFP ≥ 400 ng/mL",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "116 (53.7)"
+    },
+    {
+      "row_label": "AFP ≥ 400 ng/mL",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "29 (61.7)"
+    },
+    {
+      "row_label": "AFP ≥ 400 ng/mL",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "87 (51.5)"
+    },
+    {
+      "row_label": "AFP ≥ 400 ng/mL",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.21"
+    },
+    {
+      "row_label": "Albumin ≥ 35 g/L",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "155 (71.8)"
+    },
+    {
+      "row_label": "Albumin ≥ 35 g/L",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "43 (91.5)"
+    },
+    {
+      "row_label": "Albumin ≥ 35 g/L",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "112 (66.3)"
+    },
+    {
+      "row_label": "Albumin ≥ 35 g/L",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.65"
+    },
+    {
+      "row_label": "Child–Pugh class B",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "33 (15.3)"
+    },
+    {
+      "row_label": "Child–Pugh class B",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "1 (2.1)"
+    },
+    {
+      "row_label": "Child–Pugh class B",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "32 (18.9)"
+    },
+    {
+      "row_label": "Child–Pugh class B",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.57"
+    },
+    {
+      "row_label": "Cirrhosis",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "189 (87.5)"
+    },
+    {
+      "row_label": "Cirrhosis",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "43 (91.5)"
+    },
+    {
+      "row_label": "Cirrhosis",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "146 (86.4)"
+    },
+    {
+      "row_label": "Cirrhosis",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.16"
+    },
+    {
+      "row_label": "BCLC stage B/C",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "195 (90.3)"
+    },
+    {
+      "row_label": "BCLC stage B/C",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "38 (80.9)"
+    },
+    {
+      "row_label": "BCLC stage B/C",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "157 (92.9)"
+    },
+    {
+      "row_label": "BCLC stage B/C",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.36"
+    },
+    {
+      "row_label": "Portal vein tumor thrombus",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "136 (63.0)"
+    },
+    {
+      "row_label": "Portal vein tumor thrombus",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "24 (51.1)"
+    },
+    {
+      "row_label": "Portal vein tumor thrombus",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "112 (66.3)"
+    },
+    {
+      "row_label": "Portal vein tumor thrombus",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.31"
+    },
+    {
+      "row_label": "Extrahepatic metastasis",
+      "row_group": null,
+      "column_label": "Overall (n = 216)",
+      "value": "42 (19.4)"
+    },
+    {
+      "row_label": "Extrahepatic metastasis",
+      "row_group": null,
+      "column_label": "Conversion Surgery (n = 47)",
+      "value": "6 (12.8)"
+    },
+    {
+      "row_label": "Extrahepatic metastasis",
+      "row_group": null,
+      "column_label": "No Conversion Surgery (n = 169)",
+      "value": "36 (21.3)"
+    },
+    {
+      "row_label": "Extrahepatic metastasis",
+      "row_group": null,
+      "column_label": "Absolute SMD",
+      "value": "0.23"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th rowspan=\"1\" colspan=\"1\">Characteristic</th><th rowspan=\"1\" colspan=\"1\">Overall (n = 216)</th><th rowspan=\"1\" colspan=\"1\">Conversion Surgery (n = 47)</th><th rowspan=\"1\" colspan=\"1\">No Conversion Surgery (n = 169)</th><th rowspan=\"1\" colspan=\"1\">Absolute SMD</th></tr></thead><tbody><tr><td rowspan=\"1\" colspan=\"1\">Age, y</td><td rowspan=\"1\" colspan=\"1\">54.0 (44.8–61.0)</td><td rowspan=\"1\" colspan=\"1\">52.0 (41.0–59.5)</td><td rowspan=\"1\" colspan=\"1\">54.0 (45.0–61.0)</td><td rowspan=\"1\" colspan=\"1\">0.21</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Age ≥ 60 y</td><td rowspan=\"1\" colspan=\"1\">62 (28.7)</td><td rowspan=\"1\" colspan=\"1\">12 (25.5)</td><td rowspan=\"1\" colspan=\"1\">50 (29.6)</td><td rowspan=\"1\" colspan=\"1\">0.09</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Female sex</td><td rowspan=\"1\" colspan=\"1\">24 (11.1)</td><td rowspan=\"1\" colspan=\"1\">6 (12.8)</td><td rowspan=\"1\" colspan=\"1\">18 (10.7)</td><td rowspan=\"1\" colspan=\"1\">0.07</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Maximum tumor diameter, cm</td><td rowspan=\"1\" colspan=\"1\">9.4 (6.9–12.5)</td><td rowspan=\"1\" colspan=\"1\">9.0 (7.1–11.3)</td><td rowspan=\"1\" colspan=\"1\">9.9 (6.5–13.1)</td><td rowspan=\"1\" colspan=\"1\">0.25</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Maximum tumor diameter &gt; 5 cm</td><td rowspan=\"1\" colspan=\"1\">181 (83.8)</td><td rowspan=\"1\" colspan=\"1\">43 (91.5)</td><td rowspan=\"1\" colspan=\"1\">138 (81.7)</td><td rowspan=\"1\" colspan=\"1\">0.29</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Multifocal tumor</td><td rowspan=\"1\" colspan=\"1\">123 (56.9)</td><td rowspan=\"1\" colspan=\"1\">10 (21.3)</td><td rowspan=\"1\" colspan=\"1\">113 (66.9)</td><td rowspan=\"1\" colspan=\"1\">1.03</td></tr><tr><td rowspan=\"1\" colspan=\"1\">AFP ≥ 400 ng/mL</td><td rowspan=\"1\" colspan=\"1\">116 (53.7)</td><td rowspan=\"1\" colspan=\"1\">29 (61.7)</td><td rowspan=\"1\" colspan=\"1\">87 (51.5)</td><td rowspan=\"1\" colspan=\"1\">0.21</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Albumin ≥ 35 g/L</td><td rowspan=\"1\" colspan=\"1\">155 (71.8)</td><td rowspan=\"1\" colspan=\"1\">43 (91.5)</td><td rowspan=\"1\" colspan=\"1\">112 (66.3)</td><td rowspan=\"1\" colspan=\"1\">0.65</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Child–Pugh class B</td><td rowspan=\"1\" colspan=\"1\">33 (15.3)</td><td rowspan=\"1\" colspan=\"1\">1 (2.1)</td><td rowspan=\"1\" colspan=\"1\">32 (18.9)</td><td rowspan=\"1\" colspan=\"1\">0.57</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Cirrhosis</td><td rowspan=\"1\" colspan=\"1\">189 (87.5)</td><td rowspan=\"1\" colspan=\"1\">43 (91.5)</td><td rowspan=\"1\" colspan=\"1\">146 (86.4)</td><td rowspan=\"1\" colspan=\"1\">0.16</td></tr><tr><td rowspan=\"1\" colspan=\"1\">BCLC stage B/C</td><td rowspan=\"1\" colspan=\"1\">195 (90.3)</td><td rowspan=\"1\" colspan=\"1\">38 (80.9)</td><td rowspan=\"1\" colspan=\"1\">157 (92.9)</td><td rowspan=\"1\" colspan=\"1\">0.36</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Portal vein tumor thrombus</td><td rowspan=\"1\" colspan=\"1\">136 (63.0)</td><td rowspan=\"1\" colspan=\"1\">24 (51.1)</td><td rowspan=\"1\" colspan=\"1\">112 (66.3)</td><td rowspan=\"1\" colspan=\"1\">0.31</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Extrahepatic metastasis</td><td rowspan=\"1\" colspan=\"1\">42 (19.4)</td><td rowspan=\"1\" colspan=\"1\">6 (12.8)</td><td rowspan=\"1\" colspan=\"1\">36 (21.3)</td><td rowspan=\"1\" colspan=\"1\">0.23</td></tr></tbody></table>"
+}

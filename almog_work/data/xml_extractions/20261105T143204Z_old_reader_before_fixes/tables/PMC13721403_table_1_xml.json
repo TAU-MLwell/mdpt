@@ -1,0 +1,165 @@
+{
+  "paper_id": "PMC13721403",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Demographic characteristics and comparison of baseline variables between study groups",
+  "columns": [
+    "Variable",
+    "Control (n = 35)",
+    "OA (n = 40)",
+    "p-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Age (years)",
+      "column_label": "Control (n = 35)",
+      "value": "35.94 ± 10.67"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Age (years)",
+      "column_label": "OA (n = 40)",
+      "value": "67.18 ± 4.43"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Age (years)",
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Median (Min–Max)",
+      "row_group": "Age (years)",
+      "column_label": "Control (n = 35)",
+      "value": "35 (20–65)"
+    },
+    {
+      "row_label": "Median (Min–Max)",
+      "row_group": "Age (years)",
+      "column_label": "OA (n = 40)",
+      "value": "66 (60–75)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "Control (n = 35)",
+      "value": "21 (60.0%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "OA (n = 40)",
+      "value": "8 (20.0%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "p-value",
+      "value": "0.001"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "Control (n = 35)",
+      "value": "14 (40.0%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "OA (n = 40)",
+      "value": "32 (80.0%)"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Height (cm)",
+      "column_label": "Control (n = 35)",
+      "value": "173.69 ± 7.82"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Height (cm)",
+      "column_label": "OA (n = 40)",
+      "value": "162.28 ± 5.45"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Height (cm)",
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Median (Min–Max)",
+      "row_group": "Height (cm)",
+      "column_label": "Control (n = 35)",
+      "value": "175 (160–184)"
+    },
+    {
+      "row_label": "Median (Min–Max)",
+      "row_group": "Height (cm)",
+      "column_label": "OA (n = 40)",
+      "value": "160 (150–177)"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Weight (kg)",
+      "column_label": "Control (n = 35)",
+      "value": "78.97 ± 8.22"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Weight (kg)",
+      "column_label": "OA (n = 40)",
+      "value": "71.80 ± 4.48"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "Weight (kg)",
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Median (Min–Max)",
+      "row_group": "Weight (kg)",
+      "column_label": "Control (n = 35)",
+      "value": "80 (64–98)"
+    },
+    {
+      "row_label": "Median (Min–Max)",
+      "row_group": "Weight (kg)",
+      "column_label": "OA (n = 40)",
+      "value": "71.5 (63–82)"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "Control (n = 35)",
+      "value": "26.22 ± 2.71"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "OA (n = 40)",
+      "value": "27.31 ± 1.90"
+    },
+    {
+      "row_label": "Mean ± SD",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "p-value",
+      "value": "0.020"
+    },
+    {
+      "row_label": "Median (Min–Max)",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "Control (n = 35)",
+      "value": "25.78 (20.90–29.03)"
+    },
+    {
+      "row_label": "Median (Min–Max)",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "OA (n = 40)",
+      "value": "27.24 (22.86–29.83)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variable</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Control (<italic toggle=\"yes\">n</italic> = 35)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">OA (<italic toggle=\"yes\">n</italic> = 40)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Age (years)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">35.94 ± 10.67</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">67.18 ± 4.43</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>&lt; 0.001</bold>\n</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Median (Min–Max)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">35 (20–65)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">66 (60–75)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Gender, n (%)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Male</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21 (60.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8 (20.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>0.001</bold>\n</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Female</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">14 (40.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">32 (80.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Height (cm)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">173.69 ± 7.82</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">162.28 ± 5.45</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>&lt; 0.001</bold>\n</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Median (Min–Max)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">175 (160–184)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">160 (150–177)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Weight (kg)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">78.97 ± 8.22</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">71.80 ± 4.48</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>&lt; 0.001</bold>\n</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Median (Min–Max)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">80 (64–98)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">71.5 (63–82)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">BMI (kg/m²)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26.22 ± 2.71</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27.31 ± 1.90</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>0.020</bold>\n</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Median (Min–Max)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25.78 (20.90–29.03)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27.24 (22.86–29.83)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr></tbody></table>"
+}

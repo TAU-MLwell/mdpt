@@ -1,0 +1,19 @@
+{
+  "answered": 24,
+  "judged": 24,
+  "correct": 23,
+  "wrong": 1,
+  "unsure": 0,
+  "accuracy": 0.9583,
+  "ci95": [
+    0.7888,
+    0.9989
+  ],
+  "wrong_parts": {
+    "row_group": 1
+  },
+  "papers_with_errors": [
+    "PMC13715343"
+  ],
+  "sheet": "review_sheet_2.csv"
+}

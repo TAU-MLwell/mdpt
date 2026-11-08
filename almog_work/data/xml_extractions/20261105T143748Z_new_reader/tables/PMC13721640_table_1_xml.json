@@ -1,0 +1,279 @@
+{
+  "paper_id": "PMC13721640",
+  "table_number": 1,
+  "found": true,
+  "table_title": "General characteristics of study participants by intervention and control groups",
+  "columns": [
+    "Characteristics",
+    "Intervention Group (n = 35)",
+    "Control Group (n = 33)",
+    "p-Value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years)*",
+      "row_group": null,
+      "column_label": "Intervention Group (n = 35)",
+      "value": "27.68 ± 5.51"
+    },
+    {
+      "row_label": "Age (years)*",
+      "row_group": null,
+      "column_label": "Control Group (n = 33)",
+      "value": "27.75 ± 5.98"
+    },
+    {
+      "row_label": "Age (years)*",
+      "row_group": null,
+      "column_label": "p-Value",
+      "value": "0.959"
+    },
+    {
+      "row_label": "Marital status (%)",
+      "row_group": null,
+      "column_label": "p-Value",
+      "value": "0.083"
+    },
+    {
+      "row_label": "- Single",
+      "row_group": "Marital status (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "57.1%"
+    },
+    {
+      "row_label": "- Single",
+      "row_group": "Marital status (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "57.6%"
+    },
+    {
+      "row_label": "- Single",
+      "row_group": "Marital status (%)",
+      "column_label": "p-Value",
+      "value": "0.083"
+    },
+    {
+      "row_label": "- Married",
+      "row_group": "Marital status (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "42.9%"
+    },
+    {
+      "row_label": "- Married",
+      "row_group": "Marital status (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "30.3%"
+    },
+    {
+      "row_label": "- Married",
+      "row_group": "Marital status (%)",
+      "column_label": "p-Value",
+      "value": "0.083"
+    },
+    {
+      "row_label": "- Divorced",
+      "row_group": "Marital status (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "0%"
+    },
+    {
+      "row_label": "- Divorced",
+      "row_group": "Marital status (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "12.1%"
+    },
+    {
+      "row_label": "- Divorced",
+      "row_group": "Marital status (%)",
+      "column_label": "p-Value",
+      "value": "0.083"
+    },
+    {
+      "row_label": "Smoking (%)",
+      "row_group": null,
+      "column_label": "p-Value",
+      "value": "0.966"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Smoking (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "2.9%"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Smoking (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "3.0%"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Smoking (%)",
+      "column_label": "p-Value",
+      "value": "0.966"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Smoking (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "97.1%"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Smoking (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "97.0%"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Smoking (%)",
+      "column_label": "p-Value",
+      "value": "0.966"
+    },
+    {
+      "row_label": "History of previous pregnancy (%)",
+      "row_group": null,
+      "column_label": "p-Value",
+      "value": "0.352"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "History of previous pregnancy (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "5.7%"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "History of previous pregnancy (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "12.1%"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "History of previous pregnancy (%)",
+      "column_label": "p-Value",
+      "value": "0.352"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "History of previous pregnancy (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "94.3%"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "History of previous pregnancy (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "87.9%"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "History of previous pregnancy (%)",
+      "column_label": "p-Value",
+      "value": "0.352"
+    },
+    {
+      "row_label": "Duration of PCOS diagnosis (months)*",
+      "row_group": null,
+      "column_label": "Intervention Group (n = 35)",
+      "value": "4.24 ± 2.31"
+    },
+    {
+      "row_label": "Duration of PCOS diagnosis (months)*",
+      "row_group": null,
+      "column_label": "Control Group (n = 33)",
+      "value": "3.45 ± 2.54"
+    },
+    {
+      "row_label": "Duration of PCOS diagnosis (months)*",
+      "row_group": null,
+      "column_label": "p-Value",
+      "value": "0.188"
+    },
+    {
+      "row_label": "Metformin use (%)",
+      "row_group": null,
+      "column_label": "p-Value",
+      "value": "0.432"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Metformin use (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "11.4%"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Metformin use (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "18.2%"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Metformin use (%)",
+      "column_label": "p-Value",
+      "value": "0.432"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Metformin use (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "88.6%"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Metformin use (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "81.8%"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Metformin use (%)",
+      "column_label": "p-Value",
+      "value": "0.432"
+    },
+    {
+      "row_label": "Anti-androgen use (%)",
+      "row_group": null,
+      "column_label": "p-Value",
+      "value": "0.670"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Anti-androgen use (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "21.2%"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Anti-androgen use (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "17.1%"
+    },
+    {
+      "row_label": "- Yes",
+      "row_group": "Anti-androgen use (%)",
+      "column_label": "p-Value",
+      "value": "0.670"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Anti-androgen use (%)",
+      "column_label": "Intervention Group (n = 35)",
+      "value": "78.8%"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Anti-androgen use (%)",
+      "column_label": "Control Group (n = 33)",
+      "value": "82.9%"
+    },
+    {
+      "row_label": "- No",
+      "row_group": "Anti-androgen use (%)",
+      "column_label": "p-Value",
+      "value": "0.670"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Characteristics</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Intervention Group<break /> (<italic toggle=\"yes\">n</italic> = 35)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Control Group<break /> (<italic toggle=\"yes\">n</italic> = 33)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic>-Value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age (years)*</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27.68 ± 5.51</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27.75 ± 5.98</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.959</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Marital status (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" rowspan=\"4\" colspan=\"1\">0.083</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - Single</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">57.1%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">57.6%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - Married</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">42.9%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">30.3%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - Divorced</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12.1%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Smoking (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" rowspan=\"3\" colspan=\"1\">0.966</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.9%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.0%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">97.1%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">97.0%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">History of previous pregnancy (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" rowspan=\"3\" colspan=\"1\">0.352</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5.7%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12.1%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">94.3%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">87.9%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Duration of PCOS diagnosis (months)*</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.24 ± 2.31</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.45 ± 2.54</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.188</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Metformin use (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" rowspan=\"3\" colspan=\"1\">0.432</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11.4%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">18.2%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">88.6%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">81.8%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Anti-androgen use (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" rowspan=\"3\" colspan=\"1\">0.670</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21.2%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">17.1%</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> - No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">78.8%</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">82.9%</td></tr></tbody></table>"
+}

@@ -1,0 +1,1181 @@
+{
+  "paper_id": "PMC13715277",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline and clinical characteristics by CTI categories",
+  "columns": [
+    "Total (n = 5472)",
+    "CTI: Quartile 1 (n = 1368)",
+    "CTI: Quartile 2 (n = 1368)",
+    "CTI: Quartile 3 (n = 1368)",
+    "CTI: Quartile 4 (n = 1368)",
+    "P value"
+  ],
+  "cells": [
+    {
+      "row_label": "CTI",
+      "row_group": null,
+      "column_label": "Total (n = 5472)",
+      "value": "9.441 ± 1.005"
+    },
+    {
+      "row_label": "CTI",
+      "row_group": null,
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "8.174 ± 0.471"
+    },
+    {
+      "row_label": "CTI",
+      "row_group": null,
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "9.097 ± 0.205"
+    },
+    {
+      "row_label": "CTI",
+      "row_group": null,
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "9.770 ± 0.190"
+    },
+    {
+      "row_label": "CTI",
+      "row_group": null,
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "10.722 ± 0.515"
+    },
+    {
+      "row_label": "CTI",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Age, year",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "65.4 ± 10.5"
+    },
+    {
+      "row_label": "Age, year",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "67.0 ± 9.3"
+    },
+    {
+      "row_label": "Age, year",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "66.6 ± 10.1"
+    },
+    {
+      "row_label": "Age, year",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "65.3 ± 10.4"
+    },
+    {
+      "row_label": "Age, year",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "62.5 ± 11.4"
+    },
+    {
+      "row_label": "Age, year",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "3395 (62.0)"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "867 (63.4)"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "830 (60.7)"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "832 (60.8)"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "866 (63.3)"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "0.27"
+    },
+    {
+      "row_label": "BMI, kg/m2",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "26.1 ± 3.5"
+    },
+    {
+      "row_label": "BMI, kg/m2",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "25.2 ± 3.3"
+    },
+    {
+      "row_label": "BMI, kg/m2",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "26.1 ± 3.3"
+    },
+    {
+      "row_label": "BMI, kg/m2",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "26.5 ± 3.6"
+    },
+    {
+      "row_label": "BMI, kg/m2",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "26.7 ± 3.5"
+    },
+    {
+      "row_label": "BMI, kg/m2",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Heart rate, bpm",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "73.2 ± 13.1"
+    },
+    {
+      "row_label": "Heart rate, bpm",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "70.1 ± 11.4"
+    },
+    {
+      "row_label": "Heart rate, bpm",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "71.8 ± 12.4"
+    },
+    {
+      "row_label": "Heart rate, bpm",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "73.0 ± 12.3"
+    },
+    {
+      "row_label": "Heart rate, bpm",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "77.9 ± 14.7"
+    },
+    {
+      "row_label": "Heart rate, bpm",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "SBP, mm Hg",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "132.6 ± 18.8"
+    },
+    {
+      "row_label": "SBP, mm Hg",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "131.9 ± 17.9"
+    },
+    {
+      "row_label": "SBP, mm Hg",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "132.8 ± 18.0"
+    },
+    {
+      "row_label": "SBP, mm Hg",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "133.1 ± 18.7"
+    },
+    {
+      "row_label": "SBP, mm Hg",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "132.6 ± 20.4"
+    },
+    {
+      "row_label": "SBP, mm Hg",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "0.38"
+    },
+    {
+      "row_label": "Previous hypertension, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "4101 (74.9)"
+    },
+    {
+      "row_label": "Previous hypertension, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "1032 (75.4)"
+    },
+    {
+      "row_label": "Previous hypertension, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "1058 (77.3)"
+    },
+    {
+      "row_label": "Previous hypertension, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "1018 (74.4)"
+    },
+    {
+      "row_label": "Previous hypertension, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "993 (72.6)"
+    },
+    {
+      "row_label": "Previous hypertension, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "0.035"
+    },
+    {
+      "row_label": "Previous dyslipidemia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "2661 (48.6)"
+    },
+    {
+      "row_label": "Previous dyslipidemia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "696 (50.9)"
+    },
+    {
+      "row_label": "Previous dyslipidemia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "638 (46.6)"
+    },
+    {
+      "row_label": "Previous dyslipidemia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "638 (46.6)"
+    },
+    {
+      "row_label": "Previous dyslipidemia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "689 (50.4)"
+    },
+    {
+      "row_label": "Previous dyslipidemia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "0.033"
+    },
+    {
+      "row_label": "Previous MI, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "503 (9.2)"
+    },
+    {
+      "row_label": "Previous MI, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "132 (9.6)"
+    },
+    {
+      "row_label": "Previous MI, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "127 (9.3)"
+    },
+    {
+      "row_label": "Previous MI, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "131 (9.6)"
+    },
+    {
+      "row_label": "Previous MI, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "113 (8.3)"
+    },
+    {
+      "row_label": "Previous MI, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "0.57"
+    },
+    {
+      "row_label": "Previous arrhythmia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "543 (9.9)"
+    },
+    {
+      "row_label": "Previous arrhythmia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "160 (11.7)"
+    },
+    {
+      "row_label": "Previous arrhythmia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "161 (11.8)"
+    },
+    {
+      "row_label": "Previous arrhythmia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "116 (8.5)"
+    },
+    {
+      "row_label": "Previous arrhythmia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "106 (7.7)"
+    },
+    {
+      "row_label": "Previous arrhythmia, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Current smoker, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "1798 (32.9)"
+    },
+    {
+      "row_label": "Current smoker, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "338 (24.7)"
+    },
+    {
+      "row_label": "Current smoker, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "397 (29.0)"
+    },
+    {
+      "row_label": "Current smoker, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "486 (35.5)"
+    },
+    {
+      "row_label": "Current smoker, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "577 (42.2)"
+    },
+    {
+      "row_label": "Current smoker, n (%)",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "LVEF, %",
+      "row_group": "Clinical characteristics",
+      "column_label": "Total (n = 5472)",
+      "value": "63.3 ± 8.9"
+    },
+    {
+      "row_label": "LVEF, %",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "65.5 ± 7.7"
+    },
+    {
+      "row_label": "LVEF, %",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "64.3 ± 8.5"
+    },
+    {
+      "row_label": "LVEF, %",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "62.8 ± 9.2"
+    },
+    {
+      "row_label": "LVEF, %",
+      "row_group": "Clinical characteristics",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "60.8 ± 9.5"
+    },
+    {
+      "row_label": "LVEF, %",
+      "row_group": "Clinical characteristics",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "ACS status, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "UA",
+      "row_group": "ACS status, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "3750 (68.5)"
+    },
+    {
+      "row_label": "UA",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "1207 (88.2)"
+    },
+    {
+      "row_label": "UA",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "1077 (78.7)"
+    },
+    {
+      "row_label": "UA",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "876 (64.0)"
+    },
+    {
+      "row_label": "UA",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "590 (43.1)"
+    },
+    {
+      "row_label": "NSTEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "879 (16.1)"
+    },
+    {
+      "row_label": "NSTEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "100 (7.3)"
+    },
+    {
+      "row_label": "NSTEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "166 (12.1)"
+    },
+    {
+      "row_label": "NSTEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "262 (19.2)"
+    },
+    {
+      "row_label": "NSTEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "351 (25.7)"
+    },
+    {
+      "row_label": "STEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "843 (15.4)"
+    },
+    {
+      "row_label": "STEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "61 (4.5)"
+    },
+    {
+      "row_label": "STEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "125 (9.1)"
+    },
+    {
+      "row_label": "STEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "230 (16.8)"
+    },
+    {
+      "row_label": "STEMI",
+      "row_group": "ACS status, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "427 (31.2)"
+    },
+    {
+      "row_label": "Triglyceride-glucose index",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "9.1 ± 0.7"
+    },
+    {
+      "row_label": "Triglyceride-glucose index",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "8.4 ± 0.4"
+    },
+    {
+      "row_label": "Triglyceride-glucose index",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "8.9 ± 0.4"
+    },
+    {
+      "row_label": "Triglyceride-glucose index",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "9.2 ± 0.5"
+    },
+    {
+      "row_label": "Triglyceride-glucose index",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "9.8 ± 0.6"
+    },
+    {
+      "row_label": "Triglyceride-glucose index",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "CRP, mg/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "2.2 (0.8, 7.3)"
+    },
+    {
+      "row_label": "CRP, mg/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "0.5 (0.3, 1.0)"
+    },
+    {
+      "row_label": "CRP, mg/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "1.6 (0.9, 3.1)"
+    },
+    {
+      "row_label": "CRP, mg/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "3.6 (1.7, 9.7)"
+    },
+    {
+      "row_label": "CRP, mg/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "10.5 (4.0, 23.1)"
+    },
+    {
+      "row_label": "CRP, mg/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "FPG, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "7.6 ± 2.7"
+    },
+    {
+      "row_label": "FPG, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "5.9 ± 1.5"
+    },
+    {
+      "row_label": "FPG, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "6.8 ± 1.8"
+    },
+    {
+      "row_label": "FPG, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "7.8 ± 2.3"
+    },
+    {
+      "row_label": "FPG, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "9.9 ± 3.1"
+    },
+    {
+      "row_label": "FPG, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "HbA1c, %",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "7.5 ± 1.5"
+    },
+    {
+      "row_label": "HbA1c, %",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "6.9 ± 1.1"
+    },
+    {
+      "row_label": "HbA1c, %",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "7.2 ± 1.2"
+    },
+    {
+      "row_label": "HbA1c, %",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "7.5 ± 1.4"
+    },
+    {
+      "row_label": "HbA1c, %",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "8.3 ± 1.7"
+    },
+    {
+      "row_label": "HbA1c, %",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "eGFR, ml/min/1.73m2",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "82.2 ± 23.7"
+    },
+    {
+      "row_label": "eGFR, ml/min/1.73m2",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "83.3 ± 21.8"
+    },
+    {
+      "row_label": "eGFR, ml/min/1.73m2",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "82.0 ± 23.4"
+    },
+    {
+      "row_label": "eGFR, ml/min/1.73m2",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "81.1 ± 25.2"
+    },
+    {
+      "row_label": "eGFR, ml/min/1.73m2",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "82.2 ± 24.3"
+    },
+    {
+      "row_label": "eGFR, ml/min/1.73m2",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "0.12"
+    },
+    {
+      "row_label": "Total cholesterol, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "4.3 ± 1.1"
+    },
+    {
+      "row_label": "Total cholesterol, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "3.8 ± 0.9"
+    },
+    {
+      "row_label": "Total cholesterol, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "4.1 ± 1.0"
+    },
+    {
+      "row_label": "Total cholesterol, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "4.4 ± 1.0"
+    },
+    {
+      "row_label": "Total cholesterol, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "4.8 ± 1.2"
+    },
+    {
+      "row_label": "Total cholesterol, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "LDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "2.4 ± 0.8"
+    },
+    {
+      "row_label": "LDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "2.0 ± 0.6"
+    },
+    {
+      "row_label": "LDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "2.3 ± 0.7"
+    },
+    {
+      "row_label": "LDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "2.5 ± 0.7"
+    },
+    {
+      "row_label": "LDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "2.8 ± 0.8"
+    },
+    {
+      "row_label": "LDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "HDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "1.1 ± 0.3"
+    },
+    {
+      "row_label": "HDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "1.1 ± 0.3"
+    },
+    {
+      "row_label": "HDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "1.1 ± 0.3"
+    },
+    {
+      "row_label": "HDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "1.0 ± 0.2"
+    },
+    {
+      "row_label": "HDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "1.0 ± 0.2"
+    },
+    {
+      "row_label": "HDL-C, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Triglycerides, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "1.5 (1.1, 2.1)"
+    },
+    {
+      "row_label": "Triglycerides, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "1.0 (0.8, 1.3)"
+    },
+    {
+      "row_label": "Triglycerides, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "1.3 (1.1, 1.8)"
+    },
+    {
+      "row_label": "Triglycerides, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "1.7 (1.2, 2.2)"
+    },
+    {
+      "row_label": "Triglycerides, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "2.3 (1.7, 3.4)"
+    },
+    {
+      "row_label": "Triglycerides, mmol/L",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Peak value of NT-proBNP, pg/mL",
+      "row_group": "Laboratory examinations",
+      "column_label": "Total (n = 5472)",
+      "value": "285 (92, 1326)"
+    },
+    {
+      "row_label": "Peak value of NT-proBNP, pg/mL",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "145 (63, 438)"
+    },
+    {
+      "row_label": "Peak value of NT-proBNP, pg/mL",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "231 (75, 880)"
+    },
+    {
+      "row_label": "Peak value of NT-proBNP, pg/mL",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "355 (108, 1626)"
+    },
+    {
+      "row_label": "Peak value of NT-proBNP, pg/mL",
+      "row_group": "Laboratory examinations",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "729 (152, 2535)"
+    },
+    {
+      "row_label": "Peak value of NT-proBNP, pg/mL",
+      "row_group": "Laboratory examinations",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Aspirin",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "4954 (90.5)"
+    },
+    {
+      "row_label": "Aspirin",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "1222 (89.3)"
+    },
+    {
+      "row_label": "Aspirin",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "1229 (89.8)"
+    },
+    {
+      "row_label": "Aspirin",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "1244 (90.9)"
+    },
+    {
+      "row_label": "Aspirin",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "1259 (92.0)"
+    },
+    {
+      "row_label": "Aspirin",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "P value",
+      "value": "0.074"
+    },
+    {
+      "row_label": "Clopidogrel/Ticagrelor",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "3432 (62.7)"
+    },
+    {
+      "row_label": "Clopidogrel/Ticagrelor",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "729 (53.3)"
+    },
+    {
+      "row_label": "Clopidogrel/Ticagrelor",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "827 (60.5)"
+    },
+    {
+      "row_label": "Clopidogrel/Ticagrelor",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "909 (66.4)"
+    },
+    {
+      "row_label": "Clopidogrel/Ticagrelor",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "967 (70.7)"
+    },
+    {
+      "row_label": "Clopidogrel/Ticagrelor",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "β-Blocker",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "3847 (70.3)"
+    },
+    {
+      "row_label": "β-Blocker",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "878 (64.2)"
+    },
+    {
+      "row_label": "β-Blocker",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "952 (69.6)"
+    },
+    {
+      "row_label": "β-Blocker",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "972 (71.1)"
+    },
+    {
+      "row_label": "β-Blocker",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "1045 (76.4)"
+    },
+    {
+      "row_label": "β-Blocker",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "ACEI/ARB",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "3200 (58.5)"
+    },
+    {
+      "row_label": "ACEI/ARB",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "731 (53.4)"
+    },
+    {
+      "row_label": "ACEI/ARB",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "787 (57.5)"
+    },
+    {
+      "row_label": "ACEI/ARB",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "807 (59.0)"
+    },
+    {
+      "row_label": "ACEI/ARB",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "875 (64.0)"
+    },
+    {
+      "row_label": "ACEI/ARB",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Statins",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "4837 (88.4)"
+    },
+    {
+      "row_label": "Statins",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "1222 (89.3)"
+    },
+    {
+      "row_label": "Statins",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "1205 (88.1)"
+    },
+    {
+      "row_label": "Statins",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "1210 (88.5)"
+    },
+    {
+      "row_label": "Statins",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "1200 (87.7)"
+    },
+    {
+      "row_label": "Statins",
+      "row_group": "In-hospital treatment, n (%)",
+      "column_label": "P value",
+      "value": "0.59"
+    },
+    {
+      "row_label": "PCI status, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "No PCI performed",
+      "row_group": "PCI status, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "2347 (42.9)"
+    },
+    {
+      "row_label": "No PCI performed",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "706 (51.6)"
+    },
+    {
+      "row_label": "No PCI performed",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "628 (45.9)"
+    },
+    {
+      "row_label": "No PCI performed",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "568 (41.5)"
+    },
+    {
+      "row_label": "No PCI performed",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "445 (32.5)"
+    },
+    {
+      "row_label": "Timely PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "523 (9.6)"
+    },
+    {
+      "row_label": "Timely PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "41 (3.0)"
+    },
+    {
+      "row_label": "Timely PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "83 (6.1)"
+    },
+    {
+      "row_label": "Timely PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "147 (10.7)"
+    },
+    {
+      "row_label": "Timely PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "252 (18.4)"
+    },
+    {
+      "row_label": "Other PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "Total (n = 5472)",
+      "value": "2602 (47.6)"
+    },
+    {
+      "row_label": "Other PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 1 (n = 1368)",
+      "value": "621 (45.4)"
+    },
+    {
+      "row_label": "Other PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 2 (n = 1368)",
+      "value": "657 (48.0)"
+    },
+    {
+      "row_label": "Other PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 3 (n = 1368)",
+      "value": "653 (47.7)"
+    },
+    {
+      "row_label": "Other PCI",
+      "row_group": "PCI status, n (%)",
+      "column_label": "CTI: Quartile 4 (n = 1368)",
+      "value": "671 (49.0)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" rowspan=\"2\" colspan=\"1\" /><th align=\"left\" rowspan=\"2\" colspan=\"1\">Total (<italic toggle=\"yes\">n</italic> = 5472)</th><th align=\"left\" colspan=\"4\" rowspan=\"1\">CTI</th><th align=\"left\" rowspan=\"2\" colspan=\"1\"><italic toggle=\"yes\">P</italic> value</th></tr><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Quartile 1 (<italic toggle=\"yes\">n</italic> = 1368)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Quartile 2 (<italic toggle=\"yes\">n</italic> = 1368)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Quartile 3 (<italic toggle=\"yes\">n</italic> = 1368)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Quartile 4 (<italic toggle=\"yes\">n</italic> = 1368)</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">CTI</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.441 ± 1.005</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.174 ± 0.471</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.097 ± 0.205</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.770 ± 0.190</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10.722 ± 0.515</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"7\" rowspan=\"1\">Clinical characteristics</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Age, year</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">65.4 ± 10.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">67.0 ± 9.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">66.6 ± 10.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">65.3 ± 10.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">62.5 ± 11.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Male, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3395 (62.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">867 (63.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">830 (60.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">832 (60.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">866 (63.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.27</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> BMI, kg/m<sup>2</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26.1 ± 3.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25.2 ± 3.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26.1 ± 3.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26.5 ± 3.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26.7 ± 3.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Heart rate, bpm</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">73.2 ± 13.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.1 ± 11.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">71.8 ± 12.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">73.0 ± 12.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">77.9 ± 14.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> SBP, mm Hg</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">132.6 ± 18.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">131.9 ± 17.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">132.8 ± 18.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">133.1 ± 18.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">132.6 ± 20.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.38</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Previous hypertension, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4101 (74.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1032 (75.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1058 (77.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1018 (74.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">993 (72.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.035</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Previous dyslipidemia, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2661 (48.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">696 (50.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">638 (46.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">638 (46.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">689 (50.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.033</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Previous MI, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">503 (9.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">132 (9.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">127 (9.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">131 (9.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">113 (8.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.57</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Previous arrhythmia, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">543 (9.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">160 (11.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">161 (11.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">116 (8.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">106 (7.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Current smoker, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1798 (32.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">338 (24.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">397 (29.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">486 (35.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">577 (42.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> LVEF, %</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">63.3 ± 8.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">65.5 ± 7.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64.3 ± 8.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">62.8 ± 9.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">60.8 ± 9.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"6\" rowspan=\"1\">ACS status, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> UA</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3750 (68.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1207 (88.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1077 (78.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">876 (64.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">590 (43.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> NSTEMI</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">879 (16.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">100 (7.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">166 (12.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">262 (19.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">351 (25.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> STEMI</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">843 (15.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">61 (4.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">125 (9.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">230 (16.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">427 (31.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"7\" rowspan=\"1\">Laboratory examinations</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Triglyceride-glucose index</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.1 ± 0.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.4 ± 0.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.9 ± 0.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.2 ± 0.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.8 ± 0.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> CRP, mg/L</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.2 (0.8, 7.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.5 (0.3, 1.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.6 (0.9, 3.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.6 (1.7, 9.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10.5 (4.0, 23.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> FPG, mmol/L</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7.6 ± 2.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5.9 ± 1.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6.8 ± 1.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7.8 ± 2.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.9 ± 3.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> HbA1c, %</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7.5 ± 1.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6.9 ± 1.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7.2 ± 1.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7.5 ± 1.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.3 ± 1.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> eGFR, ml/min/1.73m<sup>2</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">82.2 ± 23.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">83.3 ± 21.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">82.0 ± 23.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">81.1 ± 25.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">82.2 ± 24.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.12</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Total cholesterol, mmol/L</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.3 ± 1.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.8 ± 0.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.1 ± 1.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.4 ± 1.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.8 ± 1.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> LDL-C, mmol/L</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.4 ± 0.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.0 ± 0.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.3 ± 0.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.5 ± 0.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.8 ± 0.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> HDL-C, mmol/L</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.1 ± 0.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.1 ± 0.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.1 ± 0.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.0 ± 0.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.0 ± 0.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Triglycerides, mmol/L</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.5 (1.1, 2.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.0 (0.8, 1.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.3 (1.1, 1.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.7 (1.2, 2.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.3 (1.7, 3.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Peak value of NT-proBNP, pg/mL</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">285 (92, 1326)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">145 (63, 438)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">231 (75, 880)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">355 (108, 1626)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">729 (152, 2535)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"7\" rowspan=\"1\">In-hospital treatment, n (%)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Aspirin</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4954 (90.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1222 (89.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1229 (89.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1244 (90.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1259 (92.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.074</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Clopidogrel/Ticagrelor</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3432 (62.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">729 (53.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">827 (60.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">909 (66.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">967 (70.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> β-Blocker</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3847 (70.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">878 (64.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">952 (69.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">972 (71.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1045 (76.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ACEI/ARB</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3200 (58.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">731 (53.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">787 (57.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">807 (59.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">875 (64.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Statins</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4837 (88.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1222 (89.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1205 (88.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1210 (88.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1200 (87.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.59</td></tr><tr><td align=\"left\" colspan=\"6\" rowspan=\"1\">PCI status, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No PCI performed</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2347 (42.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">706 (51.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">628 (45.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">568 (41.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">445 (32.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Timely PCI</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">523 (9.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">41 (3.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">83 (6.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">147 (10.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">252 (18.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Other PCI</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2602 (47.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">621 (45.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">657 (48.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">653 (47.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">671 (49.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr></tbody></table>"
+}

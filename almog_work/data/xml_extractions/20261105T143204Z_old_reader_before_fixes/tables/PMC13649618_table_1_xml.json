@@ -1,0 +1,699 @@
+{
+  "paper_id": "PMC13649618",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Participants’ characteristics according to depressive symptoms",
+  "columns": [
+    "All (N = 20,142)",
+    "without depressive symptoms (N = 17,753)",
+    "with depressive symptoms (N = 2,389)",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Mean age (SD), y",
+      "row_group": "Age, years",
+      "column_label": "All (N = 20,142)",
+      "value": "74.5 (6.2)"
+    },
+    {
+      "row_label": "Mean age (SD), y",
+      "row_group": "Age, years",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "74.4 (6.1)"
+    },
+    {
+      "row_label": "Mean age (SD), y",
+      "row_group": "Age, years",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "75.4 (6.6)"
+    },
+    {
+      "row_label": "Mean age (SD), y",
+      "row_group": "Age, years",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "60–69",
+      "row_group": "Age, years",
+      "column_label": "All (N = 20,142)",
+      "value": "4,644 23.1%"
+    },
+    {
+      "row_label": "60–69",
+      "row_group": "Age, years",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "4,150 23.4%"
+    },
+    {
+      "row_label": "60–69",
+      "row_group": "Age, years",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "494 20.7%"
+    },
+    {
+      "row_label": "60–69",
+      "row_group": "Age, years",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "70–79",
+      "row_group": "Age, years",
+      "column_label": "All (N = 20,142)",
+      "value": "11,068 54.9%"
+    },
+    {
+      "row_label": "70–79",
+      "row_group": "Age, years",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "9,842 55.4%"
+    },
+    {
+      "row_label": "70–79",
+      "row_group": "Age, years",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,226 51.3%"
+    },
+    {
+      "row_label": "80–89",
+      "row_group": "Age, years",
+      "column_label": "All (N = 20,142)",
+      "value": "4,235 21.0%"
+    },
+    {
+      "row_label": "80–89",
+      "row_group": "Age, years",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "3,607 20.3%"
+    },
+    {
+      "row_label": "80–89",
+      "row_group": "Age, years",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "628 26.3%"
+    },
+    {
+      "row_label": "≥90",
+      "row_group": "Age, years",
+      "column_label": "All (N = 20,142)",
+      "value": "195 1.0%"
+    },
+    {
+      "row_label": "≥90",
+      "row_group": "Age, years",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "154 0.9%"
+    },
+    {
+      "row_label": "≥90",
+      "row_group": "Age, years",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "41 1.7%"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "All (N = 20,142)",
+      "value": "10,893 54.1%"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "9,643 54.3%"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,250 52.3%"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "p value",
+      "value": "0.066"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "All (N = 20,142)",
+      "value": "9,249 45.9%"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "8,110 45.7%"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,139 47.7%"
+    },
+    {
+      "row_label": "Mean number of prescribed medications (SD)",
+      "row_group": null,
+      "column_label": "All (N = 20,142)",
+      "value": "3.4 (3.0)"
+    },
+    {
+      "row_label": "Mean number of prescribed medications (SD)",
+      "row_group": null,
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "3.2 (2.9)"
+    },
+    {
+      "row_label": "Mean number of prescribed medications (SD)",
+      "row_group": null,
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "4.2 (3.4)"
+    },
+    {
+      "row_label": "Mean number of prescribed medications (SD)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": null,
+      "column_label": "All (N = 20,142)",
+      "value": "36 0.2%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": null,
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "32 0.2%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": null,
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "4 0.2%"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Disease history",
+      "column_label": "All (N = 20,142)",
+      "value": "9,606 47.7%"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Disease history",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "8,388 47.2%"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Disease history",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,218 51.0%"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Disease history",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Diabetes",
+      "row_group": "Disease history",
+      "column_label": "All (N = 20,142)",
+      "value": "2,799 13.9%"
+    },
+    {
+      "row_label": "Diabetes",
+      "row_group": "Disease history",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "2,415 13.6%"
+    },
+    {
+      "row_label": "Diabetes",
+      "row_group": "Disease history",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "384 16.1%"
+    },
+    {
+      "row_label": "Diabetes",
+      "row_group": "Disease history",
+      "column_label": "p value",
+      "value": "0.001"
+    },
+    {
+      "row_label": "Stroke",
+      "row_group": "Disease history",
+      "column_label": "All (N = 20,142)",
+      "value": "1,111 5.5%"
+    },
+    {
+      "row_label": "Stroke",
+      "row_group": "Disease history",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "908 5.1%"
+    },
+    {
+      "row_label": "Stroke",
+      "row_group": "Disease history",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "203 8.5%"
+    },
+    {
+      "row_label": "Stroke",
+      "row_group": "Disease history",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Respiratory disease",
+      "row_group": "Disease history",
+      "column_label": "All (N = 20,142)",
+      "value": "2,572 12.8%"
+    },
+    {
+      "row_label": "Respiratory disease",
+      "row_group": "Disease history",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "2,205 12.4%"
+    },
+    {
+      "row_label": "Respiratory disease",
+      "row_group": "Disease history",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "367 15.4%"
+    },
+    {
+      "row_label": "Respiratory disease",
+      "row_group": "Disease history",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Mean MMSE score (SD), points",
+      "row_group": null,
+      "column_label": "All (N = 20,142)",
+      "value": "27.1 (2.3)"
+    },
+    {
+      "row_label": "Mean MMSE score (SD), points",
+      "row_group": null,
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "27.2 (2.3)"
+    },
+    {
+      "row_label": "Mean MMSE score (SD), points",
+      "row_group": null,
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "26.7 (2.5)"
+    },
+    {
+      "row_label": "Mean MMSE score (SD), points",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": ">2 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "All (N = 20,142)",
+      "value": "8,583 42.6%"
+    },
+    {
+      "row_label": ">2 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "7,341 41.4%"
+    },
+    {
+      "row_label": ">2 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,242 52.0%"
+    },
+    {
+      "row_label": ">2 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "2–4 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "All (N = 20,142)",
+      "value": "7,951 39.5%"
+    },
+    {
+      "row_label": "2–4 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "7,164 40.4%"
+    },
+    {
+      "row_label": "2–4 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "787 32.9%"
+    },
+    {
+      "row_label": "≥4 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "All (N = 20,142)",
+      "value": "2,077 10.3%"
+    },
+    {
+      "row_label": "≥4 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "1,952 11.0%"
+    },
+    {
+      "row_label": "≥4 million",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "125 5.2%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "All (N = 20,142)",
+      "value": "1,531 7.6%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "1,296 7.3%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Equivalized income, JPY",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "235 9.8%"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Living alone",
+      "column_label": "All (N = 20,142)",
+      "value": "16,302 80.9%"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Living alone",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "14,538 81.9%"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Living alone",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,764 73.8%"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Living alone",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Living alone",
+      "column_label": "All (N = 20,142)",
+      "value": "3,599 17.9%"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Living alone",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "3,023 17.0%"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Living alone",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "576 24.1%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Living alone",
+      "column_label": "All (N = 20,142)",
+      "value": "241 1.2%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Living alone",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "192 1.1%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Living alone",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "49 2.1%"
+    },
+    {
+      "row_label": "≥1 d/wk",
+      "row_group": "Regular exercise",
+      "column_label": "All (N = 20,142)",
+      "value": "15,888 78.9%"
+    },
+    {
+      "row_label": "≥1 d/wk",
+      "row_group": "Regular exercise",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "14,263 80.3%"
+    },
+    {
+      "row_label": "≥1 d/wk",
+      "row_group": "Regular exercise",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,625 68.0%"
+    },
+    {
+      "row_label": "≥1 d/wk",
+      "row_group": "Regular exercise",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "<1 d/wk",
+      "row_group": "Regular exercise",
+      "column_label": "All (N = 20,142)",
+      "value": "4,245 21.1%"
+    },
+    {
+      "row_label": "<1 d/wk",
+      "row_group": "Regular exercise",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "3,482 19.6%"
+    },
+    {
+      "row_label": "<1 d/wk",
+      "row_group": "Regular exercise",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "763 31.9%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Regular exercise",
+      "column_label": "All (N = 20,142)",
+      "value": "9 0.0%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Regular exercise",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "8 0.0%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Regular exercise",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1 0.0%"
+    },
+    {
+      "row_label": "Satisfied",
+      "row_group": "Sleep satisfaction",
+      "column_label": "All (N = 20,142)",
+      "value": "15,989 79.4%"
+    },
+    {
+      "row_label": "Satisfied",
+      "row_group": "Sleep satisfaction",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "14,511 81.7%"
+    },
+    {
+      "row_label": "Satisfied",
+      "row_group": "Sleep satisfaction",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,478 61.9%"
+    },
+    {
+      "row_label": "Satisfied",
+      "row_group": "Sleep satisfaction",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Dissatisfied",
+      "row_group": "Sleep satisfaction",
+      "column_label": "All (N = 20,142)",
+      "value": "4,150 20.6%"
+    },
+    {
+      "row_label": "Dissatisfied",
+      "row_group": "Sleep satisfaction",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "3,239 18.2%"
+    },
+    {
+      "row_label": "Dissatisfied",
+      "row_group": "Sleep satisfaction",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "911 38.1%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Sleep satisfaction",
+      "column_label": "All (N = 20,142)",
+      "value": "3 0.0%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Sleep satisfaction",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "3 0.0%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Sleep satisfaction",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "0 0.0%"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Alcohol consumption",
+      "column_label": "All (N = 20,142)",
+      "value": "11,576 57.5%"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Alcohol consumption",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "10,099 56.9%"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Alcohol consumption",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,477 61.8%"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Alcohol consumption",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Alcohol consumption",
+      "column_label": "All (N = 20,142)",
+      "value": "8,565 42.5%"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Alcohol consumption",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "7,653 43.1%"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Alcohol consumption",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "912 38.2%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Alcohol consumption",
+      "column_label": "All (N = 20,142)",
+      "value": "1 0.0%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Alcohol consumption",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "1 0.0%"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Alcohol consumption",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "0 0.0%"
+    },
+    {
+      "row_label": "Current",
+      "row_group": "Smoking",
+      "column_label": "All (N = 20,142)",
+      "value": "1,327 6.6%"
+    },
+    {
+      "row_label": "Current",
+      "row_group": "Smoking",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "1,098 6.2%"
+    },
+    {
+      "row_label": "Current",
+      "row_group": "Smoking",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "229 9.6%"
+    },
+    {
+      "row_label": "Current",
+      "row_group": "Smoking",
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Former",
+      "row_group": "Smoking",
+      "column_label": "All (N = 20,142)",
+      "value": "6,445 32.0%"
+    },
+    {
+      "row_label": "Former",
+      "row_group": "Smoking",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "5,649 31.8%"
+    },
+    {
+      "row_label": "Former",
+      "row_group": "Smoking",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "796 33.3%"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Smoking",
+      "column_label": "All (N = 20,142)",
+      "value": "12,370 61.4%"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Smoking",
+      "column_label": "without depressive symptoms (N = 17,753)",
+      "value": "11,006 62.0%"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Smoking",
+      "column_label": "with depressive symptoms (N = 2,389)",
+      "value": "1,364 57.1%"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><td colspan=\"1\" rowspan=\"3\" align=\"left\" valign=\"middle\"> </td><td colspan=\"2\" rowspan=\"2\" align=\"left\" valign=\"middle\">\n<bold>All</bold>\n</td><td colspan=\"2\" rowspan=\"1\" align=\"left\" valign=\"middle\"><bold>without</bold>\n<bold>depressive</bold><break /> <bold>symptoms</bold></td><td colspan=\"2\" rowspan=\"1\" align=\"left\" valign=\"middle\">\n<bold>with depressive</bold>\n<break /> \n<bold>symptoms</bold>\n</td><td colspan=\"1\" rowspan=\"3\" align=\"left\" valign=\"middle\">\n<bold>p value</bold>\n</td></tr><tr><td colspan=\"4\" rowspan=\"1\">\n<hr />\n</td></tr><tr><td colspan=\"2\" rowspan=\"1\" align=\"left\" valign=\"middle\">\n<bold>(N = 20,142)</bold>\n</td><td colspan=\"2\" rowspan=\"1\" align=\"left\" valign=\"middle\">\n<bold>(N = 17,753)</bold>\n</td><td colspan=\"2\" rowspan=\"1\" align=\"left\" valign=\"middle\">\n<bold>(N = 2,389)</bold>\n</td></tr></thead><tbody><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Age, years</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Mean age (SD), y</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">74.5 (6.2)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">74.4 (6.1)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">75.4 (6.6)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> 60–69</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">4,644</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">23.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">4,150</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">23.4%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">494</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">20.7%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> 70–79</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">11,068</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">54.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">9,842</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">55.4%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,226</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">51.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> 80–89</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">4,235</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">21.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3,607</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">20.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">628</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">26.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> ≥90</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">195</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">154</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">41</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1.7%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Sex</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Female</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">10,893</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">54.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">9,643</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">54.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,250</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">52.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.066</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Male</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">9,249</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">45.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">8,110</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">45.7%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,139</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">47.7%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Mean number of prescribed medications (SD)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3.4 (3.0)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3.2 (2.9)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">4.2 (3.4)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Missing</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">36</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">32</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">4</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Disease history</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Hypertension</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">9,606</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">47.7%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">8,388</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">47.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,218</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">51.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Diabetes</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">2,799</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">13.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">2,415</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">13.6%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">384</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">16.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Stroke</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,111</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">5.5%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">908</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">5.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">203</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">8.5%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Respiratory disease</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">2,572</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">12.8%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">2,205</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">12.4%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">367</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">15.4%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Mean MMSE score (SD), points</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">27.1 (2.3)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">27.2 (2.3)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">26.7 (2.5)</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Equivalized income, JPY</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> &gt;2 million</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">8,583</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">42.6%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">7,341</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">41.4%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,242</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">52.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> 2–4 million</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">7,951</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">39.5%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">7,164</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">40.4%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">787</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">32.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> ≥4 million</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">2,077</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">10.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,952</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">11.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">125</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">5.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Missing</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,531</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">7.6%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,296</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">7.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">235</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">9.8%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Living alone</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> No</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">16,302</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">80.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">14,538</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">81.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,764</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">73.8%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Yes</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3,599</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">17.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3,023</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">17.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">576</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">24.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Missing</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">241</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">192</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">49</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">2.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Regular exercise</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> ≥1 d/wk</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">15,888</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">78.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">14,263</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">80.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,625</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">68.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> &lt;1 d/wk</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">4,245</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">21.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3,482</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">19.6%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">763</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">31.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Missing</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">9</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">8</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Sleep satisfaction</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Satisfied</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">15,989</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">79.4%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">14,511</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">81.7%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,478</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">61.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Dissatisfied</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">4,150</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">20.6%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3,239</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">18.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">911</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">38.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Missing</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">3</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Alcohol consumption</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> No</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">11,576</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">57.5%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">10,099</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">56.9%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,477</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">61.8%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Yes</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">8,565</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">42.5%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">7,653</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">43.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">912</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">38.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Missing</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">0.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">Smoking</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Current</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,327</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">6.6%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,098</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">6.2%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">229</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">9.6%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">&lt;0.001</td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Former</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">6,445</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">32.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">5,649</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">31.8%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">796</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">33.3%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr><tr><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> Never</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">12,370</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">61.4%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">11,006</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">62.0%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">1,364</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\">57.1%</td><td colspan=\"1\" rowspan=\"1\" align=\"left\" valign=\"top\"> </td></tr></tbody></table>"
+}

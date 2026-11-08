@@ -1,0 +1,1668 @@
+{
+  "paper_id": "PMC13713674",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline comparison between discovery group and validation group.",
+  "columns": [
+    "Variable",
+    "Level",
+    "Discovery (n = 67)",
+    "Validation (n = 62)",
+    "p-value",
+    "Test",
+    "Missing (%)"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "40.87 (14.69)"
+    },
+    {
+      "row_label": "Age, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "42.05 (14.53)"
+    },
+    {
+      "row_label": "Age, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "0.647"
+    },
+    {
+      "row_label": "Age, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "t"
+    },
+    {
+      "row_label": "Age, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Gender, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "Female"
+    },
+    {
+      "row_label": "Gender, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "27 (40.3)"
+    },
+    {
+      "row_label": "Gender, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "17 (27.4)"
+    },
+    {
+      "row_label": "Gender, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "0.175"
+    },
+    {
+      "row_label": "Gender, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "Fisher"
+    },
+    {
+      "row_label": "Gender, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "Male"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "40 (59.7)"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "45 (72.6)"
+    },
+    {
+      "row_label": "Baseline VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "8.03 (1.60)"
+    },
+    {
+      "row_label": "Baseline VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "6.56 (3.89)"
+    },
+    {
+      "row_label": "Baseline VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "0.005"
+    },
+    {
+      "row_label": "Baseline VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "t"
+    },
+    {
+      "row_label": "Baseline VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "6-month Postoperative VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "5.46 (3.43)"
+    },
+    {
+      "row_label": "6-month Postoperative VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "3.39 (3.84)"
+    },
+    {
+      "row_label": "6-month Postoperative VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "0.002"
+    },
+    {
+      "row_label": "6-month Postoperative VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "t"
+    },
+    {
+      "row_label": "6-month Postoperative VAS score, mean (SD)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Asthma, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "No"
+    },
+    {
+      "row_label": "Asthma, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "58 (86.6)"
+    },
+    {
+      "row_label": "Asthma, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "53 (85.5)"
+    },
+    {
+      "row_label": "Asthma, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "1"
+    },
+    {
+      "row_label": "Asthma, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "Fisher"
+    },
+    {
+      "row_label": "Asthma, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "Yes"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "9 (13.4)"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "9 (14.5)"
+    },
+    {
+      "row_label": "Allergic Rhinitis (AR), n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "No"
+    },
+    {
+      "row_label": "Allergic Rhinitis (AR), n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "57 (85.1)"
+    },
+    {
+      "row_label": "Allergic Rhinitis (AR), n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "53 (85.5)"
+    },
+    {
+      "row_label": "Allergic Rhinitis (AR), n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "1"
+    },
+    {
+      "row_label": "Allergic Rhinitis (AR), n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "Fisher"
+    },
+    {
+      "row_label": "Allergic Rhinitis (AR), n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "Yes"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "10 (14.9)"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "9 (14.5)"
+    },
+    {
+      "row_label": "Prior Sinus Surgery, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "No"
+    },
+    {
+      "row_label": "Prior Sinus Surgery, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "46 (68.7)"
+    },
+    {
+      "row_label": "Prior Sinus Surgery, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "49 (79.0)"
+    },
+    {
+      "row_label": "Prior Sinus Surgery, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "0.256"
+    },
+    {
+      "row_label": "Prior Sinus Surgery, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "Fisher"
+    },
+    {
+      "row_label": "Prior Sinus Surgery, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "Yes"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "21 (31.3)"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "13 (21.0)"
+    },
+    {
+      "row_label": "Total IgE, median [IQR]",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "79.78 [22.36, 196.46]"
+    },
+    {
+      "row_label": "Total IgE, median [IQR]",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "88.31 [29.45, 174.35]"
+    },
+    {
+      "row_label": "Total IgE, median [IQR]",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "0.807"
+    },
+    {
+      "row_label": "Total IgE, median [IQR]",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Total IgE, median [IQR]",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "29.5"
+    },
+    {
+      "row_label": "House dust mite sensitization, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "No"
+    },
+    {
+      "row_label": "House dust mite sensitization, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "49 (73.1)"
+    },
+    {
+      "row_label": "House dust mite sensitization, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "47 (75.8)"
+    },
+    {
+      "row_label": "House dust mite sensitization, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "p-value",
+      "value": "0.884"
+    },
+    {
+      "row_label": "House dust mite sensitization, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Test",
+      "value": "Fisher"
+    },
+    {
+      "row_label": "House dust mite sensitization, n (%)",
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Level",
+      "value": "Yes"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Discovery (n = 67)",
+      "value": "18 (26.9)"
+    },
+    {
+      "row_label": null,
+      "row_group": "Demographic & Baseline Clinical Characteristics",
+      "column_label": "Validation (n = 62)",
+      "value": "15 (24.2)"
+    },
+    {
+      "row_label": "Neutrophil percentage (NEU%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.55 [0.49, 0.60]"
+    },
+    {
+      "row_label": "Neutrophil percentage (NEU%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Validation (n = 62)",
+      "value": "0.53 [0.47, 0.59]"
+    },
+    {
+      "row_label": "Neutrophil percentage (NEU%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "p-value",
+      "value": "0.184"
+    },
+    {
+      "row_label": "Neutrophil percentage (NEU%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Neutrophil percentage (NEU%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Missing (%)",
+      "value": "0.8"
+    },
+    {
+      "row_label": "Eosinophil percentage (EOS%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.04 [0.02, 0.08]"
+    },
+    {
+      "row_label": "Eosinophil percentage (EOS%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Validation (n = 62)",
+      "value": "0.05 [0.02, 0.07]"
+    },
+    {
+      "row_label": "Eosinophil percentage (EOS%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "p-value",
+      "value": "0.608"
+    },
+    {
+      "row_label": "Eosinophil percentage (EOS%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Eosinophil percentage (EOS%)",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Missing (%)",
+      "value": "0.8"
+    },
+    {
+      "row_label": "Absolute neutrophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Discovery (n = 67)",
+      "value": "3.57 [2.74, 4.38]"
+    },
+    {
+      "row_label": "Absolute neutrophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Validation (n = 62)",
+      "value": "3.47 [2.60, 4.39]"
+    },
+    {
+      "row_label": "Absolute neutrophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "p-value",
+      "value": "0.856"
+    },
+    {
+      "row_label": "Absolute neutrophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Absolute neutrophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Missing (%)",
+      "value": "0.8"
+    },
+    {
+      "row_label": "Absolute eosinophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.27 [0.11, 0.52]"
+    },
+    {
+      "row_label": "Absolute eosinophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Validation (n = 62)",
+      "value": "0.33 [0.19, 0.50]"
+    },
+    {
+      "row_label": "Absolute eosinophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "p-value",
+      "value": "0.548"
+    },
+    {
+      "row_label": "Absolute eosinophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Absolute eosinophil count",
+      "row_group": "Hematological Parameters, mean (SD)",
+      "column_label": "Missing (%)",
+      "value": "0.8"
+    },
+    {
+      "row_label": "LM total score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Discovery (n = 67)",
+      "value": "15.00 [13.00, 19.00]"
+    },
+    {
+      "row_label": "LM total score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Validation (n = 62)",
+      "value": "17.00 [12.00, 20.00]"
+    },
+    {
+      "row_label": "LM total score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "p-value",
+      "value": "0.695"
+    },
+    {
+      "row_label": "LM total score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "LM total score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "LM maxillary sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [2.00, 3.00]"
+    },
+    {
+      "row_label": "LM maxillary sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [2.00, 3.00]"
+    },
+    {
+      "row_label": "LM maxillary sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "p-value",
+      "value": "0.432"
+    },
+    {
+      "row_label": "LM maxillary sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "LM maxillary sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "LM anterior ethmoid score,median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [2.00, 3.50]"
+    },
+    {
+      "row_label": "LM anterior ethmoid score,median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Validation (n = 62)",
+      "value": "3.00 [2.00, 4.00]"
+    },
+    {
+      "row_label": "LM anterior ethmoid score,median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "p-value",
+      "value": "0.253"
+    },
+    {
+      "row_label": "LM anterior ethmoid score,median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "LM anterior ethmoid score,median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "LM posterior ethmoid score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [2.00, 3.00]"
+    },
+    {
+      "row_label": "LM posterior ethmoid score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [2.00, 4.00]"
+    },
+    {
+      "row_label": "LM posterior ethmoid score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "p-value",
+      "value": "0.113"
+    },
+    {
+      "row_label": "LM posterior ethmoid score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "LM posterior ethmoid score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "LM sphenoid sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 3.00]"
+    },
+    {
+      "row_label": "LM sphenoid sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [1.00, 3.00]"
+    },
+    {
+      "row_label": "LM sphenoid sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "p-value",
+      "value": "0.723"
+    },
+    {
+      "row_label": "LM sphenoid sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "LM sphenoid sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "LM frontal sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [2.00, 4.00]"
+    },
+    {
+      "row_label": "LM frontal sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Validation (n = 62)",
+      "value": "3.00 [1.25, 4.00]"
+    },
+    {
+      "row_label": "LM frontal sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "p-value",
+      "value": "0.775"
+    },
+    {
+      "row_label": "LM frontal sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "LM frontal sinus score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "LM ostiomeatal complex (OMC) score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Discovery (n = 67)",
+      "value": "4.00 [4.00, 4.00]"
+    },
+    {
+      "row_label": "LM ostiomeatal complex (OMC) score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Validation (n = 62)",
+      "value": "4.00 [4.00, 4.00]"
+    },
+    {
+      "row_label": "LM ostiomeatal complex (OMC) score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "p-value",
+      "value": "0.562"
+    },
+    {
+      "row_label": "LM ostiomeatal complex (OMC) score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "LM ostiomeatal complex (OMC) score, median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Ethmoid/Maxillary Sinus Score Ratio (EM Ratio), median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [2.00, 2.50]"
+    },
+    {
+      "row_label": "Ethmoid/Maxillary Sinus Score Ratio (EM Ratio), median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [2.00, 3.00]"
+    },
+    {
+      "row_label": "Ethmoid/Maxillary Sinus Score Ratio (EM Ratio), median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "p-value",
+      "value": "0.294"
+    },
+    {
+      "row_label": "Ethmoid/Maxillary Sinus Score Ratio (EM Ratio), median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Ethmoid/Maxillary Sinus Score Ratio (EM Ratio), median [IQR]",
+      "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Total Olfactory Cleft Score (TOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "6.00 [3.00, 8.00]"
+    },
+    {
+      "row_label": "Total Olfactory Cleft Score (TOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "6.00 [4.00, 8.00]"
+    },
+    {
+      "row_label": "Total Olfactory Cleft Score (TOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "p-value",
+      "value": "0.947"
+    },
+    {
+      "row_label": "Total Olfactory Cleft Score (TOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Total Olfactory Cleft Score (TOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Anterior Olfactory Cleft Score (AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "3.00 [2.00, 4.00]"
+    },
+    {
+      "row_label": "Anterior Olfactory Cleft Score (AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "3.00 [2.00, 4.00]"
+    },
+    {
+      "row_label": "Anterior Olfactory Cleft Score (AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "p-value",
+      "value": "0.688"
+    },
+    {
+      "row_label": "Anterior Olfactory Cleft Score (AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Anterior Olfactory Cleft Score (AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Posterior Olfactory Cleft Score (POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "3.00 [2.00, 4.00]"
+    },
+    {
+      "row_label": "Posterior Olfactory Cleft Score (POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "4.00 [3.00, 4.00]"
+    },
+    {
+      "row_label": "Posterior Olfactory Cleft Score (POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "p-value",
+      "value": "0.484"
+    },
+    {
+      "row_label": "Posterior Olfactory Cleft Score (POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Posterior Olfactory Cleft Score (POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Right Anterior Olfactory Cleft Score (R_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right Anterior Olfactory Cleft Score (R_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right Anterior Olfactory Cleft Score (R_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "p-value",
+      "value": "0.983"
+    },
+    {
+      "row_label": "Right Anterior Olfactory Cleft Score (R_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right Anterior Olfactory Cleft Score (R_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Right Posterior Olfactory Cleft Score (R_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right Posterior Olfactory Cleft Score (R_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right Posterior Olfactory Cleft Score (R_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "p-value",
+      "value": "0.771"
+    },
+    {
+      "row_label": "Right Posterior Olfactory Cleft Score (R_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right Posterior Olfactory Cleft Score (R_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Left Anterior Olfactory Cleft Score (L_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Left Anterior Olfactory Cleft Score (L_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "1.00 [0.00, 2.00]"
+    },
+    {
+      "row_label": "Left Anterior Olfactory Cleft Score (L_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "p-value",
+      "value": "0.616"
+    },
+    {
+      "row_label": "Left Anterior Olfactory Cleft Score (L_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left Anterior Olfactory Cleft Score (L_AOCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Left Posterior Olfactory Cleft Score (L_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Left Posterior Olfactory Cleft Score (L_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Left Posterior Olfactory Cleft Score (L_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "p-value",
+      "value": "0.315"
+    },
+    {
+      "row_label": "Left Posterior Olfactory Cleft Score (L_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left Posterior Olfactory Cleft Score (L_POCS)",
+      "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "3.1"
+    },
+    {
+      "row_label": "Preoperative LK total score",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "10.00 [8.00, 10.00]"
+    },
+    {
+      "row_label": "Preoperative LK total score",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "10.00 [10.00, 12.00]"
+    },
+    {
+      "row_label": "Preoperative LK total score",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.011"
+    },
+    {
+      "row_label": "Preoperative LK total score",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Preoperative LK total score",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Left (L) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Left (L) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [2.00, 2.00]"
+    },
+    {
+      "row_label": "Left (L) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.384"
+    },
+    {
+      "row_label": "Left (L) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Left (L) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "1.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Left (L) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Left (L) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.212"
+    },
+    {
+      "row_label": "Left (L) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Left (L) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Left (L) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Left (L) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.016"
+    },
+    {
+      "row_label": "Left (L) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Left (L) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Left (L) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Left (L) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Left (L) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Right (R) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right (R) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [2.00, 2.00]"
+    },
+    {
+      "row_label": "Right (R) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.111"
+    },
+    {
+      "row_label": "Right (R) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) polyp score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Right (R) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "1.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right (R) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right (R) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.169"
+    },
+    {
+      "row_label": "Right (R) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) discharge score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Right (R) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right (R) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "2.00 [1.00, 2.00]"
+    },
+    {
+      "row_label": "Right (R) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.032"
+    },
+    {
+      "row_label": "Right (R) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) edema score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Right (R) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Right (R) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) scarring score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Right (R) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Right (R) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) crusting score (preoperative)",
+      "row_group": "Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "0"
+    },
+    {
+      "row_label": "Postoperative LK total score",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "2.00 [1.00, 6.00]"
+    },
+    {
+      "row_label": "Postoperative LK total score",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "4.00 [2.00, 6.00]"
+    },
+    {
+      "row_label": "Postoperative LK total score",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.161"
+    },
+    {
+      "row_label": "Postoperative LK total score",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Postoperative LK total score",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Left (L) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.03"
+    },
+    {
+      "row_label": "Left (L) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Left (L) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "1.00 [0.00, 2.00]"
+    },
+    {
+      "row_label": "Left (L) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "1.00 [0.00, 2.00]"
+    },
+    {
+      "row_label": "Left (L) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.847"
+    },
+    {
+      "row_label": "Left (L) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Left (L) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "1.00 [0.00, 1.00]"
+    },
+    {
+      "row_label": "Left (L) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "1.00 [0.00, 1.25]"
+    },
+    {
+      "row_label": "Left (L) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.483"
+    },
+    {
+      "row_label": "Left (L) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Left (L) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.184"
+    },
+    {
+      "row_label": "Left (L) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Left (L) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Left (L) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.077"
+    },
+    {
+      "row_label": "Left (L) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Left (L) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Right (R) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.03"
+    },
+    {
+      "row_label": "Right (R) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) polyp score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Right (R) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "1.00 [0.00, 2.00]"
+    },
+    {
+      "row_label": "Right (R) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "1.00 [0.00, 2.00]"
+    },
+    {
+      "row_label": "Right (R) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.45"
+    },
+    {
+      "row_label": "Right (R) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) discharge score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Right (R) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "1.00 [0.00, 1.00]"
+    },
+    {
+      "row_label": "Right (R) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "1.00 [0.00, 1.00]"
+    },
+    {
+      "row_label": "Right (R) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.237"
+    },
+    {
+      "row_label": "Right (R) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) edema score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Right (R) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.35"
+    },
+    {
+      "row_label": "Right (R) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) scarring score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Right (R) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "0.00 [0.00, 0.00]"
+    },
+    {
+      "row_label": "Right (R) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.867"
+    },
+    {
+      "row_label": "Right (R) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "Nonnorm"
+    },
+    {
+      "row_label": "Right (R) crusting score (postoperative)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "7"
+    },
+    {
+      "row_label": "Preoperative SNOT-22 total score, mean (SD)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Discovery (n = 67)",
+      "value": "33.81 (17.38)"
+    },
+    {
+      "row_label": "Preoperative SNOT-22 total score, mean (SD)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Validation (n = 62)",
+      "value": "32.23 (19.77)"
+    },
+    {
+      "row_label": "Preoperative SNOT-22 total score, mean (SD)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "p-value",
+      "value": "0.653"
+    },
+    {
+      "row_label": "Preoperative SNOT-22 total score, mean (SD)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Test",
+      "value": "t"
+    },
+    {
+      "row_label": "Preoperative SNOT-22 total score, mean (SD)",
+      "row_group": "Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]",
+      "column_label": "Missing (%)",
+      "value": "10.9"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><colgroup span=\"1\"><col align=\"left\" span=\"1\" /><col align=\"left\" span=\"1\" /><col align=\"left\" span=\"1\" /><col align=\"left\" span=\"1\" /><col align=\"center\" span=\"1\" /><col align=\"left\" span=\"1\" /><col align=\"right\" span=\"1\" /></colgroup><thead><tr><th valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Variable</th><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Level</th><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Discovery (<italic toggle=\"yes\">n</italic> = 67)</th><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Validation (<italic toggle=\"yes\">n</italic> = 62)</th><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">p</italic>-value</th><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Test</th><th valign=\"top\" align=\"right\" rowspan=\"1\" colspan=\"1\">Missing (%)</th></tr></thead><tbody><tr><th valign=\"top\" align=\"left\" colspan=\"7\" rowspan=\"1\">Demographic &amp; Baseline Clinical Characteristics</th></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Age, mean (SD)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">40.87 (14.69)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">42.05 (14.53)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.647</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">t</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Gender, <italic toggle=\"yes\">n</italic> (%)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Female</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">27 (40.3)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">17 (27.4)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.175</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Fisher</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Male</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">40 (59.7)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">45 (72.6)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"right\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Baseline VAS score, mean (SD)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">8.03 (1.60)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">6.56 (3.89)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.005</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">t</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">6-month Postoperative VAS score, mean (SD)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">5.46 (3.43)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">3.39 (3.84)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.002</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">t</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Asthma, <italic toggle=\"yes\">n</italic> (%)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">No</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">58 (86.6)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">53 (85.5)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">1</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Fisher</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Yes</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">9 (13.4)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">9 (14.5)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"right\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Allergic Rhinitis (AR), <italic toggle=\"yes\">n</italic> (%)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">No</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">57 (85.1)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">53 (85.5)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">1</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Fisher</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Yes</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">10 (14.9)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">9 (14.5)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"right\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Prior Sinus Surgery, <italic toggle=\"yes\">n</italic> (%)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">No</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">46 (68.7)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">49 (79.0)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.256</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Fisher</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Yes</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">21 (31.3)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">13 (21.0)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"right\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Total IgE, median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">79.78 [22.36, 196.46]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">88.31 [29.45, 174.35]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.807</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">29.5</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">House dust mite sensitization, <italic toggle=\"yes\">n</italic> (%)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">No</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">49 (73.1)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">47 (75.8)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.884</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Fisher</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Yes</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">18 (26.9)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">15 (24.2)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"right\" rowspan=\"1\" colspan=\"1\" /></tr><tr><th valign=\"top\" align=\"left\" colspan=\"7\" rowspan=\"1\">Hematological Parameters, mean (SD)</th></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Neutrophil percentage (NEU%)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.55 [0.49, 0.60]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.53 [0.47, 0.59]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.184</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.8</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Eosinophil percentage (EOS%)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.04 [0.02, 0.08]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.05 [0.02, 0.07]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.608</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.8</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Absolute neutrophil count</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">3.57 [2.74, 4.38]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">3.47 [2.60, 4.39]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.856</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.8</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Absolute eosinophil count</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.27 [0.11, 0.52]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.33 [0.19, 0.50]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.548</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.8</td></tr><tr><th valign=\"top\" align=\"left\" colspan=\"7\" rowspan=\"1\">Lund-Mackay (LM) Sinus CT Score &amp; Ethmoid/Maxillary Ratio</th></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">LM total score, median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">15.00 [13.00, 19.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">17.00 [12.00, 20.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.695</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">LM maxillary sinus score, median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 3.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 3.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.432</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">LM anterior ethmoid score,median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 3.50]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">3.00 [2.00, 4.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.253</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">LM posterior ethmoid score, median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 3.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 4.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.113</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">LM sphenoid sinus score, median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 3.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 3.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.723</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">LM frontal sinus score, median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 4.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">3.00 [1.25, 4.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.775</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">LM ostiomeatal complex (OMC) score, median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">4.00 [4.00, 4.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">4.00 [4.00, 4.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.562</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Ethmoid/Maxillary Sinus Score Ratio (EM Ratio), median [IQR]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 2.50]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 3.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.294</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><th valign=\"top\" align=\"left\" colspan=\"7\" rowspan=\"1\">Olfactory Cleft Scores (OCS), median [IQR]</th></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Total Olfactory Cleft Score (TOCS)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">6.00 [3.00, 8.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">6.00 [4.00, 8.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.947</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Anterior Olfactory Cleft Score (AOCS)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">3.00 [2.00, 4.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">3.00 [2.00, 4.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.688</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Posterior Olfactory Cleft Score (POCS)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">3.00 [2.00, 4.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">4.00 [3.00, 4.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.484</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right Anterior Olfactory Cleft Score (R_AOCS)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.983</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right Posterior Olfactory Cleft Score (R_POCS)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.771</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left Anterior Olfactory Cleft Score (L_AOCS)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.616</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left Posterior Olfactory Cleft Score (L_POCS)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.315</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">3.1</td></tr><tr><th valign=\"top\" align=\"left\" colspan=\"7\" rowspan=\"1\">Preoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]</th></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Preoperative LK total score</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">10.00 [8.00, 10.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">10.00 [10.00, 12.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.011</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) polyp score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.384</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) discharge score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.212</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) edema score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.016</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) scarring score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">N/A</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) crusting score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">N/A</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) polyp score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [2.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.111</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) discharge score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.169</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) edema score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.032</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) scarring score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">N/A</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) crusting score (preoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">N/A</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0</td></tr><tr><th valign=\"top\" align=\"left\" colspan=\"7\" rowspan=\"1\">Postoperative Lund-Kennedy (LK) Endoscopic Scores, median [IQR]</th></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Postoperative LK total score</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">2.00 [1.00, 6.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">4.00 [2.00, 6.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.161</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) polyp score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.03</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) discharge score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.847</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) edema score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 1.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 1.25]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.483</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) scarring score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.184</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Left (L) crusting score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.077</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) polyp score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.03</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) discharge score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 2.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 2.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.45</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) edema score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 1.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">1.00 [0.00, 1.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.237</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) scarring score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.35</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Right (R) crusting score (postoperative)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">0.00 [0.00, 0.00]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.867</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Nonnorm</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">7</td></tr><tr><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">Preoperative SNOT-22 total score, mean (SD)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\" /><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">33.81 (17.38)</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">32.23 (19.77)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.653</td><td valign=\"top\" align=\"left\" rowspan=\"1\" colspan=\"1\">t</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">10.9</td></tr></tbody></table>"
+}

@@ -10,7 +10,7 @@
 
 **Start date:** Not recorded
 
-**Target completion date:** 2026-11-30
+**Target completion date:** 2026-12-15
 
 ## Research Description
 
@@ -126,7 +126,7 @@ Python virtual environment using `requirements.txt`. LLM access will use the Azu
 | **12. Sample and classify data anomalies** | 1\. Sample detected anomalies.\<br\>2. Review the source paper.\<br\>3. Review the extracted statement.\<br\>4. Review the MDPT test.\<br\>5. Review the affected data.\<br\>6. Classify each case as an extraction error, data-testing error, or real data problem. | Manually reviewed anomaly results and error classification. | We need to sample the resulting anomalies and grade them as true or false: (1) was the extraction wrong? (2) was the data testing wrong? (3) or was it right and there is actually something wrong with the data? | 2026-10-09 |  |
 | **13. Create first thesis draft** | 1\. Write the methods.\<br\>2. Report the model comparison.\<br\>3. Report the prompt and agent iterations.\<br\>4. Report the MDPT integration.\<br\>5. Report the real-data evaluation.\<br\>6. Document limitations. | Thesis draft. |  | 2026-10-22 |  |
 | **14. Submit draft to Rani for review** | Submit the draft for review and revise according to feedback. | Feedback incorporated into the draft. |  | 2026-10-30 |  |
-| **15. Finalize the thesis** | Incorporate final feedback and complete the document. | Final MSc thesis. |  | 2026-11-30 |  |
+| **15. Finalize the thesis** | Incorporate final feedback and complete the document. | Final MSc thesis. |  | 2026-12-15 |  |
 
 <details>
 <summary><strong>How to Fill This Project Description</summary></strong>

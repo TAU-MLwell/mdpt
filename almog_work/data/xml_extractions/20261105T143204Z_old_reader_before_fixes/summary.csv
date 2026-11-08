@@ -1,0 +1,80 @@
+pmcid,found,cells,columns,passed,problems,problem_list,notes
+PMC13649618,True,114,4,True,0,,"3 column(s) printed in two or more cells were merged into one value: 'All (N = 20,142)'"
+PMC13649870,True,74,8,True,0,,
+PMC13650419,True,54,5,True,0,,2 row(s) inside <thead> were taken as data || row groups without indentation: check where each group ends
+PMC13651293,True,130,5,True,0,,row groups without indentation: check where each group ends
+PMC13651901,True,30,3,True,0,,
+PMC13652246,True,92,5,True,0,,row groups without indentation: check where each group ends
+PMC13652250,True,42,4,True,0,,row groups without indentation: check where each group ends
+PMC13652315,True,130,4,True,0,,two-level header joined as 'Group: Leaf' || row groups without indentation: check where each group ends
+PMC13652390,True,30,6,True,0,,
+PMC13713674,True,275,7,False,3,"duplicate_key: ('Demographic & Baseline Clinical Characteristics', None, 'Level') x5 || duplicate_key: ('Demographic & Baseline Clinical Characteristics', None, 'Discovery (n = 67)') x5 || duplicate_key: ('Demographic & Baseline Clinical Characteristics', None, 'Validation (n = 62)') x5",row groups without indentation: check where each group ends || some rows have no label
+PMC13713727,True,95,5,True,0,,
+PMC13713921,True,111,4,False,6,"lost_text: 'Birth delivery, n (%)' || lost_text: 'Classification DM1, n (%)' || lost_text: 'Comorbidity type, n (%)' || lost_text: 'Medication type, n (%)' || lost_text: 'Reported frequency of abdominal pain, n (%)' || lost_text: 'Stool form, n (%)'",label area is 2 columns wide; a label in a later column counts as indented
+PMC13713994,True,37,3,True,0,,
+PMC13713999,True,28,2,True,0,,row groups without indentation: check where each group ends
+PMC13714016,True,48,5,True,0,,
+PMC13714025,True,27,4,True,0,,
+PMC13714033,True,77,4,True,0,,row groups without indentation: check where each group ends
+PMC13714056,True,63,4,True,0,,
+PMC13714058,True,64,4,True,0,,
+PMC13714074,True,63,8,True,0,,row groups without indentation: check where each group ends
+PMC13714137,True,114,4,False,2,lost_text: 'Chronic complications' || lost_text: 'Lipids',
+PMC13714461,True,67,6,True,0,,label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 1 row(s) were taken as the header
+PMC13714465,True,84,7,True,0,,label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 2 row(s) were taken as the header
+PMC13714468,True,88,5,False,4,"duplicate_key: (None, 'Yes', 'Value (n = 256)') x3 || duplicate_key: (None, 'Yes', 'QoL.BD score') x3 || duplicate_key: (None, 'No', 'Value (n = 256)') x3 || duplicate_key: (None, 'No', 'QoL.BD score') x3",label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 1 row(s) were taken as the header
+PMC13714487,True,44,5,False,4,"duplicate_key: (None, 'Yes', 'Routine nursing group (n = 105)') x2 || duplicate_key: (None, 'Yes', 'MBSR nursing group (n = 94)') x2 || duplicate_key: (None, 'No', 'Routine nursing group (n = 105)') x2 || duplicate_key: (None, 'No', 'MBSR nursing group (n = 94)') x2",label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 1 row(s) were taken as the header
+PMC13714488,True,76,5,False,4,"duplicate_key: (None, 'Yes', 'Before PSM: Combined treatment group (n = 60)') x6 || duplicate_key: (None, 'Yes', 'Before PSM: Control group (n = 109)') x6 || duplicate_key: (None, 'No', 'Before PSM: Combined treatment group (n = 60)') x6 || duplicate_key: (None, 'No', 'Before PSM: Control group (n = 109)') x6",label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 2 row(s) were taken as the header || two-level header joined as 'Group: Leaf'
+PMC13714660,True,297,10,False,1,lost_text: 'Bullying',two-level header joined as 'Group: Leaf'
+PMC13714789,True,88,4,False,8,"duplicate_key: (None, 'Total live births', 'All women diagnosed at age 46 y or younger (n = 42)') x2 || duplicate_key: (None, 'Total live births', 'With at least 1 prospective pregnancy (n = 23)') x2 || duplicate_key: (None, 'Total live births', 'With no prospective pregnancy (n = 19)') x2 || duplicate_key: (None, 'Total live births', 'P-value') x2 || duplicate_key: (None, 'Total non-viable foetal pregnancies', 'All women diagnosed at age 46 y or younger (n = 42)') x2 || duplicate_key: (None, 'Total non-viable foetal pregnancies', 'With at least 1 prospective pregnancy (n = 23)') x2 || duplicate_key: (None, 'Total non-viable foetal pregnancies', 'With no prospective pregnancy (n = 19)') x2 || duplicate_key: (None, 'Total non-viable foetal pregnancies', 'P-value') x2",label area is 2 columns wide; a label in a later column counts as indented
+PMC13714891,True,55,4,True,0,,
+PMC13714895,True,28,4,True,0,,
+PMC13714897,True,84,7,True,0,,two-level header joined as 'Group: Leaf'
+PMC13714900,True,48,4,True,0,,
+PMC13715101,True,62,6,True,0,,
+PMC13715117,True,164,5,True,0,,1 column(s) printed in two or more cells were merged into one value: 'Training Set N = 2805' || row groups without indentation: check where each group ends
+PMC13715154,True,33,3,True,0,,row groups without indentation: check where each group ends
+PMC13715198,True,174,7,True,0,,row groups without indentation: check where each group ends
+PMC13715200,True,105,4,True,0,,
+PMC13715209,True,60,7,True,0,,two-level header joined as 'Group: Leaf' || row groups without indentation: check where each group ends
+PMC13715213,True,76,5,False,1,lost_text: 'Sex',label area is 2 columns wide; a label in a later column counts as indented
+PMC13715232,True,114,3,True,0,,two-level header joined as 'Group: Leaf' || row groups without indentation: check where each group ends
+PMC13715236,True,59,4,True,0,,
+PMC13715244,True,114,9,True,0,,row groups without indentation: check where each group ends
+PMC13715256,True,73,5,False,1,lost_text: 'Demographic factors',two-level header joined as 'Group: Leaf'
+PMC13715277,True,194,6,True,0,,two-level header joined as 'Group: Leaf'
+PMC13715285,True,75,5,True,0,,
+PMC13715343,True,99,12,False,1,"duplicate_key: (None, 'Variable', '') x6",row groups without indentation: check where each group ends
+PMC13715540,True,113,4,True,0,,
+PMC13715908,True,80,6,True,0,,
+PMC13715973,True,54,4,True,0,,
+PMC13719339,True,42,4,True,0,,
+PMC13719548,True,32,5,True,0,,row groups without indentation: check where each group ends
+PMC13719595,True,56,5,True,0,,
+PMC13719645,True,30,4,True,0,,
+PMC13719733,True,48,4,True,0,,row groups without indentation: check where each group ends
+PMC13720021,True,18,4,True,0,,
+PMC13720686,True,41,4,False,5,lost_text: 'Age (y)' || lost_text: 'ECOG PS' || lost_text: 'Mutation type' || lost_text: 'Sex' || lost_text: 'Smoking status',label area is 2 columns wide; a label in a later column counts as indented || two-level header joined as 'Group: Leaf'
+PMC13720931,True,60,7,True,0,,no <thead>: the first 1 row(s) were taken as the header || row groups without indentation: check where each group ends
+PMC13720946,True,60,7,True,0,,two-level header joined as 'Group: Leaf'
+PMC13720993,True,48,4,True,0,,row groups without indentation: check where each group ends
+PMC13721104,True,42,3,True,0,,row groups without indentation: check where each group ends
+PMC13721246,True,60,4,True,0,,
+PMC13721266,True,39,4,True,0,,row groups without indentation: check where each group ends
+PMC13721277,True,28,4,True,0,,
+PMC13721313,True,42,3,True,0,,row groups without indentation: check where each group ends
+PMC13721344,True,41,6,True,0,,
+PMC13721403,True,25,4,True,0,,
+PMC13721406,True,28,5,True,0,,
+PMC13721422,True,15,4,True,0,,
+PMC13721442,True,51,5,False,3,"duplicate_key: (None, None, '') x5 || duplicate_key: (None, None, 'Group: Classical (n = 40)') x5 || duplicate_key: (None, None, 'Group: CAPS (n = 40)') x5",two-level header joined as 'Group: Leaf' || row groups without indentation: check where each group ends || some rows have no label
+PMC13721485,True,48,5,False,1,lost_text: 'Tumor characteristics',
+PMC13721640,True,44,4,True,0,,
+PMC13721808,True,37,6,True,0,,row groups without indentation: check where each group ends
+PMC13721895,True,27,4,True,0,,
+PMC13721921,True,18,2,False,46,"lost_text: '0.05 (0.03, 0.10)' || lost_text: '1.3 (0.9, 2.1)' || lost_text: '109.5 ± 19.7' || lost_text: '127.7 ± 17.3' || lost_text: '154 (16.8)' || lost_text: '186 (20.3)' || lost_text: '191 (20.8)' || lost_text: '209 (22.8)' || lost_text: '24.2 ± 3.2' || lost_text: '259 (28.2)' || lost_text: '27.2 (20.9, 36.5)' || lost_text: '28 (6.4)' || lost_text: '323 (73.7)' || lost_text: '337 (36.8)' || lost_text: '368 (40.1)' || lost_text: '5.6 (5.4, 5.9)' || lost_text: '58.7 ± 12.8' || lost_text: '59 (13.5)' || lost_text: '60.7 ± 15.6' || lost_text: '80.1 ± 12.4' || lost_text: '86.0 ± 8.8' || lost_text: '94.0 (67.0, 138.0)' || lost_text: '99.0 (93.0, 108.0)' || lost_text: 'Age, years' || lost_text: 'BMI, kg/m2' || lost_text: 'Current exercise, n (%)' || lost_text: 'Current smoking, n (%)' || lost_text: 'DBP, mmHg' || lost_text: 'Discordance, n (%)' || lost_text: 'FPG, mg/dL' || lost_text: 'HDL-C, mg/dL' || lost_text: 'HOMA-IR' || lost_text: 'HbA1c(NGSP), %' || lost_text: 'High' || lost_text: 'LDL-C, mg/dL' || lost_text: 'Low' || lost_text: 'Men (n = 917)' || lost_text: 'Moderate' || lost_text: 'Non-drinker' || lost_text: 'SBP, mmHg' || lost_text: 'TG, mg/dL' || lost_text: 'Variable' || lost_text: 'WC, cm' || lost_text: 'b. Lifestyle characteristics' || lost_text: 'hs-CRP, mg/dL' || lost_text: 'sdLDL-C, mg/dL'",label area is 3 columns wide; a label in a later column counts as indented || 1 row(s) inside <thead> were taken as data
+PMC13722410,True,28,5,True,0,,
+PMC13722454,True,39,4,True,0,,
+PMC13722679,True,47,5,True,0,,two-level header joined as 'Group: Leaf'
+PMC13723234,True,54,7,True,0,,two-level header joined as 'Group: Leaf'
+PMC13723248,True,52,5,True,0,,

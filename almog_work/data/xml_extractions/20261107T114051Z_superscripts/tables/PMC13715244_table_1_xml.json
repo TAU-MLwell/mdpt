@@ -1,0 +1,704 @@
+{
+  "paper_id": "PMC13715244",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline clinical characteristics of all participants",
+  "columns": [
+    "Variables",
+    "Total (n = 244)",
+    "Controls (n = 128)",
+    "NDR (n = 41)",
+    "Mild NPDR (n = 32)",
+    "Moderate NPDR (n = 23)",
+    "Severe NPDR (n = 20)",
+    "H/χ²",
+    "P-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "60.00 (55.00, 65.75)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "59.00 (55.00, 62.25)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "59.00 (53.00, 66.00)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "62.00 (53.75, 67.25)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "66.00 (60.00, 67.00)a, b"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "63.00 (57.50, 70.25)a, b"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "12.080"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.017"
+    },
+    {
+      "row_label": "HbA1c (%)",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "6.22 (5.49, 8.55)"
+    },
+    {
+      "row_label": "HbA1c (%)",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "5.54 (5.18, 5.89)"
+    },
+    {
+      "row_label": "HbA1c (%)",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "9.20 (7.19, 10.35)a"
+    },
+    {
+      "row_label": "HbA1c (%)",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "8.64 (7.57, 10.78)a"
+    },
+    {
+      "row_label": "HbA1c (%)",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "8.51 (6.90, 10.80)a"
+    },
+    {
+      "row_label": "HbA1c (%)",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "8.70 (7.23, 10.43)a"
+    },
+    {
+      "row_label": "HbA1c (%)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "157.542"
+    },
+    {
+      "row_label": "HbA1c (%)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Duration of T2DM (years)",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "0.00 (0.00, 8.75)"
+    },
+    {
+      "row_label": "Duration of T2DM (years)",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "0.00 (0.00, 0.00)"
+    },
+    {
+      "row_label": "Duration of T2DM (years)",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "7.00 (2.00, 13.00)a"
+    },
+    {
+      "row_label": "Duration of T2DM (years)",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "6.00 (1.25, 16.25)a"
+    },
+    {
+      "row_label": "Duration of T2DM (years)",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "10.00 (2.00, 15.00)a"
+    },
+    {
+      "row_label": "Duration of T2DM (years)",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "15.00 (10.00, 20.00)a"
+    },
+    {
+      "row_label": "Duration of T2DM (years)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "214.491"
+    },
+    {
+      "row_label": "Duration of T2DM (years)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Visual acuity (logMAR)*",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "0.16 (0.00, 0.30)"
+    },
+    {
+      "row_label": "Visual acuity (logMAR)*",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "0.10 (0.00, 0.22)"
+    },
+    {
+      "row_label": "Visual acuity (logMAR)*",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "0.22 (0.00, 0.30)"
+    },
+    {
+      "row_label": "Visual acuity (logMAR)*",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "0.10 (0.00, 0.28)"
+    },
+    {
+      "row_label": "Visual acuity (logMAR)*",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "0.10 (0.10, 0.30)"
+    },
+    {
+      "row_label": "Visual acuity (logMAR)*",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "0.26 (0.13, 0.37)a, b"
+    },
+    {
+      "row_label": "Visual acuity (logMAR)*",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "11.702"
+    },
+    {
+      "row_label": "Visual acuity (logMAR)*",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.020"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "24.19(22.04, 26.53)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "24.51(22.45, 26.77)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "23.15(21.42, 26.06)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "24.18(22.32, 27.16)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "23.85(20.81, 26.20)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "24.52(22.00, 26.33)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "4.304"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.366"
+    },
+    {
+      "row_label": "TC (mmol/L)",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "5.04 (4.31, 5.76)"
+    },
+    {
+      "row_label": "TC (mmol/L)",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "5.28 (4.58, 5.78)"
+    },
+    {
+      "row_label": "TC (mmol/L)",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "4.87 (4.19, 5.87)"
+    },
+    {
+      "row_label": "TC (mmol/L)",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "5.10 (4.16, 5.74)"
+    },
+    {
+      "row_label": "TC (mmol/L)",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "4.74 (3.78, 6.01)"
+    },
+    {
+      "row_label": "TC (mmol/L)",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "4.06 (3.32, 4.43)a, b"
+    },
+    {
+      "row_label": "TC (mmol/L)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "20.105"
+    },
+    {
+      "row_label": "TC (mmol/L)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "TG (mmol/L)",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "1.54 (1.10, 2.24)"
+    },
+    {
+      "row_label": "TG (mmol/L)",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "1.60 (1.15, 2.23)"
+    },
+    {
+      "row_label": "TG (mmol/L)",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "1.41 (1.12, 2.19)"
+    },
+    {
+      "row_label": "TG (mmol/L)",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "1.73 (1.19, 2.39)"
+    },
+    {
+      "row_label": "TG (mmol/L)",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "1.40 (1.08, 1.95)"
+    },
+    {
+      "row_label": "TG (mmol/L)",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "1.27 (0.84, 2.27)"
+    },
+    {
+      "row_label": "TG (mmol/L)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "2.622"
+    },
+    {
+      "row_label": "TG (mmol/L)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.623"
+    },
+    {
+      "row_label": "HDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "1.44 (1.21, 1.72)"
+    },
+    {
+      "row_label": "HDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "1.52 (1.29, 1.82)"
+    },
+    {
+      "row_label": "HDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "1.24 (1.15, 1.61)a"
+    },
+    {
+      "row_label": "HDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "1.33 (1.18, 1.43)a"
+    },
+    {
+      "row_label": "HDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "1.30 (1.11, 1.93)"
+    },
+    {
+      "row_label": "HDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "1.32 (0.99, 1.64)a"
+    },
+    {
+      "row_label": "HDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "21.065"
+    },
+    {
+      "row_label": "HDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "LDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Total (n = 244)",
+      "value": "2.57 (2.04, 3.12)"
+    },
+    {
+      "row_label": "LDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Controls (n = 128)",
+      "value": "2.68 (2.30, 3.12)"
+    },
+    {
+      "row_label": "LDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "NDR (n = 41)",
+      "value": "2.36 (2.04, 3.10)"
+    },
+    {
+      "row_label": "LDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "2.66 (1.96, 3.45)"
+    },
+    {
+      "row_label": "LDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "2.32 (1.91, 3.46)"
+    },
+    {
+      "row_label": "LDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "1.84 (1.58, 2.22)a, b"
+    },
+    {
+      "row_label": "LDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "17.983"
+    },
+    {
+      "row_label": "LDL-C (mmol/L)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.001"
+    },
+    {
+      "row_label": "Sex, n (%)",
+      "row_group": null,
+      "column_label": "H/χ²",
+      "value": "19.061"
+    },
+    {
+      "row_label": "Sex, n (%)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (n = 244)",
+      "value": "115 (47.13)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Controls (n = 128)",
+      "value": "44 (34.38)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "NDR (n = 41)",
+      "value": "23 (56.10)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "22 (68.75)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "13 (56.52)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "13 (65.00)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Total (n = 244)",
+      "value": "129 (52.87)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Controls (n = 128)",
+      "value": "84 (65.63)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "NDR (n = 41)",
+      "value": "18 (43.90)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "10 (31.25)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "10 (43.48)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "7 (35.00)"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Sex, n (%)",
+      "column_label": "H/χ²",
+      "value": "17.362"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Sex, n (%)",
+      "column_label": "P-value",
+      "value": "0.002"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Total (n = 244)",
+      "value": "193 (79.10)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Controls (n = 128)",
+      "value": "110 (85.94)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "NDR (n = 41)",
+      "value": "25 (60.98)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "21 (65.62)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "21 (91.30)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "16 (80.00)"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Total (n = 244)",
+      "value": "51 (20.90)"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Controls (n = 128)",
+      "value": "18 (14.06)"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "NDR (n = 41)",
+      "value": "16 (39.02)"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "11 (34.38)"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "2 (8.70)"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "4 (20.00)"
+    },
+    {
+      "row_label": "Alcohol consumption status, n (%)",
+      "row_group": "Smoking, n (%)",
+      "column_label": "H/χ²",
+      "value": "8.314"
+    },
+    {
+      "row_label": "Alcohol consumption status, n (%)",
+      "row_group": "Smoking, n (%)",
+      "column_label": "P-value",
+      "value": "0.081"
+    },
+    {
+      "row_label": "No regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Total (n = 244)",
+      "value": "203 (83.20)"
+    },
+    {
+      "row_label": "No regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Controls (n = 128)",
+      "value": "113 (88.28)"
+    },
+    {
+      "row_label": "No regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "NDR (n = 41)",
+      "value": "32 (78.05)"
+    },
+    {
+      "row_label": "No regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "27 (84.38)"
+    },
+    {
+      "row_label": "No regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "18 (78.26)"
+    },
+    {
+      "row_label": "No regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "13 (65.00)"
+    },
+    {
+      "row_label": "Regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Total (n = 244)",
+      "value": "41 (16.80)"
+    },
+    {
+      "row_label": "Regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Controls (n = 128)",
+      "value": "15 (11.72)"
+    },
+    {
+      "row_label": "Regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "NDR (n = 41)",
+      "value": "9 (21.95)"
+    },
+    {
+      "row_label": "Regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Mild NPDR (n = 32)",
+      "value": "5 (15.62)"
+    },
+    {
+      "row_label": "Regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Moderate NPDR (n = 23)",
+      "value": "5 (21.74)"
+    },
+    {
+      "row_label": "Regular drinking",
+      "row_group": "Alcohol consumption status, n (%)",
+      "column_label": "Severe NPDR (n = 20)",
+      "value": "7 (35.00)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variables</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Total<break /> (<italic toggle=\"yes\">n</italic> = 244)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Controls<break /> (<italic toggle=\"yes\">n</italic> = 128)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">NDR<break /> (<italic toggle=\"yes\">n</italic> = 41)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Mild NPDR<break /> (<italic toggle=\"yes\">n</italic> = 32)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Moderate NPDR<break /> (<italic toggle=\"yes\">n</italic> = 23)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Severe NPDR<break /> (<italic toggle=\"yes\">n</italic> = 20)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">H/χ²</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">P</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age (years)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">60.00 (55.00, 65.75)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">59.00 (55.00, 62.25)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">59.00 (53.00, 66.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">62.00 (53.75, 67.25)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">66.00 (60.00, 67.00)<sup>a, b</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">63.00 (57.50, 70.25)<sup>a, b</sup></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">12.080</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.017</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">HbA1c (%)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">6.22 (5.49, 8.55)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">5.54 (5.18, 5.89)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.20 (7.19, 10.35)<sup>a</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.64 (7.57, 10.78)<sup>a</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.51 (6.90, 10.80)<sup>a</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.70 (7.23, 10.43)<sup>a</sup></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">157.542</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Duration of T2DM (years)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.00 (0.00, 8.75)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.00 (0.00, 0.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7.00 (2.00, 13.00)<sup>a</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6.00 (1.25, 16.25)<sup>a</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10.00 (2.00, 15.00)<sup>a</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15.00 (10.00, 20.00)<sup>a</sup></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">214.491</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Visual acuity (logMAR)<sup>*</sup></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.16 (0.00, 0.30)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.10 (0.00, 0.22)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.22 (0.00, 0.30)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.10 (0.00, 0.28)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.10 (0.10, 0.30)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.26 (0.13, 0.37)<sup>a, b</sup></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">11.702</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.020</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">BMI (kg/m<sup>²</sup>)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\"><p>24.19</p><p>(22.04, 26.53)</p></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\"><p>24.51</p><p>(22.45, 26.77)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>23.15</p><p>(21.42, 26.06)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>24.18</p><p>(22.32, 27.16)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>23.85</p><p>(20.81, 26.20)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>24.52</p><p>(22.00, 26.33)</p></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">4.304</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.366</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">TC (mmol/L)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">5.04 (4.31, 5.76)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">5.28 (4.58, 5.78)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.87 (4.19, 5.87)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5.10 (4.16, 5.74)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.74 (3.78, 6.01)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.06 (3.32, 4.43)<sup>a, b</sup></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">20.105</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">TG (mmol/L)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">1.54 (1.10, 2.24)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">1.60 (1.15, 2.23)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.41 (1.12, 2.19)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.73 (1.19, 2.39)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.40 (1.08, 1.95)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.27 (0.84, 2.27)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">2.622</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.623</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">HDL-C (mmol/L)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">1.44 (1.21, 1.72)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">1.52 (1.29, 1.82)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.24 (1.15, 1.61)<sup>a</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.33 (1.18, 1.43)<sup>a</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.30 (1.11, 1.93)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.32 (0.99, 1.64)<sup>a</sup></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">21.065</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">LDL-C (mmol/L)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">2.57 (2.04, 3.12)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">2.68 (2.30, 3.12)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.36 (2.04, 3.10)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.66 (1.96, 3.45)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.32 (1.91, 3.46)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.84 (1.58, 2.22)<sup>a, b</sup></td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">17.983</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Sex, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">19.061</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Male</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">115 (47.13)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">44 (34.38)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23 (56.10)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22 (68.75)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">13 (56.52)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">13 (65.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Female</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">129 (52.87)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">84 (65.63)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">18 (43.90)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (31.25)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (43.48)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7 (35.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Smoking, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">17.362</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.002</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Non-smoker</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">193 (79.10)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">110 (85.94)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25 (60.98)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21 (65.62)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21 (91.30)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16 (80.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Current smoker</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">51 (20.90)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">18 (14.06)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16 (39.02)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (34.38)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2 (8.70)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (20.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Alcohol consumption status, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">8.314</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.081</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">No regular drinking</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">203 (83.20)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">113 (88.28)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">32 (78.05)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27 (84.38)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">18 (78.26)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">13 (65.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Regular drinking</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">41 (16.80)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">15 (11.72)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9 (21.95)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (15.62)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (21.74)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7 (35.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr></tbody></table>"
+}

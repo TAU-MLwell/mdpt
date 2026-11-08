@@ -1,0 +1,249 @@
+{
+  "paper_id": "PMC13722454",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Demographic Information, Clinical Characteristics, and Blood Pressure Values of Preterm Neonates With IVH Grade ≥ II and Without IVH",
+  "columns": [
+    "​",
+    "With IVH grade ≥ II (n = 44)",
+    "Without IVH (n = 44)",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Gestational age, weeks",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "25.00 (24.0–27.0)"
+    },
+    {
+      "row_label": "Gestational age, weeks",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "25.00 (24.0–27.0)"
+    },
+    {
+      "row_label": "Gestational age, weeks",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.939"
+    },
+    {
+      "row_label": "Birth weight, g",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "725 (604–1,098)"
+    },
+    {
+      "row_label": "Birth weight, g",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "755 (595–1,095)"
+    },
+    {
+      "row_label": "Birth weight, g",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.695"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "18 (40.9)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "18 (40.9)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "1.000"
+    },
+    {
+      "row_label": "Umbilical artery pH",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "7.32±0.07"
+    },
+    {
+      "row_label": "Umbilical artery pH",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "7.29±0.09"
+    },
+    {
+      "row_label": "Umbilical artery pH",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.209"
+    },
+    {
+      "row_label": "Apgar 1 minutes",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "6 (4–7)"
+    },
+    {
+      "row_label": "Apgar 1 minutes",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "5 (4–7)"
+    },
+    {
+      "row_label": "Apgar 1 minutes",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.292"
+    },
+    {
+      "row_label": "Apgar 5 minutes",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "8 (7–8)"
+    },
+    {
+      "row_label": "Apgar 5 minutes",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "8 (7–8)"
+    },
+    {
+      "row_label": "Apgar 5 minutes",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.816"
+    },
+    {
+      "row_label": "Apgar 10 minutes",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "9 (8–9)"
+    },
+    {
+      "row_label": "Apgar 10 minutes",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "9 (8–9)"
+    },
+    {
+      "row_label": "Apgar 10 minutes",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.235"
+    },
+    {
+      "row_label": "SABP, mm Hg",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "46±11"
+    },
+    {
+      "row_label": "SABP, mm Hg",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "51±8"
+    },
+    {
+      "row_label": "SABP, mm Hg",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.010**"
+    },
+    {
+      "row_label": "DABP, mm Hg",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "24±8"
+    },
+    {
+      "row_label": "DABP, mm Hg",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "29±7"
+    },
+    {
+      "row_label": "DABP, mm Hg",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.009**"
+    },
+    {
+      "row_label": "MABP, mm Hg",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "31±8"
+    },
+    {
+      "row_label": "MABP, mm Hg",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "36±9"
+    },
+    {
+      "row_label": "MABP, mm Hg",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.004**"
+    },
+    {
+      "row_label": "Catecholamines, n (%)",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "25 (56.8)"
+    },
+    {
+      "row_label": "Catecholamines, n (%)",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "17 (38.6)"
+    },
+    {
+      "row_label": "Catecholamines, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.135"
+    },
+    {
+      "row_label": "PBCC, n (%)",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "10 (22.7)"
+    },
+    {
+      "row_label": "PBCC, n (%)",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "10 (22.7)"
+    },
+    {
+      "row_label": "PBCC, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "1.000"
+    },
+    {
+      "row_label": "Infections, n (%)",
+      "row_group": null,
+      "column_label": "With IVH grade ≥ II (n = 44)",
+      "value": "14 (31.8)"
+    },
+    {
+      "row_label": "Infections, n (%)",
+      "row_group": null,
+      "column_label": "Without IVH (n = 44)",
+      "value": "0 (0)"
+    },
+    {
+      "row_label": "Infections, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.000***"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th rowspan=\"1\" colspan=\"1\">​</th><th rowspan=\"1\" colspan=\"1\">With IVH grade ≥ II (<italic toggle=\"yes\">n</italic> = 44)</th><th rowspan=\"1\" colspan=\"1\">Without IVH (<italic toggle=\"yes\">n</italic> = 44)</th><th rowspan=\"1\" colspan=\"1\">\n<italic toggle=\"yes\">p</italic> value</th></tr></thead><tbody><tr><td rowspan=\"1\" colspan=\"1\">Gestational age, weeks</td><td rowspan=\"1\" colspan=\"1\">25.00 (24.0–27.0)</td><td rowspan=\"1\" colspan=\"1\">25.00 (24.0–27.0)</td><td rowspan=\"1\" colspan=\"1\">0.939</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Birth weight, g</td><td rowspan=\"1\" colspan=\"1\">725 (604–1,098)</td><td rowspan=\"1\" colspan=\"1\">755 (595–1,095)</td><td rowspan=\"1\" colspan=\"1\">0.695</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Female, <italic toggle=\"yes\">n</italic> (%)</td><td rowspan=\"1\" colspan=\"1\">18 (40.9)</td><td rowspan=\"1\" colspan=\"1\">18 (40.9)</td><td rowspan=\"1\" colspan=\"1\">1.000</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Umbilical artery pH</td><td rowspan=\"1\" colspan=\"1\">7.32±0.07</td><td rowspan=\"1\" colspan=\"1\">7.29±0.09</td><td rowspan=\"1\" colspan=\"1\">0.209</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Apgar 1 minutes</td><td rowspan=\"1\" colspan=\"1\">6 (4–7)</td><td rowspan=\"1\" colspan=\"1\">5 (4–7)</td><td rowspan=\"1\" colspan=\"1\">0.292</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Apgar 5 minutes</td><td rowspan=\"1\" colspan=\"1\">8 (7–8)</td><td rowspan=\"1\" colspan=\"1\">8 (7–8)</td><td rowspan=\"1\" colspan=\"1\">0.816</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Apgar 10 minutes</td><td rowspan=\"1\" colspan=\"1\">9 (8–9)</td><td rowspan=\"1\" colspan=\"1\">9 (8–9)</td><td rowspan=\"1\" colspan=\"1\">0.235</td></tr><tr><td rowspan=\"1\" colspan=\"1\">SABP, mm Hg</td><td rowspan=\"1\" colspan=\"1\">46±11</td><td rowspan=\"1\" colspan=\"1\">51±8</td><td rowspan=\"1\" colspan=\"1\">\n<bold>0.010**</bold>\n</td></tr><tr><td rowspan=\"1\" colspan=\"1\">DABP, mm Hg</td><td rowspan=\"1\" colspan=\"1\">24±8</td><td rowspan=\"1\" colspan=\"1\">29±7</td><td rowspan=\"1\" colspan=\"1\">\n<bold>0.009**</bold>\n</td></tr><tr><td rowspan=\"1\" colspan=\"1\">MABP, mm Hg</td><td rowspan=\"1\" colspan=\"1\">31±8</td><td rowspan=\"1\" colspan=\"1\">36±9</td><td rowspan=\"1\" colspan=\"1\">\n<bold>0.004**</bold>\n</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Catecholamines, <italic toggle=\"yes\">n</italic> (%)</td><td rowspan=\"1\" colspan=\"1\">25 (56.8)</td><td rowspan=\"1\" colspan=\"1\">17 (38.6)</td><td rowspan=\"1\" colspan=\"1\">0.135</td></tr><tr><td rowspan=\"1\" colspan=\"1\">PBCC, <italic toggle=\"yes\">n</italic> (%)</td><td rowspan=\"1\" colspan=\"1\">10 (22.7)</td><td rowspan=\"1\" colspan=\"1\">10 (22.7)</td><td rowspan=\"1\" colspan=\"1\">1.000</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Infections, <italic toggle=\"yes\">n</italic> (%)</td><td rowspan=\"1\" colspan=\"1\">14 (31.8)</td><td rowspan=\"1\" colspan=\"1\">0 (0)</td><td rowspan=\"1\" colspan=\"1\">\n<bold>0.000***</bold>\n</td></tr></tbody></table>"
+}

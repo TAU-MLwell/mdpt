@@ -1,0 +1,342 @@
+{
+  "paper_id": "PMC13723234",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline Characteristics Before and After Propensity Score Matching",
+  "columns": [
+    "Variables",
+    "Before Propensity Score Matching: Abnormal morphology (n=111)",
+    "Before Propensity Score Matching: Normal morphology (n=1817)",
+    "Before Propensity Score Matching: SMD",
+    "After Propensity Score Matching: Abnormal morphology (n=111)",
+    "After Propensity Score Matching: Normal morphology (n=220)",
+    "After Propensity Score Matching: SMD"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (y)",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "31.3±4.2"
+    },
+    {
+      "row_label": "Age (y)",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "32.4±4.4"
+    },
+    {
+      "row_label": "Age (y)",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "0.263"
+    },
+    {
+      "row_label": "Age (y)",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "31.3±4.2"
+    },
+    {
+      "row_label": "Age (y)",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "31.4±4.4"
+    },
+    {
+      "row_label": "Age (y)",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0.010"
+    },
+    {
+      "row_label": "Nulliparities",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "86 (77.5%)"
+    },
+    {
+      "row_label": "Nulliparities",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "/"
+    },
+    {
+      "row_label": "Nulliparities",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "/"
+    },
+    {
+      "row_label": "Nulliparities",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "86 (77.5%)"
+    },
+    {
+      "row_label": "Nulliparities",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "168 (76.4%)"
+    },
+    {
+      "row_label": "Nulliparities",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0.021"
+    },
+    {
+      "row_label": "Smoking Status",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "1 (0.9%)"
+    },
+    {
+      "row_label": "Smoking Status",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "/"
+    },
+    {
+      "row_label": "Smoking Status",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "/"
+    },
+    {
+      "row_label": "Smoking Status",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "1 (0.9%)"
+    },
+    {
+      "row_label": "Smoking Status",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "1 (0.5%)"
+    },
+    {
+      "row_label": "Smoking Status",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0"
+    },
+    {
+      "row_label": "Previous HDP",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "5 (4.5%)"
+    },
+    {
+      "row_label": "Previous HDP",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "/"
+    },
+    {
+      "row_label": "Previous HDP",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "/"
+    },
+    {
+      "row_label": "Previous HDP",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "5 (4.5%)"
+    },
+    {
+      "row_label": "Previous HDP",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "9 (4.1%)"
+    },
+    {
+      "row_label": "Previous HDP",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0.022"
+    },
+    {
+      "row_label": "Chronic Hypertension",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "16 (14.4%)"
+    },
+    {
+      "row_label": "Chronic Hypertension",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "291 (16.0%)"
+    },
+    {
+      "row_label": "Chronic Hypertension",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "0.046"
+    },
+    {
+      "row_label": "Chronic Hypertension",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "16 (14.4%)"
+    },
+    {
+      "row_label": "Chronic Hypertension",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "25 (11.4%)"
+    },
+    {
+      "row_label": "Chronic Hypertension",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0.094"
+    },
+    {
+      "row_label": "Chronic Kidney Disease",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "3 (2.7%)"
+    },
+    {
+      "row_label": "Chronic Kidney Disease",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "83 (4.6%)"
+    },
+    {
+      "row_label": "Chronic Kidney Disease",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "0.115"
+    },
+    {
+      "row_label": "Chronic Kidney Disease",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "3 (2.7%)"
+    },
+    {
+      "row_label": "Chronic Kidney Disease",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "5 (2.3%)"
+    },
+    {
+      "row_label": "Chronic Kidney Disease",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0"
+    },
+    {
+      "row_label": "PGDM",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "1 (0.9%)"
+    },
+    {
+      "row_label": "PGDM",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "24 (1.3%)"
+    },
+    {
+      "row_label": "PGDM",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "0.044"
+    },
+    {
+      "row_label": "PGDM",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "1 (0.9%)"
+    },
+    {
+      "row_label": "PGDM",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "1 (0.5%)"
+    },
+    {
+      "row_label": "PGDM",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0.055"
+    },
+    {
+      "row_label": "Autoimmune Disease",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "7 (6.3%)"
+    },
+    {
+      "row_label": "Autoimmune Disease",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "82 (4.5%)"
+    },
+    {
+      "row_label": "Autoimmune Disease",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "0.073"
+    },
+    {
+      "row_label": "Autoimmune Disease",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "7 (6.3%)"
+    },
+    {
+      "row_label": "Autoimmune Disease",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "12 (5.5%)"
+    },
+    {
+      "row_label": "Autoimmune Disease",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0.038"
+    },
+    {
+      "row_label": "IVF",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "10 (9.0%)"
+    },
+    {
+      "row_label": "IVF",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: Normal morphology (n=1817)",
+      "value": "238 (13.1%)"
+    },
+    {
+      "row_label": "IVF",
+      "row_group": null,
+      "column_label": "Before Propensity Score Matching: SMD",
+      "value": "0.142"
+    },
+    {
+      "row_label": "IVF",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Abnormal morphology (n=111)",
+      "value": "10 (9.0%)"
+    },
+    {
+      "row_label": "IVF",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: Normal morphology (n=220)",
+      "value": "20 (9.1%)"
+    },
+    {
+      "row_label": "IVF",
+      "row_group": null,
+      "column_label": "After Propensity Score Matching: SMD",
+      "value": "0"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th rowspan=\"2\" colspan=\"1\">Variables</th><th colspan=\"3\" rowspan=\"1\">Before Propensity Score Matching</th><th colspan=\"3\" rowspan=\"1\">After Propensity Score Matching</th></tr><tr><th rowspan=\"1\" colspan=\"1\">Abnormal<break /> morphology (n=111)</th><th rowspan=\"1\" colspan=\"1\">Normal<break /> morphology (n=1817)</th><th rowspan=\"1\" colspan=\"1\">SMD</th><th rowspan=\"1\" colspan=\"1\">Abnormal morphology<break /> (n=111)</th><th rowspan=\"1\" colspan=\"1\">Normal<break /> morphology (n=220)</th><th rowspan=\"1\" colspan=\"1\">SMD</th></tr></thead><tbody><tr><td rowspan=\"1\" colspan=\"1\">Age (y)</td><td rowspan=\"1\" colspan=\"1\">31.3±4.2</td><td rowspan=\"1\" colspan=\"1\">32.4±4.4</td><td rowspan=\"1\" colspan=\"1\">0.263</td><td rowspan=\"1\" colspan=\"1\">31.3±4.2</td><td rowspan=\"1\" colspan=\"1\">31.4±4.4</td><td rowspan=\"1\" colspan=\"1\">0.010</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Nulliparities</td><td rowspan=\"1\" colspan=\"1\">86 (77.5%)</td><td rowspan=\"1\" colspan=\"1\">/</td><td rowspan=\"1\" colspan=\"1\">/</td><td rowspan=\"1\" colspan=\"1\">86 (77.5%)</td><td rowspan=\"1\" colspan=\"1\">168 (76.4%)</td><td rowspan=\"1\" colspan=\"1\">0.021</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Smoking Status</td><td rowspan=\"1\" colspan=\"1\">1 (0.9%)</td><td rowspan=\"1\" colspan=\"1\">/</td><td rowspan=\"1\" colspan=\"1\">/</td><td rowspan=\"1\" colspan=\"1\">1 (0.9%)</td><td rowspan=\"1\" colspan=\"1\">1 (0.5%)</td><td rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Previous HDP</td><td rowspan=\"1\" colspan=\"1\">5 (4.5%)</td><td rowspan=\"1\" colspan=\"1\">/</td><td rowspan=\"1\" colspan=\"1\">/</td><td rowspan=\"1\" colspan=\"1\">5 (4.5%)</td><td rowspan=\"1\" colspan=\"1\">9 (4.1%)</td><td rowspan=\"1\" colspan=\"1\">0.022</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Chronic Hypertension</td><td rowspan=\"1\" colspan=\"1\">16 (14.4%)</td><td rowspan=\"1\" colspan=\"1\">291 (16.0%)</td><td rowspan=\"1\" colspan=\"1\">0.046</td><td rowspan=\"1\" colspan=\"1\">16 (14.4%)</td><td rowspan=\"1\" colspan=\"1\">25 (11.4%)</td><td rowspan=\"1\" colspan=\"1\">0.094</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Chronic Kidney Disease</td><td rowspan=\"1\" colspan=\"1\">3 (2.7%)</td><td rowspan=\"1\" colspan=\"1\">83 (4.6%)</td><td rowspan=\"1\" colspan=\"1\">0.115</td><td rowspan=\"1\" colspan=\"1\">3 (2.7%)</td><td rowspan=\"1\" colspan=\"1\">5 (2.3%)</td><td rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td rowspan=\"1\" colspan=\"1\">PGDM</td><td rowspan=\"1\" colspan=\"1\">1 (0.9%)</td><td rowspan=\"1\" colspan=\"1\">24 (1.3%)</td><td rowspan=\"1\" colspan=\"1\">0.044</td><td rowspan=\"1\" colspan=\"1\">1 (0.9%)</td><td rowspan=\"1\" colspan=\"1\">1 (0.5%)</td><td rowspan=\"1\" colspan=\"1\">0.055</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Autoimmune Disease</td><td rowspan=\"1\" colspan=\"1\">7 (6.3%)</td><td rowspan=\"1\" colspan=\"1\">82 (4.5%)</td><td rowspan=\"1\" colspan=\"1\">0.073</td><td rowspan=\"1\" colspan=\"1\">7 (6.3%)</td><td rowspan=\"1\" colspan=\"1\">12 (5.5%)</td><td rowspan=\"1\" colspan=\"1\">0.038</td></tr><tr><td rowspan=\"1\" colspan=\"1\">IVF</td><td rowspan=\"1\" colspan=\"1\">10 (9.0%)</td><td rowspan=\"1\" colspan=\"1\">238 (13.1%)</td><td rowspan=\"1\" colspan=\"1\">0.142</td><td rowspan=\"1\" colspan=\"1\">10 (9.0%)</td><td rowspan=\"1\" colspan=\"1\">20 (9.1%)</td><td rowspan=\"1\" colspan=\"1\">0</td></tr></tbody></table>"
+}

@@ -1,0 +1,280 @@
+{
+  "paper_id": "PMC13714487",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Comparison of baseline data before matching between the two groups.",
+  "columns": [
+    "Baseline data",
+    "Routine nursing group (n = 105)",
+    "MBSR nursing group (n = 94)",
+    "χ2/t value",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Gender [n(%)]",
+      "row_group": null,
+      "column_label": "χ2/t value",
+      "value": "0.009"
+    },
+    {
+      "row_label": "Gender [n(%)]",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.926"
+    },
+    {
+      "row_label": "Male",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "61 (58.10)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "54 (57.45)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "44 (41.90)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "40 (42.55)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "45.20 ± 6.03"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "43.89 ± 8.51"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "χ2/t value",
+      "value": "1.263"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.208"
+    },
+    {
+      "row_label": "BMI(kg/m2)",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "23.56 ± 2.33"
+    },
+    {
+      "row_label": "BMI(kg/m2)",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "23.41 ± 2.61"
+    },
+    {
+      "row_label": "BMI(kg/m2)",
+      "row_group": null,
+      "column_label": "χ2/t value",
+      "value": "0.428"
+    },
+    {
+      "row_label": "BMI(kg/m2)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.669"
+    },
+    {
+      "row_label": "Disease duration (years)",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "1.80 ± 0.41"
+    },
+    {
+      "row_label": "Disease duration (years)",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "1.83 ± 0.48"
+    },
+    {
+      "row_label": "Disease duration (years)",
+      "row_group": null,
+      "column_label": "χ2/t value",
+      "value": "–0.475"
+    },
+    {
+      "row_label": "Disease duration (years)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.635"
+    },
+    {
+      "row_label": "Smoking [n (%)]",
+      "row_group": null,
+      "column_label": "χ2/t value",
+      "value": "4.431"
+    },
+    {
+      "row_label": "Smoking [n (%)]",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.035"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "37 (35.24)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "47 (50.00)"
+    },
+    {
+      "row_label": "No",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "68 (64.76)"
+    },
+    {
+      "row_label": "No",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "47 (50.00)"
+    },
+    {
+      "row_label": "Alcohol consumption [n (%)]",
+      "row_group": null,
+      "column_label": "χ2/t value",
+      "value": "4.237"
+    },
+    {
+      "row_label": "Alcohol consumption [n (%)]",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.040"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "26 (24.76)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "36 (38.30)"
+    },
+    {
+      "row_label": "No",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "79 (75.24)"
+    },
+    {
+      "row_label": "No",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "58 (61.70)"
+    },
+    {
+      "row_label": "Tonsil grading [n (%)]",
+      "row_group": null,
+      "column_label": "χ2/t value",
+      "value": "0.303"
+    },
+    {
+      "row_label": "Tonsil grading [n (%)]",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.582"
+    },
+    {
+      "row_label": "Grade II",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "72 (68.57)"
+    },
+    {
+      "row_label": "Grade II",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "61 (64.89)"
+    },
+    {
+      "row_label": "Grade III",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "33 (31.43)"
+    },
+    {
+      "row_label": "Grade III",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "33 (35.11)"
+    },
+    {
+      "row_label": "Education level [n (%)]",
+      "row_group": null,
+      "column_label": "χ2/t value",
+      "value": "0.641"
+    },
+    {
+      "row_label": "Education level [n (%)]",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.726"
+    },
+    {
+      "row_label": "Junior high school or below",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "18 (17.14)"
+    },
+    {
+      "row_label": "Junior high school or below",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "18 (19.15)"
+    },
+    {
+      "row_label": "High school/Vocational school",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "54 (51.43)"
+    },
+    {
+      "row_label": "High school/Vocational school",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "43 (45.74)"
+    },
+    {
+      "row_label": "Bachelor’s degree or above",
+      "row_group": null,
+      "column_label": "Routine nursing group (n = 105)",
+      "value": "33 (31.43)"
+    },
+    {
+      "row_label": "Bachelor’s degree or above",
+      "row_group": null,
+      "column_label": "MBSR nursing group (n = 94)",
+      "value": "33 (35.11)"
+    }
+  ],
+  "raw_table_text": "<table xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\" frame=\"hsides\" rules=\"groups\"><tbody><tr style=\"border-top:1px solid #000;border-bottom:1px solid #000;\"><td colspan=\"2\" rowspan=\"1\">Baseline data</td><td rowspan=\"1\" colspan=\"1\">Routine nursing group (n = 105)</td><td rowspan=\"1\" colspan=\"1\">MBSR nursing group (n = 94)</td><td rowspan=\"1\" colspan=\"1\"><inline-formula><ns0:math id=\"w20\" alttext=\"\\chi\" display=\"inline\" overflow=\"scroll\"><ns0:mi>χ</ns0:mi></ns0:math></inline-formula><sup>2</sup>/t value</td><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">p</italic> value</td></tr><tr><td colspan=\"2\" rowspan=\"1\">Gender [n(%)]</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">0.009</td><td rowspan=\"1\" colspan=\"1\">0.926</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Male</td><td rowspan=\"1\" colspan=\"1\">61 (58.10)</td><td rowspan=\"1\" colspan=\"1\">54 (57.45)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Female</td><td rowspan=\"1\" colspan=\"1\">44 (41.90)</td><td rowspan=\"1\" colspan=\"1\">40 (42.55)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Age (years)</td><td rowspan=\"1\" colspan=\"1\">45.20 <inline-formula><ns0:math id=\"w21\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 6.03</td><td rowspan=\"1\" colspan=\"1\">43.89 <inline-formula><ns0:math id=\"w22\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.51</td><td rowspan=\"1\" colspan=\"1\">1.263</td><td rowspan=\"1\" colspan=\"1\">0.208</td></tr><tr><td colspan=\"2\" rowspan=\"1\">BMI(kg/m<sup>2</sup>)</td><td rowspan=\"1\" colspan=\"1\">23.56 <inline-formula><ns0:math id=\"w23\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 2.33</td><td rowspan=\"1\" colspan=\"1\">23.41 <inline-formula><ns0:math id=\"w24\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 2.61</td><td rowspan=\"1\" colspan=\"1\">0.428</td><td rowspan=\"1\" colspan=\"1\">0.669</td></tr><tr><td colspan=\"2\" rowspan=\"1\">Disease duration (years)</td><td rowspan=\"1\" colspan=\"1\">1.80 <inline-formula><ns0:math id=\"w25\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 0.41</td><td rowspan=\"1\" colspan=\"1\">1.83 <inline-formula><ns0:math id=\"w26\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 0.48</td><td rowspan=\"1\" colspan=\"1\">–0.475</td><td rowspan=\"1\" colspan=\"1\">0.635</td></tr><tr><td colspan=\"2\" rowspan=\"1\">Smoking [n (%)]</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">4.431</td><td rowspan=\"1\" colspan=\"1\">0.035</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Yes</td><td rowspan=\"1\" colspan=\"1\">37 (35.24)</td><td rowspan=\"1\" colspan=\"1\">47 (50.00)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">No</td><td rowspan=\"1\" colspan=\"1\">68 (64.76)</td><td rowspan=\"1\" colspan=\"1\">47 (50.00)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Alcohol consumption [n (%)]</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">4.237</td><td rowspan=\"1\" colspan=\"1\">0.040</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Yes</td><td rowspan=\"1\" colspan=\"1\">26 (24.76)</td><td rowspan=\"1\" colspan=\"1\">36 (38.30)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">No</td><td rowspan=\"1\" colspan=\"1\">79 (75.24)</td><td rowspan=\"1\" colspan=\"1\">58 (61.70)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Tonsil grading [n (%)]</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">0.303</td><td rowspan=\"1\" colspan=\"1\">0.582</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Grade II</td><td rowspan=\"1\" colspan=\"1\">72 (68.57)</td><td rowspan=\"1\" colspan=\"1\">61 (64.89)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Grade III</td><td rowspan=\"1\" colspan=\"1\">33 (31.43)</td><td rowspan=\"1\" colspan=\"1\">33 (35.11)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Education level [n (%)]</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">0.641</td><td rowspan=\"1\" colspan=\"1\">0.726</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Junior high school or below</td><td rowspan=\"1\" colspan=\"1\">18 (17.14)</td><td rowspan=\"1\" colspan=\"1\">18 (19.15)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">High school/Vocational school</td><td rowspan=\"1\" colspan=\"1\">54 (51.43)</td><td rowspan=\"1\" colspan=\"1\">43 (45.74)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr style=\"border-bottom:1px solid #000;\"><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Bachelor’s degree or above</td><td rowspan=\"1\" colspan=\"1\">33 (31.43)</td><td rowspan=\"1\" colspan=\"1\">33 (35.11)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr></tbody></table>"
+}

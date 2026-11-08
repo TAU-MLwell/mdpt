@@ -10,12 +10,16 @@ they cover), then turned into cell records with the conventions of almog_work/da
   when the lower line is just the sample size). Neighbouring physical columns under exactly the same
   header cells are one column, and their texts are joined into one value. The header of the first
   (label) column is listed first when it has text, as in the gold tables, but no cell uses it.
-- row_label: the text of the first column.
+- row_label: the text of the label area (the first column; two columns when the header says so or the second
+  column holds category words such as "Male" under a "Level" header).
 - row_group: a body row with a label and no values (or one label spanning the whole row), or one that
   leaves the first data column empty and fills fewer than half of the columns (e.g. only a p-value,
   kept as its own cell), starts a group. If the table indents row labels, the indented rows after it
   get that group and the first row that is not indented ends it; otherwise the group lasts until the
-  next such row.
+  next such row. A row followed by deeper-indented rows is their group even when it has values. Two heading
+  levels give "Section: Group" (a section is a non-indented heading followed by non-indented rows in an indented
+  table, or the first of two heading rows in a row).
+- Self-checks against the XML (no gold): table_checks.py; run on all papers: extract_table1_xml.py.
 - value: the cell text; blank cells get no record.
 
 Usage:
@@ -52,9 +56,20 @@ def fetch_pmc_xml(pmcid: str, timeout: int = 30, cache_dir: Optional[Path] = XML
     return resp.text
 
 
+SUPERSCRIPT = str.maketrans("0123456789+-−–=()", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁻⁼⁽⁾")
+SUBSCRIPT = str.maketrans("0123456789+-−–=()", "₀₁₂₃₄₅₆₇₈₉₊₋₋₋₌₍₎")
+
+
 def _text(cell: ET.Element) -> str:
     for line_break in cell.iter("break"):  # <break/> has no text; keep the words on both sides apart
         line_break.tail = " " + (line_break.tail or "")
+    # A superscript or subscript made only of digits and signs keeps its meaning as Unicode (kg/m², ×10⁹, SpO₂);
+    # flattened it would read "kg/m2", "×109". Other <sup> (footnote letters) stay plain text.
+    for tag, table in (("sup", SUPERSCRIPT), ("sub", SUBSCRIPT)):
+        for element in cell.iter(tag):
+            inner = "".join(element.itertext())
+            if len(element) == 0 and inner.strip() and all(ch in "0123456789+-−–=() " for ch in inner):
+                element.text = inner.translate(table).replace(" ", "")
     return " ".join("".join(cell.itertext()).split())
 
 
@@ -65,20 +80,23 @@ def _span(cell: ET.Element, name: str) -> int:
         return 1
 
 
-def _grid(rows: List[ET.Element]) -> List[List[Optional[dict]]]:
+def _grid(rows: List[ET.Element], first_tr: int = 0) -> List[List[Optional[dict]]]:
     """Expand rows into a full grid; each slot is {"text", "origin"} where origin is the (row, col) of the real cell."""
     grid: List[List[Optional[dict]]] = []
     for r, row in enumerate(rows):
         while len(grid) <= r:
             grid.append([])
-        c = 0
+        c, k = 0, -1
         for cell in row:
             if cell.tag not in ("td", "th"):
                 continue
+            k += 1
             while c < len(grid[r]) and grid[r][c] is not None:
                 c += 1
-            raw = "".join(cell.itertext())
-            slot = {"text": _text(cell), "origin": (r, c), "indented": bool(raw) and raw[0] in INDENT_CHARS}
+            raw = "".join(cell.itertext()).lstrip("\r\n\t")  # line breaks of the XML layout are not indentation
+            slot = {"text": _text(cell), "origin": (r, c), "indented": bool(raw) and raw[0] in INDENT_CHARS,
+                    "colspan": _span(cell, "colspan"), "depth": len(raw) - len(raw.lstrip()),
+                    "element": (first_tr + r, k)}  # (index of the <tr> in thead+tbody order, index of the cell in it)
             for dr in range(_span(cell, "rowspan")):
                 while len(grid) <= r + dr:
                     grid.append([])
@@ -88,6 +106,7 @@ def _grid(rows: List[ET.Element]) -> List[List[Optional[dict]]]:
                         line.append(None)
                     line[c + dc] = slot
             c += _span(cell, "colspan")
+    grid = grid[:len(rows)]  # a rowspan reaching past the last row of this section adds no row
     width = max((len(line) for line in grid), default=0)
     return [line + [None] * (width - len(line)) for line in grid]
 
@@ -100,7 +119,10 @@ def _header_count(grid: List[List[Optional[dict]]], thead_rows: int) -> int:
 
     def continues(line):
         slot = line[0]
-        return slot is None or slot is first or not slot["text"]
+        # A first row whose first cell spans more columns than this row's label cell is a title row above the
+        # real column headers (e.g. "a. Clinical characteristics" over "Variable | Men | Women").
+        title = first is not None and slot is not None and first["colspan"] > slot["colspan"]
+        return slot is None or slot is first or not slot["text"] or title
 
     if thead_rows:
         count = 1
@@ -142,8 +164,12 @@ def find_table_wrap(root: ET.Element, table_number: int) -> Optional[ET.Element]
     return None
 
 
-def table_from_xml(xml_text: str, table_number: int = 1, paper_id: Optional[str] = None, notes: Optional[list] = None) -> dict:
+def table_from_xml(xml_text: str, table_number: int = 1, paper_id: Optional[str] = None, notes: Optional[list] = None,
+                   with_source: bool = False) -> dict:
     """The gold-table JSON for one table; found=False when the article has no such table with a grid.
+
+    with_source=True adds "source" to each cell: the [tr, cell] positions of the XML cells its value came from
+    (tr counted over thead then tbody rows), used by the cell review tool.
 
     If `notes` is a list, short descriptions of the guesses a reviewer should check are appended to it.
     """
@@ -156,19 +182,39 @@ def table_from_xml(xml_text: str, table_number: int = 1, paper_id: Optional[str]
         return empty
     head = [tr for section in table.findall("thead") for tr in section.findall("tr")]
     body = [tr for section in table.findall("tbody") for tr in section.findall("tr")]
-    grid = _grid(head + body)
-    width = len(grid[0]) if grid else 0
+    # Header and body are expanded separately so a rowspan in <thead> cannot push body cells to the right.
+    grid = _grid(head) + _grid(body, len(head))
+    width = max((len(line) for line in grid), default=0)
+    grid = [line + [None] * (width - len(line)) for line in grid]
     if width < 2:
         return empty
     count = _header_count(grid, len(head))
     header, rows = grid[:count], grid[count:]
     # The label area is as wide as the first header cell; some journals use two label columns and put
     # sub-rows in the second one (an empty first cell), which is their way of indenting.
+    # Measured on the lowest header row with a label-column text, so a title cell spanning the top row
+    # (or an empty cell under the real label header) does not count.
+    corner_row = next((line for line in reversed(header) if line[0] and line[0]["text"]), header[-1])
+    corner = corner_row[0]
     label_width = 1
-    while label_width < width and grid[0][0] is not None and grid[0][label_width] is grid[0][0]:
+    while label_width < width and corner is not None and corner_row[label_width] is corner:
         label_width += 1
+    # A second label column with its own header ("Variable | Level", or an empty header): rows that leave the
+    # first column empty and put a word in the second one are category rows, not data.
+    if label_width == 1 and width > 2:
+        category_rows = [line for line in rows if not (line[0] and line[0]["text"]) and line[1] and line[1]["text"]
+                         and re.search(r"[A-Za-z]", line[1]["text"])]
+        second_header = " ".join(line[1]["text"] for line in header if line[1] and line[1] is not line[0])
+        if len(category_rows) >= 2 and not re.search(r"\d", second_header):
+            label_width = 2
+            notes.append("second column holds category labels (label area is 2 columns wide)")
     columns = _logical_columns(header, width, label_width)
-    first_label = grid[0][0]["text"] if grid[0][0] else ""
+    label_headers = []
+    for c in range(label_width):
+        for line in header:
+            if line[c] and line[c]["text"] and line[c]["text"] not in label_headers and line[c]["colspan"] <= label_width:
+                label_headers.append(line[c]["text"])
+    first_label = " / ".join(label_headers) if label_headers else (corner["text"] if corner else "")
     if label_width > 1:
         notes.append(f"label area is {label_width} columns wide; a label in a later column counts as indented")
     if not head:
@@ -185,33 +231,76 @@ def table_from_xml(xml_text: str, table_number: int = 1, paper_id: Optional[str]
     # and fills fewer than half of the columns (e.g. only a p-value), which keeps its own values.
     # When the table indents the rows under a group, a row that is not indented ends the group;
     # otherwise a group lasts until the next group row.
+    def label_slots(line):
+        """Distinct label-area cells with text, left to right, as (column, slot)."""
+        found = []
+        for c in range(label_width):
+            if line[c] and line[c]["text"] and all(line[c] is not s for _, s in found):
+                found.append((c, line[c]))
+        return found
+
     def row_label(line):
         """(slot, indented) of the row label: the last label-area cell with text."""
-        found = [(c, line[c]) for c in range(label_width) if line[c] and line[c]["text"]]
+        found = label_slots(line)
         if not found:
             return line[0], False
         c, slot = found[-1]
         return slot, slot["indented"] or c > 0
 
+    def depth(line):
+        slot, _ = row_label(line)
+        return slot["depth"] if slot and slot["text"] else -1
+
+    # Two heading levels: a section (see full_width below, or the first of two heading rows in a row) holds groups; row_group is then "Section: Group". A row whose next row is indented deeper is the
+    # parent (group) of those deeper rows even when it has its own values ("Total pregnancies 83" over
+    # "  Total live births 71"); the group ends at the first row that is not deeper.
     indents = any(row_label(line)[1] for line in rows)
-    cells, group = [], None
-    for line in rows:
+    cells, group, section, section_depth, parent_depth, previous_heading = [], None, None, 0, None, None
+    for i, line in enumerate(rows):
         label_slot, indented = row_label(line)
+        found = label_slots(line)
+        if parent_depth is not None and depth(line) <= parent_depth:
+            group, parent_depth = None, None
+        if len(found) > 1:
+            # Two label columns filled on one row ("Sex | Male | 27 (56%)"): the first names the group, the last
+            # is the row label; later rows that fill only the second column stay in this group.
+            group = found[0][1]["text"]
+            indented = True
         label = label_slot["text"] if label_slot else ""
         values = []
         for column, physical in columns:
-            parts = [line[c]["text"] for c in physical
+            slots = [line[c] for c in physical
                      if line[c] and line[c] is not label_slot and line[c]["text"]
                      and all(line[c] is not line[p] for p in physical if p < c)]
-            if parts:
-                values.append((column, " ".join(parts)))
-        starts_group = label and (not values or (len(values) < len(columns) / 2 and values[0][0] != columns[0][0]))
-        if indents and not indented:
+            if slots:
+                values.append((column, " ".join(slot["text"] for slot in slots), [list(s["element"]) for s in slots]))
+        next_indented = i + 1 < len(rows) and row_label(rows[i + 1])[1]
+        deeper_next = i + 1 < len(rows) and depth(line) >= 0 and depth(rows[i + 1]) > depth(line)
+        first_empty = bool(values) and values[0][0] != columns[0][0]  # values: (column, text, source)
+        heading = bool(label) and not values and len(found) < 2
+        starts_group = label and len(found) < 2 and (
+            not values or (first_empty and (len(values) < len(columns) / 2 or next_indented)) or deeper_next)
+        if indents and not indented and parent_depth is None:
             group = None
-        for column, value in values:
-            cells.append({"row_label": label or None, "row_group": group, "column_label": column, "value": value})
-        if starts_group:
+        # A heading is a section only in a table that indents its sub-rows, when neither it nor the next row is
+        # indented (so it cannot be an ordinary group); otherwise it is an ordinary group.
+        full_width = heading and indents and not indented and not next_indented and parent_depth is None
+        spans_row = heading and label_slot["colspan"] >= width and not indented
+        if heading and (spans_row or (section and depth(line) < section_depth)):
+            section, group, section_depth = None, None, depth(line)
+        if heading and previous_heading is not None:
+            section, section_depth = previous_heading, depth(line)
+            group = None
+        row_group = f"{section}: {group}" if section and group and group != section else (group or section)
+        for column, value, source in values:
+            cells.append({"row_label": label or None, "row_group": row_group, "column_label": column, "value": value,
+                          **({"source": source} if with_source else {})})
+        if full_width:
+            section, section_depth = label, depth(line)
+        elif starts_group:
             group = label
+            parent_depth = depth(line) if deeper_next and values else None
+        previous_heading = label if heading and not full_width else None
     if not indents and any(c["row_group"] for c in cells):
         notes.append("row groups without indentation: check where each group ends")
     if any(c["row_label"] is None for c in cells):

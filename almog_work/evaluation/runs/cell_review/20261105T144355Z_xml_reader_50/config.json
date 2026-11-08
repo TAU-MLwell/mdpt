@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-11-05T14:43:55.192508+00:00",
+  "n": 50,
+  "seed": 0,
+  "papers": 79,
+  "population_cells": 5521,
+  "sampling": "uniform over all extracted cells, without replacement",
+  "extractor": "data_acquisition/pmc_table_xml.py",
+  "updated_at": "2026-11-07T11:46:43.194404+00:00",
+  "update_note": "Same 50 cells (matched by XML source cell and row), texts re-extracted with the current reader (superscript fix 2026-11-07)."
+}

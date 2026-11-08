@@ -1,0 +1,194 @@
+{
+  "paper_id": "PMC13651901",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Clinical Characteristics and Neuroprognostic Indicators",
+  "columns": [
+    "DUAL (n = 43)",
+    "OTHERS (n = 41)",
+    "p Value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, y, median (IQR)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "64 (53–71)"
+    },
+    {
+      "row_label": "Age, y, median (IQR)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "69 (60–73)"
+    },
+    {
+      "row_label": "Age, y, median (IQR)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "0.154"
+    },
+    {
+      "row_label": "Sex, male, n (%)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "21 (48.8)"
+    },
+    {
+      "row_label": "Sex, male, n (%)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "27 (65.8)"
+    },
+    {
+      "row_label": "Sex, male, n (%)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "0.129"
+    },
+    {
+      "row_label": "OHCA, n (%)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "27 (62.8)"
+    },
+    {
+      "row_label": "OHCA, n (%)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "31 (75.6)"
+    },
+    {
+      "row_label": "OHCA, n (%)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "0.242"
+    },
+    {
+      "row_label": "Shockable rhythm, n (%)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "22 (51.2)"
+    },
+    {
+      "row_label": "Shockable rhythm, n (%)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "26 (63.4)"
+    },
+    {
+      "row_label": "Shockable rhythm, n (%)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "0.278"
+    },
+    {
+      "row_label": "No-flow time, min, median (IQR)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "0 (0)"
+    },
+    {
+      "row_label": "No-flow time, min, median (IQR)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "0 (0–1)"
+    },
+    {
+      "row_label": "No-flow time, min, median (IQR)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "1.000"
+    },
+    {
+      "row_label": "Low-flow time, min, median (IQR)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "21 (10–35)"
+    },
+    {
+      "row_label": "Low-flow time, min, median (IQR)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "22 (12–30)"
+    },
+    {
+      "row_label": "Low-flow time, min, median (IQR)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "0.590"
+    },
+    {
+      "row_label": "Corneal reflex present, n (%)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "23 (53.4)"
+    },
+    {
+      "row_label": "Corneal reflex present, n (%)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "23 (56.1)"
+    },
+    {
+      "row_label": "Corneal reflex present, n (%)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "1.000"
+    },
+    {
+      "row_label": "NSE (highest value 24–72 h), μg/L, median (IQR)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "45 (27–65)"
+    },
+    {
+      "row_label": "NSE (highest value 24–72 h), μg/L, median (IQR)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "31 (20–63)"
+    },
+    {
+      "row_label": "NSE (highest value 24–72 h), μg/L, median (IQR)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "0.830"
+    },
+    {
+      "row_label": "Diffuse anoxic injury at CT or MRI, n (%)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "13 (30.2)"
+    },
+    {
+      "row_label": "Diffuse anoxic injury at CT or MRI, n (%)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "9 (28.1)"
+    },
+    {
+      "row_label": "Diffuse anoxic injury at CT or MRI, n (%)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "0.804"
+    },
+    {
+      "row_label": "Clinical myoclonus, n (%)",
+      "row_group": null,
+      "column_label": "DUAL (n = 43)",
+      "value": "12 (27.9)"
+    },
+    {
+      "row_label": "Clinical myoclonus, n (%)",
+      "row_group": null,
+      "column_label": "OTHERS (n = 41)",
+      "value": "9 (21.9)"
+    },
+    {
+      "row_label": "Clinical myoclonus, n (%)",
+      "row_group": null,
+      "column_label": "p Value",
+      "value": "0.618"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">DUAL (n = 43)</td><td rowspan=\"1\" colspan=\"1\">OTHERS (n = 41)</td><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">p</italic> Value</td></tr></thead><tbody><tr><td rowspan=\"1\" colspan=\"1\">Age, y, median (IQR)</td><td rowspan=\"1\" colspan=\"1\">64 (53–71)</td><td rowspan=\"1\" colspan=\"1\">69 (60–73)</td><td rowspan=\"1\" colspan=\"1\">0.154</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Sex, male, n (%)</td><td rowspan=\"1\" colspan=\"1\">21 (48.8)</td><td rowspan=\"1\" colspan=\"1\">27 (65.8)</td><td rowspan=\"1\" colspan=\"1\">0.129</td></tr><tr><td rowspan=\"1\" colspan=\"1\">OHCA, n (%)</td><td rowspan=\"1\" colspan=\"1\">27 (62.8)</td><td rowspan=\"1\" colspan=\"1\">31 (75.6)</td><td rowspan=\"1\" colspan=\"1\">0.242</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Shockable rhythm, n (%)</td><td rowspan=\"1\" colspan=\"1\">22 (51.2)</td><td rowspan=\"1\" colspan=\"1\">26 (63.4)</td><td rowspan=\"1\" colspan=\"1\">0.278</td></tr><tr><td rowspan=\"1\" colspan=\"1\">No-flow time, min, median (IQR)</td><td rowspan=\"1\" colspan=\"1\">0 (0)</td><td rowspan=\"1\" colspan=\"1\">0 (0–1)</td><td rowspan=\"1\" colspan=\"1\">1.000</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Low-flow time, min, median (IQR)</td><td rowspan=\"1\" colspan=\"1\">21 (10–35)</td><td rowspan=\"1\" colspan=\"1\">22 (12–30)</td><td rowspan=\"1\" colspan=\"1\">0.590</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Corneal reflex present, n (%)</td><td rowspan=\"1\" colspan=\"1\">23 (53.4)</td><td rowspan=\"1\" colspan=\"1\">23 (56.1)</td><td rowspan=\"1\" colspan=\"1\">1.000</td></tr><tr><td rowspan=\"1\" colspan=\"1\">NSE (highest value 24–72 h), μg/L, median (IQR)</td><td rowspan=\"1\" colspan=\"1\">45 (27–65)</td><td rowspan=\"1\" colspan=\"1\">31 (20–63)</td><td rowspan=\"1\" colspan=\"1\">0.830</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Diffuse anoxic injury at CT or MRI, n (%)</td><td rowspan=\"1\" colspan=\"1\">13 (30.2)</td><td rowspan=\"1\" colspan=\"1\">9 (28.1)</td><td rowspan=\"1\" colspan=\"1\">0.804</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Clinical myoclonus, n (%)</td><td rowspan=\"1\" colspan=\"1\">12 (27.9)</td><td rowspan=\"1\" colspan=\"1\">9 (21.9)</td><td rowspan=\"1\" colspan=\"1\">0.618</td></tr></tbody></table>"
+}

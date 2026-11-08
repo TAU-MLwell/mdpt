@@ -1,0 +1,184 @@
+{
+  "paper_id": "PMC13722410",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics.",
+  "columns": [
+    "Characteristic",
+    "Overall (n = 46)",
+    "RYGB (n = 30)",
+    "OAGB (n = 16)",
+    "P-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Female sex, n (%)",
+      "row_group": null,
+      "column_label": "Overall (n = 46)",
+      "value": "39 (85%)"
+    },
+    {
+      "row_label": "Female sex, n (%)",
+      "row_group": null,
+      "column_label": "RYGB (n = 30)",
+      "value": "28 (93%)"
+    },
+    {
+      "row_label": "Female sex, n (%)",
+      "row_group": null,
+      "column_label": "OAGB (n = 16)",
+      "value": "11 (69%)"
+    },
+    {
+      "row_label": "Female sex, n (%)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.04"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Overall (n = 46)",
+      "value": "50 (± 9)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "RYGB (n = 30)",
+      "value": "49 (± 10)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "OAGB (n = 16)",
+      "value": "51 (± 6)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.3"
+    },
+    {
+      "row_label": "Height (m)",
+      "row_group": null,
+      "column_label": "Overall (n = 46)",
+      "value": "1.62 (± 0.10)"
+    },
+    {
+      "row_label": "Height (m)",
+      "row_group": null,
+      "column_label": "RYGB (n = 30)",
+      "value": "1.61 (± 0.09)"
+    },
+    {
+      "row_label": "Height (m)",
+      "row_group": null,
+      "column_label": "OAGB (n = 16)",
+      "value": "1.65 (± 0.10)"
+    },
+    {
+      "row_label": "Height (m)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.2"
+    },
+    {
+      "row_label": "Preoperative weight (kg)",
+      "row_group": null,
+      "column_label": "Overall (n = 46)",
+      "value": "125 (± 20)"
+    },
+    {
+      "row_label": "Preoperative weight (kg)",
+      "row_group": null,
+      "column_label": "RYGB (n = 30)",
+      "value": "115 (± 12)"
+    },
+    {
+      "row_label": "Preoperative weight (kg)",
+      "row_group": null,
+      "column_label": "OAGB (n = 16)",
+      "value": "144 (± 18)"
+    },
+    {
+      "row_label": "Preoperative weight (kg)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Preoperative BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Overall (n = 46)",
+      "value": "47.5 (± 5.3)"
+    },
+    {
+      "row_label": "Preoperative BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "RYGB (n = 30)",
+      "value": "44.6 (± 3.6)"
+    },
+    {
+      "row_label": "Preoperative BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "OAGB (n = 16)",
+      "value": "52.9 (± 3.3)"
+    },
+    {
+      "row_label": "Preoperative BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Maximum preoperative weight (kg)",
+      "row_group": null,
+      "column_label": "Overall (n = 46)",
+      "value": "137 (± 23)"
+    },
+    {
+      "row_label": "Maximum preoperative weight (kg)",
+      "row_group": null,
+      "column_label": "RYGB (n = 30)",
+      "value": "126 (± 16)"
+    },
+    {
+      "row_label": "Maximum preoperative weight (kg)",
+      "row_group": null,
+      "column_label": "OAGB (n = 16)",
+      "value": "156 (± 22)"
+    },
+    {
+      "row_label": "Maximum preoperative weight (kg)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Maximum preoperative BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Overall (n = 46)",
+      "value": "51.9 (± 6.1)"
+    },
+    {
+      "row_label": "Maximum preoperative BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "RYGB (n = 30)",
+      "value": "49.0 (± 4.5)"
+    },
+    {
+      "row_label": "Maximum preoperative BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "OAGB (n = 16)",
+      "value": "57.3 (± 4.9)"
+    },
+    {
+      "row_label": "Maximum preoperative BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "<0.001"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><colgroup span=\"1\"><col span=\"1\" /><col span=\"1\" /><col span=\"1\" /><col span=\"1\" /><col span=\"1\" /></colgroup><thead><tr><th align=\"left\" rowspan=\"1\" colspan=\"1\">Characteristic</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">Overall (n = 46)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">RYGB (n = 30)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">OAGB (n = 16)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">\n<bold>\n<italic toggle=\"yes\">P</italic>-value</bold>\n</th></tr></thead><tbody><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Female sex, n (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">39 (85%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">28 (93%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">11 (69%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.04</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Age (years)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">50 (± 9)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">49 (± 10)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">51 (± 6)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.3</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Height (m)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">1.62 (± 0.10)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">1.61 (± 0.09)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">1.65 (± 0.10)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.2</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Preoperative weight (kg)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">125 (± 20)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">115 (± 12)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">144 (± 18)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Preoperative BMI (kg/m²)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">47.5 (± 5.3)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">44.6 (± 3.6)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">52.9 (± 3.3)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Maximum preoperative weight (kg)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">137 (± 23)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">126 (± 16)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">156 (± 22)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Maximum preoperative BMI (kg/m²)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">51.9 (± 6.1)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">49.0 (± 4.5)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">57.3 (± 4.9)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr></tbody></table>"
+}

@@ -1,0 +1,177 @@
+{
+  "paper_id": "PMC13714025",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of the hyaluronan-enriched transfer medium (HETM) and control groups",
+  "columns": [
+    "Variable",
+    "HETM group (n = 171)",
+    "Control group (n = 164)",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years, median [IQR]",
+      "row_group": null,
+      "column_label": "HETM group (n = 171)",
+      "value": "30 [28–34]"
+    },
+    {
+      "row_label": "Age, years, median [IQR]",
+      "row_group": null,
+      "column_label": "Control group (n = 164)",
+      "value": "31 [28–36]"
+    },
+    {
+      "row_label": "Age, years, median [IQR]",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.056"
+    },
+    {
+      "row_label": "Age ≥ 35 years, n (%)",
+      "row_group": null,
+      "column_label": "HETM group (n = 171)",
+      "value": "41 (24.0)"
+    },
+    {
+      "row_label": "Age ≥ 35 years, n (%)",
+      "row_group": null,
+      "column_label": "Control group (n = 164)",
+      "value": "52 (31.7)"
+    },
+    {
+      "row_label": "Age ≥ 35 years, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.143"
+    },
+    {
+      "row_label": "Frozen–thawed (FET)",
+      "row_group": "Transfer type, n (%)",
+      "column_label": "HETM group (n = 171)",
+      "value": "150 (87.7)"
+    },
+    {
+      "row_label": "Frozen–thawed (FET)",
+      "row_group": "Transfer type, n (%)",
+      "column_label": "Control group (n = 164)",
+      "value": "143 (87.2)"
+    },
+    {
+      "row_label": "Frozen–thawed (FET)",
+      "row_group": "Transfer type, n (%)",
+      "column_label": "p value",
+      "value": "> 0.999"
+    },
+    {
+      "row_label": "Fresh (ET)",
+      "row_group": "Transfer type, n (%)",
+      "column_label": "HETM group (n = 171)",
+      "value": "21 (12.3)"
+    },
+    {
+      "row_label": "Fresh (ET)",
+      "row_group": "Transfer type, n (%)",
+      "column_label": "Control group (n = 164)",
+      "value": "21 (12.8)"
+    },
+    {
+      "row_label": "Embryo stage, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.670a"
+    },
+    {
+      "row_label": "Day 5 (blastocyst)",
+      "row_group": "Embryo stage, n (%)",
+      "column_label": "HETM group (n = 171)",
+      "value": "99 (57.9)"
+    },
+    {
+      "row_label": "Day 5 (blastocyst)",
+      "row_group": "Embryo stage, n (%)",
+      "column_label": "Control group (n = 164)",
+      "value": "87 (53.0)"
+    },
+    {
+      "row_label": "Day 3 (cleavage)",
+      "row_group": "Embryo stage, n (%)",
+      "column_label": "HETM group (n = 171)",
+      "value": "52 (30.4)"
+    },
+    {
+      "row_label": "Day 3 (cleavage)",
+      "row_group": "Embryo stage, n (%)",
+      "column_label": "Control group (n = 164)",
+      "value": "56 (34.1)"
+    },
+    {
+      "row_label": "Otherb",
+      "row_group": "Embryo stage, n (%)",
+      "column_label": "HETM group (n = 171)",
+      "value": "20 (11.7)"
+    },
+    {
+      "row_label": "Otherb",
+      "row_group": "Embryo stage, n (%)",
+      "column_label": "Control group (n = 164)",
+      "value": "21 (12.8)"
+    },
+    {
+      "row_label": "Embryos transferred, median [IQR]",
+      "row_group": null,
+      "column_label": "HETM group (n = 171)",
+      "value": "1 [1–2]"
+    },
+    {
+      "row_label": "Embryos transferred, median [IQR]",
+      "row_group": null,
+      "column_label": "Control group (n = 164)",
+      "value": "1 [1–2]"
+    },
+    {
+      "row_label": "Embryos transferred, median [IQR]",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.861"
+    },
+    {
+      "row_label": "Previous attempts, median [IQR]",
+      "row_group": null,
+      "column_label": "HETM group (n = 171)",
+      "value": "1 [1–2]"
+    },
+    {
+      "row_label": "Previous attempts, median [IQR]",
+      "row_group": null,
+      "column_label": "Control group (n = 164)",
+      "value": "1 [1–1]"
+    },
+    {
+      "row_label": "Previous attempts, median [IQR]",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.008"
+    },
+    {
+      "row_label": "≥ 2 previous attempts, n (%)",
+      "row_group": null,
+      "column_label": "HETM group (n = 171)",
+      "value": "71 (41.5)"
+    },
+    {
+      "row_label": "≥ 2 previous attempts, n (%)",
+      "row_group": null,
+      "column_label": "Control group (n = 164)",
+      "value": "45 (27.4)"
+    },
+    {
+      "row_label": "≥ 2 previous attempts, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.008"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variable</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">HETM group (<italic toggle=\"yes\">n</italic> = 171)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Control group (<italic toggle=\"yes\">n</italic> = 164)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic> value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age, years, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">30 [28–34]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31 [28–36]</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.056</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age ≥ 35 years, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">41 (24.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">52 (31.7)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.143</td></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Transfer type, <italic toggle=\"yes\">n</italic> (%)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Frozen–thawed (FET)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">150 (87.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">143 (87.2)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&gt; 0.999</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Fresh (ET)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21 (12.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21 (12.8)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"3\" rowspan=\"1\">Embryo stage, <italic toggle=\"yes\">n</italic> (%)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.670<sup>a</sup></td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Day 5 (blastocyst)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">99 (57.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">87 (53.0)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Day 3 (cleavage)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">52 (30.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">56 (34.1)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Other<sup>b</sup></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">20 (11.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21 (12.8)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Embryos transferred, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 [1–2]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 [1–2]</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.861</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Previous attempts, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 [1–2]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 [1–1]</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\"><bold>0.008</bold></td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">≥ 2 previous attempts, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">71 (41.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">45 (27.4)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\"><bold>0.008</bold></td></tr></tbody></table>"
+}

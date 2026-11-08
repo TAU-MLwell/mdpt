@@ -1,0 +1,378 @@
+{
+  "paper_id": "PMC13720931",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline demographic and clinical characteristics of the study groups.Data are presented as mean ± standard deviation (SD) for continuous variables and frequency (percentage) for categorical variables. p-values were obtained using the independent-samples t-test for continuous variables, with Cohen's d as the effect size, and Pearson's chi-square test for categorical variables, with the phi coefficient as the effect size.ISZR: Implant-supported zirconia restoration; df: degrees of freedom.",
+  "columns": [
+    "Characteristic",
+    "Overall (N = 120)",
+    "Single-ISZR (n = 64)",
+    "Three-ISZR (n = 56)",
+    "Test statistic (df)",
+    "p-value",
+    "Effect size"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years), Mean ± SD",
+      "row_group": null,
+      "column_label": "Overall (N = 120)",
+      "value": "59.2 ± 9.0"
+    },
+    {
+      "row_label": "Age (years), Mean ± SD",
+      "row_group": null,
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "58.4 ± 9.2"
+    },
+    {
+      "row_label": "Age (years), Mean ± SD",
+      "row_group": null,
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "60.1 ± 8.7"
+    },
+    {
+      "row_label": "Age (years), Mean ± SD",
+      "row_group": null,
+      "column_label": "Test statistic (df)",
+      "value": "t = -1.04 (df = 118)"
+    },
+    {
+      "row_label": "Age (years), Mean ± SD",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.301"
+    },
+    {
+      "row_label": "Age (years), Mean ± SD",
+      "row_group": null,
+      "column_label": "Effect size",
+      "value": "d = -0.19"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Overall (N = 120)",
+      "value": "64 (53.3%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "34 (53.1%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "30 (53.6%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Test statistic (df)",
+      "value": "χ² = 0.002 (df = 1)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "p-value",
+      "value": "0.961"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Effect size",
+      "value": "φ = 0.004"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Overall (N = 120)",
+      "value": "56 (46.7%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "30 (46.9%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "26 (46.4%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Test statistic (df)",
+      "value": "χ² = 0.002 (df = 1)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "p-value",
+      "value": "0.961"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Effect size",
+      "value": "φ = 0.004"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Overall (N = 120)",
+      "value": "94 (78.3%)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "50 (78.1%)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "44 (78.6%)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Test statistic (df)",
+      "value": "χ² = 0.004 (df = 1)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "p-value",
+      "value": "0.953"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Effect size",
+      "value": "φ = 0.005"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Overall (N = 120)",
+      "value": "26 (21.7%)"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "14 (21.9%)"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "12 (21.4%)"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Test statistic (df)",
+      "value": "χ² = 0.004 (df = 1)"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "p-value",
+      "value": "0.953"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking status, n (%)",
+      "column_label": "Effect size",
+      "value": "φ = 0.005"
+    },
+    {
+      "row_label": "Maxilla",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Overall (N = 120)",
+      "value": "71 (59.2%)"
+    },
+    {
+      "row_label": "Maxilla",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "38 (59.4%)"
+    },
+    {
+      "row_label": "Maxilla",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "33 (58.9%)"
+    },
+    {
+      "row_label": "Maxilla",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Test statistic (df)",
+      "value": "χ² = 0.002 (df = 1)"
+    },
+    {
+      "row_label": "Maxilla",
+      "row_group": "Arch location, n (%)",
+      "column_label": "p-value",
+      "value": "0.960"
+    },
+    {
+      "row_label": "Maxilla",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Effect size",
+      "value": "φ = 0.005"
+    },
+    {
+      "row_label": "Mandible",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Overall (N = 120)",
+      "value": "49 (40.8%)"
+    },
+    {
+      "row_label": "Mandible",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "26 (40.6%)"
+    },
+    {
+      "row_label": "Mandible",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "23 (41.1%)"
+    },
+    {
+      "row_label": "Mandible",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Test statistic (df)",
+      "value": "χ² = 0.002 (df = 1)"
+    },
+    {
+      "row_label": "Mandible",
+      "row_group": "Arch location, n (%)",
+      "column_label": "p-value",
+      "value": "0.960"
+    },
+    {
+      "row_label": "Mandible",
+      "row_group": "Arch location, n (%)",
+      "column_label": "Effect size",
+      "value": "φ = 0.005"
+    },
+    {
+      "row_label": "Premolar",
+      "row_group": "Region, n (%)",
+      "column_label": "Overall (N = 120)",
+      "value": "52 (43.3%)"
+    },
+    {
+      "row_label": "Premolar",
+      "row_group": "Region, n (%)",
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "28 (43.8%)"
+    },
+    {
+      "row_label": "Premolar",
+      "row_group": "Region, n (%)",
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "24 (42.9%)"
+    },
+    {
+      "row_label": "Premolar",
+      "row_group": "Region, n (%)",
+      "column_label": "Test statistic (df)",
+      "value": "χ² = 0.010 (df = 1)"
+    },
+    {
+      "row_label": "Premolar",
+      "row_group": "Region, n (%)",
+      "column_label": "p-value",
+      "value": "0.922"
+    },
+    {
+      "row_label": "Premolar",
+      "row_group": "Region, n (%)",
+      "column_label": "Effect size",
+      "value": "φ = 0.009"
+    },
+    {
+      "row_label": "Molar",
+      "row_group": "Region, n (%)",
+      "column_label": "Overall (N = 120)",
+      "value": "68 (56.7%)"
+    },
+    {
+      "row_label": "Molar",
+      "row_group": "Region, n (%)",
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "36 (56.3%)"
+    },
+    {
+      "row_label": "Molar",
+      "row_group": "Region, n (%)",
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "32 (57.1%)"
+    },
+    {
+      "row_label": "Molar",
+      "row_group": "Region, n (%)",
+      "column_label": "Test statistic (df)",
+      "value": "χ² = 0.010 (df = 1)"
+    },
+    {
+      "row_label": "Molar",
+      "row_group": "Region, n (%)",
+      "column_label": "p-value",
+      "value": "0.922"
+    },
+    {
+      "row_label": "Molar",
+      "row_group": "Region, n (%)",
+      "column_label": "Effect size",
+      "value": "φ = 0.009"
+    },
+    {
+      "row_label": "Follow-up duration (months), Mean ± SD",
+      "row_group": null,
+      "column_label": "Overall (N = 120)",
+      "value": "12.5 ± 1.1"
+    },
+    {
+      "row_label": "Follow-up duration (months), Mean ± SD",
+      "row_group": null,
+      "column_label": "Single-ISZR (n = 64)",
+      "value": "12.4 ± 1.1"
+    },
+    {
+      "row_label": "Follow-up duration (months), Mean ± SD",
+      "row_group": null,
+      "column_label": "Three-ISZR (n = 56)",
+      "value": "12.6 ± 1.0"
+    },
+    {
+      "row_label": "Follow-up duration (months), Mean ± SD",
+      "row_group": null,
+      "column_label": "Test statistic (df)",
+      "value": "t = -1.04 (df = 118)"
+    },
+    {
+      "row_label": "Follow-up duration (months), Mean ± SD",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.302"
+    },
+    {
+      "row_label": "Follow-up duration (months), Mean ± SD",
+      "row_group": null,
+      "column_label": "Effect size",
+      "value": "d = -0.19"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><tbody><tr style=\"background-color:#ccc\"><td rowspan=\"1\" colspan=\"1\">\nCharacteristic\n</td><td rowspan=\"1\" colspan=\"1\">\nOverall (N = 120)\n</td><td rowspan=\"1\" colspan=\"1\">\nSingle-ISZR (n = 64)\n</td><td rowspan=\"1\" colspan=\"1\">\nThree-ISZR (n = 56)\n</td><td rowspan=\"1\" colspan=\"1\">\nTest statistic (df)\n</td><td rowspan=\"1\" colspan=\"1\">\np-value\n</td><td rowspan=\"1\" colspan=\"1\">\nEffect size\n</td></tr><tr><td rowspan=\"1\" colspan=\"1\">\nAge (years), Mean ± SD\n</td><td rowspan=\"1\" colspan=\"1\">\n59.2 ± 9.0\n</td><td rowspan=\"1\" colspan=\"1\">\n58.4 ± 9.2\n</td><td rowspan=\"1\" colspan=\"1\">\n60.1 ± 8.7\n</td><td rowspan=\"1\" colspan=\"1\">\nt = -1.04 (df = 118)\n</td><td rowspan=\"1\" colspan=\"1\">\n0.301\n</td><td rowspan=\"1\" colspan=\"1\">\nd = -0.19\n</td></tr><tr style=\"background-color:#ccc\"><td colspan=\"7\" rowspan=\"1\">\nSex, n (%)\n</td></tr><tr><td rowspan=\"1\" colspan=\"1\">\n      Male\n</td><td rowspan=\"1\" colspan=\"1\">\n64 (53.3%)\n</td><td rowspan=\"1\" colspan=\"1\">\n34 (53.1%)\n</td><td rowspan=\"1\" colspan=\"1\">\n30 (53.6%)\n</td><td rowspan=\"2\" colspan=\"1\">\nχ² = 0.002 (df = 1)\n</td><td rowspan=\"2\" colspan=\"1\">\n0.961\n</td><td rowspan=\"2\" colspan=\"1\">\nφ = 0.004\n</td></tr><tr style=\"background-color:#ccc\"><td rowspan=\"1\" colspan=\"1\">\n      Female\n</td><td rowspan=\"1\" colspan=\"1\">\n56 (46.7%)\n</td><td rowspan=\"1\" colspan=\"1\">\n30 (46.9%)\n</td><td rowspan=\"1\" colspan=\"1\">\n26 (46.4%)\n</td></tr><tr><td colspan=\"7\" rowspan=\"1\">\nSmoking status, n (%)\n</td></tr><tr style=\"background-color:#ccc\"><td rowspan=\"1\" colspan=\"1\">\n      Non-smoker\n</td><td rowspan=\"1\" colspan=\"1\">\n94 (78.3%)\n</td><td rowspan=\"1\" colspan=\"1\">\n50 (78.1%)\n</td><td rowspan=\"1\" colspan=\"1\">\n44 (78.6%)\n</td><td rowspan=\"2\" colspan=\"1\">\nχ² = 0.004 (df = 1)\n</td><td rowspan=\"2\" colspan=\"1\">\n0.953\n</td><td rowspan=\"2\" colspan=\"1\">\nφ = 0.005\n</td></tr><tr><td rowspan=\"1\" colspan=\"1\">\n      Smoker\n</td><td rowspan=\"1\" colspan=\"1\">\n26 (21.7%)\n</td><td rowspan=\"1\" colspan=\"1\">\n14 (21.9%)\n</td><td rowspan=\"1\" colspan=\"1\">\n12 (21.4%)\n</td></tr><tr style=\"background-color:#ccc\"><td colspan=\"7\" rowspan=\"1\">\nArch location, n (%)\n</td></tr><tr><td rowspan=\"1\" colspan=\"1\">\n      Maxilla\n</td><td rowspan=\"1\" colspan=\"1\">\n71 (59.2%)\n</td><td rowspan=\"1\" colspan=\"1\">\n38 (59.4%)\n</td><td rowspan=\"1\" colspan=\"1\">\n33 (58.9%)\n</td><td rowspan=\"2\" colspan=\"1\">\nχ² = 0.002 (df = 1)\n</td><td rowspan=\"2\" colspan=\"1\">\n0.960\n</td><td rowspan=\"2\" colspan=\"1\">\nφ = 0.005\n</td></tr><tr style=\"background-color:#ccc\"><td rowspan=\"1\" colspan=\"1\">\n      Mandible\n</td><td rowspan=\"1\" colspan=\"1\">\n49 (40.8%)\n</td><td rowspan=\"1\" colspan=\"1\">\n26 (40.6%)\n</td><td rowspan=\"1\" colspan=\"1\">\n23 (41.1%)\n</td></tr><tr><td colspan=\"7\" rowspan=\"1\">\nRegion, n (%)\n</td></tr><tr style=\"background-color:#ccc\"><td rowspan=\"1\" colspan=\"1\">\n      Premolar\n</td><td rowspan=\"1\" colspan=\"1\">\n52 (43.3%)\n</td><td rowspan=\"1\" colspan=\"1\">\n28 (43.8%)\n</td><td rowspan=\"1\" colspan=\"1\">\n24 (42.9%)\n</td><td rowspan=\"2\" colspan=\"1\">\nχ² = 0.010 (df = 1)\n</td><td rowspan=\"2\" colspan=\"1\">\n0.922\n</td><td rowspan=\"2\" colspan=\"1\">\nφ = 0.009\n</td></tr><tr><td rowspan=\"1\" colspan=\"1\">\n      Molar\n</td><td rowspan=\"1\" colspan=\"1\">\n68 (56.7%)\n</td><td rowspan=\"1\" colspan=\"1\">\n36 (56.3%)\n</td><td rowspan=\"1\" colspan=\"1\">\n32 (57.1%)\n</td></tr><tr style=\"background-color:#ccc\"><td rowspan=\"1\" colspan=\"1\">\nFollow-up duration (months), Mean ± SD\n</td><td rowspan=\"1\" colspan=\"1\">\n12.5 ± 1.1\n</td><td rowspan=\"1\" colspan=\"1\">\n12.4 ± 1.1\n</td><td rowspan=\"1\" colspan=\"1\">\n12.6 ± 1.0\n</td><td rowspan=\"1\" colspan=\"1\">\nt = -1.04 (df = 118)\n</td><td rowspan=\"1\" colspan=\"1\">\n0.302\n</td><td rowspan=\"1\" colspan=\"1\">\nd = -0.19\n</td></tr></tbody></table>"
+}

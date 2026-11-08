@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cell Review</title>
+<style>
+  :root { --bg:#fafaf8; --fg:#1d1d1b; --muted:#6b6b66; --line:#d9d8d2; --card:#fff; --hl:#ffe066; --ok:#2f7d4f; --bad:#b3372f; --unsure:#8a6d1f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#191918; --fg:#ecebe6; --muted:#a19f97; --line:#3a3936; --card:#232321; --hl:#7a6210; --ok:#57b07c; --bad:#e0685e; --unsure:#d1aa45; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.45 system-ui, sans-serif; }
+  header { position:sticky; top:0; z-index:2; background:var(--card); border-bottom:1px solid var(--line); padding:12px 16px; }
+  .top { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  .progress { color:var(--muted); }
+  .bar { height:4px; background:var(--line); margin-top:8px; border-radius:2px; }
+  .bar > div { height:100%; background:var(--ok); border-radius:2px; }
+  .cell { display:grid; grid-template-columns:max-content 1fr; gap:4px 12px; margin-top:10px; }
+  .cell dt { color:var(--muted); }
+  .cell dd { margin:0; font-weight:600; }
+  .cell dd.value { background:var(--hl); padding:0 4px; justify-self:start; border-radius:3px; }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; align-items:center; }
+  button { font:inherit; padding:6px 12px; border:1px solid var(--line); background:var(--card); color:var(--fg); border-radius:6px; cursor:pointer; }
+  button.ok { border-color:var(--ok); color:var(--ok); } button.bad { border-color:var(--bad); color:var(--bad); }
+  button.unsure { border-color:var(--unsure); color:var(--unsure); }
+  button.chosen { color:#fff; } button.ok.chosen { background:var(--ok); } button.bad.chosen { background:var(--bad); } button.unsure.chosen { background:var(--unsure); }
+  label { color:var(--muted); }
+  input[type=text] { font:inherit; padding:5px 8px; border:1px solid var(--line); background:var(--bg); color:var(--fg); border-radius:6px; min-width:240px; }
+  main { padding:16px; }
+  .title { color:var(--muted); margin-bottom:8px; }
+  .scroll { overflow-x:auto; }
+  table { border-collapse:collapse; font-size:13px; background:var(--card); }
+  th, td { border:1px solid var(--line); padding:3px 6px; vertical-align:top; white-space:pre-wrap; }
+  thead th { background:color-mix(in srgb, var(--line) 40%, var(--card)); }
+  .hl { background:var(--hl) !important; outline:2px solid var(--bad); }
+  a { color:inherit; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <strong>Cell <span id="pos"></span></strong>
+    <span class="progress" id="progress"></span>
+    <a id="pmc" target="_blank" rel="noopener">PMC page</a>
+    <span><button id="prev">←</button> <button id="next">→</button> <button id="nextOpen">Next unanswered</button></span>
+  </div>
+  <div class="bar"><div id="bar"></div></div>
+  <dl class="cell">
+    <dt>Value</dt><dd class="value" id="value"></dd>
+    <dt>Row group</dt><dd id="group"></dd>
+    <dt>Row label</dt><dd id="row"></dd>
+    <dt>Column</dt><dd id="column"></dd>
+  </dl>
+  <div class="actions">
+    <button class="ok" id="correct">1 · Correct</button>
+    <button class="bad" id="wrong">2 · Wrong</button>
+    <button class="unsure" id="unsure">3 · Unsure</button>
+    <label>Wrong part:
+      <label><input type="checkbox" value="group"> group</label>
+      <label><input type="checkbox" value="row"> row</label>
+      <label><input type="checkbox" value="column"> column</label>
+      <label><input type="checkbox" value="value"> value</label>
+    </label>
+    <input type="text" id="note" placeholder="note (optional)">
+  </div>
+</header>
+<main>
+  <div class="title"><b>Helper view</b> (drawn by our code from the XML; judge on the PMC page): <span id="title"></span></div>
+  <div class="scroll" id="table"></div>
+</main>
+<script>
+let i = 0, total = 0, item = null;
+const $ = id => document.getElementById(id);
+const show = v => v === null || v === undefined || v === "" ? "(none)" : v;
+
+async function load(n) {
+  const r = await fetch(`/api/item?i=${n}`);
+  item = await r.json(); i = n; total = item.total;
+  $("pos").textContent = `${i + 1} / ${total}`;
+  $("progress").textContent = `${item.done} answered`;
+  $("bar").style.width = `${100 * item.done / total}%`;
+  $("pmc").href = `https://pmc.ncbi.nlm.nih.gov/articles/${item.pmcid}/${item.anchor ? "#" + item.anchor : ""}`;
+  $("pmc").textContent = `Open Table 1 on PMC (${item.pmcid}) – judge here`;
+  $("value").textContent = item.cell.value;
+  $("group").textContent = show(item.cell.row_group);
+  $("row").textContent = show(item.cell.row_label);
+  $("column").textContent = show(item.cell.column_label);
+  $("title").textContent = item.title;
+  $("table").innerHTML = item.table_html;
+  let first = null;
+  for (const [t, k] of item.cell.source) {
+    const el = document.getElementById(`c${t}_${k}`);
+    if (el) { el.classList.add("hl"); first = first || el; }
+  }
+  if (first) first.scrollIntoView({block: "center", inline: "center"});
+  const a = item.answer;
+  document.querySelectorAll("input[type=checkbox]").forEach(c => c.checked = !!a && a.wrong_parts.split("|").includes(c.value));
+  $("note").value = a ? a.note : "";
+  for (const v of ["correct", "wrong", "unsure"]) $(v).classList.toggle("chosen", !!a && a.verdict === v);
+}
+
+async function answer(verdict) {
+  const parts = [...document.querySelectorAll("input[type=checkbox]:checked")].map(c => c.value).join("|");
+  if (verdict === "wrong" && !parts) { alert("Tick which part is wrong."); return; }
+  await fetch("/api/answer", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({index: i, verdict, wrong_parts: verdict === "wrong" ? parts : "", note: $("note").value})});
+  if (i + 1 < total) load(i + 1); else load(i);
+}
+
+async function nextOpen() {
+  for (let n = 0; n < total; n++) {
+    const r = await (await fetch(`/api/item?i=${n}`)).json();
+    if (!r.answer) return load(n);
+  }
+  alert("All cells answered.");
+}
+
+$("correct").onclick = () => answer("correct");
+$("wrong").onclick = () => answer("wrong");
+$("unsure").onclick = () => answer("unsure");
+$("prev").onclick = () => i > 0 && load(i - 1);
+$("next").onclick = () => i + 1 < total && load(i + 1);
+$("nextOpen").onclick = nextOpen;
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" && e.target.type === "text") return;
+  if (e.key === "1") answer("correct");
+  if (e.key === "2") answer("wrong");
+  if (e.key === "3") answer("unsure");
+  if (e.key === "ArrowLeft" && i > 0) load(i - 1);
+  if (e.key === "ArrowRight" && i + 1 < total) load(i + 1);
+});
+load(0).then(() => item.done && nextOpen());
+</script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+{
+  "paper_id": "PMC13721895",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of the vaccinated and unvaccinated cohorts.",
+  "columns": [
+    "Characteristic",
+    "Vaccinated (n = 30)",
+    "Unvaccinated (n = 30)",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years, mean ± SD",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "30.3 ± 5.07"
+    },
+    {
+      "row_label": "Age, years, mean ± SD",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "30.5 ± 4.46"
+    },
+    {
+      "row_label": "Age, years, mean ± SD",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.87"
+    },
+    {
+      "row_label": "Age, years, median (IQR)",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "30 (28–35)"
+    },
+    {
+      "row_label": "Age, years, median (IQR)",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "30 (28–34)"
+    },
+    {
+      "row_label": "Age, years, median (IQR)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "—"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "21 (70.0)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "19 (63.3)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.78"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "9 (30.0)"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "11 (36.7)"
+    },
+    {
+      "row_label": "Male, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "—"
+    },
+    {
+      "row_label": "Amitriptyline, n (%)",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "11 (36.7)"
+    },
+    {
+      "row_label": "Amitriptyline, n (%)",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "13 (43.3)"
+    },
+    {
+      "row_label": "Amitriptyline, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.58"
+    },
+    {
+      "row_label": "Propranolol, n (%)",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "8 (26.7)"
+    },
+    {
+      "row_label": "Propranolol, n (%)",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "8 (26.7)"
+    },
+    {
+      "row_label": "Propranolol, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "—"
+    },
+    {
+      "row_label": "Topiramate, n (%)",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "9 (30.0)"
+    },
+    {
+      "row_label": "Topiramate, n (%)",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "5 (16.7)"
+    },
+    {
+      "row_label": "Topiramate, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "—"
+    },
+    {
+      "row_label": "Combination therapy, n (%)",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "2 (6.7)"
+    },
+    {
+      "row_label": "Combination therapy, n (%)",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "4 (13.3)"
+    },
+    {
+      "row_label": "Combination therapy, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "—"
+    },
+    {
+      "row_label": "Episodic migraine at baseline, n (%)",
+      "row_group": null,
+      "column_label": "Vaccinated (n = 30)",
+      "value": "30 (100.0)"
+    },
+    {
+      "row_label": "Episodic migraine at baseline, n (%)",
+      "row_group": null,
+      "column_label": "Unvaccinated (n = 30)",
+      "value": "30 (100.0)"
+    },
+    {
+      "row_label": "Episodic migraine at baseline, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "—"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><col align=\"left\" span=\"1\" /><col align=\"center\" span=\"1\" /><col align=\"center\" span=\"1\" /><col align=\"center\" span=\"1\" /><thead><tr style=\"border-bottom:solid 1px #000000\"><th align=\"left\" rowspan=\"1\" colspan=\"1\">Characteristic</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">Vaccinated (<italic toggle=\"yes\">n</italic> = 30)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">Unvaccinated (<italic toggle=\"yes\">n</italic> = 30)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">\n<italic toggle=\"yes\">p</italic> value</th></tr></thead><tbody><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Age, years, mean ± SD</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">30.3 ± 5.07</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">30.5 ± 4.46</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.87</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Age, years, median (IQR)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">30 (28–35)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">30 (28–34)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">—</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Female, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">21 (70.0)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">19 (63.3)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.78</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Male, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">9 (30.0)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">11 (36.7)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">—</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Amitriptyline, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">11 (36.7)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">13 (43.3)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.58</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Propranolol, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">8 (26.7)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">8 (26.7)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">—</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Topiramate, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">9 (30.0)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">5 (16.7)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">—</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Combination therapy, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">2 (6.7)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">4 (13.3)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">—</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Episodic migraine at baseline, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">30 (100.0)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">30 (100.0)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">—</td></tr></tbody></table>"
+}

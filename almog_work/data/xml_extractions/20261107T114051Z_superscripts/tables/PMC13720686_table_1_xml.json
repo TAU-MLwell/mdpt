@@ -1,0 +1,261 @@
+{
+  "paper_id": "PMC13720686",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Patient Characteristics According to PD-L1 TPS in Cohorts A and B",
+  "columns": [
+    "Characteristics",
+    "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+    "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+    "p Value"
+  ],
+  "cells": [
+    {
+      "row_label": "Median (range)",
+      "row_group": "Age (y)",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "71 (40-87)"
+    },
+    {
+      "row_label": "Median (range)",
+      "row_group": "Age (y)",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "72 (40-93)"
+    },
+    {
+      "row_label": "Median (range)",
+      "row_group": "Age (y)",
+      "column_label": "p Value",
+      "value": "0.209"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "27 (56.3)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "65 (42.8)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "p Value",
+      "value": "0.142"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "21 (43.8)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "87 (57.2)"
+    },
+    {
+      "row_label": "0",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "15 (31.3)"
+    },
+    {
+      "row_label": "0",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "64 (42.1)"
+    },
+    {
+      "row_label": "0",
+      "row_group": "ECOG PS",
+      "column_label": "p Value",
+      "value": "0.396"
+    },
+    {
+      "row_label": "1",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "22 (45.8)"
+    },
+    {
+      "row_label": "1",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "58 (38.2)"
+    },
+    {
+      "row_label": "2",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "5 (10.4)"
+    },
+    {
+      "row_label": "2",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "8 (5.3)"
+    },
+    {
+      "row_label": "3",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "1 (2.1)"
+    },
+    {
+      "row_label": "3",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "2 (1.3)"
+    },
+    {
+      "row_label": "4",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "0"
+    },
+    {
+      "row_label": "4",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "0"
+    },
+    {
+      "row_label": "Unknown",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "5 (10.4)"
+    },
+    {
+      "row_label": "Unknown",
+      "row_group": "ECOG PS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "20 (13.2)"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Smoking status",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "18 (37.5)"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Smoking status",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "86 (56.6)"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Smoking status",
+      "column_label": "p Value",
+      "value": "0.032"
+    },
+    {
+      "row_label": "Current or former",
+      "row_group": "Smoking status",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "30 (62.5)"
+    },
+    {
+      "row_label": "Current or former",
+      "row_group": "Smoking status",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "66 (43.4)"
+    },
+    {
+      "row_label": "19 deletion",
+      "row_group": "Mutation type",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "25 (52.1)"
+    },
+    {
+      "row_label": "19 deletion",
+      "row_group": "Mutation type",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "75 (49.3)"
+    },
+    {
+      "row_label": "19 deletion",
+      "row_group": "Mutation type",
+      "column_label": "p Value",
+      "value": "0.869"
+    },
+    {
+      "row_label": "L858R",
+      "row_group": "Mutation type",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "19 (39.6)"
+    },
+    {
+      "row_label": "L858R",
+      "row_group": "Mutation type",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "68 (44.7)"
+    },
+    {
+      "row_label": "L858R",
+      "row_group": "Mutation type",
+      "column_label": "p Value",
+      "value": "0.645"
+    },
+    {
+      "row_label": "Uncommon mutations",
+      "row_group": "Mutation type",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "4 (8.3)"
+    },
+    {
+      "row_label": "Uncommon mutations",
+      "row_group": "Mutation type",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "9 (5.9)"
+    },
+    {
+      "row_label": "Uncommon mutations",
+      "row_group": "Mutation type",
+      "column_label": "p Value",
+      "value": "0.799"
+    },
+    {
+      "row_label": "≥50%",
+      "row_group": "PD-L1 TPS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "48 (100)"
+    },
+    {
+      "row_label": "≥50%",
+      "row_group": "PD-L1 TPS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "0"
+    },
+    {
+      "row_label": "1%–49%",
+      "row_group": "PD-L1 TPS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "0"
+    },
+    {
+      "row_label": "1%–49%",
+      "row_group": "PD-L1 TPS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "63 (41.4)"
+    },
+    {
+      "row_label": "<1%",
+      "row_group": "PD-L1 TPS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS ≥ 50% (n = 48)",
+      "value": "0"
+    },
+    {
+      "row_label": "<1%",
+      "row_group": "PD-L1 TPS",
+      "column_label": "Panel A. Cohort A (Non-Overlapping Validation Cohort, n = 200): PD-L1 TPS < 50% (n = 152)",
+      "value": "89 (58.6)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th colspan=\"2\" rowspan=\"2\">Characteristics</th><th colspan=\"2\" rowspan=\"1\">Panel A. Cohort A (Non-Overlapping Validation Cohort, <italic toggle=\"yes\">n</italic> = 200)<hr /></th><th rowspan=\"2\" colspan=\"1\"><italic toggle=\"yes\">p</italic> Value</th></tr><tr><th colspan=\"1\" rowspan=\"1\">PD-L1 TPS ≥ 50% (<italic toggle=\"yes\">n</italic> = 48)</th><th colspan=\"1\" rowspan=\"1\">PD-L1 TPS &lt; 50% (<italic toggle=\"yes\">n</italic> = 152)</th></tr></thead><tbody><tr><td colspan=\"1\" rowspan=\"1\">Age (y)</td><td colspan=\"1\" rowspan=\"1\">Median (range)</td><td colspan=\"1\" rowspan=\"1\">71 (40-87)</td><td colspan=\"1\" rowspan=\"1\">72 (40-93)</td><td align=\"char\" colspan=\"1\" rowspan=\"1\">0.209</td></tr><tr><td colspan=\"1\" rowspan=\"1\">Sex</td><td colspan=\"1\" rowspan=\"1\">Male</td><td colspan=\"1\" rowspan=\"1\">27 (56.3)</td><td colspan=\"1\" rowspan=\"1\">65 (42.8)</td><td align=\"char\" colspan=\"1\" rowspan=\"1\">0.142</td></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">Female</td><td colspan=\"1\" rowspan=\"1\">21 (43.8)</td><td colspan=\"1\" rowspan=\"1\">87 (57.2)</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\">ECOG PS</td><td colspan=\"1\" rowspan=\"1\">0</td><td colspan=\"1\" rowspan=\"1\">15 (31.3)</td><td colspan=\"1\" rowspan=\"1\">64 (42.1)</td><td align=\"char\" colspan=\"1\" rowspan=\"1\">0.396</td></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">1</td><td colspan=\"1\" rowspan=\"1\">22 (45.8)</td><td colspan=\"1\" rowspan=\"1\">58 (38.2)</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">2</td><td colspan=\"1\" rowspan=\"1\">5 (10.4)</td><td colspan=\"1\" rowspan=\"1\">8 (5.3)</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">3</td><td colspan=\"1\" rowspan=\"1\">1 (2.1)</td><td colspan=\"1\" rowspan=\"1\">2 (1.3)</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">4</td><td colspan=\"1\" rowspan=\"1\">0</td><td colspan=\"1\" rowspan=\"1\">0</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">Unknown</td><td colspan=\"1\" rowspan=\"1\">5 (10.4)</td><td colspan=\"1\" rowspan=\"1\">20 (13.2)</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\">Smoking status</td><td colspan=\"1\" rowspan=\"1\">Never</td><td colspan=\"1\" rowspan=\"1\">18 (37.5)</td><td colspan=\"1\" rowspan=\"1\">86 (56.6)</td><td align=\"char\" colspan=\"1\" rowspan=\"1\">0.032</td></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">Current or former</td><td colspan=\"1\" rowspan=\"1\">30 (62.5)</td><td colspan=\"1\" rowspan=\"1\">66 (43.4)</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\">Mutation type</td><td colspan=\"1\" rowspan=\"1\">19 deletion</td><td colspan=\"1\" rowspan=\"1\">25 (52.1)</td><td colspan=\"1\" rowspan=\"1\">75 (49.3)</td><td align=\"char\" colspan=\"1\" rowspan=\"1\">0.869</td></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">L858R</td><td colspan=\"1\" rowspan=\"1\">19 (39.6)</td><td colspan=\"1\" rowspan=\"1\">68 (44.7)</td><td align=\"char\" colspan=\"1\" rowspan=\"1\">0.645</td></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">Uncommon mutations</td><td colspan=\"1\" rowspan=\"1\">4 (8.3)</td><td colspan=\"1\" rowspan=\"1\">9 (5.9)</td><td align=\"char\" colspan=\"1\" rowspan=\"1\">0.799</td></tr><tr><td colspan=\"1\" rowspan=\"1\">PD-L1 TPS</td><td colspan=\"1\" rowspan=\"1\">≥50%</td><td colspan=\"1\" rowspan=\"1\">48 (100)</td><td colspan=\"1\" rowspan=\"1\">0</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">1%–49%</td><td colspan=\"1\" rowspan=\"1\">0</td><td colspan=\"1\" rowspan=\"1\">63 (41.4)</td><td colspan=\"1\" rowspan=\"1\" /></tr><tr><td colspan=\"1\" rowspan=\"1\" /><td colspan=\"1\" rowspan=\"1\">&lt;1%</td><td colspan=\"1\" rowspan=\"1\">0</td><td colspan=\"1\" rowspan=\"1\">89 (58.6)</td><td colspan=\"1\" rowspan=\"1\" /></tr></tbody></table>"
+}

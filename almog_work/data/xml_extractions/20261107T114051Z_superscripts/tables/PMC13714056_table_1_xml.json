@@ -1,0 +1,393 @@
+{
+  "paper_id": "PMC13714056",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline and procedural characteristics according to thrombolytic agent",
+  "columns": [
+    "Variable",
+    "Urokinase (n = 35)",
+    "tPA (n = 45)",
+    "p-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "60.6 ± 12.3"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "63.9 ± 14.5"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.266"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "24 (68.5%)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "29 (64.4%)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.882"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "20 (57.1%)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "31 (68.9%)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.395"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "11 (31.4%)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "13 (28.9%)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "1"
+    },
+    {
+      "row_label": "Dyslipidemia, n (%)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "3 (8.6%)"
+    },
+    {
+      "row_label": "Dyslipidemia, n (%)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "12 (26.7%)"
+    },
+    {
+      "row_label": "Dyslipidemia, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.077"
+    },
+    {
+      "row_label": "Prior antiplatelet use, n (%)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "4 (11.4%)"
+    },
+    {
+      "row_label": "Prior antiplatelet use, n (%)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "10 (22.2%)"
+    },
+    {
+      "row_label": "Prior antiplatelet use, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.255"
+    },
+    {
+      "row_label": "Prior anticoagulant use, n (%)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "1 (2.9%)"
+    },
+    {
+      "row_label": "Prior anticoagulant use, n (%)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "2 (4.4%)"
+    },
+    {
+      "row_label": "Prior anticoagulant use, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "1"
+    },
+    {
+      "row_label": "Concurrent IVH, n (%)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "16 (45.7%)"
+    },
+    {
+      "row_label": "Concurrent IVH, n (%)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "26 (59.1%)"
+    },
+    {
+      "row_label": "Concurrent IVH, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.339"
+    },
+    {
+      "row_label": "Initial SBP (mmHg)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "168.4 ± 29.6"
+    },
+    {
+      "row_label": "Initial SBP (mmHg)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "188.7 ± 39.9"
+    },
+    {
+      "row_label": "Initial SBP (mmHg)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.011"
+    },
+    {
+      "row_label": "Initial DBP (mmHg)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "95.8 ± 20.5"
+    },
+    {
+      "row_label": "Initial DBP (mmHg)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "104.0 ± 25.4"
+    },
+    {
+      "row_label": "Initial DBP (mmHg)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.116"
+    },
+    {
+      "row_label": "Intraoperative mean BP (mmHg)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "86.8 ± 12.9"
+    },
+    {
+      "row_label": "Intraoperative mean BP (mmHg)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "84.7 ± 12.3"
+    },
+    {
+      "row_label": "Intraoperative mean BP (mmHg)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.457"
+    },
+    {
+      "row_label": "Platelet count (× 10³/μL)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "226.8 ± 64.7"
+    },
+    {
+      "row_label": "Platelet count (× 10³/μL)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "234.5 ± 68.3"
+    },
+    {
+      "row_label": "Platelet count (× 10³/μL)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.607"
+    },
+    {
+      "row_label": "INR, median [IQR]",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "0.97 [0.94–1.03]"
+    },
+    {
+      "row_label": "INR, median [IQR]",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "1.01 [0.96–1.04]"
+    },
+    {
+      "row_label": "INR, median [IQR]",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.063"
+    },
+    {
+      "row_label": "Initial ICH volume (mL)",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "55.1 ± 30.0"
+    },
+    {
+      "row_label": "Initial ICH volume (mL)",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "77.4 ± 67.4"
+    },
+    {
+      "row_label": "Initial ICH volume (mL)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.052"
+    },
+    {
+      "row_label": "Initial GCS score, median [IQR]",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "10.0 [7.0–13.0]"
+    },
+    {
+      "row_label": "Initial GCS score, median [IQR]",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "8.0 [6.0–12.0]"
+    },
+    {
+      "row_label": "Initial GCS score, median [IQR]",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.104"
+    },
+    {
+      "row_label": "Initial mRS score, median [IQR]",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "5.0 [4.0–5.0]"
+    },
+    {
+      "row_label": "Initial mRS score, median [IQR]",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "5.0 [5.0–5.0]"
+    },
+    {
+      "row_label": "Initial mRS score, median [IQR]",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.028"
+    },
+    {
+      "row_label": "Initial weakness grade, median [IQR]",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "2.0 [1.0–2.0]"
+    },
+    {
+      "row_label": "Initial weakness grade, median [IQR]",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "1.0 [1.0–2.0]"
+    },
+    {
+      "row_label": "Initial weakness grade, median [IQR]",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.006"
+    },
+    {
+      "row_label": "Symptom onset to surgery (hours), median [IQR]",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "4.2 [3.1–6.5]"
+    },
+    {
+      "row_label": "Symptom onset to surgery (hours), median [IQR]",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "4.5 [3.3–7.2]"
+    },
+    {
+      "row_label": "Symptom onset to surgery (hours), median [IQR]",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.542"
+    },
+    {
+      "row_label": "Treatment duration (days), median [IQR]",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "3.0 [1.5–5.5]"
+    },
+    {
+      "row_label": "Treatment duration (days), median [IQR]",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "3.0 [2.0–4.0]"
+    },
+    {
+      "row_label": "Treatment duration (days), median [IQR]",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.496"
+    },
+    {
+      "row_label": "Total number of instillations, median [IQR]",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "9.0 [4.0–19.0]"
+    },
+    {
+      "row_label": "Total number of instillations, median [IQR]",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "12.0 [8.0–16.0]"
+    },
+    {
+      "row_label": "Total number of instillations, median [IQR]",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.382"
+    },
+    {
+      "row_label": "Cumulative dose, median [IQR]",
+      "row_group": null,
+      "column_label": "Urokinase (n = 35)",
+      "value": "27,000 [12,000–57,000] IU"
+    },
+    {
+      "row_label": "Cumulative dose, median [IQR]",
+      "row_group": null,
+      "column_label": "tPA (n = 45)",
+      "value": "6.0 [4.0–8.0] mg"
+    },
+    {
+      "row_label": "Cumulative dose, median [IQR]",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "N/A*"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variable</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Urokinase (<italic toggle=\"yes\">n</italic> = 35)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">tPA (<italic toggle=\"yes\">n</italic> = 45)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age, years</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">60.6 ± 12.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">63.9 ± 14.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.266</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Male sex, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24 (68.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">29 (64.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.882</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hypertension, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">20 (57.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31 (68.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.395</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Diabetes mellitus, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (31.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">13 (28.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Dyslipidemia, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (8.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12 (26.7%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.077</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Prior antiplatelet use, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (11.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (22.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.255</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Prior anticoagulant use, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 (2.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2 (4.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Concurrent IVH, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16 (45.7%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26 (59.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.339</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Initial SBP (mmHg)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">168.4 ± 29.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">188.7 ± 39.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.011</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Initial DBP (mmHg)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">95.8 ± 20.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">104.0 ± 25.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.116</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Intraoperative mean BP (mmHg)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">86.8 ± 12.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">84.7 ± 12.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.457</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Platelet count (× 10<sup>³</sup>/μL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">226.8 ± 64.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">234.5 ± 68.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.607</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">INR, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.97 [0.94–1.03]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.01 [0.96–1.04]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.063</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Initial ICH volume (mL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">55.1 ± 30.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">77.4 ± 67.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.052</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Initial GCS score, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10.0 [7.0–13.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">8.0 [6.0–12.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.104</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Initial mRS score, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5.0 [4.0–5.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5.0 [5.0–5.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.028</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Initial weakness grade, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.0 [1.0–2.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.0 [1.0–2.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.006</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Symptom onset to surgery (hours), median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.2 [3.1–6.5]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.5 [3.3–7.2]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.542</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Treatment duration (days), median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.0 [1.5–5.5]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.0 [2.0–4.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.496</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Total number of instillations, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9.0 [4.0–19.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12.0 [8.0–16.0]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.382</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Cumulative dose, median [IQR]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27,000 [12,000–57,000] IU</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6.0 [4.0–8.0] mg</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A*</td></tr></tbody></table>"
+}

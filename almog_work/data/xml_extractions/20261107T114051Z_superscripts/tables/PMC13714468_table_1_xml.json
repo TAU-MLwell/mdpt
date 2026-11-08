@@ -1,0 +1,544 @@
+{
+  "paper_id": "PMC13714468",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics and univariate analysis of QoL in included patients (n = 256).",
+  "columns": [
+    "Characteristic",
+    "Value (n = 256)",
+    "QoL.BD score",
+    "Statistic",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Value (n = 256)",
+      "value": "38.4 ± 13.7"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "QoL.BD score",
+      "value": "—"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "r = –0.057"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.368"
+    },
+    {
+      "row_label": "Sex, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = –0.212"
+    },
+    {
+      "row_label": "Sex, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.832"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "110 (43.0)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "41.99 ± 8.59"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "146 (57.0)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.22 ± 8.57"
+    },
+    {
+      "row_label": "Ethnicity, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = 1.091"
+    },
+    {
+      "row_label": "Ethnicity, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.289"
+    },
+    {
+      "row_label": "Han",
+      "row_group": "Ethnicity, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "238 (93.0)"
+    },
+    {
+      "row_label": "Han",
+      "row_group": "Ethnicity, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.28 ± 8.55"
+    },
+    {
+      "row_label": "Other",
+      "row_group": "Ethnicity, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "18 (7.0)"
+    },
+    {
+      "row_label": "Other",
+      "row_group": "Ethnicity, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "39.97 ± 8.67"
+    },
+    {
+      "row_label": "Educational level, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "F = 0.654"
+    },
+    {
+      "row_label": "Educational level, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.521"
+    },
+    {
+      "row_label": "Junior high school or below",
+      "row_group": "Educational level, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "47 (18.4)"
+    },
+    {
+      "row_label": "Junior high school or below",
+      "row_group": "Educational level, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "43.19 ± 7.96"
+    },
+    {
+      "row_label": "Senior high school/vocational",
+      "row_group": "Educational level, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "92 (35.9)"
+    },
+    {
+      "row_label": "Senior high school/vocational",
+      "row_group": "Educational level, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "41.45 ± 9.02"
+    },
+    {
+      "row_label": "College or above",
+      "row_group": "Educational level, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "117 (45.7)"
+    },
+    {
+      "row_label": "College or above",
+      "row_group": "Educational level, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.21 ± 8.44"
+    },
+    {
+      "row_label": "Marital status, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = –1.641"
+    },
+    {
+      "row_label": "Marital status, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.102"
+    },
+    {
+      "row_label": "Single/divorced/widowed",
+      "row_group": "Marital status, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "118 (46.1)"
+    },
+    {
+      "row_label": "Single/divorced/widowed",
+      "row_group": "Marital status, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "41.17 ± 8.72"
+    },
+    {
+      "row_label": "Married",
+      "row_group": "Marital status, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "138 (53.9)"
+    },
+    {
+      "row_label": "Married",
+      "row_group": "Marital status, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.93 ± 8.36"
+    },
+    {
+      "row_label": "Employment status, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = 0.407"
+    },
+    {
+      "row_label": "Employment status, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.684"
+    },
+    {
+      "row_label": "Employed/student",
+      "row_group": "Employment status, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "146 (57.0)"
+    },
+    {
+      "row_label": "Employed/student",
+      "row_group": "Employment status, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.31 ± 8.64"
+    },
+    {
+      "row_label": "Unemployed/retired/on sick leave",
+      "row_group": "Employment status, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "110 (43.0)"
+    },
+    {
+      "row_label": "Unemployed/retired/on sick leave",
+      "row_group": "Employment status, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "41.87 ± 8.49"
+    },
+    {
+      "row_label": "Setting at index assessment, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = –0.648"
+    },
+    {
+      "row_label": "Setting at index assessment, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.518"
+    },
+    {
+      "row_label": "Outpatient",
+      "row_group": "Setting at index assessment, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "158 (61.7)"
+    },
+    {
+      "row_label": "Outpatient",
+      "row_group": "Setting at index assessment, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "41.85 ± 8.82"
+    },
+    {
+      "row_label": "Inpatient",
+      "row_group": "Setting at index assessment, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "98 (38.3)"
+    },
+    {
+      "row_label": "Inpatient",
+      "row_group": "Setting at index assessment, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.55 ± 8.14"
+    },
+    {
+      "row_label": "Bipolar subtype, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = –1.462"
+    },
+    {
+      "row_label": "Bipolar subtype, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.145"
+    },
+    {
+      "row_label": "Bipolar I disorder",
+      "row_group": "Bipolar subtype, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "167 (65.2)"
+    },
+    {
+      "row_label": "Bipolar I disorder",
+      "row_group": "Bipolar subtype, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "41.58 ± 9.04"
+    },
+    {
+      "row_label": "Bipolar II disorder",
+      "row_group": "Bipolar subtype, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "89 (34.8)"
+    },
+    {
+      "row_label": "Bipolar II disorder",
+      "row_group": "Bipolar subtype, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "43.13 ± 7.52"
+    },
+    {
+      "row_label": "Illness duration (years)",
+      "row_group": null,
+      "column_label": "Value (n = 256)",
+      "value": "15.6 ± 7.1"
+    },
+    {
+      "row_label": "Illness duration (years)",
+      "row_group": null,
+      "column_label": "QoL.BD score",
+      "value": "—"
+    },
+    {
+      "row_label": "Illness duration (years)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "r = –0.104"
+    },
+    {
+      "row_label": "Illness duration (years)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.097"
+    },
+    {
+      "row_label": "Current mood state, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "F = 34.948"
+    },
+    {
+      "row_label": "Current mood state, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Euthymic",
+      "row_group": "Current mood state, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "132 (51.6)"
+    },
+    {
+      "row_label": "Euthymic",
+      "row_group": "Current mood state, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "45.79 ± 7.52"
+    },
+    {
+      "row_label": "Depressive episode",
+      "row_group": "Current mood state, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "78 (30.5)"
+    },
+    {
+      "row_label": "Depressive episode",
+      "row_group": "Current mood state, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "39.53 ± 7.55"
+    },
+    {
+      "row_label": "Manic/hypomanic episode",
+      "row_group": "Current mood state, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "46 (17.9)"
+    },
+    {
+      "row_label": "Manic/hypomanic episode",
+      "row_group": "Current mood state, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "35.97 ± 7.93"
+    },
+    {
+      "row_label": "History of psychiatric disorders prior to BD diagnosis, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = –0.793"
+    },
+    {
+      "row_label": "History of psychiatric disorders prior to BD diagnosis, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.429"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "History of psychiatric disorders prior to BD diagnosis, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "63 (24.6)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "History of psychiatric disorders prior to BD diagnosis, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "41.44 ± 7.43"
+    },
+    {
+      "row_label": "No",
+      "row_group": "History of psychiatric disorders prior to BD diagnosis, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "193 (75.4)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "History of psychiatric disorders prior to BD diagnosis, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.34 ± 8.90"
+    },
+    {
+      "row_label": "Family history of psychiatric disorders, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = 0.128"
+    },
+    {
+      "row_label": "Family history of psychiatric disorders, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.898"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Family history of psychiatric disorders, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "71 (27.7)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Family history of psychiatric disorders, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.23 ± 8.25"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Family history of psychiatric disorders, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "185 (72.3)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Family history of psychiatric disorders, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.08 ± 8.70"
+    },
+    {
+      "row_label": "Prior psychiatric hospitalization, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "t = 0.378"
+    },
+    {
+      "row_label": "Prior psychiatric hospitalization, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.706"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Prior psychiatric hospitalization, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "112 (43.8)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Prior psychiatric hospitalization, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "42.35 ± 8.70"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Prior psychiatric hospitalization, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "144 (56.2)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Prior psychiatric hospitalization, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "41.94 ± 8.48"
+    },
+    {
+      "row_label": "Current pharmacological treatment, n (%)",
+      "row_group": null,
+      "column_label": "Statistic",
+      "value": "F = 47.253"
+    },
+    {
+      "row_label": "Current pharmacological treatment, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Mood stabilizer monotherapy",
+      "row_group": "Current pharmacological treatment, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "76 (29.7)"
+    },
+    {
+      "row_label": "Mood stabilizer monotherapy",
+      "row_group": "Current pharmacological treatment, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "49.49 ± 6.03"
+    },
+    {
+      "row_label": "Mood stabilizer + antipsychotic",
+      "row_group": "Current pharmacological treatment, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "104 (40.6)"
+    },
+    {
+      "row_label": "Mood stabilizer + antipsychotic",
+      "row_group": "Current pharmacological treatment, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "40.51 ± 7.09"
+    },
+    {
+      "row_label": "Mood stabilizer + antidepressant",
+      "row_group": "Current pharmacological treatment, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "48 (18.8)"
+    },
+    {
+      "row_label": "Mood stabilizer + antidepressant",
+      "row_group": "Current pharmacological treatment, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "35.43 ± 7.97"
+    },
+    {
+      "row_label": "Others/combinations",
+      "row_group": "Current pharmacological treatment, n (%)",
+      "column_label": "Value (n = 256)",
+      "value": "28 (10.9)"
+    },
+    {
+      "row_label": "Others/combinations",
+      "row_group": "Current pharmacological treatment, n (%)",
+      "column_label": "QoL.BD score",
+      "value": "39.59 ± 6.28"
+    }
+  ],
+  "raw_table_text": "<table xmlns:ns0=\"http://www.w3.org/1998/Math/MathML\" frame=\"hsides\" rules=\"groups\"><tbody><tr style=\"border-top:1px solid #000;border-bottom:1px solid #000;\"><td colspan=\"2\" rowspan=\"1\">Characteristic</td><td rowspan=\"1\" colspan=\"1\">Value (n = 256)</td><td rowspan=\"1\" colspan=\"1\">QoL.BD score</td><td rowspan=\"1\" colspan=\"1\">Statistic</td><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">p</italic> value</td></tr><tr><td colspan=\"2\" rowspan=\"1\">Age (years)</td><td rowspan=\"1\" colspan=\"1\">38.4 <inline-formula><ns0:math id=\"w14\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 13.7</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">r = –0.057</td><td rowspan=\"1\" colspan=\"1\">0.368</td></tr><tr><td colspan=\"2\" rowspan=\"1\">Sex, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = –0.212</td><td rowspan=\"1\" colspan=\"1\">0.832</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Male</td><td rowspan=\"1\" colspan=\"1\">110 (43.0)</td><td rowspan=\"1\" colspan=\"1\">41.99 <inline-formula><ns0:math id=\"w15\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.59</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Female</td><td rowspan=\"1\" colspan=\"1\">146 (57.0)</td><td rowspan=\"1\" colspan=\"1\">42.22 <inline-formula><ns0:math id=\"w16\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.57</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Ethnicity, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = 1.091</td><td rowspan=\"1\" colspan=\"1\">0.289</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Han</td><td rowspan=\"1\" colspan=\"1\">238 (93.0)</td><td rowspan=\"1\" colspan=\"1\">42.28 <inline-formula><ns0:math id=\"w17\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.55</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Other</td><td rowspan=\"1\" colspan=\"1\">18 (7.0)</td><td rowspan=\"1\" colspan=\"1\">39.97 <inline-formula><ns0:math id=\"w18\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.67</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Educational level, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">F = 0.654</td><td rowspan=\"1\" colspan=\"1\">0.521</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Junior high school or below</td><td rowspan=\"1\" colspan=\"1\">47 (18.4)</td><td rowspan=\"1\" colspan=\"1\">43.19 <inline-formula><ns0:math id=\"w19\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.96</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Senior high school/vocational</td><td rowspan=\"1\" colspan=\"1\">92 (35.9)</td><td rowspan=\"1\" colspan=\"1\">41.45 <inline-formula><ns0:math id=\"w20\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 9.02</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">College or above</td><td rowspan=\"1\" colspan=\"1\">117 (45.7)</td><td rowspan=\"1\" colspan=\"1\">42.21 <inline-formula><ns0:math id=\"w21\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.44</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Marital status, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = –1.641</td><td rowspan=\"1\" colspan=\"1\">0.102</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Single/divorced/widowed</td><td rowspan=\"1\" colspan=\"1\">118 (46.1)</td><td rowspan=\"1\" colspan=\"1\">41.17 <inline-formula><ns0:math id=\"w22\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.72</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Married</td><td rowspan=\"1\" colspan=\"1\">138 (53.9)</td><td rowspan=\"1\" colspan=\"1\">42.93 <inline-formula><ns0:math id=\"w23\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.36</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Employment status, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = 0.407</td><td rowspan=\"1\" colspan=\"1\">0.684</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Employed/student</td><td rowspan=\"1\" colspan=\"1\">146 (57.0)</td><td rowspan=\"1\" colspan=\"1\">42.31 <inline-formula><ns0:math id=\"w24\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.64</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Unemployed/retired/on sick leave</td><td rowspan=\"1\" colspan=\"1\">110 (43.0)</td><td rowspan=\"1\" colspan=\"1\">41.87 <inline-formula><ns0:math id=\"w25\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.49</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Setting at index assessment, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = –0.648</td><td rowspan=\"1\" colspan=\"1\">0.518</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Outpatient</td><td rowspan=\"1\" colspan=\"1\">158 (61.7)</td><td rowspan=\"1\" colspan=\"1\">41.85 <inline-formula><ns0:math id=\"w26\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.82</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Inpatient</td><td rowspan=\"1\" colspan=\"1\">98 (38.3)</td><td rowspan=\"1\" colspan=\"1\">42.55 <inline-formula><ns0:math id=\"w27\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.14</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Bipolar subtype, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = –1.462</td><td rowspan=\"1\" colspan=\"1\">0.145</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Bipolar I disorder</td><td rowspan=\"1\" colspan=\"1\">167 (65.2)</td><td rowspan=\"1\" colspan=\"1\">41.58 <inline-formula><ns0:math id=\"w28\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 9.04</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Bipolar II disorder</td><td rowspan=\"1\" colspan=\"1\">89 (34.8)</td><td rowspan=\"1\" colspan=\"1\">43.13 <inline-formula><ns0:math id=\"w29\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.52</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Illness duration (years)</td><td rowspan=\"1\" colspan=\"1\">15.6 <inline-formula><ns0:math id=\"w30\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.1</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">r = –0.104</td><td rowspan=\"1\" colspan=\"1\">0.097</td></tr><tr><td colspan=\"2\" rowspan=\"1\">Current mood state, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">F = 34.948</td><td rowspan=\"1\" colspan=\"1\"><inline-formula><ns0:math id=\"w31\" alttext=\"&lt;\" display=\"inline\" overflow=\"scroll\"><ns0:mo>&lt;</ns0:mo></ns0:math></inline-formula>0.001</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Euthymic</td><td rowspan=\"1\" colspan=\"1\">132 (51.6)</td><td rowspan=\"1\" colspan=\"1\">45.79 <inline-formula><ns0:math id=\"w32\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.52</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Depressive episode</td><td rowspan=\"1\" colspan=\"1\">78 (30.5)</td><td rowspan=\"1\" colspan=\"1\">39.53 <inline-formula><ns0:math id=\"w33\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.55</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Manic/hypomanic episode</td><td rowspan=\"1\" colspan=\"1\">46 (17.9)</td><td rowspan=\"1\" colspan=\"1\">35.97 <inline-formula><ns0:math id=\"w34\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.93</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">History of psychiatric disorders prior to BD diagnosis, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = –0.793</td><td rowspan=\"1\" colspan=\"1\">0.429</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Yes</td><td rowspan=\"1\" colspan=\"1\">63 (24.6)</td><td rowspan=\"1\" colspan=\"1\">41.44 <inline-formula><ns0:math id=\"w35\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.43</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">No</td><td rowspan=\"1\" colspan=\"1\">193 (75.4)</td><td rowspan=\"1\" colspan=\"1\">42.34 <inline-formula><ns0:math id=\"w36\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.90</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Family history of psychiatric disorders, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = 0.128</td><td rowspan=\"1\" colspan=\"1\">0.898</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Yes</td><td rowspan=\"1\" colspan=\"1\">71 (27.7)</td><td rowspan=\"1\" colspan=\"1\">42.23 <inline-formula><ns0:math id=\"w37\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.25</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">No</td><td rowspan=\"1\" colspan=\"1\">185 (72.3)</td><td rowspan=\"1\" colspan=\"1\">42.08 <inline-formula><ns0:math id=\"w38\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.70</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Prior psychiatric hospitalization, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\"><italic toggle=\"yes\">t</italic> = 0.378</td><td rowspan=\"1\" colspan=\"1\">0.706</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Yes</td><td rowspan=\"1\" colspan=\"1\">112 (43.8)</td><td rowspan=\"1\" colspan=\"1\">42.35 <inline-formula><ns0:math id=\"w39\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.70</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">No</td><td rowspan=\"1\" colspan=\"1\">144 (56.2)</td><td rowspan=\"1\" colspan=\"1\">41.94 <inline-formula><ns0:math id=\"w40\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 8.48</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td colspan=\"2\" rowspan=\"1\">Current pharmacological treatment, n (%)</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">F = 47.253</td><td rowspan=\"1\" colspan=\"1\"><inline-formula><ns0:math id=\"w41\" alttext=\"&lt;\" display=\"inline\" overflow=\"scroll\"><ns0:mo>&lt;</ns0:mo></ns0:math></inline-formula>0.001</td></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Mood stabilizer monotherapy</td><td rowspan=\"1\" colspan=\"1\">76 (29.7)</td><td rowspan=\"1\" colspan=\"1\">49.49 <inline-formula><ns0:math id=\"w42\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 6.03</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Mood stabilizer + antipsychotic</td><td rowspan=\"1\" colspan=\"1\">104 (40.6)</td><td rowspan=\"1\" colspan=\"1\">40.51 <inline-formula><ns0:math id=\"w43\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.09</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Mood stabilizer + antidepressant</td><td rowspan=\"1\" colspan=\"1\">48 (18.8)</td><td rowspan=\"1\" colspan=\"1\">35.43 <inline-formula><ns0:math id=\"w44\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 7.97</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr style=\"border-bottom:1px solid #000;\"><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\">Others/combinations</td><td rowspan=\"1\" colspan=\"1\">28 (10.9)</td><td rowspan=\"1\" colspan=\"1\">39.59 <inline-formula><ns0:math id=\"w45\" alttext=\"\\pm\" display=\"inline\" overflow=\"scroll\"><ns0:mo>±</ns0:mo></ns0:math></inline-formula> 6.28</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr></tbody></table>"
+}

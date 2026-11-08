@@ -1,0 +1,249 @@
+{
+  "paper_id": "PMC13721266",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline demographic and clinical characteristics stratified by treatment outcome",
+  "columns": [
+    "Characteristic",
+    "Treatment Success (n = 93)",
+    "Treatment Failure (n = 6)",
+    "p-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years (mean ± SD)",
+      "row_group": null,
+      "column_label": "Treatment Success (n = 93)",
+      "value": "66.2 ± 9.1"
+    },
+    {
+      "row_label": "Age, years (mean ± SD)",
+      "row_group": null,
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "67.8 ± 7.2"
+    },
+    {
+      "row_label": "Age, years (mean ± SD)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.68"
+    },
+    {
+      "row_label": "Female sex, n (%)",
+      "row_group": null,
+      "column_label": "Treatment Success (n = 93)",
+      "value": "64 (68.8)"
+    },
+    {
+      "row_label": "Female sex, n (%)",
+      "row_group": null,
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "4 (66.7)"
+    },
+    {
+      "row_label": "Female sex, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.91"
+    },
+    {
+      "row_label": "Right-sided involvement, n (%)",
+      "row_group": null,
+      "column_label": "Treatment Success (n = 93)",
+      "value": "66 (71.0)"
+    },
+    {
+      "row_label": "Right-sided involvement, n (%)",
+      "row_group": null,
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "4 (66.7)"
+    },
+    {
+      "row_label": "Right-sided involvement, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.81"
+    },
+    {
+      "row_label": "Symptom duration, years (median, IQR)",
+      "row_group": null,
+      "column_label": "Treatment Success (n = 93)",
+      "value": "3.0 (2–7)"
+    },
+    {
+      "row_label": "Symptom duration, years (median, IQR)",
+      "row_group": null,
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "5.5 (3–12)"
+    },
+    {
+      "row_label": "Symptom duration, years (median, IQR)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.12"
+    },
+    {
+      "row_label": "Branch involvement, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.08"
+    },
+    {
+      "row_label": "- Single branch",
+      "row_group": "Branch involvement, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "44 (47.3)"
+    },
+    {
+      "row_label": "- Single branch",
+      "row_group": "Branch involvement, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "1 (16.7)"
+    },
+    {
+      "row_label": "- Multiple branches",
+      "row_group": "Branch involvement, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "49 (52.7)"
+    },
+    {
+      "row_label": "- Multiple branches",
+      "row_group": "Branch involvement, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "5 (83.3)"
+    },
+    {
+      "row_label": "Prior carbamazepine use, n (%)",
+      "row_group": "Branch involvement, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "75 (80.6)"
+    },
+    {
+      "row_label": "Prior carbamazepine use, n (%)",
+      "row_group": "Branch involvement, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "6 (100.0)"
+    },
+    {
+      "row_label": "Prior carbamazepine use, n (%)",
+      "row_group": "Branch involvement, n (%)",
+      "column_label": "p-value",
+      "value": "0.26"
+    },
+    {
+      "row_label": "Compression severity grade, n (%)",
+      "row_group": "Branch involvement, n (%)",
+      "column_label": "p-value",
+      "value": "0.003"
+    },
+    {
+      "row_label": "- Grade 0 (no compression)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "32 (34.4)"
+    },
+    {
+      "row_label": "- Grade 0 (no compression)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "5 (83.3)"
+    },
+    {
+      "row_label": "- Grade 1 (mild)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "40 (43.0)"
+    },
+    {
+      "row_label": "- Grade 1 (mild)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "1 (16.7)"
+    },
+    {
+      "row_label": "- Grade 2 (severe)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "21 (22.6)"
+    },
+    {
+      "row_label": "- Grade 2 (severe)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "0 (0)"
+    },
+    {
+      "row_label": "Arterial compression type, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "90 (96.8)"
+    },
+    {
+      "row_label": "Arterial compression type, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "3 (50.0)"
+    },
+    {
+      "row_label": "Arterial compression type, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Proximal compression location, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "32 (34.4)"
+    },
+    {
+      "row_label": "Proximal compression location, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "1 (16.7)"
+    },
+    {
+      "row_label": "Proximal compression location, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "p-value",
+      "value": "0.38"
+    },
+    {
+      "row_label": "Neurovascular angle, degrees (median, IQR)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "30 (20–60)"
+    },
+    {
+      "row_label": "Neurovascular angle, degrees (median, IQR)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "75 (50–120)"
+    },
+    {
+      "row_label": "Neurovascular angle, degrees (median, IQR)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "p-value",
+      "value": "0.007"
+    },
+    {
+      "row_label": "Nerve atrophy present, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Success (n = 93)",
+      "value": "17 (18.3)"
+    },
+    {
+      "row_label": "Nerve atrophy present, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "Treatment Failure (n = 6)",
+      "value": "1 (16.7)"
+    },
+    {
+      "row_label": "Nerve atrophy present, n (%)",
+      "row_group": "Compression severity grade, n (%)",
+      "column_label": "p-value",
+      "value": "0.92"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Characteristic</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Treatment Success (<italic toggle=\"yes\">n</italic> = 93)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Treatment Failure (<italic toggle=\"yes\">n</italic> = 6)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age, years (mean ± SD)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">66.2 ± 9.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">67.8 ± 7.2</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.68</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Female sex, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64 (68.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (66.7)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.91</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Right-sided involvement, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">66 (71.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (66.7)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.81</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Symptom duration, years (median, IQR)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.0 (2–7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5.5 (3–12)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.12</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Branch involvement, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.08</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">- Single branch</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">44 (47.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 (16.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">- Multiple branches</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">49 (52.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (83.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Prior carbamazepine use, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">75 (80.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6 (100.0)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.26</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Compression severity grade, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.003</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">- Grade 0 (no compression)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">32 (34.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (83.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">- Grade 1 (mild)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">40 (43.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 (16.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">- Grade 2 (severe)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21 (22.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Arterial compression type, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">90 (96.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (50.0)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Proximal compression location, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">32 (34.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 (16.7)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.38</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Neurovascular angle, degrees (median, IQR)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">30 (20–60)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">75 (50–120)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.007</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Nerve atrophy present, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">17 (18.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 (16.7)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.92</td></tr></tbody></table>"
+}

@@ -1,0 +1,586 @@
+{
+  "paper_id": "PMC13713727",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of the study population.",
+  "columns": [
+    "Characteristic",
+    "Behçet (n=218)",
+    "Controls (n=1090)",
+    "OR/Mean difference",
+    "P value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age",
+      "row_group": null,
+      "column_label": "Behçet (n=218)",
+      "value": "34.16 ± 13.04"
+    },
+    {
+      "row_label": "Age",
+      "row_group": null,
+      "column_label": "Controls (n=1090)",
+      "value": "34.15 ± 13.04"
+    },
+    {
+      "row_label": "Age",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.99"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "102 (46.8%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "510 (46.8%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "P value",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "116 (53.2%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "580 (53.2%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "P value",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Socioeconomic status (1-20)",
+      "row_group": null,
+      "column_label": "Behçet (n=218)",
+      "value": "7.734 ± 3.476"
+    },
+    {
+      "row_label": "Socioeconomic status (1-20)",
+      "row_group": null,
+      "column_label": "Controls (n=1090)",
+      "value": "7.698 ± 3.436"
+    },
+    {
+      "row_label": "Socioeconomic status (1-20)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.89"
+    },
+    {
+      "row_label": "Center",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "59 (27.1%)"
+    },
+    {
+      "row_label": "Center",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "257 (23.6%)"
+    },
+    {
+      "row_label": "Center",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "1.20"
+    },
+    {
+      "row_label": "Center",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "P value",
+      "value": "0.30"
+    },
+    {
+      "row_label": "Jerusalem",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "30 (13.8%)"
+    },
+    {
+      "row_label": "Jerusalem",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "169 (15.5%)"
+    },
+    {
+      "row_label": "Jerusalem",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "0.87"
+    },
+    {
+      "row_label": "Jerusalem",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "P value",
+      "value": "0.61"
+    },
+    {
+      "row_label": "North",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "87 (39.9%)"
+    },
+    {
+      "row_label": "North",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "407 (37.3%)"
+    },
+    {
+      "row_label": "North",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "1.11"
+    },
+    {
+      "row_label": "North",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "P value",
+      "value": "0.49"
+    },
+    {
+      "row_label": "South",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "42 (19.3%)"
+    },
+    {
+      "row_label": "South",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "257 (23.6%)"
+    },
+    {
+      "row_label": "South",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "0.77"
+    },
+    {
+      "row_label": "South",
+      "row_group": "Geographic district, n (%)",
+      "column_label": "P value",
+      "value": "0.19"
+    },
+    {
+      "row_label": "Calendar year of the index date, mean ± SD",
+      "row_group": null,
+      "column_label": "Behçet (n=218)",
+      "value": "2014 ± 6"
+    },
+    {
+      "row_label": "Calendar year of the index date, mean ± SD",
+      "row_group": null,
+      "column_label": "Controls (n=1090)",
+      "value": "2014 ± 6"
+    },
+    {
+      "row_label": "Calendar year of the index date, mean ± SD",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Arab",
+      "row_group": "Ethnicity",
+      "column_label": "Behçet (n=218)",
+      "value": "95 (43.6%)"
+    },
+    {
+      "row_label": "Arab",
+      "row_group": "Ethnicity",
+      "column_label": "Controls (n=1090)",
+      "value": "475 (43.6%)"
+    },
+    {
+      "row_label": "Arab",
+      "row_group": "Ethnicity",
+      "column_label": "OR/Mean difference",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Arab",
+      "row_group": "Ethnicity",
+      "column_label": "P value",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Jewish",
+      "row_group": "Ethnicity",
+      "column_label": "Behçet (n=218)",
+      "value": "97 (44.5%)"
+    },
+    {
+      "row_label": "Jewish",
+      "row_group": "Ethnicity",
+      "column_label": "Controls (n=1090)",
+      "value": "481 (44.1%)"
+    },
+    {
+      "row_label": "Jewish",
+      "row_group": "Ethnicity",
+      "column_label": "OR/Mean difference",
+      "value": "1.01"
+    },
+    {
+      "row_label": "Jewish",
+      "row_group": "Ethnicity",
+      "column_label": "P value",
+      "value": "0.94"
+    },
+    {
+      "row_label": "Orthodox jewish",
+      "row_group": "Ethnicity",
+      "column_label": "Behçet (n=218)",
+      "value": "26 (11.9%)"
+    },
+    {
+      "row_label": "Orthodox jewish",
+      "row_group": "Ethnicity",
+      "column_label": "Controls (n=1090)",
+      "value": "134 (12.3%)"
+    },
+    {
+      "row_label": "Orthodox jewish",
+      "row_group": "Ethnicity",
+      "column_label": "OR/Mean difference",
+      "value": "0.97"
+    },
+    {
+      "row_label": "Orthodox jewish",
+      "row_group": "Ethnicity",
+      "column_label": "P value",
+      "value": "1.00"
+    },
+    {
+      "row_label": "Weight (kg), mean ± SD",
+      "row_group": null,
+      "column_label": "Behçet (n=218)",
+      "value": "68.20 ± 17.05"
+    },
+    {
+      "row_label": "Weight (kg), mean ± SD",
+      "row_group": null,
+      "column_label": "Controls (n=1090)",
+      "value": "71.99 ± 19.72"
+    },
+    {
+      "row_label": "Weight (kg), mean ± SD",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "<0.05"
+    },
+    {
+      "row_label": "BMI (kg/m2), mean ± SD",
+      "row_group": null,
+      "column_label": "Behçet (n=218)",
+      "value": "24.53 ± 5.12"
+    },
+    {
+      "row_label": "BMI (kg/m2), mean ± SD",
+      "row_group": null,
+      "column_label": "Controls (n=1090)",
+      "value": "26.09 ± 5.81"
+    },
+    {
+      "row_label": "BMI (kg/m2), mean ± SD",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "<18.5 Underweight",
+      "row_group": "BMI, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "24 (11.0%)"
+    },
+    {
+      "row_label": "<18.5 Underweight",
+      "row_group": "BMI, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "71 (6.77%)"
+    },
+    {
+      "row_label": "<18.5 Underweight",
+      "row_group": "BMI, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "1.70"
+    },
+    {
+      "row_label": "<18.5 Underweight",
+      "row_group": "BMI, n (%)",
+      "column_label": "P value",
+      "value": "< 0.05"
+    },
+    {
+      "row_label": "18.5-24.9 Normal",
+      "row_group": "BMI, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "105 (48.2%)"
+    },
+    {
+      "row_label": "18.5-24.9 Normal",
+      "row_group": "BMI, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "406 (38.7%)"
+    },
+    {
+      "row_label": "18.5-24.9 Normal",
+      "row_group": "BMI, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "1.47"
+    },
+    {
+      "row_label": "18.5-24.9 Normal",
+      "row_group": "BMI, n (%)",
+      "column_label": "P value",
+      "value": "< 0.05"
+    },
+    {
+      "row_label": "25-29.9 Overweight",
+      "row_group": "BMI, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "63 (28.9%)"
+    },
+    {
+      "row_label": "25-29.9 Overweight",
+      "row_group": "BMI, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "334 (31.9%)"
+    },
+    {
+      "row_label": "25-29.9 Overweight",
+      "row_group": "BMI, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "0.87"
+    },
+    {
+      "row_label": "25-29.9 Overweight",
+      "row_group": "BMI, n (%)",
+      "column_label": "P value",
+      "value": "0.42"
+    },
+    {
+      "row_label": ">=30 Obese",
+      "row_group": "BMI, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "26 (11.9%)"
+    },
+    {
+      "row_label": ">=30 Obese",
+      "row_group": "BMI, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "237 (22.6%)"
+    },
+    {
+      "row_label": ">=30 Obese",
+      "row_group": "BMI, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "0.46"
+    },
+    {
+      "row_label": ">=30 Obese",
+      "row_group": "BMI, n (%)",
+      "column_label": "P value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "BMI, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "0 (0.00%)"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "BMI, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "42 (3.85%)"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "BMI, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "BMI, n (%)",
+      "column_label": "P value",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "161 (74.5%)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "745 (75.1%)"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "0.971"
+    },
+    {
+      "row_label": "Non-smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "P value",
+      "value": "0.86"
+    },
+    {
+      "row_label": "Past smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "1 (0.46%)"
+    },
+    {
+      "row_label": "Past smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "15 (1.51%)"
+    },
+    {
+      "row_label": "Past smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "0.303"
+    },
+    {
+      "row_label": "Past smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "P value",
+      "value": "0.33"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "54 (25.0%)"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "232 (23.4%)"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "1.092"
+    },
+    {
+      "row_label": "Smoker",
+      "row_group": "Smoking, n (%)",
+      "column_label": "P value",
+      "value": "0.60"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Behçet (n=218)",
+      "value": "2 (0.92%)"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Smoking, n (%)",
+      "column_label": "Controls (n=1090)",
+      "value": "98 (8.99%)"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Smoking, n (%)",
+      "column_label": "OR/Mean difference",
+      "value": "0.094"
+    },
+    {
+      "row_label": "Missing",
+      "row_group": "Smoking, n (%)",
+      "column_label": "P value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "Behçet (n=218)",
+      "value": "16 (7.34%)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "Controls (n=1090)",
+      "value": "78 (7.16%)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "OR/Mean difference",
+      "value": "1.028"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.89"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "Behçet (n=218)",
+      "value": "4 (1.83%)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "Controls (n=1090)",
+      "value": "44 (4.04%)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "OR/Mean difference",
+      "value": "0.444"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.164"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Characteristic</th><th valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">Behçet<break /> (n=218)</th><th valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">Controls<break /> (n=1090)</th><th valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">OR/Mean difference</th><th valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">P value</th></tr></thead><tbody><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Age</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">34.16 ± 13.04</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">34.15 ± 13.04</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.99</td></tr><tr><th valign=\"middle\" colspan=\"5\" align=\"left\" rowspan=\"1\">Gender, n (%)</th></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Male</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">102 (46.8%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">510 (46.8%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.00</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.00</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Female</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">116 (53.2%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">580 (53.2%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.00</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.00</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Socioeconomic status (1-20)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">7.734 ± 3.476</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">7.698 ± 3.436</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.89</td></tr><tr><th valign=\"middle\" colspan=\"5\" align=\"left\" rowspan=\"1\">Geographic district, n (%)</th></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Center</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">59 (27.1%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">257 (23.6%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.20</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.30</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Jerusalem</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">30 (13.8%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">169 (15.5%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.87</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.61</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> North</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">87 (39.9%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">407 (37.3%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.11</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.49</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> South</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">42 (19.3%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">257 (23.6%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.77</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.19</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Calendar year of the index date, mean ± SD</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">2014 ± 6</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">2014 ± 6</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.00</td></tr><tr><th valign=\"middle\" colspan=\"5\" align=\"left\" rowspan=\"1\">Ethnicity</th></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Arab</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">95 (43.6%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">475 (43.6%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.00</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.00</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Jewish</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">97 (44.5%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">481 (44.1%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.01</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.94</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Orthodox jewish</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">26 (11.9%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">134 (12.3%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.97</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.00</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Weight (kg), mean ± SD</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">68.20 ± 17.05</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">71.99 ± 19.72</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt;0.05</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">BMI (kg/m2), mean ± SD</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">24.53 ± 5.12</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">26.09 ± 5.81</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\" /><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><th valign=\"middle\" colspan=\"5\" align=\"left\" rowspan=\"1\">BMI, n (%)</th></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> &lt;18.5 Underweight</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">24 (11.0%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">71 (6.77%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.70</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt; 0.05</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> 18.5-24.9 Normal</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">105 (48.2%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">406 (38.7%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.47</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt; 0.05</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> 25-29.9 Overweight</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">63 (28.9%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">334 (31.9%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.87</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.42</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> &gt;=30 Obese</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">26 (11.9%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">237 (22.6%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.46</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Missing</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0 (0.00%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">42 (3.85%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">N/A</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">N/A</td></tr><tr><th valign=\"middle\" colspan=\"5\" align=\"left\" rowspan=\"1\">Smoking, n (%)</th></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Non-smoker</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">161 (74.5%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">745 (75.1%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.971</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.86</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Past smoker</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1 (0.46%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">15 (1.51%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.303</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.33</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Smoker</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">54 (25.0%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">232 (23.4%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.092</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.60</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\"> Missing</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">2 (0.92%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">98 (8.99%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.094</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Hypertension, n (%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">16 (7.34%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">78 (7.16%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">1.028</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.89</td></tr><tr><td valign=\"middle\" align=\"left\" rowspan=\"1\" colspan=\"1\">Diabetes mellitus, n (%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">4 (1.83%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">44 (4.04%)</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.444</td><td valign=\"middle\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.164</td></tr></tbody></table>"
+}

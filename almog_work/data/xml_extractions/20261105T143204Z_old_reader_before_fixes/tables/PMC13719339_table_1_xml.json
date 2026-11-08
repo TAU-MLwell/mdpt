@@ -1,0 +1,267 @@
+{
+  "paper_id": "PMC13719339",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of remission versus non-remission groups.",
+  "columns": [
+    "Variable",
+    "Non-remission (n = 100)",
+    "Remission (n = 53)",
+    "P"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "37.6 ± 13.0"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "36.0 ± 14.1"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.473"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "79 (79.0%)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "44 (83.0%)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.670"
+    },
+    {
+      "row_label": "Smoking history, n (%)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "33 (33.0%)"
+    },
+    {
+      "row_label": "Smoking history, n (%)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "11 (20.8%)"
+    },
+    {
+      "row_label": "Smoking history, n (%)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.135"
+    },
+    {
+      "row_label": "Thyroid nodule, n (%)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "35 (35.0%)"
+    },
+    {
+      "row_label": "Thyroid nodule, n (%)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "22 (41.5%)"
+    },
+    {
+      "row_label": "Thyroid nodule, n (%)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.484"
+    },
+    {
+      "row_label": "GD duration (months)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "24.0 [6.0–61.5]"
+    },
+    {
+      "row_label": "GD duration (months)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "6.0 [2.0–24.0]"
+    },
+    {
+      "row_label": "GD duration (months)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "TAO duration (months)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "10.0 [5.0–24.5]"
+    },
+    {
+      "row_label": "TAO duration (months)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "5.0 [3.0–8.0]"
+    },
+    {
+      "row_label": "TAO duration (months)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Sleep duration (h)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "6.0 [5.0–7.0]"
+    },
+    {
+      "row_label": "Sleep duration (h)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "8.0 [7.0–8.0]"
+    },
+    {
+      "row_label": "Sleep duration (h)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "CAS score",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "4.0 [3.0–4.0]"
+    },
+    {
+      "row_label": "CAS score",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "2.0 [0.0–2.0]"
+    },
+    {
+      "row_label": "CAS score",
+      "row_group": null,
+      "column_label": "P",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Proptosis (mm)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "15.1 ± 2.4"
+    },
+    {
+      "row_label": "Proptosis (mm)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "15.6 ± 2.7"
+    },
+    {
+      "row_label": "Proptosis (mm)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.174"
+    },
+    {
+      "row_label": "Palpebral fissure (mm)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "10.5 ± 1.7"
+    },
+    {
+      "row_label": "Palpebral fissure (mm)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "11.1 ± 1.9"
+    },
+    {
+      "row_label": "Palpebral fissure (mm)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.097"
+    },
+    {
+      "row_label": "FT3 (pmol/L)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "28.2 ± 12.6"
+    },
+    {
+      "row_label": "FT3 (pmol/L)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "25.1 ± 11.2"
+    },
+    {
+      "row_label": "FT3 (pmol/L)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.139"
+    },
+    {
+      "row_label": "FT4 (pmol/L)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "57.9 ± 18.1"
+    },
+    {
+      "row_label": "FT4 (pmol/L)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "56.8 ± 17.4"
+    },
+    {
+      "row_label": "FT4 (pmol/L)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.770"
+    },
+    {
+      "row_label": "TPOAB (IU/ml)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "396.9 ± 402.5"
+    },
+    {
+      "row_label": "TPOAB (IU/ml)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "409.5 ± 384.7"
+    },
+    {
+      "row_label": "TPOAB (IU/ml)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.614"
+    },
+    {
+      "row_label": "TRAB (IU/L)",
+      "row_group": null,
+      "column_label": "Non-remission (n = 100)",
+      "value": "23.9 ± 12.6"
+    },
+    {
+      "row_label": "TRAB (IU/L)",
+      "row_group": null,
+      "column_label": "Remission (n = 53)",
+      "value": "20.5 ± 10.7"
+    },
+    {
+      "row_label": "TRAB (IU/L)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.059"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Variable</th><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Non-remission (<italic toggle=\"yes\">n</italic> = 100)</th><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Remission (<italic toggle=\"yes\">n</italic> = 53)</th><th valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">\n<italic toggle=\"yes\">P</italic>\n</th></tr></thead><tbody><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Age (years)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">37.6 ± 13.0</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">36.0 ± 14.1</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.473</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Female, <italic toggle=\"yes\">n</italic> (%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">79 (79.0%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">44 (83.0%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.670</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Smoking history, <italic toggle=\"yes\">n</italic> (%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">33 (33.0%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">11 (20.8%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.135</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Thyroid nodule, <italic toggle=\"yes\">n</italic> (%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">35 (35.0%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">22 (41.5%)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.484</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">GD duration (months)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">24.0 [6.0–61.5]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">6.0 [2.0–24.0]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">TAO duration (months)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">10.0 [5.0–24.5]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">5.0 [3.0–8.0]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Sleep duration (h)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">6.0 [5.0–7.0]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">8.0 [7.0–8.0]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">CAS score</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">4.0 [3.0–4.0]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">2.0 [0.0–2.0]</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Proptosis (mm)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">15.1 ± 2.4</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">15.6 ± 2.7</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.174</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">Palpebral fissure (mm)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">10.5 ± 1.7</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">11.1 ± 1.9</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.097</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">FT3 (pmol/L)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">28.2 ± 12.6</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">25.1 ± 11.2</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.139</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">FT4 (pmol/L)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">57.9 ± 18.1</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">56.8 ± 17.4</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.770</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">TPOAB (IU/ml)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">396.9 ± 402.5</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">409.5 ± 384.7</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.614</td></tr><tr><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">TRAB (IU/L)</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">23.9 ± 12.6</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">20.5 ± 10.7</td><td valign=\"top\" align=\"center\" rowspan=\"1\" colspan=\"1\">0.059</td></tr></tbody></table>"
+}

@@ -1,0 +1,123 @@
+{
+  "paper_id": "PMC13720021",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of enrolled patients",
+  "columns": [
+    "Variables",
+    "Internal cohort (N = 321)",
+    "Tissue validation cohort (N = 53)",
+    "External validation cohort (N = 47)"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, Mean ± SD",
+      "row_group": null,
+      "column_label": "Internal cohort (N = 321)",
+      "value": "57 ± 6"
+    },
+    {
+      "row_label": "Age, Mean ± SD",
+      "row_group": null,
+      "column_label": "Tissue validation cohort (N = 53)",
+      "value": "57 ± 6"
+    },
+    {
+      "row_label": "Age, Mean ± SD",
+      "row_group": null,
+      "column_label": "External validation cohort (N = 47)",
+      "value": "65 ± 9"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "Internal cohort (N = 321)",
+      "value": "158 (49.2)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "Tissue validation cohort (N = 53)",
+      "value": "27 (50.9)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "External validation cohort (N = 47)",
+      "value": "28 (59.6)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "Internal cohort (N = 321)",
+      "value": "163 (50.8)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "Tissue validation cohort (N = 53)",
+      "value": "26 (49.1)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "External validation cohort (N = 47)",
+      "value": "19 (40.4)"
+    },
+    {
+      "row_label": "KPS, Median (Q1,Q3)",
+      "row_group": "Gender, n (%)",
+      "column_label": "Internal cohort (N = 321)",
+      "value": "95 (90, 100)"
+    },
+    {
+      "row_label": "KPS, Median (Q1,Q3)",
+      "row_group": "Gender, n (%)",
+      "column_label": "Tissue validation cohort (N = 53)",
+      "value": "95 (90, 100)"
+    },
+    {
+      "row_label": "KPS, Median (Q1,Q3)",
+      "row_group": "Gender, n (%)",
+      "column_label": "External validation cohort (N = 47)",
+      "value": "95 (90, 100)"
+    },
+    {
+      "row_label": "EGFRwt",
+      "row_group": "EGFR status (%)",
+      "column_label": "Internal cohort (N = 321)",
+      "value": "96 (29.9)"
+    },
+    {
+      "row_label": "EGFRwt",
+      "row_group": "EGFR status (%)",
+      "column_label": "Tissue validation cohort (N = 53)",
+      "value": "27 (50.9)"
+    },
+    {
+      "row_label": "EGFRwt",
+      "row_group": "EGFR status (%)",
+      "column_label": "External validation cohort (N = 47)",
+      "value": "21 (44.7)"
+    },
+    {
+      "row_label": "EGFR⁺",
+      "row_group": "EGFR status (%)",
+      "column_label": "Internal cohort (N = 321)",
+      "value": "225 (70.1)"
+    },
+    {
+      "row_label": "EGFR⁺",
+      "row_group": "EGFR status (%)",
+      "column_label": "Tissue validation cohort (N = 53)",
+      "value": "26 (49.1)"
+    },
+    {
+      "row_label": "EGFR⁺",
+      "row_group": "EGFR status (%)",
+      "column_label": "External validation cohort (N = 47)",
+      "value": "26 (55.3)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th colspan=\"1\" rowspan=\"1\">Variables</th><th colspan=\"1\" rowspan=\"1\">Internal cohort (<italic toggle=\"yes\">N</italic> = 321)</th><th colspan=\"1\" rowspan=\"1\">Tissue validation cohort (<italic toggle=\"yes\">N</italic> = 53)</th><th colspan=\"1\" rowspan=\"1\">External validation cohort (<italic toggle=\"yes\">N</italic> = 47)</th></tr></thead><tbody><tr><td colspan=\"1\" rowspan=\"1\">Age, Mean ± SD</td><td colspan=\"1\" rowspan=\"1\">57 ± 6</td><td colspan=\"1\" rowspan=\"1\">57 ± 6</td><td colspan=\"1\" rowspan=\"1\">65 ± 9</td></tr><tr><td colspan=\"4\" rowspan=\"1\">Gender, <italic toggle=\"yes\">n</italic> (%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\"> Male</td><td colspan=\"1\" rowspan=\"1\">158 (49.2)</td><td colspan=\"1\" rowspan=\"1\">27 (50.9)</td><td colspan=\"1\" rowspan=\"1\">28 (59.6)</td></tr><tr><td colspan=\"1\" rowspan=\"1\"> Female</td><td colspan=\"1\" rowspan=\"1\">163 (50.8)</td><td colspan=\"1\" rowspan=\"1\">26 (49.1)</td><td colspan=\"1\" rowspan=\"1\">19 (40.4)</td></tr><tr><td colspan=\"1\" rowspan=\"1\"> KPS, Median (Q1,Q3)</td><td colspan=\"1\" rowspan=\"1\">95 (90, 100)</td><td colspan=\"1\" rowspan=\"1\">95 (90, 100)</td><td colspan=\"1\" rowspan=\"1\">95 (90, 100)</td></tr><tr><td colspan=\"4\" rowspan=\"1\">EGFR status (%)</td></tr><tr><td colspan=\"1\" rowspan=\"1\"> EGFR<sup>wt</sup></td><td colspan=\"1\" rowspan=\"1\">96 (29.9)</td><td colspan=\"1\" rowspan=\"1\">27 (50.9)</td><td colspan=\"1\" rowspan=\"1\">21 (44.7)</td></tr><tr><td colspan=\"1\" rowspan=\"1\"> EGFR<sup>⁺</sup></td><td colspan=\"1\" rowspan=\"1\">225 (70.1)</td><td colspan=\"1\" rowspan=\"1\">26 (49.1)</td><td colspan=\"1\" rowspan=\"1\">26 (55.3)</td></tr></tbody></table>"
+}

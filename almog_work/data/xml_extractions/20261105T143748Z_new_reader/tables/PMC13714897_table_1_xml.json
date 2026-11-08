@@ -1,0 +1,522 @@
+{
+  "paper_id": "PMC13714897",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline Characteristics of Placebo Participants On-ADMs vs Off-ADMs (mITT)",
+  "columns": [
+    "Total (N = 247)",
+    "Unadjusted: Off-ADM (N = 112)",
+    "Unadjusted: On-ADM (N = 135)",
+    "PSW: Off-ADM (N = 112)",
+    "PSW: On-ADMa (N = 133)",
+    "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+    "Absolute SMD (off-ADM vs on-ADM): After PSW"
+  ],
+  "cells": [
+    {
+      "row_label": "Duration since symptoms onset (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "4.6 (4.6)"
+    },
+    {
+      "row_label": "Duration since symptoms onset (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "4.1 (4)"
+    },
+    {
+      "row_label": "Duration since symptoms onset (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "5.1 (5)"
+    },
+    {
+      "row_label": "Duration since symptoms onset (y), mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "—"
+    },
+    {
+      "row_label": "Duration since symptoms onset (y), mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "—"
+    },
+    {
+      "row_label": "Duration since symptoms onset (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "—"
+    },
+    {
+      "row_label": "Duration since symptoms onset (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "—"
+    },
+    {
+      "row_label": "HD1 (TFC 11–13), n (%)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "102 (41.3)"
+    },
+    {
+      "row_label": "HD1 (TFC 11–13), n (%)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "57 (50.9)"
+    },
+    {
+      "row_label": "HD1 (TFC 11–13), n (%)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "45 (33.8)"
+    },
+    {
+      "row_label": "HD1 (TFC 11–13), n (%)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "—"
+    },
+    {
+      "row_label": "HD1 (TFC 11–13), n (%)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "—"
+    },
+    {
+      "row_label": "HD1 (TFC 11–13), n (%)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "—"
+    },
+    {
+      "row_label": "HD1 (TFC 11–13), n (%)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "—"
+    },
+    {
+      "row_label": "HD2 (TFC 7–10), n (%)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "145 (58.7)"
+    },
+    {
+      "row_label": "HD2 (TFC 7–10), n (%)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "55 (49.1)"
+    },
+    {
+      "row_label": "HD2 (TFC 7–10), n (%)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "88 (66.2)"
+    },
+    {
+      "row_label": "HD2 (TFC 7–10), n (%)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "—"
+    },
+    {
+      "row_label": "HD2 (TFC 7–10), n (%)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "—"
+    },
+    {
+      "row_label": "HD2 (TFC 7–10), n (%)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "—"
+    },
+    {
+      "row_label": "HD2 (TFC 7–10), n (%)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "—"
+    },
+    {
+      "row_label": "Age (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "52.6 (11.4)"
+    },
+    {
+      "row_label": "Age (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "52.3 (11.3)"
+    },
+    {
+      "row_label": "Age (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "53.1 (11.5)"
+    },
+    {
+      "row_label": "Age (y), mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "52.3 (11.3)"
+    },
+    {
+      "row_label": "Age (y), mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "52.9 (10.5)"
+    },
+    {
+      "row_label": "Age (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.064"
+    },
+    {
+      "row_label": "Age (y), mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.055"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "126 (51)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "62 (55.4)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "64 (48.1)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "62 (55.4)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "69 (51.9)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.16"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.07"
+    },
+    {
+      "row_label": "CAG, mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "43.6 (3.3)"
+    },
+    {
+      "row_label": "CAG, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "43.1 (3)"
+    },
+    {
+      "row_label": "CAG, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "44.1 (3.5)"
+    },
+    {
+      "row_label": "CAG, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "43.1 (3)"
+    },
+    {
+      "row_label": "CAG, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "43.2 (3.1)"
+    },
+    {
+      "row_label": "CAG, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.30"
+    },
+    {
+      "row_label": "CAG, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.03"
+    },
+    {
+      "row_label": "CAP (100), mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "105.8 (15.4)"
+    },
+    {
+      "row_label": "CAP (100), mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "101.5 (15.3)"
+    },
+    {
+      "row_label": "CAP (100), mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "109.7 (14.5)"
+    },
+    {
+      "row_label": "CAP (100), mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "101.5 (15.3)"
+    },
+    {
+      "row_label": "CAP (100), mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "103.4 (15.3)"
+    },
+    {
+      "row_label": "CAP (100), mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.53"
+    },
+    {
+      "row_label": "CAP (100), mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.13"
+    },
+    {
+      "row_label": "TFC, mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "9.9 (1.7)"
+    },
+    {
+      "row_label": "TFC, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "10.3 (1.6)"
+    },
+    {
+      "row_label": "TFC, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "9.5 (1.7)"
+    },
+    {
+      "row_label": "TFC, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "10.3 (1.6)"
+    },
+    {
+      "row_label": "TFC, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "10.3 (1.6)"
+    },
+    {
+      "row_label": "TFC, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.49"
+    },
+    {
+      "row_label": "TFC, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.05"
+    },
+    {
+      "row_label": "cUHDRS, mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "8.9 (2.7)"
+    },
+    {
+      "row_label": "cUHDRS, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "9.9 (2.4)"
+    },
+    {
+      "row_label": "cUHDRS, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "8.0 (2.5)"
+    },
+    {
+      "row_label": "cUHDRS, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "9.7 (2.2)"
+    },
+    {
+      "row_label": "cUHDRS, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "9.7 (2.2)"
+    },
+    {
+      "row_label": "cUHDRS, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.78"
+    },
+    {
+      "row_label": "cUHDRS, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.08"
+    },
+    {
+      "row_label": "TMS, mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "32.9 (10.9)"
+    },
+    {
+      "row_label": "TMS, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "30.3 (9.6)"
+    },
+    {
+      "row_label": "TMS, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "34.9 (11.6)"
+    },
+    {
+      "row_label": "TMS, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "30.3 (9.6)"
+    },
+    {
+      "row_label": "TMS, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "31.1 (9.9)"
+    },
+    {
+      "row_label": "TMS, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.44"
+    },
+    {
+      "row_label": "TMS, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.07"
+    },
+    {
+      "row_label": "SDMT, mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "23.3 (9.4)"
+    },
+    {
+      "row_label": "SDMT, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "26.8 (9.7)"
+    },
+    {
+      "row_label": "SDMT, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "20.4 (8.2)"
+    },
+    {
+      "row_label": "SDMT, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "26.7 (9.4)"
+    },
+    {
+      "row_label": "SDMT, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "25.5 (7.5)"
+    },
+    {
+      "row_label": "SDMT, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.72"
+    },
+    {
+      "row_label": "SDMT, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.14"
+    },
+    {
+      "row_label": "SWR, mean (SD)",
+      "row_group": null,
+      "column_label": "Total (N = 247)",
+      "value": "61.9 (18.2)"
+    },
+    {
+      "row_label": "SWR, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: Off-ADM (N = 112)",
+      "value": "68.8 (16.6)"
+    },
+    {
+      "row_label": "SWR, mean (SD)",
+      "row_group": null,
+      "column_label": "Unadjusted: On-ADM (N = 135)",
+      "value": "56.3 (17.7)"
+    },
+    {
+      "row_label": "SWR, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: Off-ADM (N = 112)",
+      "value": "68.9 (16.4)"
+    },
+    {
+      "row_label": "SWR, mean (SD)",
+      "row_group": null,
+      "column_label": "PSW: On-ADMa (N = 133)",
+      "value": "68.7 (17.7)"
+    },
+    {
+      "row_label": "SWR, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+      "value": "0.75"
+    },
+    {
+      "row_label": "SWR, mean (SD)",
+      "row_group": null,
+      "column_label": "Absolute SMD (off-ADM vs on-ADM): After PSW",
+      "value": "0.01"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><td rowspan=\"2\" colspan=\"1\" /><td rowspan=\"2\" colspan=\"1\">Total (N = 247)</td><td colspan=\"2\" rowspan=\"1\">Unadjusted</td><td colspan=\"2\" rowspan=\"1\">PSW</td><td colspan=\"2\" rowspan=\"1\">Absolute SMD (off-ADM vs on-ADM)</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Off-ADM (N = 112)</td><td rowspan=\"1\" colspan=\"1\">On-ADM (N = 135)</td><td rowspan=\"1\" colspan=\"1\">Off-ADM (N = 112)</td><td rowspan=\"1\" colspan=\"1\">On-ADM<sup><xref rid=\"tblfn1\" ref-type=\"table-fn\">a</xref></sup> (N = 133)</td><td rowspan=\"1\" colspan=\"1\">Before PSW</td><td rowspan=\"1\" colspan=\"1\">After PSW</td></tr></thead><tbody><tr><td rowspan=\"1\" colspan=\"1\">Duration since symptoms onset (y), mean (SD)</td><td rowspan=\"1\" colspan=\"1\">4.6 (4.6)</td><td rowspan=\"1\" colspan=\"1\">4.1 (4)</td><td rowspan=\"1\" colspan=\"1\">5.1 (5)</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td></tr><tr><td rowspan=\"1\" colspan=\"1\">HD1 (TFC 11–13), n (%)</td><td rowspan=\"1\" colspan=\"1\">102 (41.3)</td><td rowspan=\"1\" colspan=\"1\">57 (50.9)</td><td rowspan=\"1\" colspan=\"1\">45 (33.8)</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td></tr><tr><td rowspan=\"1\" colspan=\"1\">HD2 (TFC 7–10), n (%)</td><td rowspan=\"1\" colspan=\"1\">145 (58.7)</td><td rowspan=\"1\" colspan=\"1\">55 (49.1)</td><td rowspan=\"1\" colspan=\"1\">88 (66.2)</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td><td rowspan=\"1\" colspan=\"1\">—</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Age (y), mean (SD)</td><td rowspan=\"1\" colspan=\"1\">52.6 (11.4)</td><td rowspan=\"1\" colspan=\"1\">52.3 (11.3)</td><td rowspan=\"1\" colspan=\"1\">53.1 (11.5)</td><td rowspan=\"1\" colspan=\"1\">52.3 (11.3)</td><td rowspan=\"1\" colspan=\"1\">52.9 (10.5)</td><td rowspan=\"1\" colspan=\"1\">0.064</td><td rowspan=\"1\" colspan=\"1\">0.055</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Female, n (%)</td><td rowspan=\"1\" colspan=\"1\">126 (51)</td><td rowspan=\"1\" colspan=\"1\">62 (55.4)</td><td rowspan=\"1\" colspan=\"1\">64 (48.1)</td><td rowspan=\"1\" colspan=\"1\">62 (55.4)</td><td rowspan=\"1\" colspan=\"1\">69 (51.9)</td><td rowspan=\"1\" colspan=\"1\">0.16</td><td rowspan=\"1\" colspan=\"1\">0.07</td></tr><tr><td rowspan=\"1\" colspan=\"1\">CAG, mean (SD)</td><td rowspan=\"1\" colspan=\"1\">43.6 (3.3)</td><td rowspan=\"1\" colspan=\"1\">43.1 (3)</td><td rowspan=\"1\" colspan=\"1\">44.1 (3.5)</td><td rowspan=\"1\" colspan=\"1\">43.1 (3)</td><td rowspan=\"1\" colspan=\"1\">43.2 (3.1)</td><td rowspan=\"1\" colspan=\"1\">0.30</td><td rowspan=\"1\" colspan=\"1\">0.03</td></tr><tr><td rowspan=\"1\" colspan=\"1\">CAP (100), mean (SD)</td><td rowspan=\"1\" colspan=\"1\">105.8 (15.4)</td><td rowspan=\"1\" colspan=\"1\">101.5 (15.3)</td><td rowspan=\"1\" colspan=\"1\">109.7 (14.5)</td><td rowspan=\"1\" colspan=\"1\">101.5 (15.3)</td><td rowspan=\"1\" colspan=\"1\">103.4 (15.3)</td><td rowspan=\"1\" colspan=\"1\">0.53</td><td rowspan=\"1\" colspan=\"1\">0.13</td></tr><tr><td rowspan=\"1\" colspan=\"1\">TFC, mean (SD)</td><td rowspan=\"1\" colspan=\"1\">9.9 (1.7)</td><td rowspan=\"1\" colspan=\"1\">10.3 (1.6)</td><td rowspan=\"1\" colspan=\"1\">9.5 (1.7)</td><td rowspan=\"1\" colspan=\"1\">10.3 (1.6)</td><td rowspan=\"1\" colspan=\"1\">10.3 (1.6)</td><td rowspan=\"1\" colspan=\"1\">0.49</td><td rowspan=\"1\" colspan=\"1\">0.05</td></tr><tr><td rowspan=\"1\" colspan=\"1\">cUHDRS, mean (SD)</td><td rowspan=\"1\" colspan=\"1\">8.9 (2.7)</td><td rowspan=\"1\" colspan=\"1\">9.9 (2.4)</td><td rowspan=\"1\" colspan=\"1\">8.0 (2.5)</td><td rowspan=\"1\" colspan=\"1\">9.7 (2.2)</td><td rowspan=\"1\" colspan=\"1\">9.7 (2.2)</td><td rowspan=\"1\" colspan=\"1\">0.78</td><td rowspan=\"1\" colspan=\"1\">0.08</td></tr><tr><td rowspan=\"1\" colspan=\"1\">TMS, mean (SD)</td><td rowspan=\"1\" colspan=\"1\">32.9 (10.9)</td><td rowspan=\"1\" colspan=\"1\">30.3 (9.6)</td><td rowspan=\"1\" colspan=\"1\">34.9 (11.6)</td><td rowspan=\"1\" colspan=\"1\">30.3 (9.6)</td><td rowspan=\"1\" colspan=\"1\">31.1 (9.9)</td><td rowspan=\"1\" colspan=\"1\">0.44</td><td rowspan=\"1\" colspan=\"1\">0.07</td></tr><tr><td rowspan=\"1\" colspan=\"1\">SDMT, mean (SD)</td><td rowspan=\"1\" colspan=\"1\">23.3 (9.4)</td><td rowspan=\"1\" colspan=\"1\">26.8 (9.7)</td><td rowspan=\"1\" colspan=\"1\">20.4 (8.2)</td><td rowspan=\"1\" colspan=\"1\">26.7 (9.4)</td><td rowspan=\"1\" colspan=\"1\">25.5 (7.5)</td><td rowspan=\"1\" colspan=\"1\">0.72</td><td rowspan=\"1\" colspan=\"1\">0.14</td></tr><tr><td rowspan=\"1\" colspan=\"1\">SWR, mean (SD)</td><td rowspan=\"1\" colspan=\"1\">61.9 (18.2)</td><td rowspan=\"1\" colspan=\"1\">68.8 (16.6)</td><td rowspan=\"1\" colspan=\"1\">56.3 (17.7)</td><td rowspan=\"1\" colspan=\"1\">68.9 (16.4)</td><td rowspan=\"1\" colspan=\"1\">68.7 (17.7)</td><td rowspan=\"1\" colspan=\"1\">0.75</td><td rowspan=\"1\" colspan=\"1\">0.01</td></tr></tbody></table>"
+}

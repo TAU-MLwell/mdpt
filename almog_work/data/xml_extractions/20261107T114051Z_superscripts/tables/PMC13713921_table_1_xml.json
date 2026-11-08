@@ -1,0 +1,681 @@
+{
+  "paper_id": "PMC13713921",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Population demographics of children and a young adult with DM1 and their unaffected siblings.",
+  "columns": [
+    "Parameter",
+    "Participants with DM1 (n = 11)",
+    "Unaffected siblings (n = 11)",
+    "p-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "6 (54.5%)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "7 (63.6%)"
+    },
+    {
+      "row_label": "Female, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "1.000 ^"
+    },
+    {
+      "row_label": "Congenital",
+      "row_group": "Classification DM1, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "3 (27.3%)"
+    },
+    {
+      "row_label": "Congenital",
+      "row_group": "Classification DM1, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "NA"
+    },
+    {
+      "row_label": "Congenital",
+      "row_group": "Classification DM1, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Childhood",
+      "row_group": "Classification DM1, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "8 (72.7%)"
+    },
+    {
+      "row_label": "Childhood",
+      "row_group": "Classification DM1, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "NA"
+    },
+    {
+      "row_label": "Childhood",
+      "row_group": "Classification DM1, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "11.0 ± 5.2 (2.6 – 21.2)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "10.1 ± 6.1 (2.7 – 23.9)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.879 +"
+    },
+    {
+      "row_label": "Height (cm)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "141.4 ± 27.5 (94 – 183)"
+    },
+    {
+      "row_label": "Height (cm)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "135.8 ± 29 (94 – 178)"
+    },
+    {
+      "row_label": "Height (cm)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.566 +"
+    },
+    {
+      "row_label": "Weight (kg)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "41.8 ± 22.5 (15.2 – 84.4)"
+    },
+    {
+      "row_label": "Weight (kg)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "35.3 ± 19.2 (15.1 – 75.5)"
+    },
+    {
+      "row_label": "Weight (kg)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.263 +"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "19.5 ± 5.5 (14.7 – 32.6)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "17.7 ± 2.7 (15.0 – 23.8)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.367 +"
+    },
+    {
+      "row_label": "Soft stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "5 (45.5%)"
+    },
+    {
+      "row_label": "Soft stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "Soft stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "p-value",
+      "value": "0.048 ∼"
+    },
+    {
+      "row_label": "Normal stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "6 (54.5%)"
+    },
+    {
+      "row_label": "Normal stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "6 (54.5%)"
+    },
+    {
+      "row_label": "Normal stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "p-value",
+      "value": "0.048 ∼"
+    },
+    {
+      "row_label": "Hard stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Hard stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "3 (27.3%)"
+    },
+    {
+      "row_label": "Hard stool",
+      "row_group": "Stool form, n (%)",
+      "column_label": "p-value",
+      "value": "0.048 ∼"
+    },
+    {
+      "row_label": "Preterm, n (%)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "Preterm, n (%)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Preterm, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.500 ^"
+    },
+    {
+      "row_label": "Vaginal",
+      "row_group": "Birth delivery, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "6 (54.5%)"
+    },
+    {
+      "row_label": "Vaginal",
+      "row_group": "Birth delivery, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "6 (54.5%)"
+    },
+    {
+      "row_label": "Vaginal",
+      "row_group": "Birth delivery, n (%)",
+      "column_label": "p-value",
+      "value": "1.000 ^"
+    },
+    {
+      "row_label": "C-section",
+      "row_group": "Birth delivery, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "5 (45.5%)"
+    },
+    {
+      "row_label": "C-section",
+      "row_group": "Birth delivery, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "5 (45.5%)"
+    },
+    {
+      "row_label": "C-section",
+      "row_group": "Birth delivery, n (%)",
+      "column_label": "p-value",
+      "value": "1.000 ^"
+    },
+    {
+      "row_label": "Gestational age (weeks)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "37.4 ± 4.5 (27.7 – 41.7)"
+    },
+    {
+      "row_label": "Gestational age (weeks)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "40.0 ± 1.8 (37.0 – 42.1)"
+    },
+    {
+      "row_label": "Gestational age (weeks)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.016 ∼"
+    },
+    {
+      "row_label": "Presence of comorbidity, n (%)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "4 (36.4%)"
+    },
+    {
+      "row_label": "Presence of comorbidity, n (%)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "4 (36.4%)"
+    },
+    {
+      "row_label": "Presence of comorbidity, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "1.000 ^"
+    },
+    {
+      "row_label": "ASS",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "4 (36.4%)"
+    },
+    {
+      "row_label": "ASS",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "ASS",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "ADHD",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "ADHD",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "ADHD",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Chronic bronchitis",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Chronic bronchitis",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "Chronic bronchitis",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Sleep apnoea",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Sleep apnoea",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Sleep apnoea",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "VACTERL syndrome",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "VACTERL syndrome",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "VACTERL syndrome",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Solitary kidney",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Solitary kidney",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Solitary kidney",
+      "row_group": "Comorbidity type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Medication usage, n (%)",
+      "row_group": null,
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "5 (45.5%)"
+    },
+    {
+      "row_label": "Medication usage, n (%)",
+      "row_group": null,
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "Medication usage, n (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.218 ^"
+    },
+    {
+      "row_label": "Methylfenidaat",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "Methylfenidaat",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "Methylfenidaat",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Macrogol",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "4 (36.4%)"
+    },
+    {
+      "row_label": "Macrogol",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Macrogol",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Domperidon",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Domperidon",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Domperidon",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Levocetrizine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Levocetrizine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Levocetrizine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Mebeverine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Mebeverine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Mebeverine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Melatonine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Melatonine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Melatonine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Omeprazol",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Omeprazol",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Omeprazol",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Lisonopril",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Lisonopril",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Lisonopril",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Desmopressine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Desmopressine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Desmopressine",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Risperidon",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Risperidon",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Risperidon",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Sertraline",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Sertraline",
+      "row_group": "Medication type, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Sertraline",
+      "row_group": "Medication type, n (%)",
+      "column_label": "p-value",
+      "value": "NA"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "3 (27.3%)"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "9 (81.8%)"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "p-value",
+      "value": "0.013 ∼"
+    },
+    {
+      "row_label": "Sometimes",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "2 (18.2%)"
+    },
+    {
+      "row_label": "Sometimes",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Sometimes",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "p-value",
+      "value": "0.013 ∼"
+    },
+    {
+      "row_label": "Often",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "5 (45.5%)"
+    },
+    {
+      "row_label": "Often",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Often",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "p-value",
+      "value": "0.013 ∼"
+    },
+    {
+      "row_label": "Always",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "Participants with DM1 (n = 11)",
+      "value": "1 (9.1%)"
+    },
+    {
+      "row_label": "Always",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "Unaffected siblings (n = 11)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Always",
+      "row_group": "Reported frequency of abdominal pain, n (%)",
+      "column_label": "p-value",
+      "value": "0.013 ∼"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead valign=\"top\"><tr><th align=\"left\" colspan=\"2\" rowspan=\"1\">Parameter</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">Participants with DM1 (n = 11)</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">Unaffected siblings (n = 11)</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">p-value</th></tr></thead><tbody valign=\"top\"><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">Female, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">6 (54.5%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">7 (63.6%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1.000<sup>\n<xref rid=\"table-fn1-22143602261496624\" ref-type=\"table-fn\">^</xref>\n</sup></td></tr><tr><td align=\"left\" rowspan=\"2\" colspan=\"1\">Classification DM1, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">Congenital</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">3 (27.3%)</td><td align=\"left\" rowspan=\"2\" colspan=\"1\">NA</td><td align=\"left\" rowspan=\"2\" colspan=\"1\">NA</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Childhood</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">8 (72.7%)</td></tr><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">Age (years)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">11.0 ± 5.2 (2.6 – 21.2)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">10.1 ± 6.1 (2.7 – 23.9)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.879<sup>\n<xref rid=\"table-fn2-22143602261496624\" ref-type=\"table-fn\">+</xref>\n</sup></td></tr><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">Height (cm)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">141.4 ± 27.5 (94 – 183)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">135.8 ± 29 (94 – 178)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.566<sup>\n<xref rid=\"table-fn2-22143602261496624\" ref-type=\"table-fn\">+</xref>\n</sup></td></tr><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">Weight (kg)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">41.8 ± 22.5 (15.2 – 84.4)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">35.3 ± 19.2 (15.1 – 75.5)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.263<sup>\n<xref rid=\"table-fn2-22143602261496624\" ref-type=\"table-fn\">+</xref>\n</sup></td></tr><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">BMI (kg/m<sup>²</sup>)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">19.5 ± 5.5 (14.7 – 32.6)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">17.7 ± 2.7 (15.0 – 23.8)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.367<sup>\n<xref rid=\"table-fn2-22143602261496624\" ref-type=\"table-fn\">+</xref>\n</sup></td></tr><tr><td align=\"left\" rowspan=\"3\" colspan=\"1\">Stool form, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">Soft stool</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">5 (45.5%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td><td align=\"left\" rowspan=\"3\" colspan=\"1\">0.048<sup>\n<xref rid=\"table-fn3-22143602261496624\" ref-type=\"table-fn\">∼</xref>\n</sup></td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Normal stool</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">6 (54.5%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">6 (54.5%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Hard stool</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">3 (27.3%)</td></tr><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">Preterm, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.500<sup>\n<xref rid=\"table-fn1-22143602261496624\" ref-type=\"table-fn\">^</xref>\n</sup></td></tr><tr><td align=\"left\" rowspan=\"2\" colspan=\"1\">Birth delivery, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">Vaginal</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">6 (54.5%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">6 (54.5%)</td><td align=\"left\" rowspan=\"2\" colspan=\"1\">1.000<sup>\n<xref rid=\"table-fn1-22143602261496624\" ref-type=\"table-fn\">^</xref>\n</sup></td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">C-section</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">5 (45.5%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">5 (45.5%)</td></tr><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">Gestational age (weeks)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">37.4 ± 4.5 (27.7 – 41.7)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">40.0 ± 1.8 (37.0 – 42.1)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.016<sup>\n<xref rid=\"table-fn3-22143602261496624\" ref-type=\"table-fn\">∼</xref>\n</sup></td></tr><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">Presence of comorbidity, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">4 (36.4%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">4 (36.4%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1.000<sup>\n<xref rid=\"table-fn1-22143602261496624\" ref-type=\"table-fn\">^</xref>\n</sup></td></tr><tr><td align=\"left\" rowspan=\"6\" colspan=\"1\">Comorbidity type, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">ASS</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">4 (36.4%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"6\" colspan=\"1\">NA</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">ADHD</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Chronic bronchitis</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Sleep apnoea</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">VACTERL syndrome</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Solitary kidney</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" colspan=\"2\" rowspan=\"1\">Medication usage, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">5 (45.5%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.218<sup>\n<xref rid=\"table-fn1-22143602261496624\" ref-type=\"table-fn\">^</xref>\n</sup></td></tr><tr><td align=\"left\" rowspan=\"11\" colspan=\"1\">Medication type, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">Methylfenidaat</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td><td align=\"left\" rowspan=\"11\" colspan=\"1\">NA</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Macrogol</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">4 (36.4%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Domperidon</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Levocetrizine</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Mebeverine</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Melatonine</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Omeprazol</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Lisonopril</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Desmopressine</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Risperidon</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Sertraline</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td></tr><tr><td align=\"left\" rowspan=\"4\" colspan=\"1\">Reported frequency of abdominal pain, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">Never</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">3 (27.3%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">9 (81.8%)</td><td align=\"left\" rowspan=\"4\" colspan=\"1\">0.013<sup>\n<xref rid=\"table-fn3-22143602261496624\" ref-type=\"table-fn\">∼</xref>\n</sup></td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Sometimes</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">2 (18.2%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Often</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">5 (45.5%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Always</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">1 (9.1%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0 (0%)</td></tr></tbody></table>"
+}

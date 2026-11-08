@@ -1,0 +1,80 @@
+pmcid,found,cells,columns,passed,problems,problem_list,notes
+PMC13649618,True,114,4,True,0,,"3 column(s) printed in two or more cells were merged into one value: 'All (N = 20,142)'"
+PMC13649870,True,74,8,True,0,,
+PMC13650419,True,54,5,True,0,,2 row(s) inside <thead> were taken as data || row groups without indentation: check where each group ends
+PMC13651293,True,130,5,True,0,,row groups without indentation: check where each group ends
+PMC13651901,True,30,3,True,0,,
+PMC13652246,True,92,5,True,0,,row groups without indentation: check where each group ends
+PMC13652250,True,42,4,True,0,,row groups without indentation: check where each group ends
+PMC13652315,True,130,4,True,0,,two-level header joined as 'Group: Leaf' || row groups without indentation: check where each group ends
+PMC13652390,True,30,6,True,0,,
+PMC13713674,True,265,6,True,0,,second column holds category labels (label area is 2 columns wide) || label area is 2 columns wide; a label in a later column counts as indented
+PMC13713727,True,95,5,True,0,,
+PMC13713921,True,111,4,True,0,,label area is 2 columns wide; a label in a later column counts as indented
+PMC13713994,True,37,3,True,0,,
+PMC13713999,True,28,2,True,0,,row groups without indentation: check where each group ends
+PMC13714016,True,48,5,True,0,,
+PMC13714025,True,27,4,True,0,,
+PMC13714033,True,77,4,True,0,,row groups without indentation: check where each group ends
+PMC13714056,True,63,4,True,0,,
+PMC13714058,True,64,4,True,0,,
+PMC13714074,True,63,8,True,0,,row groups without indentation: check where each group ends
+PMC13714137,True,114,4,True,0,,
+PMC13714461,True,67,6,True,0,,label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 1 row(s) were taken as the header
+PMC13714465,True,84,7,True,0,,label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 2 row(s) were taken as the header
+PMC13714468,True,88,5,True,0,,label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 1 row(s) were taken as the header
+PMC13714487,True,44,5,True,0,,label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 1 row(s) were taken as the header
+PMC13714488,True,76,5,True,0,,label area is 2 columns wide; a label in a later column counts as indented || no <thead>: the first 2 row(s) were taken as the header || two-level header joined as 'Group: Leaf'
+PMC13714660,True,297,10,True,0,,two-level header joined as 'Group: Leaf'
+PMC13714789,True,88,4,True,0,,label area is 2 columns wide; a label in a later column counts as indented
+PMC13714891,True,55,4,True,0,,
+PMC13714895,True,28,4,True,0,,
+PMC13714897,True,84,7,True,0,,two-level header joined as 'Group: Leaf'
+PMC13714900,True,48,4,True,0,,
+PMC13715101,True,62,6,True,0,,
+PMC13715117,True,164,5,True,0,,1 column(s) printed in two or more cells were merged into one value: 'Training Set N = 2805' || row groups without indentation: check where each group ends
+PMC13715154,True,33,3,True,0,,row groups without indentation: check where each group ends
+PMC13715198,True,174,7,True,0,,row groups without indentation: check where each group ends
+PMC13715200,True,105,4,True,0,,
+PMC13715209,True,60,7,True,0,,two-level header joined as 'Group: Leaf' || row groups without indentation: check where each group ends
+PMC13715213,True,76,5,True,0,,label area is 2 columns wide; a label in a later column counts as indented
+PMC13715232,True,114,3,True,0,,two-level header joined as 'Group: Leaf' || row groups without indentation: check where each group ends
+PMC13715236,True,59,4,True,0,,
+PMC13715244,True,114,9,True,0,,row groups without indentation: check where each group ends
+PMC13715256,True,73,5,True,0,,two-level header joined as 'Group: Leaf'
+PMC13715277,True,194,6,True,0,,two-level header joined as 'Group: Leaf'
+PMC13715285,True,75,5,True,0,,
+PMC13715343,True,93,6,True,0,,row groups without indentation: check where each group ends
+PMC13715540,True,113,4,True,0,,
+PMC13715908,True,80,6,True,0,,
+PMC13715973,True,54,4,True,0,,
+PMC13719339,True,42,4,True,0,,
+PMC13719548,True,32,5,True,0,,row groups without indentation: check where each group ends
+PMC13719595,True,56,5,True,0,,
+PMC13719645,True,30,4,True,0,,
+PMC13719733,True,48,4,True,0,,row groups without indentation: check where each group ends
+PMC13720021,True,18,4,True,0,,
+PMC13720686,True,41,4,True,0,,label area is 2 columns wide; a label in a later column counts as indented || two-level header joined as 'Group: Leaf'
+PMC13720931,True,60,7,True,0,,no <thead>: the first 1 row(s) were taken as the header
+PMC13720946,True,60,7,True,0,,two-level header joined as 'Group: Leaf'
+PMC13720993,True,48,4,True,0,,row groups without indentation: check where each group ends
+PMC13721104,True,42,3,True,0,,row groups without indentation: check where each group ends
+PMC13721246,True,60,4,True,0,,
+PMC13721266,True,39,4,True,0,,row groups without indentation: check where each group ends
+PMC13721277,True,28,4,True,0,,
+PMC13721313,True,42,3,True,0,,row groups without indentation: check where each group ends
+PMC13721344,True,41,6,True,0,,
+PMC13721403,True,25,4,True,0,,
+PMC13721406,True,28,5,True,0,,
+PMC13721422,True,15,4,True,0,,
+PMC13721442,True,43,4,True,0,,second column holds category labels (label area is 2 columns wide) || label area is 2 columns wide; a label in a later column counts as indented || two-level header joined as 'Group: Leaf'
+PMC13721485,True,48,5,True,0,,
+PMC13721640,True,44,4,True,0,,
+PMC13721808,True,37,6,True,0,,row groups without indentation: check where each group ends
+PMC13721895,True,27,4,True,0,,
+PMC13721921,True,57,4,True,0,,two-level header joined as 'Group: Leaf' || row groups without indentation: check where each group ends
+PMC13722410,True,28,5,True,0,,
+PMC13722454,True,39,4,True,0,,
+PMC13722679,True,47,5,True,0,,two-level header joined as 'Group: Leaf'
+PMC13723234,True,54,7,True,0,,two-level header joined as 'Group: Leaf'
+PMC13723248,True,52,5,True,0,,

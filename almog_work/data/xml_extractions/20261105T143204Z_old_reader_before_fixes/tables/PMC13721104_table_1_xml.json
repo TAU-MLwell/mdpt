@@ -1,0 +1,266 @@
+{
+  "paper_id": "PMC13721104",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics according to CMI presence.",
+  "columns": [
+    "CMI absent (n=68)",
+    "CMI present (n=65)",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years, median (IQR)",
+      "row_group": "Baseline demographics",
+      "column_label": "CMI absent (n=68)",
+      "value": "63 (54, 67)"
+    },
+    {
+      "row_label": "Age, years, median (IQR)",
+      "row_group": "Baseline demographics",
+      "column_label": "CMI present (n=65)",
+      "value": "66 (56, 72)"
+    },
+    {
+      "row_label": "Age, years, median (IQR)",
+      "row_group": "Baseline demographics",
+      "column_label": "p value",
+      "value": "0.044*"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Baseline demographics",
+      "column_label": "CMI absent (n=68)",
+      "value": "44 (64.7%)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Baseline demographics",
+      "column_label": "CMI present (n=65)",
+      "value": "44 (67.7%)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Baseline demographics",
+      "column_label": "p value",
+      "value": "0.716"
+    },
+    {
+      "row_label": "Educational level, median (IQR)",
+      "row_group": "Baseline demographics",
+      "column_label": "CMI absent (n=68)",
+      "value": "4 (3, 5)"
+    },
+    {
+      "row_label": "Educational level, median (IQR)",
+      "row_group": "Baseline demographics",
+      "column_label": "CMI present (n=65)",
+      "value": "3 (3, 5)"
+    },
+    {
+      "row_label": "Educational level, median (IQR)",
+      "row_group": "Baseline demographics",
+      "column_label": "p value",
+      "value": "0.781"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI absent (n=68)",
+      "value": "50 (73.5%)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI present (n=65)",
+      "value": "43 (66.2%)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "p value",
+      "value": "0.350"
+    },
+    {
+      "row_label": "Hyperlipidemia, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI absent (n=68)",
+      "value": "6 (8.8%)"
+    },
+    {
+      "row_label": "Hyperlipidemia, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI present (n=65)",
+      "value": "4 (6.3%)"
+    },
+    {
+      "row_label": "Hyperlipidemia, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "p value",
+      "value": "0.757"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI absent (n=68)",
+      "value": "24 (35.8%)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI present (n=65)",
+      "value": "19 (29.2%)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "p value",
+      "value": "0.419"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI absent (n=68)",
+      "value": "56 (82.4%)"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI present (n=65)",
+      "value": "51 (78.5%)"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Vascular risk factors",
+      "column_label": "p value",
+      "value": "0.572"
+    },
+    {
+      "row_label": "Vascular risk factor score, median (IQR)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI absent (n=68)",
+      "value": "2 (1, 3)"
+    },
+    {
+      "row_label": "Vascular risk factor score, median (IQR)",
+      "row_group": "Vascular risk factors",
+      "column_label": "CMI present (n=65)",
+      "value": "2 (1, 2)"
+    },
+    {
+      "row_label": "Vascular risk factor score, median (IQR)",
+      "row_group": "Vascular risk factors",
+      "column_label": "p value",
+      "value": "0.459"
+    },
+    {
+      "row_label": "WMH Fazekas score≥2, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI absent (n=68)",
+      "value": "35 (51.5%)"
+    },
+    {
+      "row_label": "WMH Fazekas score≥2, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI present (n=65)",
+      "value": "33 (50.8%)"
+    },
+    {
+      "row_label": "WMH Fazekas score≥2, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "p value",
+      "value": "0.936"
+    },
+    {
+      "row_label": "Lacunes≥1, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI absent (n=68)",
+      "value": "62 (91.2%)"
+    },
+    {
+      "row_label": "Lacunes≥1, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI present (n=65)",
+      "value": "57 (87.7%)"
+    },
+    {
+      "row_label": "Lacunes≥1, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "p value",
+      "value": "0.543"
+    },
+    {
+      "row_label": "CMBs≥1, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI absent (n=68)",
+      "value": "36 (52.9%)"
+    },
+    {
+      "row_label": "CMBs≥1, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI present (n=65)",
+      "value": "40 (62.5%)"
+    },
+    {
+      "row_label": "CMBs≥1, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "p value",
+      "value": "0.267"
+    },
+    {
+      "row_label": "EPVS≥10, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI absent (n=68)",
+      "value": "22 (32.4%)"
+    },
+    {
+      "row_label": "EPVS≥10, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI present (n=65)",
+      "value": "25 (38.5%)"
+    },
+    {
+      "row_label": "EPVS≥10, n (%)",
+      "row_group": "SVD MRI markers",
+      "column_label": "p value",
+      "value": "0.359"
+    },
+    {
+      "row_label": "ICV-adjusted WMH volume, mL, median (IQR)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI absent (n=68)",
+      "value": "6.87 (1.37, 25.37)"
+    },
+    {
+      "row_label": "ICV-adjusted WMH volume, mL, median (IQR)",
+      "row_group": "SVD MRI markers",
+      "column_label": "CMI present (n=65)",
+      "value": "12.67 (2.44, 32.50)"
+    },
+    {
+      "row_label": "ICV-adjusted WMH volume, mL, median (IQR)",
+      "row_group": "SVD MRI markers",
+      "column_label": "p value",
+      "value": "0.082"
+    },
+    {
+      "row_label": "MMSE score, median (IQR)",
+      "row_group": "Cognitive function",
+      "column_label": "CMI absent (n=68)",
+      "value": "27 (26, 29)"
+    },
+    {
+      "row_label": "MMSE score, median (IQR)",
+      "row_group": "Cognitive function",
+      "column_label": "CMI present (n=65)",
+      "value": "26 (23, 28)"
+    },
+    {
+      "row_label": "MMSE score, median (IQR)",
+      "row_group": "Cognitive function",
+      "column_label": "p value",
+      "value": "<0.001*"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th valign=\"top\" colspan=\"1\" rowspan=\"1\" /><th valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>CMI absent</bold> (n=68)</th><th valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>CMI present</bold> (n=65)</th><th valign=\"top\" colspan=\"1\" rowspan=\"1\">p value</th></tr></thead><tbody><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>Baseline demographics</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>Age, years, median (IQR)</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>63 (54, 67)</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>66 (56, 72)</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>0.044*</bold></td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">Male sex, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">44 (64.7%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">44 (67.7%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.716</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">Educational level, median (IQR)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">4 (3, 5)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">3 (3, 5)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.781</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>Vascular risk factors</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">Hypertension, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">50 (73.5%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">43 (66.2%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.350</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">Hyperlipidemia, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">6 (8.8%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">4 (6.3%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.757</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">Diabetes mellitus, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">24 (35.8%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">19 (29.2%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.419</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">Smoking, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">56 (82.4%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">51 (78.5%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.572</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">Vascular risk factor score, median (IQR)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">2 (1, 3)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">2 (1, 2)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.459</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>SVD MRI markers</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">WMH Fazekas score≥2, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">35 (51.5%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">33 (50.8%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.936</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">Lacunes≥1, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">62 (91.2%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">57 (87.7%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.543</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">CMBs≥1, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">36 (52.9%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">40 (62.5%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.267</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">EPVS≥10, n (%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">22 (32.4%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">25 (38.5%)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.359</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\">ICV-adjusted WMH volume, mL,<break /> median (IQR)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">6.87 (1.37, 25.37)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">12.67 (2.44, 32.50)</td><td valign=\"top\" colspan=\"1\" rowspan=\"1\">0.082</td></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>Cognitive function</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /><td valign=\"top\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>MMSE score, median (IQR)</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>27 (26, 29)</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>26 (23, 28)</bold></td><td valign=\"top\" colspan=\"1\" rowspan=\"1\"><bold>&lt;0.001*</bold></td></tr></tbody></table>"
+}

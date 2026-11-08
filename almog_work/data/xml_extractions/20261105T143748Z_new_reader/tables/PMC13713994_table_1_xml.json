@@ -1,0 +1,236 @@
+{
+  "paper_id": "PMC13713994",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Patient baseline characteristics",
+  "columns": [
+    "ICUD (n = 186)",
+    "ECUD (n = 517)",
+    "p-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "ICUD (n = 186)",
+      "value": "63.3 ± 11.2"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "ECUD (n = 517)",
+      "value": "64.7 ± 11.1"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.150"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "ICUD (n = 186)",
+      "value": "24.5 ± 3.5"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "ECUD (n = 517)",
+      "value": "24.2 ± 3.1"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.365"
+    },
+    {
+      "row_label": "Male (%)",
+      "row_group": null,
+      "column_label": "ICUD (n = 186)",
+      "value": "157 (84.4%)"
+    },
+    {
+      "row_label": "Male (%)",
+      "row_group": null,
+      "column_label": "ECUD (n = 517)",
+      "value": "442 (85.5%)"
+    },
+    {
+      "row_label": "Male (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.813"
+    },
+    {
+      "row_label": "ASA score (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "ASA 1",
+      "row_group": "ASA score (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "83 (44.9%)"
+    },
+    {
+      "row_label": "ASA 1",
+      "row_group": "ASA score (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "127 (24.6%)"
+    },
+    {
+      "row_label": "ASA 2",
+      "row_group": "ASA score (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "90 (48.6%)"
+    },
+    {
+      "row_label": "ASA 2",
+      "row_group": "ASA score (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "347 (67.2%)"
+    },
+    {
+      "row_label": "ASA 3",
+      "row_group": "ASA score (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "12 (6.5%)"
+    },
+    {
+      "row_label": "ASA 3",
+      "row_group": "ASA score (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "42 (8.1%)"
+    },
+    {
+      "row_label": "Pathologic T stage (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.390"
+    },
+    {
+      "row_label": "pT0/Ta/Tis",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "42 (22.6%)"
+    },
+    {
+      "row_label": "pT0/Ta/Tis",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "114 (22.1%)"
+    },
+    {
+      "row_label": "pT1",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "28 (15.1%)"
+    },
+    {
+      "row_label": "pT1",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "52 (10.1%)"
+    },
+    {
+      "row_label": "pT2",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "32 (17.2%)"
+    },
+    {
+      "row_label": "pT2",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "93 (18.0%)"
+    },
+    {
+      "row_label": "pT3",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "65 (34.9%)"
+    },
+    {
+      "row_label": "pT3",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "199 (38.5%)"
+    },
+    {
+      "row_label": "pT4",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "19 (10.2%)"
+    },
+    {
+      "row_label": "pT4",
+      "row_group": "Pathologic T stage (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "59 (11.4%)"
+    },
+    {
+      "row_label": "Pathologic N stage (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.170"
+    },
+    {
+      "row_label": "pN0",
+      "row_group": "Pathologic N stage (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "141 (75.8%)"
+    },
+    {
+      "row_label": "pN0",
+      "row_group": "Pathologic N stage (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "367 (71.0%)"
+    },
+    {
+      "row_label": "pN1-3",
+      "row_group": "Pathologic N stage (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "45 (24.2%)"
+    },
+    {
+      "row_label": "pN1-3",
+      "row_group": "Pathologic N stage (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "150 (29.0%)"
+    },
+    {
+      "row_label": "Urinary diversion type (%)",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Ileal conduit",
+      "row_group": "Urinary diversion type (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "139 (74.7%)"
+    },
+    {
+      "row_label": "Ileal conduit",
+      "row_group": "Urinary diversion type (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "289 (55.9%)"
+    },
+    {
+      "row_label": "Neobladder",
+      "row_group": "Urinary diversion type (%)",
+      "column_label": "ICUD (n = 186)",
+      "value": "47 (25.3%)"
+    },
+    {
+      "row_label": "Neobladder",
+      "row_group": "Urinary diversion type (%)",
+      "column_label": "ECUD (n = 517)",
+      "value": "228 (44.1%)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\" /><th align=\"left\" colspan=\"1\" rowspan=\"1\">ICUD (<italic toggle=\"yes\">n</italic> = 186)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">ECUD (<italic toggle=\"yes\">n</italic> = 517)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age (years)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">63.3 ± 11.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64.7 ± 11.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.150</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">BMI (kg/m²)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24.5 ± 3.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24.2 ± 3.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.365</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Male (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">157 (84.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">442 (85.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.813</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">ASA score (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ASA 1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">83 (44.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">127 (24.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ASA 2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">90 (48.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">347 (67.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ASA 3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12 (6.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">42 (8.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Pathologic T stage (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.390</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> pT0/Ta/Tis</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">42 (22.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">114 (22.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> pT1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">28 (15.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">52 (10.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> pT2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">32 (17.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">93 (18.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> pT3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">65 (34.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">199 (38.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> pT4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">19 (10.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">59 (11.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Pathologic N stage (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.170</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> pN0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">141 (75.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">367 (71.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> pN1-3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">45 (24.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">150 (29.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Urinary diversion type (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Ileal conduit</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">139 (74.7%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">289 (55.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Neobladder</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">47 (25.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">228 (44.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr></tbody></table>"
+}

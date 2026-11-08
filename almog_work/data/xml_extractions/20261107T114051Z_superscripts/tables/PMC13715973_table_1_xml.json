@@ -1,0 +1,339 @@
+{
+  "paper_id": "PMC13715973",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline Characteristics of Study Participants (n = 181)",
+  "columns": [
+    "Characteristic",
+    "3-Session IPC ID PEP Group (n = 101)",
+    "4-Session mTRC ID PEP Group (n = 80)",
+    "P Value"
+  ],
+  "cells": [
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "58 (57.4%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "46 (57.5%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "P Value",
+      "value": "1"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "43 (43.6%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "34 (43.5%)"
+    },
+    {
+      "row_label": "Age, y",
+      "row_group": null,
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "19 (13–36; n = 101)"
+    },
+    {
+      "row_label": "Age, y",
+      "row_group": null,
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "29.5 (16–50.5; n = 80)"
+    },
+    {
+      "row_label": "Age, y",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": ".003"
+    },
+    {
+      "row_label": "Body mass index (kg/m²)(≥18 y only)",
+      "row_group": null,
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "24.2 (21.8–27.5; n = 55)"
+    },
+    {
+      "row_label": "Body mass index (kg/m²)(≥18 y only)",
+      "row_group": null,
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "25.4 (22.7–26.9; n = 53)"
+    },
+    {
+      "row_label": "Body mass index (kg/m²)(≥18 y only)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": ".80"
+    },
+    {
+      "row_label": "z score (<18 y only)",
+      "row_group": null,
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "−0.91 (−1.6–0.02; n = 46)"
+    },
+    {
+      "row_label": "z score (<18 y only)",
+      "row_group": null,
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "−0.84 (−1.62–0.1; n = 27)"
+    },
+    {
+      "row_label": "z score (<18 y only)",
+      "row_group": null,
+      "column_label": "P Value",
+      "value": ".80"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Pregnant women",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "0"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Pregnant women",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "0"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Pregnant women",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "43 (100%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Pregnant women",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "34 (100%)"
+    },
+    {
+      "row_label": "Group +2 y (2–4 y)",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "2.9 (2.4–3.6; n = 35)"
+    },
+    {
+      "row_label": "Group +2 y (2–4 y)",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "3.7 (3.6–3.7; n = 14)"
+    },
+    {
+      "row_label": "Group +2 y (2–4 y)",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "P Value",
+      "value": ".001a"
+    },
+    {
+      "row_label": "Group +5 y (5–9 y)",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "5.3 (5.0–5.7; n = 33)"
+    },
+    {
+      "row_label": "Group +5 y (5–9 y)",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "5.5 (5.2–5.7; n = 33)"
+    },
+    {
+      "row_label": "Group +5 y (5–9 y)",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "P Value",
+      "value": ".23"
+    },
+    {
+      "row_label": "Group +10 y",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "10.5 (10.1–10.8; n = 33)"
+    },
+    {
+      "row_label": "Group +10 y",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "10.2 (10.1–10.5; n = 33)"
+    },
+    {
+      "row_label": "Group +10 y",
+      "row_group": "Time from initial PEP to booster",
+      "column_label": "P Value",
+      "value": ".10"
+    },
+    {
+      "row_label": "Time from booster to day 7 sampling, d",
+      "row_group": null,
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "7 (7–7; n = 101)"
+    },
+    {
+      "row_label": "Time from booster to day 7 sampling, d",
+      "row_group": null,
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "7 (7–7; n = 80)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Smoker",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "7 (6.9%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Smoker",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "8 (10.0%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Smoker",
+      "column_label": "P Value",
+      "value": ".64"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Smoker",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "94 (93.1%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Smoker",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "72 (90%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Chronic conditions",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "9 (8.9%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Chronic conditions",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "13 (16.3%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Chronic conditions",
+      "column_label": "P Value",
+      "value": ".20"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Chronic conditions",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "92 (91.1%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Chronic conditions",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "67 (83.8%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Ongoing treatment with steroids/nonsteroidal antiinflammatory drugs/immunosuppressive drugs",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "1 (1.0%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Ongoing treatment with steroids/nonsteroidal antiinflammatory drugs/immunosuppressive drugs",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "1 (1.3%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Ongoing treatment with steroids/nonsteroidal antiinflammatory drugs/immunosuppressive drugs",
+      "column_label": "P Value",
+      "value": "1.0"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Ongoing treatment with steroids/nonsteroidal antiinflammatory drugs/immunosuppressive drugs",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "100 (99.0%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Ongoing treatment with steroids/nonsteroidal antiinflammatory drugs/immunosuppressive drugs",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "79 (98.8%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Recent other vaccine",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "27 (26.7%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Recent other vaccine",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "22 (27.5%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Recent other vaccine",
+      "column_label": "P Value",
+      "value": "1.0"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Recent other vaccine",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "74 (73.3%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Recent other vaccine",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "58 (72.5%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Unwanted event after vaccination",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "31 (30.7%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Unwanted event after vaccination",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "25 (31.3%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Unwanted event after vaccination",
+      "column_label": "P Value",
+      "value": "1.0"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Unwanted event after vaccination",
+      "column_label": "3-Session IPC ID PEP Group (n = 101)",
+      "value": "70 (69.3%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Unwanted event after vaccination",
+      "column_label": "4-Session mTRC ID PEP Group (n = 80)",
+      "value": "55 (67.7%)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><colgroup span=\"1\"><col align=\"left\" span=\"1\" /><col align=\"center\" span=\"1\" /><col align=\"center\" span=\"1\" /><col align=\"left\" span=\"1\" /></colgroup><thead><tr><th align=\"left\" rowspan=\"1\" colspan=\"1\">Characteristic</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">3-Session IPC ID PEP Group (n = 101)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">4-Session mTRC ID PEP Group (n = 80)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">\n<italic toggle=\"yes\">P</italic> Value</th></tr></thead><tbody><tr><td rowspan=\"1\" colspan=\"1\">Sex</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> Male</td><td rowspan=\"1\" colspan=\"1\">58 (57.4%)</td><td rowspan=\"1\" colspan=\"1\">46 (57.5%)</td><td rowspan=\"1\" colspan=\"1\">1</td></tr><tr><td rowspan=\"1\" colspan=\"1\"> Female</td><td rowspan=\"1\" colspan=\"1\">43 (43.6%)</td><td rowspan=\"1\" colspan=\"1\">34 (43.5%)</td><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\">Age, y</td><td rowspan=\"1\" colspan=\"1\">19 (13–36; n = 101)</td><td rowspan=\"1\" colspan=\"1\">29.5 (16–50.5; n = 80)</td><td rowspan=\"1\" colspan=\"1\">.003</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Body mass index (kg/m<sup>²</sup>)(≥18 y only)</td><td rowspan=\"1\" colspan=\"1\">24.2 (21.8–27.5; n = 55)</td><td rowspan=\"1\" colspan=\"1\">25.4 (22.7–26.9; n = 53)</td><td rowspan=\"1\" colspan=\"1\">.80</td></tr><tr><td rowspan=\"1\" colspan=\"1\">\n<italic toggle=\"yes\">z</italic> score (&lt;18 y only)</td><td rowspan=\"1\" colspan=\"1\">−0.91 (−1.6–0.02; n = 46)</td><td rowspan=\"1\" colspan=\"1\">−0.84 (−1.62–0.1; n = 27)</td><td rowspan=\"1\" colspan=\"1\">.80</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Pregnant women</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> Yes</td><td rowspan=\"1\" colspan=\"1\">0</td><td rowspan=\"1\" colspan=\"1\">0</td><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> No</td><td rowspan=\"1\" colspan=\"1\">43 (100%)</td><td rowspan=\"1\" colspan=\"1\">34 (100%)</td><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\">Time from initial PEP to booster</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> Group +2 y (2–4 y)</td><td rowspan=\"1\" colspan=\"1\">2.9 (2.4–3.6; n = 35)</td><td rowspan=\"1\" colspan=\"1\">3.7 (3.6–3.7; n = 14)</td><td rowspan=\"1\" colspan=\"1\">.001<sup><xref rid=\"ciag368-tblfn3\" ref-type=\"table-fn\">a</xref></sup></td></tr><tr><td rowspan=\"1\" colspan=\"1\"> Group +5 y (5–9 y)</td><td rowspan=\"1\" colspan=\"1\">5.3 (5.0–5.7; n = 33)</td><td rowspan=\"1\" colspan=\"1\">5.5 (5.2–5.7; n = 33)</td><td rowspan=\"1\" colspan=\"1\">.23</td></tr><tr><td rowspan=\"1\" colspan=\"1\"> Group +10 y</td><td rowspan=\"1\" colspan=\"1\">10.5 (10.1–10.8; n = 33)</td><td rowspan=\"1\" colspan=\"1\">10.2 (10.1–10.5; n = 33)</td><td rowspan=\"1\" colspan=\"1\">.10</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Time from booster to day 7 sampling, d</td><td rowspan=\"1\" colspan=\"1\">7 (7–7; n = 101)</td><td rowspan=\"1\" colspan=\"1\">7 (7–7; n = 80)</td><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\">Smoker</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> Yes</td><td rowspan=\"1\" colspan=\"1\">7 (6.9%)</td><td rowspan=\"1\" colspan=\"1\">8 (10.0%)</td><td rowspan=\"1\" colspan=\"1\">.64</td></tr><tr><td rowspan=\"1\" colspan=\"1\"> No</td><td rowspan=\"1\" colspan=\"1\">94 (93.1%)</td><td rowspan=\"1\" colspan=\"1\">72 (90%)</td><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\">Chronic conditions</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> Yes</td><td rowspan=\"1\" colspan=\"1\">9 (8.9%)</td><td rowspan=\"1\" colspan=\"1\">13 (16.3%)</td><td rowspan=\"1\" colspan=\"1\">.20</td></tr><tr><td rowspan=\"1\" colspan=\"1\"> No</td><td rowspan=\"1\" colspan=\"1\">92 (91.1%)</td><td rowspan=\"1\" colspan=\"1\">67 (83.8%)</td><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\">Ongoing treatment with steroids/nonsteroidal antiinflammatory drugs/immunosuppressive drugs</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> Yes</td><td rowspan=\"1\" colspan=\"1\">1 (1.0%)</td><td rowspan=\"1\" colspan=\"1\">1 (1.3%)</td><td rowspan=\"1\" colspan=\"1\">1.0</td></tr><tr><td rowspan=\"1\" colspan=\"1\"> No</td><td rowspan=\"1\" colspan=\"1\">100 (99.0%)</td><td rowspan=\"1\" colspan=\"1\">79 (98.8%)</td><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\">Recent other vaccine</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> Yes</td><td rowspan=\"1\" colspan=\"1\">27 (26.7%)</td><td rowspan=\"1\" colspan=\"1\">22 (27.5%)</td><td rowspan=\"1\" colspan=\"1\">1.0</td></tr><tr><td rowspan=\"1\" colspan=\"1\"> No</td><td rowspan=\"1\" colspan=\"1\">74 (73.3%)</td><td rowspan=\"1\" colspan=\"1\">58 (72.5%)</td><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\">Unwanted event after vaccination</td><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /><td rowspan=\"1\" colspan=\"1\" /></tr><tr><td rowspan=\"1\" colspan=\"1\"> Yes</td><td rowspan=\"1\" colspan=\"1\">31 (30.7%)</td><td rowspan=\"1\" colspan=\"1\">25 (31.3%)</td><td rowspan=\"1\" colspan=\"1\">1.0</td></tr><tr><td rowspan=\"1\" colspan=\"1\"> No</td><td rowspan=\"1\" colspan=\"1\">70 (69.3%)</td><td rowspan=\"1\" colspan=\"1\">55 (67.7%)</td><td rowspan=\"1\" colspan=\"1\" /></tr></tbody></table>"
+}

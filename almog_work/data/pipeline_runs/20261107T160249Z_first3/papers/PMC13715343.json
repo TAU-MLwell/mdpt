@@ -1,0 +1,4518 @@
+{
+ "pmcid": "PMC13715343",
+ "paper": {
+  "pmcid": "PMC13715343",
+  "run_id": "20261107T160249Z_first3",
+  "created_at": "2026-11-07T16:03:01+00:00",
+  "title": "Clinical characteristics and prognosis of IgA nephropathy with predominant light chain deposition",
+  "table1_found": true,
+  "table1_problems": [],
+  "status": "ok",
+  "seconds": 13.5
+ },
+ "table": {
+  "paper_id": "PMC13715343",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Comparison of baseline characteristics among the three patient groups after matching.",
+  "columns": [
+   "Variable",
+   "κ-dominant(n = 21)",
+   "κ-λ co-deposition(n = 42)",
+   "λ-dominant(n = 42)",
+   "Overall(n = 105)",
+   "P value"
+  ],
+  "cells": [
+   {
+    "row_label": "Age (years)",
+    "row_group": null,
+    "column_label": "κ-dominant(n = 21)",
+    "value": "42 ± 10",
+    "source": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Age (years)",
+    "row_group": null,
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "45 ± 10",
+    "source": [
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Age (years)",
+    "row_group": null,
+    "column_label": "λ-dominant(n = 42)",
+    "value": "44 ± 12",
+    "source": [
+     [
+      1,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Age (years)",
+    "row_group": null,
+    "column_label": "Overall(n = 105)",
+    "value": "44 ± 11",
+    "source": [
+     [
+      1,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Age (years)",
+    "row_group": null,
+    "column_label": "P value",
+    "value": "0.653",
+    "source": [
+     [
+      1,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "Sex, n (%)",
+    "row_group": null,
+    "column_label": "P value",
+    "value": "1.000",
+    "source": [
+     [
+      2,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "Male",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "5 (23.81)",
+    "source": [
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Male",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "10 (23.81)",
+    "source": [
+     [
+      3,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Male",
+    "row_group": "Sex, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "10 (23.81)",
+    "source": [
+     [
+      3,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Male",
+    "row_group": "Sex, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "25 (23.81)",
+    "source": [
+     [
+      3,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Female",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "16 (76.19)",
+    "source": [
+     [
+      4,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Female",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "32 (76.19)",
+    "source": [
+     [
+      4,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Female",
+    "row_group": "Sex, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "32 (76.19)",
+    "source": [
+     [
+      4,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Female",
+    "row_group": "Sex, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "80 (76.19)",
+    "source": [
+     [
+      4,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "BMI (kg/m²)",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "22.72 (20.40,24.03)",
+    "source": [
+     [
+      5,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "BMI (kg/m²)",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "23.44 (22.36,25.36)",
+    "source": [
+     [
+      5,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "BMI (kg/m²)",
+    "row_group": "Sex, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "22.24 (19.62,25.18)",
+    "source": [
+     [
+      5,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "BMI (kg/m²)",
+    "row_group": "Sex, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "23.05 (20.40, 25.24)",
+    "source": [
+     [
+      5,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "BMI (kg/m²)",
+    "row_group": "Sex, n (%)",
+    "column_label": "P value",
+    "value": "0.127",
+    "source": [
+     [
+      5,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "SBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "128 ± 14",
+    "source": [
+     [
+      6,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "SBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "132 ± 17",
+    "source": [
+     [
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "SBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "130 ± 18",
+    "source": [
+     [
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "SBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "130 ± 17",
+    "source": [
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "SBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "P value",
+    "value": "0.692",
+    "source": [
+     [
+      6,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "DBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "83 (77,87)",
+    "source": [
+     [
+      7,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "DBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "83 (76,91)",
+    "source": [
+     [
+      7,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "DBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "82 (73,85)",
+    "source": [
+     [
+      7,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "DBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "82 (76, 88)",
+    "source": [
+     [
+      7,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "DBP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "P value",
+    "value": "0.722",
+    "source": [
+     [
+      7,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "MAP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "98 (93,102)",
+    "source": [
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "MAP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "99 (90,108)",
+    "source": [
+     [
+      8,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "MAP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "98 (89,102)",
+    "source": [
+     [
+      8,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "MAP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "99(90, 105)",
+    "source": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "MAP (mmHg)",
+    "row_group": "Sex, n (%)",
+    "column_label": "P value",
+    "value": "0.775",
+    "source": [
+     [
+      8,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "History of Preceding Infection, n (%)",
+    "row_group": "Sex, n (%)",
+    "column_label": "P value",
+    "value": "0.632",
+    "source": [
+     [
+      9,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "17 (80.95)",
+    "source": [
+     [
+      10,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "33 (78.57)",
+    "source": [
+     [
+      10,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "30 (71.43)",
+    "source": [
+     [
+      10,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "80 (76.19)",
+    "source": [
+     [
+      10,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "4 (19.05)",
+    "source": [
+     [
+      11,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "9 (21.43)",
+    "source": [
+     [
+      11,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "12 (28.57)",
+    "source": [
+     [
+      11,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "25 (23.81)",
+    "source": [
+     [
+      11,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Hypertension, n (%)",
+    "row_group": "History of Preceding Infection, n (%)",
+    "column_label": "P value",
+    "value": "0.304",
+    "source": [
+     [
+      12,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "12 (57.14)",
+    "source": [
+     [
+      13,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "20 (47.62)",
+    "source": [
+     [
+      13,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "27 (64.29)",
+    "source": [
+     [
+      13,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "59 (56.19)",
+    "source": [
+     [
+      13,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "9 (42.86)",
+    "source": [
+     [
+      14,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "22 (52.38)",
+    "source": [
+     [
+      14,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "15 (35.71)",
+    "source": [
+     [
+      14,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "46 (43.81)",
+    "source": [
+     [
+      14,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Diabetes Mellitus, n(%)",
+    "row_group": "Hypertension, n (%)",
+    "column_label": "P value",
+    "value": "0.839",
+    "source": [
+     [
+      15,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "18 (85.71)",
+    "source": [
+     [
+      16,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "38 (90.48)",
+    "source": [
+     [
+      16,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "38 (90.48)",
+    "source": [
+     [
+      16,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "Overall(n = 105)",
+    "value": "94 (89.52)",
+    "source": [
+     [
+      16,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "3 (14.29)",
+    "source": [
+     [
+      17,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "4 (9.52)",
+    "source": [
+     [
+      17,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "4 (9.52)",
+    "source": [
+     [
+      17,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "Overall(n = 105)",
+    "value": "11 (10.48)",
+    "source": [
+     [
+      17,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Macroscopic Hematuria, n (%)",
+    "row_group": "Diabetes Mellitus, n(%)",
+    "column_label": "P value",
+    "value": "0.249",
+    "source": [
+     [
+      18,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "19 (90.48)",
+    "source": [
+     [
+      19,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "35 (83.33)",
+    "source": [
+     [
+      19,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "31 (73.81)",
+    "source": [
+     [
+      19,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "85 (80.95)",
+    "source": [
+     [
+      19,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "2 (9.52)",
+    "source": [
+     [
+      20,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "7 (16.67)",
+    "source": [
+     [
+      20,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "11 (26.19)",
+    "source": [
+     [
+      20,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "20 (19.05)",
+    "source": [
+     [
+      20,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Nephrotic Syndrome (NS), n (%)",
+    "row_group": "Macroscopic Hematuria, n (%)",
+    "column_label": "P value",
+    "value": "0.495",
+    "source": [
+     [
+      21,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "17 (80.95)",
+    "source": [
+     [
+      22,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "33 (78.57)",
+    "source": [
+     [
+      22,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "37 (88.10)",
+    "source": [
+     [
+      22,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "87 (82.86)",
+    "source": [
+     [
+      22,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "4 (19.05)",
+    "source": [
+     [
+      23,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "9 (21.43)",
+    "source": [
+     [
+      23,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "5 (11.90)",
+    "source": [
+     [
+      23,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "18 (17.14)",
+    "source": [
+     [
+      23,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Acute Kidney Injury (AKI), n (%)",
+    "row_group": "Nephrotic Syndrome (NS), n (%)",
+    "column_label": "P value",
+    "value": "0.422",
+    "source": [
+     [
+      24,
+      5
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "18 (85.71)",
+    "source": [
+     [
+      25,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "40 (95.24)",
+    "source": [
+     [
+      25,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "37 (88.10)",
+    "source": [
+     [
+      25,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "No",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "95 (90.48)",
+    "source": [
+     [
+      25,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "3 (14.29)",
+    "source": [
+     [
+      26,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "2 (4.76)",
+    "source": [
+     [
+      26,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "5 (11.90)",
+    "source": [
+     [
+      26,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Yes",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "10 (9.52)",
+    "source": [
+     [
+      26,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Follow-up duration (months)",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "κ-dominant(n = 21)",
+    "value": "27.0 (19.0, 39.0)",
+    "source": [
+     [
+      27,
+      1
+     ]
+    ]
+   },
+   {
+    "row_label": "Follow-up duration (months)",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "value": "28.0 (20.0, 39.25)",
+    "source": [
+     [
+      27,
+      2
+     ]
+    ]
+   },
+   {
+    "row_label": "Follow-up duration (months)",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "λ-dominant(n = 42)",
+    "value": "24.5 (16.25, 30.5)",
+    "source": [
+     [
+      27,
+      3
+     ]
+    ]
+   },
+   {
+    "row_label": "Follow-up duration (months)",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "Overall(n = 105)",
+    "value": "25.0 (18.0, 36.0)",
+    "source": [
+     [
+      27,
+      4
+     ]
+    ]
+   },
+   {
+    "row_label": "Follow-up duration (months)",
+    "row_group": "Acute Kidney Injury (AKI), n (%)",
+    "column_label": "P value",
+    "value": "0.136",
+    "source": [
+     [
+      27,
+      5
+     ]
+    ]
+   }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><colgroup span=\"1\"><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /><col width=\"80pt\" span=\"1\" /></colgroup><thead><tr><th rowspan=\"2\" align=\"left\" colspan=\"1\">Variable</th><th rowspan=\"2\" align=\"center\" colspan=\"1\">κ-dominant(<italic toggle=\"yes\">n</italic> = 21)</th><th rowspan=\"2\" align=\"center\" colspan=\"1\">κ-λ co-deposition(<italic toggle=\"yes\">n</italic> = 42)</th><th rowspan=\"2\" align=\"center\" colspan=\"1\">λ-dominant(<italic toggle=\"yes\">n</italic> = 42)</th><th rowspan=\"2\" align=\"center\" colspan=\"1\">Overall(<italic toggle=\"yes\">n</italic> = 105)</th><th rowspan=\"2\" align=\"center\" colspan=\"1\"><italic toggle=\"yes\">P</italic> value</th></tr></thead><tbody valign=\"top\"><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age (years)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">42 ± 10</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">45 ± 10</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">44 ± 12</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">44 ± 11</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.653</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Sex, n (%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">1.000</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Male</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">5 (23.81)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">10 (23.81)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">10 (23.81)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">25 (23.81)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Female</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">16 (76.19)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">32 (76.19)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">32 (76.19)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">80 (76.19)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">BMI (kg/m<sup>²</sup>)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">22.72 (20.40,24.03)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">23.44 (22.36,25.36)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">22.24 (19.62,25.18)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">23.05<break /> (20.40, 25.24)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.127</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">SBP (mmHg)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">128 ± 14</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">132 ± 17</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">130 ± 18</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">130 ± 17</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.692</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">DBP (mmHg)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">83 (77,87)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">83 (76,91)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">82 (73,85)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">82 (76, 88)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.722</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">MAP (mmHg)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">98 (93,102)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">99 (90,108)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">98 (89,102)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">99(90, 105)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.775</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">History of Preceding Infection, n (%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.632</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">No</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">17 (80.95)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">33 (78.57)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">30 (71.43)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">80 (76.19)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Yes</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">4 (19.05)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">9 (21.43)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">12 (28.57)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">25 (23.81)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hypertension, n (%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.304</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">No</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">12 (57.14)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">20 (47.62)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">27 (64.29)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">59 (56.19)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Yes</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">9 (42.86)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">22 (52.38)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">15 (35.71)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">46 (43.81)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Diabetes Mellitus, n(%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.839</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">No</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">18 (85.71)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">38 (90.48)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">38 (90.48)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">94 (89.52)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Yes</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">3 (14.29)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">4 (9.52)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">4 (9.52)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">11 (10.48)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Macroscopic Hematuria, n (%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.249</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">No</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">19 (90.48)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">35 (83.33)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">31 (73.81)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">85 (80.95)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Yes</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">2 (9.52)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">7 (16.67)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">11 (26.19)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">20 (19.05)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Nephrotic Syndrome (NS), n (%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.495</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">No</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">17 (80.95)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">33 (78.57)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">37 (88.10)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">87 (82.86)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Yes</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">4 (19.05)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">9 (21.43)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">5 (11.90)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">18 (17.14)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Acute Kidney Injury (AKI), n (%)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.422</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">No</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">18 (85.71)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">40 (95.24)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">37 (88.10)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">95 (90.48)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Yes</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">3 (14.29)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">2 (4.76)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">5 (11.90)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">10 (9.52)</td><td align=\"center\" colspan=\"1\" rowspan=\"1\"> </td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Follow-up duration (months)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">27.0 (19.0, 39.0)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">28.0 (20.0, 39.25)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">24.5 (16.25, 30.5)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">25.0 (18.0, 36.0)</td><td align=\"center\" char=\".\" colspan=\"1\" rowspan=\"1\">0.136</td></tr></tbody></table>"
+ },
+ "sections_chars": {
+  "title": 97,
+  "abstract": 1490,
+  "methods": 12384,
+  "table_caption": 85,
+  "table_foot": 355
+ },
+ "population": {
+  "diagnosis": {
+   "value": "primary IgA nephropathy",
+   "quote": "we identified patients with biopsy-proven primary IgA nephropathy (IgAN) who underwent their first native-kidney biopsy"
+  },
+  "region": {
+   "value": "China",
+   "quote": "at Hangzhou Traditional Chinese Medicine Hospital"
+  },
+  "setting": {
+   "value": "single hospital",
+   "quote": "In this retrospective, single-centre cohort study, we identified patients with biopsy-proven primary IgA nephropathy (IgAN) who underwent their first native-kidney biopsy at Hangzhou Traditional Chinese Medicine Hospital"
+  },
+  "study_design": {
+   "value": "retrospective single-centre cohort study",
+   "quote": "This retrospective, single-centre cohort study included 105 patients with primary IgAN who underwent their first native-kidney biopsy."
+  },
+  "study_years": {
+   "value": "May 2021-August 2024",
+   "quote": "who underwent their first native-kidney biopsy at Hangzhou Traditional Chinese Medicine Hospital between May 2021 and August 2024."
+  },
+  "age": {
+   "value": "≥ 18 years",
+   "quote": "Our exclusion criteria were: (1) renal biopsy in individuals under the age of 18 years;"
+  },
+  "sex": {
+   "value": "both",
+   "quote": "Propensity score matching was performed using age, sex, 24-h urinary protein excretion, and baseline serum creatinine as matching covariates."
+  },
+  "inclusion_criteria": [
+   {
+    "criterion": "biopsy-proven primary IgA nephropathy",
+    "quote": "we identified patients with biopsy-proven primary IgA nephropathy (IgAN) who underwent their first native-kidney biopsy"
+   },
+   {
+    "criterion": "first native-kidney biopsy at cohort entry",
+    "quote": "All patients underwent their first native-kidney biopsy at cohort entry."
+   }
+  ],
+  "exclusion_criteria": [
+   {
+    "criterion": "age under 18 years at renal biopsy",
+    "quote": "Our exclusion criteria were: (1) renal biopsy in individuals under the age of 18 years;"
+   },
+   {
+    "criterion": "secondary IgA nephropathy due to systemic diseases",
+    "quote": "(2) secondary IgAN caused by systemic diseases, such as hepatitis B virus-associated glomerulonephritis, lupus nephritis, and allergic purpura nephritis;"
+   },
+   {
+    "criterion": "κ and λ immunofluorescence data not available",
+    "quote": "(3) immunofluorescence (IF) data of the κ and λ light chains not available;"
+   },
+   {
+    "criterion": "concomitant malignancy",
+    "quote": "(4) concomitant malignancy;"
+   },
+   {
+    "criterion": "plasma-cell neoplasm",
+    "quote": "(5) plasma-cell neoplasm;"
+   },
+   {
+    "criterion": "incomplete key clinical or pathological data",
+    "quote": "(6) incomplete key clinical or pathological data required for study eligibility, propensity-score matching, or primary outcome analyses;"
+   },
+   {
+    "criterion": "evidence of monoclonal gammopathy or monoclonal gammopathy of renal significance including PGNMID",
+    "quote": "(7) evidence of monoclonal gammopathy or monoclonal gammopathy of renal significance, including PGNMID, based on serum and urine immunofixation electrophoresis, serum free light-chain testing, and renal pathological findings."
+   }
+  ],
+  "columns": [
+   {
+    "column_label": "κ-dominant(n = 21)",
+    "kind": "subgroup",
+    "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+    "n": 21,
+    "quote": "Twenty-one patients with κ-dominant deposition were matched to 42 patients with κ–λ co-deposition and 42 patients with λ-dominant deposition"
+   },
+   {
+    "column_label": "κ-λ co-deposition(n = 42)",
+    "kind": "subgroup",
+    "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+    "n": 42,
+    "quote": "Twenty-one patients with κ-dominant deposition were matched to 42 patients with κ–λ co-deposition and 42 patients with λ-dominant deposition"
+   },
+   {
+    "column_label": "λ-dominant(n = 42)",
+    "kind": "subgroup",
+    "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+    "n": 42,
+    "quote": "Twenty-one patients with κ-dominant deposition were matched to 42 patients with κ–λ co-deposition and 42 patients with λ-dominant deposition"
+   },
+   {
+    "column_label": "Overall(n = 105)",
+    "kind": "whole_cohort",
+    "population": "all matched patients with primary IgA nephropathy in the study",
+    "n": 105,
+    "quote": "This retrospective, single-centre cohort study included 105 patients with primary IgAN who underwent their first native-kidney biopsy."
+   },
+   {
+    "column_label": "P value",
+    "kind": "statistic",
+    "population": "P values for comparison between groups",
+    "n": null,
+    "quote": "P-values represent the comparison between groups."
+   }
+  ]
+ },
+ "validation": [
+  {
+   "item": "diagnosis",
+   "value": "primary IgA nephropathy",
+   "quote": "we identified patients with biopsy-proven primary IgA nephropathy (IgAN) who underwent their first native-kidney biopsy",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The cohort explicitly consists of patients with biopsy-proven primary IgA nephropathy.",
+   "validated": true
+  },
+  {
+   "item": "region",
+   "value": "China",
+   "quote": "at Hangzhou Traditional Chinese Medicine Hospital",
+   "quote_found": true,
+   "verdict": "partially_supported",
+   "explanation": "The hospital is named but the country China is not explicitly stated, though it is strongly implied by the hospital name.",
+   "validated": false
+  },
+  {
+   "item": "setting",
+   "value": "single hospital",
+   "quote": "In this retrospective, single-centre cohort study, we identified patients with biopsy-proven primary IgA nephropathy (IgAN) who underwent their first native-kidney biopsy at Hangzhou Traditional Chinese Medicine Hospital",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The study is described as a retrospective single-centre cohort at one named hospital.",
+   "validated": true
+  },
+  {
+   "item": "study_design",
+   "value": "retrospective single-centre cohort study",
+   "quote": "This retrospective, single-centre cohort study included 105 patients with primary IgAN who underwent their first native-kidney biopsy.",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The text calls it a retrospective, single-centre cohort study including 105 patients.",
+   "validated": true
+  },
+  {
+   "item": "study_years",
+   "value": "May 2021-August 2024",
+   "quote": "who underwent their first native-kidney biopsy at Hangzhou Traditional Chinese Medicine Hospital between May 2021 and August 2024.",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Patients underwent biopsy between May 2021 and August 2024 as stated.",
+   "validated": true
+  },
+  {
+   "item": "age",
+   "value": "≥ 18 years",
+   "quote": "Our exclusion criteria were: (1) renal biopsy in individuals under the age of 18 years;",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Individuals under 18 years at renal biopsy were excluded, so included patients are 18 or older.",
+   "validated": true
+  },
+  {
+   "item": "sex",
+   "value": "both",
+   "quote": "Propensity score matching was performed using age, sex, 24-h urinary protein excretion, and baseline serum creatinine as matching covariates.",
+   "quote_found": true,
+   "verdict": "partially_supported",
+   "explanation": "Sex is used as a matching covariate, but the text does not explicitly state that both males and females are included.",
+   "validated": false
+  },
+  {
+   "item": "inclusion_criteria[0]",
+   "value": "biopsy-proven primary IgA nephropathy",
+   "quote": "we identified patients with biopsy-proven primary IgA nephropathy (IgAN) who underwent their first native-kidney biopsy",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Patients were identified as having biopsy-proven primary IgA nephropathy.",
+   "validated": true
+  },
+  {
+   "item": "inclusion_criteria[1]",
+   "value": "first native-kidney biopsy at cohort entry",
+   "quote": "All patients underwent their first native-kidney biopsy at cohort entry.",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The text states that all patients underwent their first native-kidney biopsy at cohort entry.",
+   "validated": true
+  },
+  {
+   "item": "exclusion_criteria[0]",
+   "value": "age under 18 years at renal biopsy",
+   "quote": "Our exclusion criteria were: (1) renal biopsy in individuals under the age of 18 years;",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Renal biopsy in individuals under 18 years is explicitly listed as an exclusion criterion.",
+   "validated": true
+  },
+  {
+   "item": "exclusion_criteria[1]",
+   "value": "secondary IgA nephropathy due to systemic diseases",
+   "quote": "(2) secondary IgAN caused by systemic diseases, such as hepatitis B virus-associated glomerulonephritis, lupus nephritis, and allergic purpura nephritis;",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Secondary IgAN caused by systemic diseases is explicitly listed as an exclusion criterion.",
+   "validated": true
+  },
+  {
+   "item": "exclusion_criteria[2]",
+   "value": "κ and λ immunofluorescence data not available",
+   "quote": "(3) immunofluorescence (IF) data of the κ and λ light chains not available;",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Lack of immunofluorescence data for κ and λ light chains is explicitly an exclusion criterion.",
+   "validated": true
+  },
+  {
+   "item": "exclusion_criteria[3]",
+   "value": "concomitant malignancy",
+   "quote": "(4) concomitant malignancy;",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Concomitant malignancy is explicitly listed among the exclusion criteria.",
+   "validated": true
+  },
+  {
+   "item": "exclusion_criteria[4]",
+   "value": "plasma-cell neoplasm",
+   "quote": "(5) plasma-cell neoplasm;",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Plasma-cell neoplasm is explicitly listed as an exclusion criterion.",
+   "validated": true
+  },
+  {
+   "item": "exclusion_criteria[5]",
+   "value": "incomplete key clinical or pathological data",
+   "quote": "(6) incomplete key clinical or pathological data required for study eligibility, propensity-score matching, or primary outcome analyses;",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Incomplete key clinical or pathological data required for the study is explicitly an exclusion criterion.",
+   "validated": true
+  },
+  {
+   "item": "exclusion_criteria[6]",
+   "value": "evidence of monoclonal gammopathy or monoclonal gammopathy of renal significance including PGNMID",
+   "quote": "(7) evidence of monoclonal gammopathy or monoclonal gammopathy of renal significance, including PGNMID, based on serum and urine immunofixation electrophoresis, serum free light-chain testing, and renal pathological findings.",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "Evidence of monoclonal gammopathy or MGRS including PGNMID is explicitly described as an exclusion criterion.",
+   "validated": true
+  },
+  {
+   "item": "column: κ-dominant(n = 21)",
+   "value": "subgroup: patients with κ-dominant light-chain deposition in IgA nephropathy (n=21)",
+   "quote": "κ-dominant(n = 21)",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The κ-dominant group includes 21 patients classified by κ-dominant light-chain deposition.",
+   "validated": true
+  },
+  {
+   "item": "column: κ-λ co-deposition(n = 42)",
+   "value": "subgroup: patients with κ–λ co-deposition light-chain pattern in IgA nephropathy (n=42)",
+   "quote": "κ-λ co-deposition(n = 42)",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The κ–λ co-deposition group is defined as such and contains 42 matched patients.",
+   "validated": true
+  },
+  {
+   "item": "column: λ-dominant(n = 42)",
+   "value": "subgroup: patients with λ-dominant light-chain deposition in IgA nephropathy (n=42)",
+   "quote": "λ-dominant(n = 42)",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The λ-dominant group is defined as λ-dominant light-chain deposition and contains 42 matched patients.",
+   "validated": true
+  },
+  {
+   "item": "column: Overall(n = 105)",
+   "value": "whole_cohort: all matched patients with primary IgA nephropathy in the study (n=105)",
+   "quote": "Overall(n = 105)",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The overall column includes all 105 patients in the matched cohort with primary IgAN.",
+   "validated": true
+  },
+  {
+   "item": "column: P value",
+   "value": "statistic: P values for comparison between groups (n=None)",
+   "quote": "P value",
+   "quote_found": true,
+   "verdict": "supported",
+   "explanation": "The P value column is described as representing comparisons between groups.",
+   "validated": true
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "PMC13715343:T1:0",
+   "pmcid": "PMC13715343",
+   "row_group": null,
+   "row_label": "Age (years)",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "42 ± 10",
+   "source": [
+    [
+     1,
+     1
+    ]
+   ],
+   "stat_type": "mean_sd",
+   "mean": 42.0,
+   "sd": 10.0
+  },
+  {
+   "rule_id": "PMC13715343:T1:1",
+   "pmcid": "PMC13715343",
+   "row_group": null,
+   "row_label": "Age (years)",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "45 ± 10",
+   "source": [
+    [
+     1,
+     2
+    ]
+   ],
+   "stat_type": "mean_sd",
+   "mean": 45.0,
+   "sd": 10.0
+  },
+  {
+   "rule_id": "PMC13715343:T1:2",
+   "pmcid": "PMC13715343",
+   "row_group": null,
+   "row_label": "Age (years)",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "44 ± 12",
+   "source": [
+    [
+     1,
+     3
+    ]
+   ],
+   "stat_type": "mean_sd",
+   "mean": 44.0,
+   "sd": 12.0
+  },
+  {
+   "rule_id": "PMC13715343:T1:3",
+   "pmcid": "PMC13715343",
+   "row_group": null,
+   "row_label": "Age (years)",
+   "column_label": "Overall(n = 105)",
+   "value": "44 ± 11",
+   "source": [
+    [
+     1,
+     4
+    ]
+   ],
+   "stat_type": "mean_sd",
+   "mean": 44.0,
+   "sd": 11.0
+  },
+  {
+   "rule_id": "PMC13715343:T1:4",
+   "pmcid": "PMC13715343",
+   "row_group": null,
+   "row_label": "Age (years)",
+   "column_label": "P value",
+   "value": "0.653",
+   "source": [
+    [
+     1,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:5",
+   "pmcid": "PMC13715343",
+   "row_group": null,
+   "row_label": "Sex, n (%)",
+   "column_label": "P value",
+   "value": "1.000",
+   "source": [
+    [
+     2,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:6",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "Male",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "5 (23.81)",
+   "source": [
+    [
+     3,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 5.0,
+   "percent": 23.81
+  },
+  {
+   "rule_id": "PMC13715343:T1:7",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "Male",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "10 (23.81)",
+   "source": [
+    [
+     3,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 10.0,
+   "percent": 23.81
+  },
+  {
+   "rule_id": "PMC13715343:T1:8",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "Male",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "10 (23.81)",
+   "source": [
+    [
+     3,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 10.0,
+   "percent": 23.81
+  },
+  {
+   "rule_id": "PMC13715343:T1:9",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "Male",
+   "column_label": "Overall(n = 105)",
+   "value": "25 (23.81)",
+   "source": [
+    [
+     3,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 25.0,
+   "percent": 23.81
+  },
+  {
+   "rule_id": "PMC13715343:T1:10",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "Female",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "16 (76.19)",
+   "source": [
+    [
+     4,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 16.0,
+   "percent": 76.19
+  },
+  {
+   "rule_id": "PMC13715343:T1:11",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "Female",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "32 (76.19)",
+   "source": [
+    [
+     4,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 32.0,
+   "percent": 76.19
+  },
+  {
+   "rule_id": "PMC13715343:T1:12",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "Female",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "32 (76.19)",
+   "source": [
+    [
+     4,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 32.0,
+   "percent": 76.19
+  },
+  {
+   "rule_id": "PMC13715343:T1:13",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "Female",
+   "column_label": "Overall(n = 105)",
+   "value": "80 (76.19)",
+   "source": [
+    [
+     4,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 80.0,
+   "percent": 76.19
+  },
+  {
+   "rule_id": "PMC13715343:T1:14",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "BMI (kg/m²)",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "22.72 (20.40,24.03)",
+   "source": [
+    [
+     5,
+     1
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 22.72,
+   "low": 20.4,
+   "high": 24.03,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:15",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "BMI (kg/m²)",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "23.44 (22.36,25.36)",
+   "source": [
+    [
+     5,
+     2
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 23.44,
+   "low": 22.36,
+   "high": 25.36,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:16",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "BMI (kg/m²)",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "22.24 (19.62,25.18)",
+   "source": [
+    [
+     5,
+     3
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 22.24,
+   "low": 19.62,
+   "high": 25.18,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:17",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "BMI (kg/m²)",
+   "column_label": "Overall(n = 105)",
+   "value": "23.05 (20.40, 25.24)",
+   "source": [
+    [
+     5,
+     4
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 23.05,
+   "low": 20.4,
+   "high": 25.24,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:18",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "BMI (kg/m²)",
+   "column_label": "P value",
+   "value": "0.127",
+   "source": [
+    [
+     5,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:19",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "SBP (mmHg)",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "128 ± 14",
+   "source": [
+    [
+     6,
+     1
+    ]
+   ],
+   "stat_type": "mean_sd",
+   "mean": 128.0,
+   "sd": 14.0
+  },
+  {
+   "rule_id": "PMC13715343:T1:20",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "SBP (mmHg)",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "132 ± 17",
+   "source": [
+    [
+     6,
+     2
+    ]
+   ],
+   "stat_type": "mean_sd",
+   "mean": 132.0,
+   "sd": 17.0
+  },
+  {
+   "rule_id": "PMC13715343:T1:21",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "SBP (mmHg)",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "130 ± 18",
+   "source": [
+    [
+     6,
+     3
+    ]
+   ],
+   "stat_type": "mean_sd",
+   "mean": 130.0,
+   "sd": 18.0
+  },
+  {
+   "rule_id": "PMC13715343:T1:22",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "SBP (mmHg)",
+   "column_label": "Overall(n = 105)",
+   "value": "130 ± 17",
+   "source": [
+    [
+     6,
+     4
+    ]
+   ],
+   "stat_type": "mean_sd",
+   "mean": 130.0,
+   "sd": 17.0
+  },
+  {
+   "rule_id": "PMC13715343:T1:23",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "SBP (mmHg)",
+   "column_label": "P value",
+   "value": "0.692",
+   "source": [
+    [
+     6,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:24",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "DBP (mmHg)",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "83 (77,87)",
+   "source": [
+    [
+     7,
+     1
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 83.0,
+   "low": 77.0,
+   "high": 87.0,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:25",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "DBP (mmHg)",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "83 (76,91)",
+   "source": [
+    [
+     7,
+     2
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 83.0,
+   "low": 76.0,
+   "high": 91.0,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:26",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "DBP (mmHg)",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "82 (73,85)",
+   "source": [
+    [
+     7,
+     3
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 82.0,
+   "low": 73.0,
+   "high": 85.0,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:27",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "DBP (mmHg)",
+   "column_label": "Overall(n = 105)",
+   "value": "82 (76, 88)",
+   "source": [
+    [
+     7,
+     4
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 82.0,
+   "low": 76.0,
+   "high": 88.0,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:28",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "DBP (mmHg)",
+   "column_label": "P value",
+   "value": "0.722",
+   "source": [
+    [
+     7,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:29",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "MAP (mmHg)",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "98 (93,102)",
+   "source": [
+    [
+     8,
+     1
+    ]
+   ],
+   "stat_type": "unknown",
+   "skip_reason": "unknown: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:30",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "MAP (mmHg)",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "99 (90,108)",
+   "source": [
+    [
+     8,
+     2
+    ]
+   ],
+   "stat_type": "unknown",
+   "skip_reason": "unknown: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:31",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "MAP (mmHg)",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "98 (89,102)",
+   "source": [
+    [
+     8,
+     3
+    ]
+   ],
+   "stat_type": "unknown",
+   "skip_reason": "unknown: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:32",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "MAP (mmHg)",
+   "column_label": "Overall(n = 105)",
+   "value": "99(90, 105)",
+   "source": [
+    [
+     8,
+     4
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 99.0,
+   "low": 90.0,
+   "high": 105.0,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:33",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "MAP (mmHg)",
+   "column_label": "P value",
+   "value": "0.775",
+   "source": [
+    [
+     8,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:34",
+   "pmcid": "PMC13715343",
+   "row_group": "Sex, n (%)",
+   "row_label": "History of Preceding Infection, n (%)",
+   "column_label": "P value",
+   "value": "0.632",
+   "source": [
+    [
+     9,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:35",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "No",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "17 (80.95)",
+   "source": [
+    [
+     10,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 17.0,
+   "percent": 80.95
+  },
+  {
+   "rule_id": "PMC13715343:T1:36",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "No",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "33 (78.57)",
+   "source": [
+    [
+     10,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 33.0,
+   "percent": 78.57
+  },
+  {
+   "rule_id": "PMC13715343:T1:37",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "No",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "30 (71.43)",
+   "source": [
+    [
+     10,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 30.0,
+   "percent": 71.43
+  },
+  {
+   "rule_id": "PMC13715343:T1:38",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "No",
+   "column_label": "Overall(n = 105)",
+   "value": "80 (76.19)",
+   "source": [
+    [
+     10,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 80.0,
+   "percent": 76.19
+  },
+  {
+   "rule_id": "PMC13715343:T1:39",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "4 (19.05)",
+   "source": [
+    [
+     11,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 4.0,
+   "percent": 19.05
+  },
+  {
+   "rule_id": "PMC13715343:T1:40",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "9 (21.43)",
+   "source": [
+    [
+     11,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 9.0,
+   "percent": 21.43
+  },
+  {
+   "rule_id": "PMC13715343:T1:41",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "Yes",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "12 (28.57)",
+   "source": [
+    [
+     11,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 12.0,
+   "percent": 28.57
+  },
+  {
+   "rule_id": "PMC13715343:T1:42",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "Yes",
+   "column_label": "Overall(n = 105)",
+   "value": "25 (23.81)",
+   "source": [
+    [
+     11,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 25.0,
+   "percent": 23.81
+  },
+  {
+   "rule_id": "PMC13715343:T1:43",
+   "pmcid": "PMC13715343",
+   "row_group": "History of Preceding Infection, n (%)",
+   "row_label": "Hypertension, n (%)",
+   "column_label": "P value",
+   "value": "0.304",
+   "source": [
+    [
+     12,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:44",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "No",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "12 (57.14)",
+   "source": [
+    [
+     13,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 12.0,
+   "percent": 57.14
+  },
+  {
+   "rule_id": "PMC13715343:T1:45",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "No",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "20 (47.62)",
+   "source": [
+    [
+     13,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 20.0,
+   "percent": 47.62
+  },
+  {
+   "rule_id": "PMC13715343:T1:46",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "No",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "27 (64.29)",
+   "source": [
+    [
+     13,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 27.0,
+   "percent": 64.29
+  },
+  {
+   "rule_id": "PMC13715343:T1:47",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "No",
+   "column_label": "Overall(n = 105)",
+   "value": "59 (56.19)",
+   "source": [
+    [
+     13,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 59.0,
+   "percent": 56.19
+  },
+  {
+   "rule_id": "PMC13715343:T1:48",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "9 (42.86)",
+   "source": [
+    [
+     14,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 9.0,
+   "percent": 42.86
+  },
+  {
+   "rule_id": "PMC13715343:T1:49",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "22 (52.38)",
+   "source": [
+    [
+     14,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 22.0,
+   "percent": 52.38
+  },
+  {
+   "rule_id": "PMC13715343:T1:50",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "Yes",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "15 (35.71)",
+   "source": [
+    [
+     14,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 15.0,
+   "percent": 35.71
+  },
+  {
+   "rule_id": "PMC13715343:T1:51",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "Yes",
+   "column_label": "Overall(n = 105)",
+   "value": "46 (43.81)",
+   "source": [
+    [
+     14,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 46.0,
+   "percent": 43.81
+  },
+  {
+   "rule_id": "PMC13715343:T1:52",
+   "pmcid": "PMC13715343",
+   "row_group": "Hypertension, n (%)",
+   "row_label": "Diabetes Mellitus, n(%)",
+   "column_label": "P value",
+   "value": "0.839",
+   "source": [
+    [
+     15,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:53",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "No",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "18 (85.71)",
+   "source": [
+    [
+     16,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 18.0,
+   "percent": 85.71
+  },
+  {
+   "rule_id": "PMC13715343:T1:54",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "No",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "38 (90.48)",
+   "source": [
+    [
+     16,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 38.0,
+   "percent": 90.48
+  },
+  {
+   "rule_id": "PMC13715343:T1:55",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "No",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "38 (90.48)",
+   "source": [
+    [
+     16,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 38.0,
+   "percent": 90.48
+  },
+  {
+   "rule_id": "PMC13715343:T1:56",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "No",
+   "column_label": "Overall(n = 105)",
+   "value": "94 (89.52)",
+   "source": [
+    [
+     16,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 94.0,
+   "percent": 89.52
+  },
+  {
+   "rule_id": "PMC13715343:T1:57",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "Yes",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "3 (14.29)",
+   "source": [
+    [
+     17,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 3.0,
+   "percent": 14.29
+  },
+  {
+   "rule_id": "PMC13715343:T1:58",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "Yes",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "4 (9.52)",
+   "source": [
+    [
+     17,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 4.0,
+   "percent": 9.52
+  },
+  {
+   "rule_id": "PMC13715343:T1:59",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "Yes",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "4 (9.52)",
+   "source": [
+    [
+     17,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 4.0,
+   "percent": 9.52
+  },
+  {
+   "rule_id": "PMC13715343:T1:60",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "Yes",
+   "column_label": "Overall(n = 105)",
+   "value": "11 (10.48)",
+   "source": [
+    [
+     17,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 11.0,
+   "percent": 10.48
+  },
+  {
+   "rule_id": "PMC13715343:T1:61",
+   "pmcid": "PMC13715343",
+   "row_group": "Diabetes Mellitus, n(%)",
+   "row_label": "Macroscopic Hematuria, n (%)",
+   "column_label": "P value",
+   "value": "0.249",
+   "source": [
+    [
+     18,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:62",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "No",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "19 (90.48)",
+   "source": [
+    [
+     19,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 19.0,
+   "percent": 90.48
+  },
+  {
+   "rule_id": "PMC13715343:T1:63",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "No",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "35 (83.33)",
+   "source": [
+    [
+     19,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 35.0,
+   "percent": 83.33
+  },
+  {
+   "rule_id": "PMC13715343:T1:64",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "No",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "31 (73.81)",
+   "source": [
+    [
+     19,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 31.0,
+   "percent": 73.81
+  },
+  {
+   "rule_id": "PMC13715343:T1:65",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "No",
+   "column_label": "Overall(n = 105)",
+   "value": "85 (80.95)",
+   "source": [
+    [
+     19,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 85.0,
+   "percent": 80.95
+  },
+  {
+   "rule_id": "PMC13715343:T1:66",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "2 (9.52)",
+   "source": [
+    [
+     20,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 2.0,
+   "percent": 9.52
+  },
+  {
+   "rule_id": "PMC13715343:T1:67",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "7 (16.67)",
+   "source": [
+    [
+     20,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 7.0,
+   "percent": 16.67
+  },
+  {
+   "rule_id": "PMC13715343:T1:68",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "Yes",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "11 (26.19)",
+   "source": [
+    [
+     20,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 11.0,
+   "percent": 26.19
+  },
+  {
+   "rule_id": "PMC13715343:T1:69",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "Yes",
+   "column_label": "Overall(n = 105)",
+   "value": "20 (19.05)",
+   "source": [
+    [
+     20,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 20.0,
+   "percent": 19.05
+  },
+  {
+   "rule_id": "PMC13715343:T1:70",
+   "pmcid": "PMC13715343",
+   "row_group": "Macroscopic Hematuria, n (%)",
+   "row_label": "Nephrotic Syndrome (NS), n (%)",
+   "column_label": "P value",
+   "value": "0.495",
+   "source": [
+    [
+     21,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:71",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "No",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "17 (80.95)",
+   "source": [
+    [
+     22,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 17.0,
+   "percent": 80.95
+  },
+  {
+   "rule_id": "PMC13715343:T1:72",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "No",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "33 (78.57)",
+   "source": [
+    [
+     22,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 33.0,
+   "percent": 78.57
+  },
+  {
+   "rule_id": "PMC13715343:T1:73",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "No",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "37 (88.10)",
+   "source": [
+    [
+     22,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 37.0,
+   "percent": 88.1
+  },
+  {
+   "rule_id": "PMC13715343:T1:74",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "No",
+   "column_label": "Overall(n = 105)",
+   "value": "87 (82.86)",
+   "source": [
+    [
+     22,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 87.0,
+   "percent": 82.86
+  },
+  {
+   "rule_id": "PMC13715343:T1:75",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "4 (19.05)",
+   "source": [
+    [
+     23,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 4.0,
+   "percent": 19.05
+  },
+  {
+   "rule_id": "PMC13715343:T1:76",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "9 (21.43)",
+   "source": [
+    [
+     23,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 9.0,
+   "percent": 21.43
+  },
+  {
+   "rule_id": "PMC13715343:T1:77",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "Yes",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "5 (11.90)",
+   "source": [
+    [
+     23,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 5.0,
+   "percent": 11.9
+  },
+  {
+   "rule_id": "PMC13715343:T1:78",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "Yes",
+   "column_label": "Overall(n = 105)",
+   "value": "18 (17.14)",
+   "source": [
+    [
+     23,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 18.0,
+   "percent": 17.14
+  },
+  {
+   "rule_id": "PMC13715343:T1:79",
+   "pmcid": "PMC13715343",
+   "row_group": "Nephrotic Syndrome (NS), n (%)",
+   "row_label": "Acute Kidney Injury (AKI), n (%)",
+   "column_label": "P value",
+   "value": "0.422",
+   "source": [
+    [
+     24,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  },
+  {
+   "rule_id": "PMC13715343:T1:80",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "No",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "18 (85.71)",
+   "source": [
+    [
+     25,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 18.0,
+   "percent": 85.71
+  },
+  {
+   "rule_id": "PMC13715343:T1:81",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "No",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "40 (95.24)",
+   "source": [
+    [
+     25,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 40.0,
+   "percent": 95.24
+  },
+  {
+   "rule_id": "PMC13715343:T1:82",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "No",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "37 (88.10)",
+   "source": [
+    [
+     25,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 37.0,
+   "percent": 88.1
+  },
+  {
+   "rule_id": "PMC13715343:T1:83",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "No",
+   "column_label": "Overall(n = 105)",
+   "value": "95 (90.48)",
+   "source": [
+    [
+     25,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 95.0,
+   "percent": 90.48
+  },
+  {
+   "rule_id": "PMC13715343:T1:84",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "3 (14.29)",
+   "source": [
+    [
+     26,
+     1
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 3.0,
+   "percent": 14.29
+  },
+  {
+   "rule_id": "PMC13715343:T1:85",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Yes",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "2 (4.76)",
+   "source": [
+    [
+     26,
+     2
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 2.0,
+   "percent": 4.76
+  },
+  {
+   "rule_id": "PMC13715343:T1:86",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Yes",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "5 (11.90)",
+   "source": [
+    [
+     26,
+     3
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 5.0,
+   "percent": 11.9
+  },
+  {
+   "rule_id": "PMC13715343:T1:87",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Yes",
+   "column_label": "Overall(n = 105)",
+   "value": "10 (9.52)",
+   "source": [
+    [
+     26,
+     4
+    ]
+   ],
+   "stat_type": "count_percent",
+   "n": 10.0,
+   "percent": 9.52
+  },
+  {
+   "rule_id": "PMC13715343:T1:88",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Follow-up duration (months)",
+   "column_label": "κ-dominant(n = 21)",
+   "value": "27.0 (19.0, 39.0)",
+   "source": [
+    [
+     27,
+     1
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 27.0,
+   "low": 19.0,
+   "high": 39.0,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:89",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Follow-up duration (months)",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "28.0 (20.0, 39.25)",
+   "source": [
+    [
+     27,
+     2
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 28.0,
+   "low": 20.0,
+   "high": 39.25,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:90",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Follow-up duration (months)",
+   "column_label": "λ-dominant(n = 42)",
+   "value": "24.5 (16.25, 30.5)",
+   "source": [
+    [
+     27,
+     3
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 24.5,
+   "low": 16.25,
+   "high": 30.5,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:91",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Follow-up duration (months)",
+   "column_label": "Overall(n = 105)",
+   "value": "25.0 (18.0, 36.0)",
+   "source": [
+    [
+     27,
+     4
+    ]
+   ],
+   "stat_type": "median_iqr",
+   "center": 25.0,
+   "low": 18.0,
+   "high": 36.0,
+   "skip_reason": "median_iqr: no matching MDPT test"
+  },
+  {
+   "rule_id": "PMC13715343:T1:92",
+   "pmcid": "PMC13715343",
+   "row_group": "Acute Kidney Injury (AKI), n (%)",
+   "row_label": "Follow-up duration (months)",
+   "column_label": "P value",
+   "value": "0.136",
+   "source": [
+    [
+     27,
+     5
+    ]
+   ],
+   "stat_type": "statistic",
+   "skip_reason": "statistic column (P value, test statistic, ...)"
+  }
+ ],
+ "mdpt_rows": [
+  {
+   "flag": "lab",
+   "column_name": "measurement_concept_id",
+   "codes": "[]",
+   "data_type": "float",
+   "value_column_name": "value_as_number",
+   "description": "Age (years)",
+   "expected_value": "42",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "22.4",
+   "range_high": "61.6",
+   "comparison_type": "range",
+   "references": "PMC article PMC13715343, Table 1, row 'Age (years)', column 'κ-dominant(n = 21)' (XML cell [[1, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:0",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "lab",
+   "column_name": "measurement_concept_id",
+   "codes": "[]",
+   "data_type": "float",
+   "value_column_name": "value_as_number",
+   "description": "Age (years)",
+   "expected_value": "45",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "25.4",
+   "range_high": "64.6",
+   "comparison_type": "range",
+   "references": "PMC article PMC13715343, Table 1, row 'Age (years)', column 'κ-λ co-deposition(n = 42)' (XML cell [[1, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:1",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "lab",
+   "column_name": "measurement_concept_id",
+   "codes": "[]",
+   "data_type": "float",
+   "value_column_name": "value_as_number",
+   "description": "Age (years)",
+   "expected_value": "44",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "20.48",
+   "range_high": "67.52",
+   "comparison_type": "range",
+   "references": "PMC article PMC13715343, Table 1, row 'Age (years)', column 'λ-dominant(n = 42)' (XML cell [[1, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:2",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "lab",
+   "column_name": "measurement_concept_id",
+   "codes": "[]",
+   "data_type": "float",
+   "value_column_name": "value_as_number",
+   "description": "Age (years)",
+   "expected_value": "44",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "22.44",
+   "range_high": "65.56",
+   "comparison_type": "range",
+   "references": "PMC article PMC13715343, Table 1, row 'Age (years)', column 'Overall(n = 105)' (XML cell [[1, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:3",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Sex, n (%): Male",
+   "expected_value": "23.81",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Male', column 'κ-dominant(n = 21)' (XML cell [[3, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:6",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Sex, n (%): Male",
+   "expected_value": "23.81",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Male', column 'κ-λ co-deposition(n = 42)' (XML cell [[3, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:7",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Sex, n (%): Male",
+   "expected_value": "23.81",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Male', column 'λ-dominant(n = 42)' (XML cell [[3, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:8",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Sex, n (%): Male",
+   "expected_value": "23.81",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Male', column 'Overall(n = 105)' (XML cell [[3, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:9",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Sex, n (%): Female",
+   "expected_value": "76.19",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Female', column 'κ-dominant(n = 21)' (XML cell [[4, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:10",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Sex, n (%): Female",
+   "expected_value": "76.19",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Female', column 'κ-λ co-deposition(n = 42)' (XML cell [[4, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:11",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Sex, n (%): Female",
+   "expected_value": "76.19",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Female', column 'λ-dominant(n = 42)' (XML cell [[4, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:12",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Sex, n (%): Female",
+   "expected_value": "76.19",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Female', column 'Overall(n = 105)' (XML cell [[4, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:13",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "lab",
+   "column_name": "measurement_concept_id",
+   "codes": "[]",
+   "data_type": "float",
+   "value_column_name": "value_as_number",
+   "description": "Sex, n (%): SBP (mmHg)",
+   "expected_value": "128",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "100.56",
+   "range_high": "155.44",
+   "comparison_type": "range",
+   "references": "PMC article PMC13715343, Table 1, row 'SBP (mmHg)', column 'κ-dominant(n = 21)' (XML cell [[6, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:19",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "lab",
+   "column_name": "measurement_concept_id",
+   "codes": "[]",
+   "data_type": "float",
+   "value_column_name": "value_as_number",
+   "description": "Sex, n (%): SBP (mmHg)",
+   "expected_value": "132",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "98.68",
+   "range_high": "165.32",
+   "comparison_type": "range",
+   "references": "PMC article PMC13715343, Table 1, row 'SBP (mmHg)', column 'κ-λ co-deposition(n = 42)' (XML cell [[6, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:20",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "lab",
+   "column_name": "measurement_concept_id",
+   "codes": "[]",
+   "data_type": "float",
+   "value_column_name": "value_as_number",
+   "description": "Sex, n (%): SBP (mmHg)",
+   "expected_value": "130",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "94.72",
+   "range_high": "165.28",
+   "comparison_type": "range",
+   "references": "PMC article PMC13715343, Table 1, row 'SBP (mmHg)', column 'λ-dominant(n = 42)' (XML cell [[6, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:21",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "lab",
+   "column_name": "measurement_concept_id",
+   "codes": "[]",
+   "data_type": "float",
+   "value_column_name": "value_as_number",
+   "description": "Sex, n (%): SBP (mmHg)",
+   "expected_value": "130",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "96.68",
+   "range_high": "163.32",
+   "comparison_type": "range",
+   "references": "PMC article PMC13715343, Table 1, row 'SBP (mmHg)', column 'Overall(n = 105)' (XML cell [[6, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:22",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "History of Preceding Infection, n (%): No",
+   "expected_value": "80.95",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-dominant(n = 21)' (XML cell [[10, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:35",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "History of Preceding Infection, n (%): No",
+   "expected_value": "78.57",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-λ co-deposition(n = 42)' (XML cell [[10, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:36",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "History of Preceding Infection, n (%): No",
+   "expected_value": "71.43",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'λ-dominant(n = 42)' (XML cell [[10, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:37",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "History of Preceding Infection, n (%): No",
+   "expected_value": "76.19",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'Overall(n = 105)' (XML cell [[10, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:38",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "History of Preceding Infection, n (%): Yes",
+   "expected_value": "19.05",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-dominant(n = 21)' (XML cell [[11, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:39",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "History of Preceding Infection, n (%): Yes",
+   "expected_value": "21.43",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-λ co-deposition(n = 42)' (XML cell [[11, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:40",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "History of Preceding Infection, n (%): Yes",
+   "expected_value": "28.57",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'λ-dominant(n = 42)' (XML cell [[11, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:41",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "History of Preceding Infection, n (%): Yes",
+   "expected_value": "23.81",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'Overall(n = 105)' (XML cell [[11, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:42",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Hypertension, n (%): No",
+   "expected_value": "57.14",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-dominant(n = 21)' (XML cell [[13, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:44",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Hypertension, n (%): No",
+   "expected_value": "47.62",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-λ co-deposition(n = 42)' (XML cell [[13, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:45",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Hypertension, n (%): No",
+   "expected_value": "64.29",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'λ-dominant(n = 42)' (XML cell [[13, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:46",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Hypertension, n (%): No",
+   "expected_value": "56.19",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'Overall(n = 105)' (XML cell [[13, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:47",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Hypertension, n (%): Yes",
+   "expected_value": "42.86",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-dominant(n = 21)' (XML cell [[14, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:48",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Hypertension, n (%): Yes",
+   "expected_value": "52.38",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-λ co-deposition(n = 42)' (XML cell [[14, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:49",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Hypertension, n (%): Yes",
+   "expected_value": "35.71",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'λ-dominant(n = 42)' (XML cell [[14, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:50",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Hypertension, n (%): Yes",
+   "expected_value": "43.81",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'Overall(n = 105)' (XML cell [[14, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:51",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Diabetes Mellitus, n(%): No",
+   "expected_value": "85.71",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-dominant(n = 21)' (XML cell [[16, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:53",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Diabetes Mellitus, n(%): No",
+   "expected_value": "90.48",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-λ co-deposition(n = 42)' (XML cell [[16, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:54",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Diabetes Mellitus, n(%): No",
+   "expected_value": "90.48",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'λ-dominant(n = 42)' (XML cell [[16, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:55",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Diabetes Mellitus, n(%): No",
+   "expected_value": "89.52",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'Overall(n = 105)' (XML cell [[16, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:56",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Diabetes Mellitus, n(%): Yes",
+   "expected_value": "14.29",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-dominant(n = 21)' (XML cell [[17, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:57",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Diabetes Mellitus, n(%): Yes",
+   "expected_value": "9.52",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-λ co-deposition(n = 42)' (XML cell [[17, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:58",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Diabetes Mellitus, n(%): Yes",
+   "expected_value": "9.52",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'λ-dominant(n = 42)' (XML cell [[17, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:59",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Diabetes Mellitus, n(%): Yes",
+   "expected_value": "10.48",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'Overall(n = 105)' (XML cell [[17, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:60",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Macroscopic Hematuria, n (%): No",
+   "expected_value": "90.48",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-dominant(n = 21)' (XML cell [[19, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:62",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Macroscopic Hematuria, n (%): No",
+   "expected_value": "83.33",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-λ co-deposition(n = 42)' (XML cell [[19, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:63",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Macroscopic Hematuria, n (%): No",
+   "expected_value": "73.81",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'λ-dominant(n = 42)' (XML cell [[19, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:64",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Macroscopic Hematuria, n (%): No",
+   "expected_value": "80.95",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'Overall(n = 105)' (XML cell [[19, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:65",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Macroscopic Hematuria, n (%): Yes",
+   "expected_value": "9.52",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-dominant(n = 21)' (XML cell [[20, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:66",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Macroscopic Hematuria, n (%): Yes",
+   "expected_value": "16.67",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-λ co-deposition(n = 42)' (XML cell [[20, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:67",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Macroscopic Hematuria, n (%): Yes",
+   "expected_value": "26.19",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'λ-dominant(n = 42)' (XML cell [[20, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:68",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Macroscopic Hematuria, n (%): Yes",
+   "expected_value": "19.05",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'Overall(n = 105)' (XML cell [[20, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:69",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Nephrotic Syndrome (NS), n (%): No",
+   "expected_value": "80.95",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-dominant(n = 21)' (XML cell [[22, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:71",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Nephrotic Syndrome (NS), n (%): No",
+   "expected_value": "78.57",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-λ co-deposition(n = 42)' (XML cell [[22, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:72",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Nephrotic Syndrome (NS), n (%): No",
+   "expected_value": "88.1",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'λ-dominant(n = 42)' (XML cell [[22, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:73",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Nephrotic Syndrome (NS), n (%): No",
+   "expected_value": "82.86",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'Overall(n = 105)' (XML cell [[22, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:74",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Nephrotic Syndrome (NS), n (%): Yes",
+   "expected_value": "19.05",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-dominant(n = 21)' (XML cell [[23, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:75",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Nephrotic Syndrome (NS), n (%): Yes",
+   "expected_value": "21.43",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-λ co-deposition(n = 42)' (XML cell [[23, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:76",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Nephrotic Syndrome (NS), n (%): Yes",
+   "expected_value": "11.9",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'λ-dominant(n = 42)' (XML cell [[23, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:77",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Nephrotic Syndrome (NS), n (%): Yes",
+   "expected_value": "17.14",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'Overall(n = 105)' (XML cell [[23, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:78",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Acute Kidney Injury (AKI), n (%): No",
+   "expected_value": "85.71",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-dominant(n = 21)' (XML cell [[25, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:80",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Acute Kidney Injury (AKI), n (%): No",
+   "expected_value": "95.24",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'κ-λ co-deposition(n = 42)' (XML cell [[25, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:81",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Acute Kidney Injury (AKI), n (%): No",
+   "expected_value": "88.1",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'λ-dominant(n = 42)' (XML cell [[25, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:82",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Acute Kidney Injury (AKI), n (%): No",
+   "expected_value": "90.48",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'No', column 'Overall(n = 105)' (XML cell [[25, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:83",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Acute Kidney Injury (AKI), n (%): Yes",
+   "expected_value": "14.29",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-dominant(n = 21)' (XML cell [[26, 1]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:84",
+   "column_label": "κ-dominant(n = 21)",
+   "population": "patients with κ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Acute Kidney Injury (AKI), n (%): Yes",
+   "expected_value": "4.76",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'κ-λ co-deposition(n = 42)' (XML cell [[26, 2]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:85",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "population": "patients with κ–λ co-deposition light-chain pattern in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Acute Kidney Injury (AKI), n (%): Yes",
+   "expected_value": "11.9",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'λ-dominant(n = 42)' (XML cell [[26, 3]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:86",
+   "column_label": "λ-dominant(n = 42)",
+   "population": "patients with λ-dominant light-chain deposition in IgA nephropathy",
+   "population_kind": "subgroup",
+   "population_validated": "True"
+  },
+  {
+   "flag": "diagnosis",
+   "column_name": "condition_concept_id",
+   "codes": "[]",
+   "data_type": "integer",
+   "value_column_name": "",
+   "description": "Acute Kidney Injury (AKI), n (%): Yes",
+   "expected_value": "9.52",
+   "expected_value_max": "",
+   "expected_value_min": "",
+   "range_low": "",
+   "range_high": "",
+   "comparison_type": "percentage",
+   "references": "PMC article PMC13715343, Table 1, row 'Yes', column 'Overall(n = 105)' (XML cell [[26, 4]])",
+   "fixed": "False",
+   "remove": "False",
+   "pmcid": "PMC13715343",
+   "rule_id": "PMC13715343:T1:87",
+   "column_label": "Overall(n = 105)",
+   "population": "all matched patients with primary IgA nephropathy in the study",
+   "population_kind": "whole_cohort",
+   "population_validated": "True"
+  }
+ ]
+}

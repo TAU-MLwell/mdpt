@@ -1,0 +1,375 @@
+{
+  "paper_id": "PMC13721246",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics",
+  "columns": [
+    "Factors",
+    "< 75 years (n = 52)",
+    "≥ 75 years (n = 30)",
+    "P-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "69 (41–74)"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "79 (75–86)"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "–"
+    },
+    {
+      "row_label": "Sex, male: female",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "34:18"
+    },
+    {
+      "row_label": "Sex, male: female",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "27:3"
+    },
+    {
+      "row_label": "Sex, male: female",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.014"
+    },
+    {
+      "row_label": "Height, m",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "1.62 (1.45–1.78)"
+    },
+    {
+      "row_label": "Height, m",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "1.62 (1.42–1.79)"
+    },
+    {
+      "row_label": "Height, m",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.682"
+    },
+    {
+      "row_label": "Body weight, kg",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "56.7 (34.6–85.8)"
+    },
+    {
+      "row_label": "Body weight, kg",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "55.7 (40.4–73.0)"
+    },
+    {
+      "row_label": "Body weight, kg",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.651"
+    },
+    {
+      "row_label": "BMI, kg/m²",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "21.5 (14.4–35.1)"
+    },
+    {
+      "row_label": "BMI, kg/m²",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "21.2 (16.8–26.9)"
+    },
+    {
+      "row_label": "BMI, kg/m²",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.954"
+    },
+    {
+      "row_label": "ECOG PS, 0–1:2–4",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "51:1"
+    },
+    {
+      "row_label": "ECOG PS, 0–1:2–4",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "26:4"
+    },
+    {
+      "row_label": "ECOG PS, 0–1:2–4",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.057"
+    },
+    {
+      "row_label": "Tumor location, U:M: L",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "17:18:17"
+    },
+    {
+      "row_label": "Tumor location, U:M: L",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "7:10:13"
+    },
+    {
+      "row_label": "Tumor location, U:M: L",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.558"
+    },
+    {
+      "row_label": "Lauren classification, Intestinal: Diffuse: Unknown",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "17:32:3"
+    },
+    {
+      "row_label": "Lauren classification, Intestinal: Diffuse: Unknown",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "16:14:0"
+    },
+    {
+      "row_label": "Lauren classification, Intestinal: Diffuse: Unknown",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.103"
+    },
+    {
+      "row_label": "PD-L1 expression CPS, < 5:≥5:unknown",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "26:19:7"
+    },
+    {
+      "row_label": "PD-L1 expression CPS, < 5:≥5:unknown",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "12:13:5"
+    },
+    {
+      "row_label": "PD-L1 expression CPS, < 5:≥5:unknown",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.431"
+    },
+    {
+      "row_label": "Disease status, Recurrent: Unresectable",
+      "row_group": "Demographics and clinical status",
+      "column_label": "< 75 years (n = 52)",
+      "value": "14:38"
+    },
+    {
+      "row_label": "Disease status, Recurrent: Unresectable",
+      "row_group": "Demographics and clinical status",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "5:25"
+    },
+    {
+      "row_label": "Disease status, Recurrent: Unresectable",
+      "row_group": "Demographics and clinical status",
+      "column_label": "P-value",
+      "value": "0.289"
+    },
+    {
+      "row_label": "Any comorbidity",
+      "row_group": "Comorbidities",
+      "column_label": "< 75 years (n = 52)",
+      "value": "37 (71.2%)"
+    },
+    {
+      "row_label": "Any comorbidity",
+      "row_group": "Comorbidities",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "27 (90.0%)"
+    },
+    {
+      "row_label": "Any comorbidity",
+      "row_group": "Comorbidities",
+      "column_label": "P-value",
+      "value": "0.047"
+    },
+    {
+      "row_label": "Cardiovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "< 75 years (n = 52)",
+      "value": "10 (19.2%)"
+    },
+    {
+      "row_label": "Cardiovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "9 (30.0%)"
+    },
+    {
+      "row_label": "Cardiovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "P-value",
+      "value": "0.266"
+    },
+    {
+      "row_label": "Cerebrovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "< 75 years (n = 52)",
+      "value": "3 (5.8%)"
+    },
+    {
+      "row_label": "Cerebrovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "3 (10.0%)"
+    },
+    {
+      "row_label": "Cerebrovascular disease",
+      "row_group": "Comorbidities",
+      "column_label": "P-value",
+      "value": "0.664"
+    },
+    {
+      "row_label": "Diabetes mellitus",
+      "row_group": "Comorbidities",
+      "column_label": "< 75 years (n = 52)",
+      "value": "10 (19.2%)"
+    },
+    {
+      "row_label": "Diabetes mellitus",
+      "row_group": "Comorbidities",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "6 (20.0%)"
+    },
+    {
+      "row_label": "Diabetes mellitus",
+      "row_group": "Comorbidities",
+      "column_label": "P-value",
+      "value": "0.933"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Comorbidities",
+      "column_label": "< 75 years (n = 52)",
+      "value": "19 (36.5%)"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Comorbidities",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "19 (63.3%)"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Comorbidities",
+      "column_label": "P-value",
+      "value": "0.019"
+    },
+    {
+      "row_label": "Renal dysfunction",
+      "row_group": "Comorbidities",
+      "column_label": "< 75 years (n = 52)",
+      "value": "1 (1.9%)"
+    },
+    {
+      "row_label": "Renal dysfunction",
+      "row_group": "Comorbidities",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "3 (10.0%)"
+    },
+    {
+      "row_label": "Renal dysfunction",
+      "row_group": "Comorbidities",
+      "column_label": "P-value",
+      "value": "0.136"
+    },
+    {
+      "row_label": "Respiratory disease",
+      "row_group": "Comorbidities",
+      "column_label": "< 75 years (n = 52)",
+      "value": "4 (7.7%)"
+    },
+    {
+      "row_label": "Respiratory disease",
+      "row_group": "Comorbidities",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Respiratory disease",
+      "row_group": "Comorbidities",
+      "column_label": "P-value",
+      "value": "0.291"
+    },
+    {
+      "row_label": "Hematogenous metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "< 75 years (n = 52)",
+      "value": "20 (38.4%)"
+    },
+    {
+      "row_label": "Hematogenous metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "11 (36.7%)"
+    },
+    {
+      "row_label": "Hematogenous metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "P-value",
+      "value": "0.872"
+    },
+    {
+      "row_label": "Distant lymph node metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "< 75 years (n = 52)",
+      "value": "11 (21.2%)"
+    },
+    {
+      "row_label": "Distant lymph node metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "9 (30.0%)"
+    },
+    {
+      "row_label": "Distant lymph node metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "P-value",
+      "value": "0.369"
+    },
+    {
+      "row_label": "Peritoneal metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "< 75 years (n = 52)",
+      "value": "35 (67.3%)"
+    },
+    {
+      "row_label": "Peritoneal metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "≥ 75 years (n = 30)",
+      "value": "13 (43.3%)"
+    },
+    {
+      "row_label": "Peritoneal metastasis",
+      "row_group": "Patterns of metastasis",
+      "column_label": "P-value",
+      "value": "0.034"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Factors</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 75 years (<italic toggle=\"yes\">n</italic> = 52)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">≥ 75 years (<italic toggle=\"yes\">n</italic> = 30)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">P</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Demographics and clinical status</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Age, years</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">69 (41–74)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">79 (75–86)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">–</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Sex, male: female</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">34:18</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27:3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.014</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Height, m</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.62 (1.45–1.78)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1.62 (1.42–1.79)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.682</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Body weight, kg</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">56.7 (34.6–85.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">55.7 (40.4–73.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.651</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> BMI, kg/m²</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21.5 (14.4–35.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21.2 (16.8–26.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.954</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ECOG PS, 0–1:2–4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">51:1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26:4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.057</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Tumor location, U:M: L</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">17:18:17</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7:10:13</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.558</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Lauren classification, Intestinal: Diffuse: Unknown</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">17:32:3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16:14:0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.103</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> PD-L1 expression CPS, &lt; 5:≥5:unknown</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26:19:7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">12:13:5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.431</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Disease status, Recurrent: Unresectable</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">14:38</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5:25</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.289</td></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Comorbidities</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Any comorbidity</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">37 (71.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27 (90.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.047</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Cardiovascular disease</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (19.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9 (30.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.266</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Cerebrovascular disease</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (5.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (10.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.664</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Diabetes mellitus</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (19.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6 (20.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.933</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Hypertension</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">19 (36.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">19 (63.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.019</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Renal dysfunction</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 (1.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (10.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.136</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Respiratory disease</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (7.7%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.291</td></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Patterns of metastasis</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Hematogenous metastasis</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">20 (38.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (36.7%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.872</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Distant lymph node metastasis</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (21.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9 (30.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.369</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Peritoneal metastasis</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">35 (67.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">13 (43.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.034</td></tr></tbody></table>"
+}

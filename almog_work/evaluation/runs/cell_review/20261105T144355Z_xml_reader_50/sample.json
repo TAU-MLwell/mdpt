@@ -1,0 +1,806 @@
+[
+ {
+  "index": 0,
+  "pmcid": "PMC13715200",
+  "cell": {
+   "row_label": "Yes",
+   "row_group": "Hyperlipidemia",
+   "column_label": "Non-HRT group (n = 467)",
+   "value": "416 (89.1%)",
+   "source": [
+    [
+     39,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 1,
+  "pmcid": "PMC13715236",
+  "cell": {
+   "row_label": "Waist circumference, cm",
+   "row_group": null,
+   "column_label": "Breast Cancer (n = 367)",
+   "value": "98.89 ± 15.07",
+   "source": [
+    [
+     4,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 2,
+  "pmcid": "PMC13651293",
+  "cell": {
+   "row_label": "Hypertension",
+   "row_group": "Health history, n (%)",
+   "column_label": "Magnitude",
+   "value": "Medium",
+   "source": [
+    [
+     20,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "index": 3,
+  "pmcid": "PMC13714660",
+  "cell": {
+   "row_label": "Icelandic",
+   "row_group": "Language spoken at home, No. (%)",
+   "column_label": "Survey year: 2016 (n = 7600): P value",
+   "value": "<.001",
+   "source": [
+    [
+     15,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 4,
+  "pmcid": "PMC13715908",
+  "cell": {
+   "row_label": "Peripheral ACD (slit-lamp grade)",
+   "row_group": null,
+   "column_label": "AD (n = 105)",
+   "value": "1.0 [0.5, 1.0]",
+   "source": [
+    [
+     7,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 5,
+  "pmcid": "PMC13715343",
+  "cell": {
+   "row_label": "MAP (mmHg)",
+   "row_group": "Sex, n (%)",
+   "column_label": "κ-λ co-deposition(n = 42)",
+   "value": "99 (90,108)",
+   "source": [
+    [
+     8,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 6,
+  "pmcid": "PMC13715213",
+  "cell": {
+   "row_label": "Serum homocysteine (µmol/L)",
+   "row_group": null,
+   "column_label": "NSSI group (n = 57)",
+   "value": "14.57 ± 7.31",
+   "source": [
+    [
+     19,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 7,
+  "pmcid": "PMC13714891",
+  "cell": {
+   "row_label": "History of preoperative rehabilitation",
+   "row_group": null,
+   "column_label": "Patients with stiffness (n = 75)",
+   "value": "32 (24)",
+   "source": [
+    [
+     20,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 8,
+  "pmcid": "PMC13715285",
+  "cell": {
+   "row_label": "Pulmonary",
+   "row_group": "Infection source, n (%)",
+   "column_label": "Total (N = 200)",
+   "value": "77 (38.5)",
+   "source": [
+    [
+     9,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 9,
+  "pmcid": "PMC13715198",
+  "cell": {
+   "row_label": "Middle",
+   "row_group": "Education, n (%)",
+   "column_label": "Q3 (N = 1643)",
+   "value": "967 (58.9)",
+   "source": [
+    [
+     6,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "index": 10,
+  "pmcid": "PMC13721246",
+  "cell": {
+   "row_label": "BMI, kg/m²",
+   "row_group": "Demographics and clinical status",
+   "column_label": "< 75 years (n = 52)",
+   "value": "21.5 (14.4–35.1)",
+   "source": [
+    [
+     6,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 11,
+  "pmcid": "PMC13714465",
+  "cell": {
+   "row_label": "Time since stroke (months)",
+   "row_group": null,
+   "column_label": "Test statistic",
+   "value": "H = 1.52",
+   "source": [
+    [
+     9,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "index": 12,
+  "pmcid": "PMC13715540",
+  "cell": {
+   "row_label": "WBC (×10⁹ /L), M (Q₂₅, Q₇₅)",
+   "row_group": null,
+   "column_label": "P value",
+   "value": "0.435",
+   "source": [
+    [
+     37,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 13,
+  "pmcid": "PMC13713921",
+  "cell": {
+   "row_label": "Omeprazol",
+   "row_group": "Medication type, n (%)",
+   "column_label": "Participants with DM1 (n = 11)",
+   "value": "1 (9.1%)",
+   "source": [
+    [
+     29,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 14,
+  "pmcid": "PMC13714660",
+  "cell": {
+   "row_label": "Social media",
+   "row_group": "Bullying: Daily screen use, median (IQR), h",
+   "column_label": "Survey year: 2016 (n = 7600): No phone ban (n = 5344)",
+   "value": "2 (0.5-3)",
+   "source": [
+    [
+     47,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 15,
+  "pmcid": "PMC13713921",
+  "cell": {
+   "row_label": "Lisonopril",
+   "row_group": "Medication type, n (%)",
+   "column_label": "Unaffected siblings (n = 11)",
+   "value": "0 (0%)",
+   "source": [
+    [
+     30,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 16,
+  "pmcid": "PMC13713674",
+  "cell": {
+   "row_label": "LM maxillary sinus score, median [IQR]",
+   "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+   "column_label": "Discovery (n = 67)",
+   "value": "2.00 [2.00, 3.00]",
+   "source": [
+    [
+     23,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 17,
+  "pmcid": "PMC13721442",
+  "cell": {
+   "row_label": "Debridement for diabetic foot",
+   "row_group": "Type of surgery",
+   "column_label": "p-value",
+   "value": "0.840",
+   "source": [
+    [
+     9,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "index": 18,
+  "pmcid": "PMC13714660",
+  "cell": {
+   "row_label": "Boys",
+   "row_group": "Gender, No. (%)",
+   "column_label": "Survey year: 2018 (n = 7487): P value",
+   "value": ">.99",
+   "source": [
+    [
+     4,
+     6
+    ]
+   ]
+  }
+ },
+ {
+  "index": 19,
+  "pmcid": "PMC13719548",
+  "cell": {
+   "row_label": "Elevated stress (single-item ≥5/10), n (%)",
+   "row_group": "Health Outcomes",
+   "column_label": "Test",
+   "value": "X² (corrected)",
+   "source": [
+    [
+     9,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 20,
+  "pmcid": "PMC13721313",
+  "cell": {
+   "row_label": "Methotrexate, n (%)",
+   "row_group": "Baseline csDMARD and glucocorticoid use",
+   "column_label": "Responders (n = 23)",
+   "value": "16 (69.6)",
+   "source": [
+    [
+     15,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 21,
+  "pmcid": "PMC13713994",
+  "cell": {
+   "row_label": "Neobladder",
+   "row_group": "Urinary diversion type (%)",
+   "column_label": "ECUD (n = 517)",
+   "value": "228 (44.1%)",
+   "source": [
+    [
+     19,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 22,
+  "pmcid": "PMC13714897",
+  "cell": {
+   "row_label": "Age (y), mean (SD)",
+   "row_group": null,
+   "column_label": "PSW: On-ADMa (N = 133)",
+   "value": "52.9 (10.5)",
+   "source": [
+    [
+     5,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "index": 23,
+  "pmcid": "PMC13713674",
+  "cell": {
+   "row_label": "Ethmoid/Maxillary Sinus Score Ratio (EM Ratio), median [IQR]",
+   "row_group": "Lund-Mackay (LM) Sinus CT Score & Ethmoid/Maxillary Ratio",
+   "column_label": "Test",
+   "value": "Nonnorm",
+   "source": [
+    [
+     29,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "index": 24,
+  "pmcid": "PMC13652315",
+  "cell": {
+   "row_label": "ACEi /ARB (%)",
+   "row_group": "Medication",
+   "column_label": "NOCTET (n = 75): Combination (n = 37)",
+   "value": "54",
+   "source": [
+    [
+     21,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 25,
+  "pmcid": "PMC13715101",
+  "cell": {
+   "row_label": "Yes",
+   "row_group": "Drinking history, n (%)",
+   "column_label": "Fall group (n = 50)",
+   "value": "3 (6%)",
+   "source": [
+    [
+     17,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 26,
+  "pmcid": "PMC13715277",
+  "cell": {
+   "row_label": "Timely PCI",
+   "row_group": "PCI status, n (%)",
+   "column_label": "CTI: Quartile 2 (n = 1368)",
+   "value": "83 (6.1)",
+   "source": [
+    [
+     38,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 27,
+  "pmcid": "PMC13720931",
+  "cell": {
+   "row_label": "Smoker",
+   "row_group": "Smoking status, n (%)",
+   "column_label": "p-value",
+   "value": "0.953",
+   "source": [
+    [
+     6,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "index": 28,
+  "pmcid": "PMC13713674",
+  "cell": {
+   "row_label": "Posterior Olfactory Cleft Score (POCS)",
+   "row_group": "Olfactory Cleft Scores (OCS), median [IQR]",
+   "column_label": "Test",
+   "value": "Nonnorm",
+   "source": [
+    [
+     33,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "index": 29,
+  "pmcid": "PMC13715154",
+  "cell": {
+   "row_label": "Migraine",
+   "row_group": "Underlying Disease",
+   "column_label": "Control Group (n = 20)",
+   "value": "0",
+   "source": [
+    [
+     10,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 30,
+  "pmcid": "PMC13715244",
+  "cell": {
+   "row_label": "HDL-C (mmol/L)",
+   "row_group": null,
+   "column_label": "H/χ²",
+   "value": "21.065",
+   "source": [
+    [
+     8,
+     7
+    ]
+   ]
+  }
+ },
+ {
+  "index": 31,
+  "pmcid": "PMC13714897",
+  "cell": {
+   "row_label": "SDMT, mean (SD)",
+   "row_group": null,
+   "column_label": "Absolute SMD (off-ADM vs on-ADM): Before PSW",
+   "value": "0.72",
+   "source": [
+    [
+     12,
+     6
+    ]
+   ]
+  }
+ },
+ {
+  "index": 32,
+  "pmcid": "PMC13721406",
+  "cell": {
+   "row_label": "Male sex, n/N (%)",
+   "row_group": null,
+   "column_label": "Pediatric/adolescent-onset (n = 169)",
+   "value": "81/169(47.9)",
+   "source": [
+    [
+     1,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 33,
+  "pmcid": "PMC13721921",
+  "cell": {
+   "row_label": "Age, years",
+   "row_group": null,
+   "column_label": "P value",
+   "value": "0.961",
+   "source": [
+    [
+     2,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 34,
+  "pmcid": "PMC13714137",
+  "cell": {
+   "row_label": "Isoleucine (µmol/l)",
+   "row_group": "NMR metrics",
+   "column_label": "p value",
+   "value": "0.218",
+   "source": [
+    [
+     37,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 35,
+  "pmcid": "PMC13720686",
+  "cell": {
+   "row_label": "0",
+   "row_group": "ECOG PS",
+   "column_label": "p Value",
+   "value": "0.396",
+   "source": [
+    [
+     5,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "index": 36,
+  "pmcid": "PMC13715285",
+  "cell": {
+   "row_label": "Abdominal",
+   "row_group": "Infection source, n (%)",
+   "column_label": "Total (N = 200)",
+   "value": "54 (27.0)",
+   "source": [
+    [
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 37,
+  "pmcid": "PMC13715256",
+  "cell": {
+   "row_label": "Under weight",
+   "row_group": "Demographic factors: BMI group",
+   "column_label": "Heart disease: Yes (n = 1373)",
+   "value": "86(6.3)",
+   "source": [
+    [
+     9,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 38,
+  "pmcid": "PMC13715973",
+  "cell": {
+   "row_label": "Yes",
+   "row_group": "Chronic conditions",
+   "column_label": "3-Session IPC ID PEP Group (n = 101)",
+   "value": "9 (8.9%)",
+   "source": [
+    [
+     19,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 39,
+  "pmcid": "PMC13714660",
+  "cell": {
+   "row_label": "Other than Icelandic",
+   "row_group": "Language spoken at home, No. (%)",
+   "column_label": "Survey year: 2018 (n = 7487): P value",
+   "value": "<.001",
+   "source": [
+    [
+     15,
+     6
+    ]
+   ]
+  }
+ },
+ {
+  "index": 40,
+  "pmcid": "PMC13652250",
+  "cell": {
+   "row_label": "Unemployed/student",
+   "row_group": "Employment status",
+   "column_label": "High-Traffic Area (n = 150)",
+   "value": "32 (21.3%)",
+   "source": [
+    [
+     10,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 41,
+  "pmcid": "PMC13719733",
+  "cell": {
+   "row_label": "II",
+   "row_group": "ASA class",
+   "column_label": "AI-Guided group (n = 45)",
+   "value": "28 (62.2%)",
+   "source": [
+    [
+     23,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 42,
+  "pmcid": "PMC13649870",
+  "cell": {
+   "row_label": "Age, years",
+   "row_group": null,
+   "column_label": "2–3 days (n = 211)",
+   "value": "58 [48–66]",
+   "source": [
+    [
+     1,
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "index": 43,
+  "pmcid": "PMC13713674",
+  "cell": {
+   "row_label": "Absolute neutrophil count",
+   "row_group": "Hematological Parameters, mean (SD)",
+   "column_label": "Test",
+   "value": "Nonnorm",
+   "source": [
+    [
+     19,
+     5
+    ]
+   ]
+  }
+ },
+ {
+  "index": 44,
+  "pmcid": "PMC13715213",
+  "cell": {
+   "row_label": "Fluoxetine equivalent dosage (mg/day)",
+   "row_group": null,
+   "column_label": "Statistic",
+   "value": "t = −0.566a",
+   "source": [
+    [
+     6,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 45,
+  "pmcid": "PMC13723248",
+  "cell": {
+   "row_label": "Age ≥ 60 y",
+   "row_group": null,
+   "column_label": "Overall (n = 216)",
+   "value": "62 (28.7)",
+   "source": [
+    [
+     2,
+     1
+    ]
+   ]
+  }
+ },
+ {
+  "index": 46,
+  "pmcid": "PMC13721485",
+  "cell": {
+   "row_label": "Number of extracted teeth",
+   "row_group": "Dental factors",
+   "column_label": "p-value",
+   "value": "< 0.001",
+   "source": [
+    [
+     15,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 47,
+  "pmcid": "PMC13649618",
+  "cell": {
+   "row_label": "70–79",
+   "row_group": "Age, years",
+   "column_label": "without depressive symptoms (N = 17,753)",
+   "value": "9,842 55.4%",
+   "source": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  }
+ },
+ {
+  "index": 48,
+  "pmcid": "PMC13721406",
+  "cell": {
+   "row_label": "Age at diagnosis, median (range)",
+   "row_group": null,
+   "column_label": "Pediatric/adolescent-onset (n = 169)",
+   "value": "4.7(18 days–24.1 years)",
+   "source": [
+    [
+     3,
+     3
+    ]
+   ]
+  }
+ },
+ {
+  "index": 49,
+  "pmcid": "PMC13715540",
+  "cell": {
+   "row_label": "Sex, n (%)",
+   "row_group": null,
+   "column_label": "P value",
+   "value": "0.675",
+   "source": [
+    [
+     1,
+     3
+    ]
+   ]
+  }
+ }
+]

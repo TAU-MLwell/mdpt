@@ -193,3 +193,48 @@ def fetch_pmc_text(pmc_url: str, char_limit: int = 30000, timeout: int = 15) -> 
         return text
     except Exception:
         return ""
+
+
+METHODS_TITLE = re.compile(r"method|patients|participants|subjects|population|study design|cohort", re.I)
+
+
+def _section_text(sec: ET.Element) -> str:
+    """Plain text of a <sec>: titles and paragraphs, one per line; tables and figures left out."""
+    lines = []
+    for elem in sec.iter():
+        if elem.tag in ("title", "p") and not any(True for _ in elem.iter("table-wrap")):
+            text = _cell_text(elem)
+            if text:
+                lines.append(text)
+    return "\n".join(lines)
+
+
+def article_sections(xml_text: str, table_number: int = 1, methods_chars: int = 20000) -> dict:
+    """Title, abstract, Methods text and Table-N caption/footnote from PMC XML (for the population extractor).
+
+    Methods = top-level body sections whose sec-type or title looks like methods/participants; when there is
+    none, the start of the body. Truncated to methods_chars characters.
+    """
+    root = ET.fromstring(xml_text)
+    title = _cell_text(root.find(".//article-meta//article-title")) if root.find(".//article-meta//article-title") is not None else ""
+    abstract = "\n".join(_cell_text(a) for a in root.findall(".//article-meta/abstract"))
+    body = root.find(".//body")
+    methods = []
+    if body is not None:
+        for sec in body.findall("sec"):
+            sec_type = sec.get("sec-type") or ""
+            if "method" in sec_type.lower() or METHODS_TITLE.search(sec.findtext("title") or ""):
+                methods.append(_section_text(sec))
+        if not methods:
+            methods.append(_section_text(body))
+    table_caption, table_foot = "", ""
+    for wrap in root.iter("table-wrap"):
+        match = re.search(r"(\d+)", wrap.findtext("label") or "")
+        if match and int(match.group(1)) == table_number:
+            caption = wrap.find("caption")
+            foot = wrap.find("table-wrap-foot")
+            table_caption = _cell_text(caption) if caption is not None else ""
+            table_foot = _cell_text(foot) if foot is not None else ""
+            break
+    return {"title": title, "abstract": abstract, "methods": "\n\n".join(methods)[:methods_chars],
+            "table_caption": table_caption, "table_foot": table_foot}

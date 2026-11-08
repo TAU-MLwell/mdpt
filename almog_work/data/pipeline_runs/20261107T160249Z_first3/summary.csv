@@ -1,0 +1,4 @@
+pmcid,status,table1_cells,rules,mdpt_tests,population_items_validated,population_items,diagnosis,region,seconds
+PMC13721313,ok,42,42,12,16,19,rheumatoid arthritis,Taiwan,11.7
+PMC13715343,ok,93,93,64,19,21,primary IgA nephropathy,China,13.5
+PMC13714660,ok,297,297,146,19,19,general population,Iceland,12.5

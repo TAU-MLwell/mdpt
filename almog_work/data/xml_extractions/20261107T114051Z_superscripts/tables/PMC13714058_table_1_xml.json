@@ -1,0 +1,399 @@
+{
+  "paper_id": "PMC13714058",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline patient, disease, and index surgical characteristics according to randomized study group",
+  "columns": [
+    "Variable",
+    "Early closure (n = 112)",
+    "Standard closure (n = 112)",
+    "P value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years), mean ± SD",
+      "row_group": "Patient characteristics",
+      "column_label": "Early closure (n = 112)",
+      "value": "52.8 ± 11.6"
+    },
+    {
+      "row_label": "Age (years), mean ± SD",
+      "row_group": "Patient characteristics",
+      "column_label": "Standard closure (n = 112)",
+      "value": "54.1 ± 10.9"
+    },
+    {
+      "row_label": "Age (years), mean ± SD",
+      "row_group": "Patient characteristics",
+      "column_label": "P value",
+      "value": "0.38"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Patient characteristics",
+      "column_label": "Early closure (n = 112)",
+      "value": "71 (63.4)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Patient characteristics",
+      "column_label": "Standard closure (n = 112)",
+      "value": "69 (61.6)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Patient characteristics",
+      "column_label": "P value",
+      "value": "0.78"
+    },
+    {
+      "row_label": "Body mass index (kg/m²), mean ± SD",
+      "row_group": "Patient characteristics",
+      "column_label": "Early closure (n = 112)",
+      "value": "27.2 ± 3.4"
+    },
+    {
+      "row_label": "Body mass index (kg/m²), mean ± SD",
+      "row_group": "Patient characteristics",
+      "column_label": "Standard closure (n = 112)",
+      "value": "26.8 ± 3.1"
+    },
+    {
+      "row_label": "Body mass index (kg/m²), mean ± SD",
+      "row_group": "Patient characteristics",
+      "column_label": "P value",
+      "value": "0.42"
+    },
+    {
+      "row_label": "ASA physical status, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.68"
+    },
+    {
+      "row_label": "ASA I",
+      "row_group": "ASA physical status, n (%)",
+      "column_label": "Early closure (n = 112)",
+      "value": "46 (41.1)"
+    },
+    {
+      "row_label": "ASA I",
+      "row_group": "ASA physical status, n (%)",
+      "column_label": "Standard closure (n = 112)",
+      "value": "49 (43.8)"
+    },
+    {
+      "row_label": "ASA II",
+      "row_group": "ASA physical status, n (%)",
+      "column_label": "Early closure (n = 112)",
+      "value": "66 (58.9)"
+    },
+    {
+      "row_label": "ASA II",
+      "row_group": "ASA physical status, n (%)",
+      "column_label": "Standard closure (n = 112)",
+      "value": "63 (56.2)"
+    },
+    {
+      "row_label": "Smoking history, n (%)",
+      "row_group": null,
+      "column_label": "Early closure (n = 112)",
+      "value": "28 (25.0)"
+    },
+    {
+      "row_label": "Smoking history, n (%)",
+      "row_group": null,
+      "column_label": "Standard closure (n = 112)",
+      "value": "31 (27.7)"
+    },
+    {
+      "row_label": "Smoking history, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.65"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "Early closure (n = 112)",
+      "value": "24 (21.4)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "Standard closure (n = 112)",
+      "value": "27 (24.1)"
+    },
+    {
+      "row_label": "Diabetes mellitus, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.63"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "Early closure (n = 112)",
+      "value": "30 (26.8)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "Standard closure (n = 112)",
+      "value": "33 (29.5)"
+    },
+    {
+      "row_label": "Hypertension, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.66"
+    },
+    {
+      "row_label": "Rectal adenocarcinoma, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "Early closure (n = 112)",
+      "value": "89 (79.5)"
+    },
+    {
+      "row_label": "Rectal adenocarcinoma, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "Standard closure (n = 112)",
+      "value": "87 (77.7)"
+    },
+    {
+      "row_label": "Rectal adenocarcinoma, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "P value",
+      "value": "0.74"
+    },
+    {
+      "row_label": "Sigmoid adenocarcinoma, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "Early closure (n = 112)",
+      "value": "15 (13.4)"
+    },
+    {
+      "row_label": "Sigmoid adenocarcinoma, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "Standard closure (n = 112)",
+      "value": "17 (15.2)"
+    },
+    {
+      "row_label": "Sigmoid adenocarcinoma, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "P value",
+      "value": "0.70"
+    },
+    {
+      "row_label": "Inflammatory bowel disease, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "Early closure (n = 112)",
+      "value": "5 (4.5)"
+    },
+    {
+      "row_label": "Inflammatory bowel disease, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "Standard closure (n = 112)",
+      "value": "4 (3.6)"
+    },
+    {
+      "row_label": "Inflammatory bowel disease, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "P value",
+      "value": "0.73"
+    },
+    {
+      "row_label": "Diverticular disease, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "Early closure (n = 112)",
+      "value": "3 (2.7)"
+    },
+    {
+      "row_label": "Diverticular disease, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "Standard closure (n = 112)",
+      "value": "4 (3.6)"
+    },
+    {
+      "row_label": "Diverticular disease, n (%)",
+      "row_group": "Primary diagnosis",
+      "column_label": "P value",
+      "value": "0.70"
+    },
+    {
+      "row_label": "Neoadjuvant chemoradiotherapy, n (%)",
+      "row_group": null,
+      "column_label": "Early closure (n = 112)",
+      "value": "81 (72.3)"
+    },
+    {
+      "row_label": "Neoadjuvant chemoradiotherapy, n (%)",
+      "row_group": null,
+      "column_label": "Standard closure (n = 112)",
+      "value": "79 (70.5)"
+    },
+    {
+      "row_label": "Neoadjuvant chemoradiotherapy, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.77"
+    },
+    {
+      "row_label": "Planned adjuvant chemotherapy, n (%)",
+      "row_group": null,
+      "column_label": "Early closure (n = 112)",
+      "value": "67 (59.8)"
+    },
+    {
+      "row_label": "Planned adjuvant chemotherapy, n (%)",
+      "row_group": null,
+      "column_label": "Standard closure (n = 112)",
+      "value": "69 (61.6)"
+    },
+    {
+      "row_label": "Planned adjuvant chemotherapy, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.78"
+    },
+    {
+      "row_label": "Low anterior resection, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Early closure (n = 112)",
+      "value": "73 (65.2)"
+    },
+    {
+      "row_label": "Low anterior resection, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Standard closure (n = 112)",
+      "value": "70 (62.5)"
+    },
+    {
+      "row_label": "Low anterior resection, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "P value",
+      "value": "0.68"
+    },
+    {
+      "row_label": "Ultra-low anterior resection, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Early closure (n = 112)",
+      "value": "29 (25.9)"
+    },
+    {
+      "row_label": "Ultra-low anterior resection, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Standard closure (n = 112)",
+      "value": "31 (27.7)"
+    },
+    {
+      "row_label": "Ultra-low anterior resection, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "P value",
+      "value": "0.76"
+    },
+    {
+      "row_label": "Sigmoidectomy, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Early closure (n = 112)",
+      "value": "10 (8.9)"
+    },
+    {
+      "row_label": "Sigmoidectomy, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Standard closure (n = 112)",
+      "value": "11 (9.8)"
+    },
+    {
+      "row_label": "Sigmoidectomy, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "P value",
+      "value": "0.82"
+    },
+    {
+      "row_label": "Laparoscopic approach, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Early closure (n = 112)",
+      "value": "88 (78.6)"
+    },
+    {
+      "row_label": "Laparoscopic approach, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Standard closure (n = 112)",
+      "value": "85 (75.9)"
+    },
+    {
+      "row_label": "Laparoscopic approach, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "P value",
+      "value": "0.63"
+    },
+    {
+      "row_label": "Open approach, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Early closure (n = 112)",
+      "value": "24 (21.4)"
+    },
+    {
+      "row_label": "Open approach, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "Standard closure (n = 112)",
+      "value": "27 (24.1)"
+    },
+    {
+      "row_label": "Open approach, n (%)",
+      "row_group": "Index surgical characteristics",
+      "column_label": "P value",
+      "value": "0.63"
+    },
+    {
+      "row_label": "Extent of mesorectal excision, n (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.79"
+    },
+    {
+      "row_label": "Partial mesorectal excision (PME)",
+      "row_group": "Extent of mesorectal excision, n (%)",
+      "column_label": "Early closure (n = 112)",
+      "value": "54 (48.2)"
+    },
+    {
+      "row_label": "Partial mesorectal excision (PME)",
+      "row_group": "Extent of mesorectal excision, n (%)",
+      "column_label": "Standard closure (n = 112)",
+      "value": "56 (50.0)"
+    },
+    {
+      "row_label": "Total mesorectal excision (TME)",
+      "row_group": "Extent of mesorectal excision, n (%)",
+      "column_label": "Early closure (n = 112)",
+      "value": "58 (51.8)"
+    },
+    {
+      "row_label": "Total mesorectal excision (TME)",
+      "row_group": "Extent of mesorectal excision, n (%)",
+      "column_label": "Standard closure (n = 112)",
+      "value": "56 (50.0)"
+    },
+    {
+      "row_label": "Postoperative anastomotic leak following the index colorectal procedure, n (%)",
+      "row_group": "Extent of mesorectal excision, n (%)",
+      "column_label": "Early closure (n = 112)",
+      "value": "4 (3.6)"
+    },
+    {
+      "row_label": "Postoperative anastomotic leak following the index colorectal procedure, n (%)",
+      "row_group": "Extent of mesorectal excision, n (%)",
+      "column_label": "Standard closure (n = 112)",
+      "value": "5 (4.5)"
+    },
+    {
+      "row_label": "Postoperative anastomotic leak following the index colorectal procedure, n (%)",
+      "row_group": "Extent of mesorectal excision, n (%)",
+      "column_label": "P value",
+      "value": "0.73"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variable</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Early closure (<italic toggle=\"yes\">n</italic> = 112)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Standard closure (<italic toggle=\"yes\">n</italic> = 112)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">P</italic> value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Patient characteristics</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Age (years), mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">52.8 ± 11.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">54.1 ± 10.9</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.38</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Male sex, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">71 (63.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">69 (61.6)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.78</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Body mass index (kg/m<sup>²</sup>), mean ± SD</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27.2 ± 3.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">26.8 ± 3.1</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.42</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">ASA physical status, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\"> 0.68</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ASA I</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">46 (41.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">49 (43.8)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ASA II</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">66 (58.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">63 (56.2)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Smoking history, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">28 (25.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31 (27.7)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.65</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Diabetes mellitus, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24 (21.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27 (24.1)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.63</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hypertension, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">30 (26.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">33 (29.5)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.66</td></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Primary diagnosis</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Rectal adenocarcinoma, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">89 (79.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">87 (77.7)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.74</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Sigmoid adenocarcinoma, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15 (13.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">17 (15.2)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.70</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Inflammatory bowel disease, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (4.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (3.6)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.73</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Diverticular disease, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (2.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (3.6)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.70</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Neoadjuvant chemoradiotherapy, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">81 (72.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">79 (70.5)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.77</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Planned adjuvant chemotherapy, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">67 (59.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">69 (61.6)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.78</td></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Index surgical characteristics</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Low anterior resection, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">73 (65.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70 (62.5)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.68</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Ultra-low anterior resection, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">29 (25.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31 (27.7)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.76</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Sigmoidectomy, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (8.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (9.8)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.82</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Laparoscopic approach, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">88 (78.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">85 (75.9)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.63</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Open approach, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24 (21.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27 (24.1)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.63</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Extent of mesorectal excision, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\"> 0.79</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Partial mesorectal excision (PME)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">54 (48.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">56 (50.0)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Total mesorectal excision (TME)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">58 (51.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">56 (50.0)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Postoperative anastomotic leak following the index colorectal procedure, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4 (3.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (4.5)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">0.73</td></tr></tbody></table>"
+}

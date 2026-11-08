@@ -1,0 +1,304 @@
+{
+  "paper_id": "PMC13721485",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics according to ORNJ status",
+  "columns": [
+    "Variable",
+    "ORNJ (n = 25) Mean ± SD / n (%)",
+    "No ORNJ (n = 273) Mean ± SD / n (%)",
+    "p-value",
+    "Test"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years",
+      "row_group": "Demographic factors",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "52.6 ± 14.8"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": "Demographic factors",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "54.7 ± 13.2"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": "Demographic factors",
+      "column_label": "p-value",
+      "value": "0.58"
+    },
+    {
+      "row_label": "Age, years",
+      "row_group": "Demographic factors",
+      "column_label": "Test",
+      "value": "Mann–Whitney U"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "15 (60.0)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "183 (67.0)"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "p-value",
+      "value": "0.49"
+    },
+    {
+      "row_label": "Male sex, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "Test",
+      "value": "Fisher’s exact"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "22 (88.0)"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "170 (62.3)"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "p-value",
+      "value": "0.018"
+    },
+    {
+      "row_label": "Smoking, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "Test",
+      "value": "Fisher’s exact"
+    },
+    {
+      "row_label": "Alcohol use, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "11 (44.0)"
+    },
+    {
+      "row_label": "Alcohol use, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "112 (41.0)"
+    },
+    {
+      "row_label": "Alcohol use, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "p-value",
+      "value": "0.82"
+    },
+    {
+      "row_label": "Alcohol use, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "Test",
+      "value": "Fisher’s exact"
+    },
+    {
+      "row_label": "Diabetes, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "3 (12.0)"
+    },
+    {
+      "row_label": "Diabetes, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "54 (19.8)"
+    },
+    {
+      "row_label": "Diabetes, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "p-value",
+      "value": "0.44"
+    },
+    {
+      "row_label": "Diabetes, n (%)",
+      "row_group": "Demographic factors",
+      "column_label": "Test",
+      "value": "Fisher’s exact"
+    },
+    {
+      "row_label": "T1-2",
+      "row_group": "Tumor characteristics: T stage, n (%)",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "5 (20.0)"
+    },
+    {
+      "row_label": "T1-2",
+      "row_group": "Tumor characteristics: T stage, n (%)",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "64 (23.4)"
+    },
+    {
+      "row_label": "T1-2",
+      "row_group": "Tumor characteristics: T stage, n (%)",
+      "column_label": "p-value",
+      "value": "0.76"
+    },
+    {
+      "row_label": "T3-4",
+      "row_group": "Tumor characteristics: T stage, n (%)",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "20 (80.0)"
+    },
+    {
+      "row_label": "T3-4",
+      "row_group": "Tumor characteristics: T stage, n (%)",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "209 (76.6)"
+    },
+    {
+      "row_label": "T3-4",
+      "row_group": "Tumor characteristics: T stage, n (%)",
+      "column_label": "Test",
+      "value": "Fisher’s exact"
+    },
+    {
+      "row_label": "N0-1",
+      "row_group": "Tumor characteristics: N stage",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "6 (24.0)"
+    },
+    {
+      "row_label": "N0-1",
+      "row_group": "Tumor characteristics: N stage",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "64 (23.4)"
+    },
+    {
+      "row_label": "N0-1",
+      "row_group": "Tumor characteristics: N stage",
+      "column_label": "p-value",
+      "value": "0.85"
+    },
+    {
+      "row_label": "N0-1",
+      "row_group": "Tumor characteristics: N stage",
+      "column_label": "Test",
+      "value": "Fisher’s exact"
+    },
+    {
+      "row_label": "N2-3",
+      "row_group": "Tumor characteristics: N stage",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "19 (76.0)"
+    },
+    {
+      "row_label": "N2-3",
+      "row_group": "Tumor characteristics: N stage",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "209 (76.6)"
+    },
+    {
+      "row_label": "Number of extracted teeth",
+      "row_group": "Dental factors",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "5.8 ± 2.3"
+    },
+    {
+      "row_label": "Number of extracted teeth",
+      "row_group": "Dental factors",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "3.6 ± 1.9"
+    },
+    {
+      "row_label": "Number of extracted teeth",
+      "row_group": "Dental factors",
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Number of extracted teeth",
+      "row_group": "Dental factors",
+      "column_label": "Test",
+      "value": "Student’s t-test"
+    },
+    {
+      "row_label": "Periodontal disease, n (%)",
+      "row_group": "Dental factors",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "23 (92.0)"
+    },
+    {
+      "row_label": "Periodontal disease, n (%)",
+      "row_group": "Dental factors",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "221 (81.0)"
+    },
+    {
+      "row_label": "Periodontal disease, n (%)",
+      "row_group": "Dental factors",
+      "column_label": "p-value",
+      "value": "0.21"
+    },
+    {
+      "row_label": "Periodontal disease, n (%)",
+      "row_group": "Dental factors",
+      "column_label": "Test",
+      "value": "Fisher’s exact"
+    },
+    {
+      "row_label": "Mandibular mean dose, Gy",
+      "row_group": "Dosimetric factor",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "53.9 ± 6.2"
+    },
+    {
+      "row_label": "Mandibular mean dose, Gy",
+      "row_group": "Dosimetric factor",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "33.1 ± 9.3"
+    },
+    {
+      "row_label": "Mandibular mean dose, Gy",
+      "row_group": "Dosimetric factor",
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Mandibular mean dose, Gy",
+      "row_group": "Dosimetric factor",
+      "column_label": "Test",
+      "value": "Student’s t-test"
+    },
+    {
+      "row_label": "ONI index",
+      "row_group": "Biomarker",
+      "column_label": "ORNJ (n = 25) Mean ± SD / n (%)",
+      "value": "4.58 ± 1.96"
+    },
+    {
+      "row_label": "ONI index",
+      "row_group": "Biomarker",
+      "column_label": "No ORNJ (n = 273) Mean ± SD / n (%)",
+      "value": "10.03 ± 4.90"
+    },
+    {
+      "row_label": "ONI index",
+      "row_group": "Biomarker",
+      "column_label": "p-value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "ONI index",
+      "row_group": "Biomarker",
+      "column_label": "Test",
+      "value": "Student’s t-test"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variable</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">ORNJ (<italic toggle=\"yes\">n</italic> = 25)<break /> Mean ± SD / <italic toggle=\"yes\">n</italic> (%)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">No ORNJ (<italic toggle=\"yes\">n</italic> = 273)<break /> Mean ± SD / <italic toggle=\"yes\">n</italic> (%)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic>-value</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Test</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"5\" rowspan=\"1\">Demographic factors</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Age, years</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">52.6 ± 14.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">54.7 ± 13.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.58</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Mann–Whitney U</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Male sex, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15 (60.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">183 (67.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.49</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Fisher’s exact</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Smoking, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22 (88.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">170 (62.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.018</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Fisher’s exact</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Alcohol use, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (44.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">112 (41.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.82</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Fisher’s exact</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Diabetes, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (12.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">54 (19.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.44</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Fisher’s exact</td></tr><tr><td align=\"left\" colspan=\"5\" rowspan=\"1\">Tumor characteristics</td></tr><tr><td align=\"left\" colspan=\"5\" rowspan=\"1\"> T stage, n (%)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">  T1-2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5 (20.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64 (23.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.76</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">  T3-4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">20 (80.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">209 (76.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">Fisher’s exact</td></tr><tr><td align=\"left\" colspan=\"5\" rowspan=\"1\"> N stage</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">  N0-1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6 (24.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64 (23.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.85</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Fisher’s exact</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">  N2-3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">19 (76.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">209 (76.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"5\" rowspan=\"1\">Dental factors</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Number of extracted teeth</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5.8 ± 2.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.6 ± 1.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Student’s t-test</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Periodontal disease, n (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23 (92.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">221 (81.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.21</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Fisher’s exact</td></tr><tr><td align=\"left\" colspan=\"5\" rowspan=\"1\">Dosimetric factor</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Mandibular mean dose, Gy</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">53.9 ± 6.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">33.1 ± 9.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Student’s t-test</td></tr><tr><td align=\"left\" colspan=\"5\" rowspan=\"1\">Biomarker</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ONI index</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.58 ± 1.96</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10.03 ± 4.90</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Student’s t-test</td></tr></tbody></table>"
+}

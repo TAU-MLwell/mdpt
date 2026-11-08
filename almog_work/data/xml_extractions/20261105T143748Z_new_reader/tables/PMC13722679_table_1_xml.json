@@ -1,0 +1,298 @@
+{
+  "paper_id": "PMC13722679",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of patients with mantle cell lymphoma by socioeconomic status (epidemiological dataset).",
+  "columns": [
+    "Socioeconomic status: Overall (N = 8871)",
+    "Socioeconomic status: High (N = 1999)",
+    "Socioeconomic status: Middle (N = 5275)",
+    "Socioeconomic status: Low (N = 1597)",
+    "SMD"
+  ],
+  "cells": [
+    {
+      "row_label": "Age at diagnosis in years, mean, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "70.13(11.3)"
+    },
+    {
+      "row_label": "Age at diagnosis in years, mean, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "70.1 (11.6)"
+    },
+    {
+      "row_label": "Age at diagnosis in years, mean, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "70.2 (11.3)"
+    },
+    {
+      "row_label": "Age at diagnosis in years, mean, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "69.9 (10.9)"
+    },
+    {
+      "row_label": "Age at diagnosis in years, mean, n (%)",
+      "row_group": null,
+      "column_label": "SMD",
+      "value": "0.015"
+    },
+    {
+      "row_label": "Prior tumor, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "311 (42.4)"
+    },
+    {
+      "row_label": "Prior tumor, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "88 (48.4)"
+    },
+    {
+      "row_label": "Prior tumor, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "54 (37.0)"
+    },
+    {
+      "row_label": "Prior tumor, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "52 (40.3)"
+    },
+    {
+      "row_label": "Prior tumor, n (%)",
+      "row_group": null,
+      "column_label": "SMD",
+      "value": "0.041"
+    },
+    {
+      "row_label": "Median follow-up in years (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "3.1 (1.3, 5.00)"
+    },
+    {
+      "row_label": "Median follow-up in years (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "3.2 (1.4, 5.00)"
+    },
+    {
+      "row_label": "Median follow-up in years (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "3.1 (1.3, 5.00)"
+    },
+    {
+      "row_label": "Median follow-up in years (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "3.0 (1.3, 5.00)"
+    },
+    {
+      "row_label": "Median follow-up in years (Q1, Q3)",
+      "row_group": null,
+      "column_label": "SMD",
+      "value": "0.013"
+    },
+    {
+      "row_label": "Deaths within 5 years, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "3129 (35.3)"
+    },
+    {
+      "row_label": "Deaths within 5 years, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "707 (35.4)"
+    },
+    {
+      "row_label": "Deaths within 5 years, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "1873 (35.5)"
+    },
+    {
+      "row_label": "Deaths within 5 years, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "549 (34.4)"
+    },
+    {
+      "row_label": "Deaths within 5 years, n (%)",
+      "row_group": null,
+      "column_label": "SMD",
+      "value": "0.016"
+    },
+    {
+      "row_label": "Female patients, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "2566 (28.9)"
+    },
+    {
+      "row_label": "Female patients, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "606 (30.3)"
+    },
+    {
+      "row_label": "Female patients, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "1504 (28.5)"
+    },
+    {
+      "row_label": "Female patients, n (%)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "456 (28.6)"
+    },
+    {
+      "row_label": "Female patients, n (%)",
+      "row_group": null,
+      "column_label": "SMD",
+      "value": "0.026"
+    },
+    {
+      "row_label": "Spatial type, n (%)",
+      "row_group": null,
+      "column_label": "SMD",
+      "value": "0.605"
+    },
+    {
+      "row_label": "Rural sparsely",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "1130 (12.7)"
+    },
+    {
+      "row_label": "Rural sparsely",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "102 (5.1)"
+    },
+    {
+      "row_label": "Rural sparsely",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "678 (12.9)"
+    },
+    {
+      "row_label": "Rural sparsely",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "350 (21.9)"
+    },
+    {
+      "row_label": "Rural densely",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "1577 (17.8)"
+    },
+    {
+      "row_label": "Rural densely",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "198 (9.9)"
+    },
+    {
+      "row_label": "Rural densely",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "1121 (21.3)"
+    },
+    {
+      "row_label": "Rural densely",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "258 (16.2)"
+    },
+    {
+      "row_label": "Urban",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "4059 (45.8)"
+    },
+    {
+      "row_label": "Urban",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "885 (44.3)"
+    },
+    {
+      "row_label": "Urban",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "2694 (51.1)"
+    },
+    {
+      "row_label": "Urban",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "480 (30.1)"
+    },
+    {
+      "row_label": "Larger city",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "2105 (23.7)"
+    },
+    {
+      "row_label": "Larger city",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "814 (40.7)"
+    },
+    {
+      "row_label": "Larger city",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "782 (14.8)"
+    },
+    {
+      "row_label": "Larger city",
+      "row_group": "Spatial type, n (%)",
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "509 (31.9)"
+    },
+    {
+      "row_label": "District level deaths before age 70, per 100.000 persons, median (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Overall (N = 8871)",
+      "value": "2.8 (2.5, 3.3)"
+    },
+    {
+      "row_label": "District level deaths before age 70, per 100.000 persons, median (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: High (N = 1999)",
+      "value": "2.3 (2.1, 2.5)"
+    },
+    {
+      "row_label": "District level deaths before age 70, per 100.000 persons, median (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Middle (N = 5275)",
+      "value": "2.8 (2.6, 3.2)"
+    },
+    {
+      "row_label": "District level deaths before age 70, per 100.000 persons, median (Q1, Q3)",
+      "row_group": null,
+      "column_label": "Socioeconomic status: Low (N = 1597)",
+      "value": "3.6 (3.3, 3.9)"
+    },
+    {
+      "row_label": "District level deaths before age 70, per 100.000 persons, median (Q1, Q3)",
+      "row_group": null,
+      "column_label": "SMD",
+      "value": "2.135"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th colspan=\"1\" rowspan=\"1\" /><th colspan=\"4\" rowspan=\"1\">Socioeconomic status</th><th colspan=\"1\" rowspan=\"1\" /></tr><tr><th colspan=\"1\" rowspan=\"1\" /><th colspan=\"1\" rowspan=\"1\">Overall (<italic toggle=\"yes\">N</italic> = 8871)</th><th colspan=\"1\" rowspan=\"1\">High (<italic toggle=\"yes\">N</italic> = 1999)</th><th colspan=\"1\" rowspan=\"1\">Middle (<italic toggle=\"yes\">N</italic> = 5275)</th><th colspan=\"1\" rowspan=\"1\">Low (<italic toggle=\"yes\">N</italic> = 1597)</th><th colspan=\"1\" rowspan=\"1\">SMD</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age at diagnosis in years, mean, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.13(11.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.1 (11.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.2 (11.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">69.9 (10.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.015</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Prior tumor, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">311 (42.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">88 (48.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">54 (37.0)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">52 (40.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.041</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Median follow-up in years (Q1, Q3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.1 (1.3, 5.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.2 (1.4, 5.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.1 (1.3, 5.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.0 (1.3, 5.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.013</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Deaths within 5 years, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3129 (35.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">707 (35.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1873 (35.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">549 (34.4)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.016</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Female patients, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2566 (28.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">606 (30.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1504 (28.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">456 (28.6)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.026</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Spatial type, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.605</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Rural sparsely</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1130 (12.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">102 (5.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">678 (12.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">350 (21.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Rural densely</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1577 (17.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">198 (9.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1121 (21.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">258 (16.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Urban</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4059 (45.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">885 (44.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2694 (51.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">480 (30.1)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Larger city</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2105 (23.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">814 (40.7)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">782 (14.8)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">509 (31.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">District level deaths before age 70, per 100.000 persons, median (Q1, Q3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.8 (2.5, 3.3)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.3 (2.1, 2.5)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.8 (2.6, 3.2)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3.6 (3.3, 3.9)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">2.135</td></tr></tbody></table>"
+}

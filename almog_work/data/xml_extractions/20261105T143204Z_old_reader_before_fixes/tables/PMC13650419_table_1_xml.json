@@ -1,0 +1,340 @@
+{
+  "paper_id": "PMC13650419",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of enrolled patients treated with telitacicept.",
+  "columns": [
+    "Clinical parameters",
+    "Total (n = 19)",
+    "Refractory OMG (n = 11)",
+    "Newly/reinitiated treatment OMG (n = 8)",
+    "p value"
+  ],
+  "cells": [
+    {
+      "row_label": "Gender, n (%)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "1.000"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "11 (57.89)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "6 (54.55)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Gender, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "5 (62.50)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "8 (42.11)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "5 (45.45)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Gender, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "3 (37.50)"
+    },
+    {
+      "row_label": "Disease duration (months) (IQR)",
+      "row_group": "Gender, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "26.13 (6.98–131.53)"
+    },
+    {
+      "row_label": "Disease duration (months) (IQR)",
+      "row_group": "Gender, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "60.00 (18.00–131.53)"
+    },
+    {
+      "row_label": "Disease duration (months) (IQR)",
+      "row_group": "Gender, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "6.98 (0.52–94.45)"
+    },
+    {
+      "row_label": "Disease duration (months) (IQR)",
+      "row_group": "Gender, n (%)",
+      "column_label": "p value",
+      "value": "0.341"
+    },
+    {
+      "row_label": "Onset age (years) (mean ± SD)",
+      "row_group": "Gender, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "33.89 ± 24.78"
+    },
+    {
+      "row_label": "Onset age (years) (mean ± SD)",
+      "row_group": "Gender, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "32.45 ± 24.99"
+    },
+    {
+      "row_label": "Onset age (years) (mean ± SD)",
+      "row_group": "Gender, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "35.88 ± 26.06"
+    },
+    {
+      "row_label": "Onset age (years) (mean ± SD)",
+      "row_group": "Gender, n (%)",
+      "column_label": "p value",
+      "value": "0.776"
+    },
+    {
+      "row_label": "Symptom, n (%)",
+      "row_group": "Gender, n (%)",
+      "column_label": "p value",
+      "value": "0.170"
+    },
+    {
+      "row_label": "Ptosis",
+      "row_group": "Symptom, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "9 (47.37)"
+    },
+    {
+      "row_label": "Ptosis",
+      "row_group": "Symptom, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "7 (63.64)"
+    },
+    {
+      "row_label": "Ptosis",
+      "row_group": "Symptom, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "2 (25.00)"
+    },
+    {
+      "row_label": "Ptosis and diplopia",
+      "row_group": "Symptom, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "10 (52.63)"
+    },
+    {
+      "row_label": "Ptosis and diplopia",
+      "row_group": "Symptom, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "4 (36.36)"
+    },
+    {
+      "row_label": "Ptosis and diplopia",
+      "row_group": "Symptom, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "6 (75.00)"
+    },
+    {
+      "row_label": "Thymus status, n (%)",
+      "row_group": "Symptom, n (%)",
+      "column_label": "p value",
+      "value": "1.000"
+    },
+    {
+      "row_label": "Normal",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "13 (68.42)"
+    },
+    {
+      "row_label": "Normal",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "7 (63.64)"
+    },
+    {
+      "row_label": "Normal",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "6 (75.00)"
+    },
+    {
+      "row_label": "Thymoma",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "3 (15.79)"
+    },
+    {
+      "row_label": "Thymoma",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "2 (18.18)"
+    },
+    {
+      "row_label": "Thymoma",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "1 (12.50)"
+    },
+    {
+      "row_label": "Thymic hyperplasia",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "3 (15.79)"
+    },
+    {
+      "row_label": "Thymic hyperplasia",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "2 (18.18)"
+    },
+    {
+      "row_label": "Thymic hyperplasia",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "1 (12.50)"
+    },
+    {
+      "row_label": "Thymectomy, n (%)",
+      "row_group": "Thymus status, n (%)",
+      "column_label": "p value",
+      "value": "1.000"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Thymectomy, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "16 (84.21)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Thymectomy, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "9 (81.82)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Thymectomy, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "7 (87.50)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Thymectomy, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "3 (15.79)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Thymectomy, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "2 (18.18)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Thymectomy, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "1 (12.50)"
+    },
+    {
+      "row_label": "Antibody, n (%)",
+      "row_group": "Thymectomy, n (%)",
+      "column_label": "p value",
+      "value": "0.603"
+    },
+    {
+      "row_label": "Negative",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "5 (26.32)"
+    },
+    {
+      "row_label": "Negative",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "2 (18.18)"
+    },
+    {
+      "row_label": "Negative",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "3 (37.50)"
+    },
+    {
+      "row_label": "AChR‐Ab",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "14 (73.68)"
+    },
+    {
+      "row_label": "AChR‐Ab",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "9 (81.82)"
+    },
+    {
+      "row_label": "AChR‐Ab",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "5 (62.50)"
+    },
+    {
+      "row_label": "Baseline MG‐ADL score (IQR)",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "3.00 (3.00‐6.00)"
+    },
+    {
+      "row_label": "Baseline MG‐ADL score (IQR)",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "3.00 (3.00‐4.50)"
+    },
+    {
+      "row_label": "Baseline MG‐ADL score (IQR)",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "5.50 (4.50‐6.00)"
+    },
+    {
+      "row_label": "Baseline MG‐ADL score (IQR)",
+      "row_group": "Antibody, n (%)",
+      "column_label": "p value",
+      "value": "0.085"
+    },
+    {
+      "row_label": "Initial dose of Pri (mg/day) (IQR)",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Total (n = 19)",
+      "value": "20.00 (15.00‐35.00)"
+    },
+    {
+      "row_label": "Initial dose of Pri (mg/day) (IQR)",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Refractory OMG (n = 11)",
+      "value": "30.00 (17.50‐50.00)"
+    },
+    {
+      "row_label": "Initial dose of Pri (mg/day) (IQR)",
+      "row_group": "Antibody, n (%)",
+      "column_label": "Newly/reinitiated treatment OMG (n = 8)",
+      "value": "17.50 (15.00‐22.50)"
+    },
+    {
+      "row_label": "Initial dose of Pri (mg/day) (IQR)",
+      "row_group": "Antibody, n (%)",
+      "column_label": "p value",
+      "value": "0.335"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><col align=\"left\" span=\"1\" /><col align=\"center\" span=\"1\" /><col align=\"center\" span=\"1\" /><col align=\"center\" span=\"1\" /><col align=\"center\" span=\"1\" /><thead><tr><th align=\"left\" rowspan=\"1\" colspan=\"1\">Clinical parameters</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">\n<p>Total</p>\n<p>(<italic toggle=\"yes\">n</italic> = 19)</p>\n</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">\n<p>Refractory OMG</p>\n<p>(<italic toggle=\"yes\">n</italic> = 11)</p>\n</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">\n<p>Newly/reinitiated treatment OMG</p>\n<p>(<italic toggle=\"yes\">n</italic> = 8)</p>\n</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">\n<italic toggle=\"yes\">p</italic> value</th></tr><tr><th align=\"left\" rowspan=\"1\" colspan=\"1\">Gender, <italic toggle=\"yes\">n</italic> (%)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\" /><th align=\"center\" rowspan=\"1\" colspan=\"1\" /><th align=\"center\" rowspan=\"1\" colspan=\"1\" /><th align=\"center\" rowspan=\"1\" colspan=\"1\">1.000</th></tr><tr style=\"border-bottom:solid 1px #000000\"><th align=\"left\" rowspan=\"1\" colspan=\"1\">Male</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">11 (57.89)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">6 (54.55)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\">5 (62.50)</th><th align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr></thead><tbody><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Female</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">8 (42.11)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">5 (45.45)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">3 (37.50)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Disease duration (months) (IQR)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">26.13 (6.98–131.53)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">60.00 (18.00–131.53)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">6.98 (0.52–94.45)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.341</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">\n<p>Onset age (years) (mean ± SD)</p>\n</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">33.89 ± 24.78</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">\n<p>32.45 ± 24.99</p>\n</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">\n<p>35.88 ± 26.06</p>\n</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">\n<p>0.776</p>\n</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Symptom, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.170</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Ptosis</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">9 (47.37)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">7 (63.64)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">2 (25.00)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Ptosis and diplopia</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">10 (52.63)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">4 (36.36)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">6 (75.00)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Thymus status, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\">1.000</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Normal</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">13 (68.42)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">7 (63.64)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">6 (75.00)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Thymoma</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">3 (15.79)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">\n<p>2 (18.18)</p>\n</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">\n<p>1 (12.50)</p>\n</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Thymic hyperplasia</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">3 (15.79)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">2 (18.18)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">1 (12.50)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Thymectomy, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\">1.000</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">No</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">16 (84.21)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">9 (81.82)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">7 (87.50)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Yes</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">3 (15.79)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">2 (18.18)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">1 (12.50)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Antibody, <italic toggle=\"yes\">n</italic> (%)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\" /><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.603</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Negative</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">5 (26.32)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">2 (18.18)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">3 (37.50)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">AChR‐Ab</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">14 (73.68)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">9 (81.82)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">5 (62.50)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Baseline MG‐ADL score (IQR)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">3.00 (3.00‐6.00)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">3.00 (3.00‐4.50)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">5.50 (4.50‐6.00)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.085</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">\n<p>Initial dose of Pri</p>\n<p>(mg/day) (IQR)</p>\n</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">20.00 (15.00‐35.00)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">30.00 (17.50‐50.00)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">17.50 (15.00‐22.50)</td><td align=\"center\" rowspan=\"1\" colspan=\"1\">0.335</td></tr></tbody></table>"
+}

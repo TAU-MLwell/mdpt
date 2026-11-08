@@ -1,0 +1,195 @@
+{
+  "paper_id": "PMC13719645",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline Characteristics of 9,532 CHARLS Participants by 9-Year ASCVD Outcome",
+  "columns": [
+    "Variable",
+    "ASCVD event (n = 114)",
+    "No event (n = 9,418)",
+    "P value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "69.1 ± 7.3"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "61.3 ± 8.1"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Male (%)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "54.4"
+    },
+    {
+      "row_label": "Male (%)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "47.5"
+    },
+    {
+      "row_label": "Male (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.13"
+    },
+    {
+      "row_label": "Total cholesterol (mg/dL)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "202.5 ± 41.2"
+    },
+    {
+      "row_label": "Total cholesterol (mg/dL)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "195.1 ± 38.0"
+    },
+    {
+      "row_label": "Total cholesterol (mg/dL)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.04"
+    },
+    {
+      "row_label": "HDL (mg/dL)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "46.8 ± 14.5"
+    },
+    {
+      "row_label": "HDL (mg/dL)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "51.3 ± 15.1"
+    },
+    {
+      "row_label": "HDL (mg/dL)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.002"
+    },
+    {
+      "row_label": "SBP (mm Hg)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "141.2 ± 23.5"
+    },
+    {
+      "row_label": "SBP (mm Hg)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "132.4 ± 22.2"
+    },
+    {
+      "row_label": "SBP (mm Hg)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Hypertension (%)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "58.8"
+    },
+    {
+      "row_label": "Hypertension (%)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "32.0"
+    },
+    {
+      "row_label": "Hypertension (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Diabetes (%)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "22.8"
+    },
+    {
+      "row_label": "Diabetes (%)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "8.5"
+    },
+    {
+      "row_label": "Diabetes (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Current smoking (%)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "43.0"
+    },
+    {
+      "row_label": "Current smoking (%)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "28.1"
+    },
+    {
+      "row_label": "Current smoking (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.001"
+    },
+    {
+      "row_label": "BP medication (%)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "38.6"
+    },
+    {
+      "row_label": "BP medication (%)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "18.2"
+    },
+    {
+      "row_label": "BP medication (%)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Cystatin C (mg/L)",
+      "row_group": null,
+      "column_label": "ASCVD event (n = 114)",
+      "value": "1.18 ± 0.32"
+    },
+    {
+      "row_label": "Cystatin C (mg/L)",
+      "row_group": null,
+      "column_label": "No event (n = 9,418)",
+      "value": "0.97 ± 0.24"
+    },
+    {
+      "row_label": "Cystatin C (mg/L)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" rowspan=\"1\" colspan=\"1\">Variable</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">ASCVD event (n = 114)</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">No event (n = 9,418)</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">P value</th></tr></thead><tbody><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">Age (years)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">69.1 ± 7.3</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">61.3 ± 8.1</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">Male (%)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">54.4</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">47.5</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">0.13</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">Total cholesterol (mg/dL)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">202.5 ± 41.2</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">195.1 ± 38.0</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">0.04</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">HDL (mg/dL)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">46.8 ± 14.5</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">51.3 ± 15.1</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">0.002</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">SBP (mm Hg)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">141.2 ± 23.5</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">132.4 ± 22.2</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">Hypertension (%)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">58.8</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">32.0</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">Diabetes (%)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">22.8</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">8.5</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">Current smoking (%)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">43.0</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">28.1</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">0.001</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">BP medication (%)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">38.6</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">18.2</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">Cystatin C (mg/L)</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">1.18 ± 0.32</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">0.97 ± 0.24</td><td align=\"left\" valign=\"top\" rowspan=\"1\" colspan=\"1\">&lt; 0.001</td></tr></tbody></table>"
+}

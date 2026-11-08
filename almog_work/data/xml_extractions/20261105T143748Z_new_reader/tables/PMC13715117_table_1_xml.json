@@ -1,0 +1,1000 @@
+{
+  "paper_id": "PMC13715117",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of study participants with hypertension and/or CHD",
+  "columns": [
+    "Characteristic",
+    "Overall N = 4006",
+    "Training Set N = 2805",
+    "Test Set N = 1201",
+    "P"
+  ],
+  "cells": [
+    {
+      "row_label": "Anxiety severity (%)",
+      "row_group": null,
+      "column_label": "P",
+      "value": "0.996"
+    },
+    {
+      "row_label": "NoneMildModerate-to-severe",
+      "row_group": "Anxiety severity (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2311(57.7)1170(29.2)525(13.1)"
+    },
+    {
+      "row_label": "NoneMildModerate-to-severe",
+      "row_group": "Anxiety severity (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1619(57.7)815(29.1)371(13.2)"
+    },
+    {
+      "row_label": "NoneMildModerate-to-severe",
+      "row_group": "Anxiety severity (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "692(57.6)355(29.6)154(12.8)"
+    },
+    {
+      "row_label": "Depression severity (%)",
+      "row_group": "Anxiety severity (%)",
+      "column_label": "P",
+      "value": "0.979"
+    },
+    {
+      "row_label": "NoneMildModerate-to-severe",
+      "row_group": "Depression severity (%)",
+      "column_label": "Overall N = 4006",
+      "value": "1927(48.1)1266(31.6)813(20.3)"
+    },
+    {
+      "row_label": "NoneMildModerate-to-severe",
+      "row_group": "Depression severity (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1341(47.8)895(31.9)569(20.3)"
+    },
+    {
+      "row_label": "NoneMildModerate-to-severe",
+      "row_group": "Depression severity (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "586(48.8)371(30.9)244(20.3)"
+    },
+    {
+      "row_label": "Gender (%)",
+      "row_group": "Depression severity (%)",
+      "column_label": "P",
+      "value": "0.990"
+    },
+    {
+      "row_label": "MaleFemale",
+      "row_group": "Gender (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2255(56.3)1751(43.7)"
+    },
+    {
+      "row_label": "MaleFemale",
+      "row_group": "Gender (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1581(56.4)1224(43.6)"
+    },
+    {
+      "row_label": "MaleFemale",
+      "row_group": "Gender (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "674(56.1)527(43.9)"
+    },
+    {
+      "row_label": "Age (median [IQR])",
+      "row_group": "Gender (%)",
+      "column_label": "Overall N = 4006",
+      "value": "62[53,71]"
+    },
+    {
+      "row_label": "Age (median [IQR])",
+      "row_group": "Gender (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "62[53,71]"
+    },
+    {
+      "row_label": "Age (median [IQR])",
+      "row_group": "Gender (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "61[53,71]"
+    },
+    {
+      "row_label": "Age (median [IQR])",
+      "row_group": "Gender (%)",
+      "column_label": "P",
+      "value": "0.535"
+    },
+    {
+      "row_label": "Employment status (%)",
+      "row_group": "Gender (%)",
+      "column_label": "P",
+      "value": "0.971"
+    },
+    {
+      "row_label": "EmployedStudentRetiredFreelanceUnemployed",
+      "row_group": "Employment status (%)",
+      "column_label": "Overall N = 4006",
+      "value": "1025(25.6)26(0.6)1616(40.3)743(18.5)596(14.9)"
+    },
+    {
+      "row_label": "EmployedStudentRetiredFreelanceUnemployed",
+      "row_group": "Employment status (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "706(25.2)19(0.7)1143(40.7)511(18.2)426(15.2)"
+    },
+    {
+      "row_label": "EmployedStudentRetiredFreelanceUnemployed",
+      "row_group": "Employment status (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "319(26.6)7(0.6)473(39.4)232(19.3)170(14.2)"
+    },
+    {
+      "row_label": "Living alone (%)",
+      "row_group": "Employment status (%)",
+      "column_label": "P",
+      "value": "0.617"
+    },
+    {
+      "row_label": "YesNo",
+      "row_group": "Living alone (%)",
+      "column_label": "Overall N = 4006",
+      "value": "601(15.0)3405(85.0)"
+    },
+    {
+      "row_label": "YesNo",
+      "row_group": "Living alone (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "431(15.4)2374(84.6)"
+    },
+    {
+      "row_label": "YesNo",
+      "row_group": "Living alone (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "170(14.2)1031(85.8)"
+    },
+    {
+      "row_label": "Education level (%)",
+      "row_group": "Living alone (%)",
+      "column_label": "P",
+      "value": "0.968"
+    },
+    {
+      "row_label": "Junior high or belowHigh school/vocational CollegeBachelor’s+",
+      "row_group": "Education level (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2285(57.0)870(21.7)353(8.8)498(12.4)"
+    },
+    {
+      "row_label": "Junior high or belowHigh school/vocational CollegeBachelor’s+",
+      "row_group": "Education level (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1604(57.2)612(21.8)251(8.9)338(12.0)"
+    },
+    {
+      "row_label": "Junior high or belowHigh school/vocational CollegeBachelor’s+",
+      "row_group": "Education level (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "681(56.7)258(21.5)102(8.5)160(13.3)"
+    },
+    {
+      "row_label": "Marital status (%)",
+      "row_group": "Education level (%)",
+      "column_label": "P",
+      "value": "0.803"
+    },
+    {
+      "row_label": "SingleIn relationshipMarriedDivorced/Widowed",
+      "row_group": "Marital status (%)",
+      "column_label": "Overall N = 4006",
+      "value": "90(2.2)43(1.1)3316(82.8)557(13.9)"
+    },
+    {
+      "row_label": "SingleIn relationshipMarriedDivorced/Widowed",
+      "row_group": "Marital status (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "64(2.3)26(0.9)2314(82.5)401(14.3)"
+    },
+    {
+      "row_label": "SingleIn relationshipMarriedDivorced/Widowed",
+      "row_group": "Marital status (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "26(2.2)17(1.4)1002(83.4)156(13.0)"
+    },
+    {
+      "row_label": "Household registration (%)",
+      "row_group": "Marital status (%)",
+      "column_label": "P",
+      "value": "> 0.99"
+    },
+    {
+      "row_label": "Non-agriculturalAgricultural",
+      "row_group": "Household registration (%)",
+      "column_label": "Overall N = 4006",
+      "value": "1676(41.8)2330(58.2)"
+    },
+    {
+      "row_label": "Non-agriculturalAgricultural",
+      "row_group": "Household registration (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1174(41.9)1631(58.1)"
+    },
+    {
+      "row_label": "Non-agriculturalAgricultural",
+      "row_group": "Household registration (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "502(41.8)699(58.2)"
+    },
+    {
+      "row_label": "Residential duration (%)",
+      "row_group": "Household registration (%)",
+      "column_label": "P",
+      "value": "0.430"
+    },
+    {
+      "row_label": "Native-born≥5 years1–5 years≤ 1 year",
+      "row_group": "Residential duration (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2615(65.3)1074(26.8)235(5.9)82(2.0)"
+    },
+    {
+      "row_label": "Native-born≥5 years1–5 years≤ 1 year",
+      "row_group": "Residential duration (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1808(64.5)779(27.8)166(5.9)52(1.9)"
+    },
+    {
+      "row_label": "Native-born≥5 years1–5 years≤ 1 year",
+      "row_group": "Residential duration (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "807(67.2)295(24.6)69(5.7)30(2.5)"
+    },
+    {
+      "row_label": "Family structure (%)",
+      "row_group": "Residential duration (%)",
+      "column_label": "P",
+      "value": "0.915"
+    },
+    {
+      "row_label": "NuclearStemCouple-onlySingle-parentSingle-personExtendedSkip-generationDINKOther",
+      "row_group": "Family structure (%)",
+      "column_label": "Overall N = 4006",
+      "value": "986(24.6)1592(39.7)750(18.7)216(5.4)72(1.8)269(6.7)73(1.8)16(0.4)32(0.8)"
+    },
+    {
+      "row_label": "NuclearStemCouple-onlySingle-parentSingle-personExtendedSkip-generationDINKOther",
+      "row_group": "Family structure (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "699(24.9)1101(39.3)531(18.9)145(5.2)52(1.9)201(7.2)48(1.7)10(0.4)18(0.6)"
+    },
+    {
+      "row_label": "NuclearStemCouple-onlySingle-parentSingle-personExtendedSkip-generationDINKOther",
+      "row_group": "Family structure (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "287(23.9)491(40.9)219(18.2)71(5.9)20(1.7)68(5.7)25(2.1)6(0.5)14(1.2)"
+    },
+    {
+      "row_label": "Family doctor contract (%)",
+      "row_group": "Family structure (%)",
+      "column_label": "P",
+      "value": "0.701"
+    },
+    {
+      "row_label": "UnawareYesNo",
+      "row_group": "Family doctor contract (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2109(52.6)424(10.6)1473(36.8)"
+    },
+    {
+      "row_label": "UnawareYesNo",
+      "row_group": "Family doctor contract (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1480(52.8)284(10.1)1041(37.1)"
+    },
+    {
+      "row_label": "UnawareYesNo",
+      "row_group": "Family doctor contract (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "629(52.4)140(11.7)432(36.0)"
+    },
+    {
+      "row_label": "Smoking intensity (%)",
+      "row_group": "Family doctor contract (%)",
+      "column_label": "P",
+      "value": "0.843"
+    },
+    {
+      "row_label": "NeverLight (≤ 10/day)Moderate (11–20)Heavy (> 20)",
+      "row_group": "Smoking intensity (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2750(68.6)782(19.5)335(8.4)139(3.5)"
+    },
+    {
+      "row_label": "NeverLight (≤ 10/day)Moderate (11–20)Heavy (> 20)",
+      "row_group": "Smoking intensity (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1921(68.5)540(19.3)239(8.5)105(3.7)"
+    },
+    {
+      "row_label": "NeverLight (≤ 10/day)Moderate (11–20)Heavy (> 20)",
+      "row_group": "Smoking intensity (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "829(69.0)242(20.1)96(8.0)34(2.8)"
+    },
+    {
+      "row_label": "Alcohol consumption (%)",
+      "row_group": "Smoking intensity (%)",
+      "column_label": "P",
+      "value": "0.974"
+    },
+    {
+      "row_label": "NeverLight (≤ 50 mL/day) | Moderate (51–150)Heavy (> 150)",
+      "row_group": "Alcohol consumption (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2994(74.7)645(16.1)240(6.0)127(3.2)"
+    },
+    {
+      "row_label": "NeverLight (≤ 50 mL/day) | Moderate (51–150)Heavy (> 150)",
+      "row_group": "Alcohol consumption (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "2107(75.1)441(15.7)166(5.9)91(3.2)"
+    },
+    {
+      "row_label": "NeverLight (≤ 50 mL/day) | Moderate (51–150)Heavy (> 150)",
+      "row_group": "Alcohol consumption (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "887(73.9)204(17.0)74(6.2)36(3.0)"
+    },
+    {
+      "row_label": "Monthly income (%)",
+      "row_group": "Alcohol consumption (%)",
+      "column_label": "P",
+      "value": "0.970"
+    },
+    {
+      "row_label": "<20002000–40004000–6000>6000",
+      "row_group": "Monthly income (%)",
+      "column_label": "Overall N = 4006",
+      "value": "778(19.4)1460(36.4)1034(25.8)734(18.3)"
+    },
+    {
+      "row_label": "<20002000–40004000–6000>6000",
+      "row_group": "Monthly income (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "548(19.5)1035(36.9)717(25.6)505(18.0)"
+    },
+    {
+      "row_label": "<20002000–40004000–6000>6000",
+      "row_group": "Monthly income (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "230(19.2)425(35.4)317(26.4)229(19.1)"
+    },
+    {
+      "row_label": "BMI (median [IQR])",
+      "row_group": "Monthly income (%)",
+      "column_label": "Overall N = 4006",
+      "value": "23.10[20.81, 25.25]"
+    },
+    {
+      "row_label": "BMI (median [IQR])",
+      "row_group": "Monthly income (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "23.03[20.81,25.15] 23.23[20.81,25.35]"
+    },
+    {
+      "row_label": "BMI (median [IQR])",
+      "row_group": "Monthly income (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "23.23[20.81,25.35]"
+    },
+    {
+      "row_label": "BMI (median [IQR])",
+      "row_group": "Monthly income (%)",
+      "column_label": "P",
+      "value": "0.561"
+    },
+    {
+      "row_label": "Diabetes(%)",
+      "row_group": "Monthly income (%)",
+      "column_label": "P",
+      "value": "0.997"
+    },
+    {
+      "row_label": "YesNo",
+      "row_group": "Diabetes(%)",
+      "column_label": "Overall N = 4006",
+      "value": "661(16.5)3345(83.5)"
+    },
+    {
+      "row_label": "YesNo",
+      "row_group": "Diabetes(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "462(16.5)2343(83.5)"
+    },
+    {
+      "row_label": "YesNo",
+      "row_group": "Diabetes(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "199(16.6)1002(83.4)"
+    },
+    {
+      "row_label": "Hypertension grade (%)",
+      "row_group": "Diabetes(%)",
+      "column_label": "P",
+      "value": "0.915"
+    },
+    {
+      "row_label": "NoneStage 1Stage 2Stage 3",
+      "row_group": "Hypertension grade (%)",
+      "column_label": "Overall N = 4006",
+      "value": "662(16.5)2276(56.8)937(23.4)131(3.3)"
+    },
+    {
+      "row_label": "NoneStage 1Stage 2Stage 3",
+      "row_group": "Hypertension grade (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "464(16.5)1577(56.2)673(24.0)91(3.2)"
+    },
+    {
+      "row_label": "NoneStage 1Stage 2Stage 3",
+      "row_group": "Hypertension grade (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "198(16.5)699(58.2)264(22.0)40(3.3)"
+    },
+    {
+      "row_label": "Insurance type (%)Self-pay",
+      "row_group": "Hypertension grade (%)",
+      "column_label": "P",
+      "value": "0.998"
+    },
+    {
+      "row_label": "Employee insuranceResident insurancePublic serviceNew Rural CooperativeCommercialMultiple",
+      "row_group": "Insurance type (%)Self-pay",
+      "column_label": "Overall N = 4006",
+      "value": "122(3.0)560(14.0)1571(39.2)196(4.9)767(19.1)22(0.5)768(19.2)"
+    },
+    {
+      "row_label": "Employee insuranceResident insurancePublic serviceNew Rural CooperativeCommercialMultiple",
+      "row_group": "Insurance type (%)Self-pay",
+      "column_label": "Training Set N = 2805",
+      "value": "88(3.1)394(14.0)1104(39.4)132(4.7)536(19.1)18(0.6)533(19.0)"
+    },
+    {
+      "row_label": "Employee insuranceResident insurancePublic serviceNew Rural CooperativeCommercialMultiple",
+      "row_group": "Insurance type (%)Self-pay",
+      "column_label": "Test Set N = 1201",
+      "value": "34(2.8)166(13.8)467(38.9)64(5.3)231(19.2)4(0.3)235(19.6)"
+    },
+    {
+      "row_label": "Sleep quality (median [IQR])",
+      "row_group": "Insurance type (%)Self-pay",
+      "column_label": "Overall N = 4006",
+      "value": "5[3,7]"
+    },
+    {
+      "row_label": "Sleep quality (median [IQR])",
+      "row_group": "Insurance type (%)Self-pay",
+      "column_label": "Training Set N = 2805",
+      "value": "5[3,7]"
+    },
+    {
+      "row_label": "Sleep quality (median [IQR])",
+      "row_group": "Insurance type (%)Self-pay",
+      "column_label": "Test Set N = 1201",
+      "value": "5[3,7]"
+    },
+    {
+      "row_label": "Sleep quality (median [IQR])",
+      "row_group": "Insurance type (%)Self-pay",
+      "column_label": "P",
+      "value": "0.825"
+    },
+    {
+      "row_label": "Chronotype (%)",
+      "row_group": "Insurance type (%)Self-pay",
+      "column_label": "P",
+      "value": "0.924"
+    },
+    {
+      "row_label": "MorningIntermediateEvening",
+      "row_group": "Chronotype (%)",
+      "column_label": "Overall N = 4006",
+      "value": "31(0.8)3008(75.1) 967(24.1)"
+    },
+    {
+      "row_label": "MorningIntermediateEvening",
+      "row_group": "Chronotype (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "21(0.7)2118(75.5)666(23.7)"
+    },
+    {
+      "row_label": "MorningIntermediateEvening",
+      "row_group": "Chronotype (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "10(0.8)890(74.1)301(25.1)"
+    },
+    {
+      "row_label": "Residence Location (%)",
+      "row_group": "Chronotype (%)",
+      "column_label": "P",
+      "value": "0.443"
+    },
+    {
+      "row_label": "CityRural Area",
+      "row_group": "Residence Location (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2339(58.4)1667(41.6)"
+    },
+    {
+      "row_label": "CityRural Area",
+      "row_group": "Residence Location (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1656(59.0)1149(41.0)"
+    },
+    {
+      "row_label": "CityRural Area",
+      "row_group": "Residence Location (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "683(56.9)518(43.1)"
+    },
+    {
+      "row_label": "Appetite score (median [IQR])",
+      "row_group": "Residence Location (%)",
+      "column_label": "Overall N = 4006",
+      "value": "15[13,16]"
+    },
+    {
+      "row_label": "Appetite score (median [IQR])",
+      "row_group": "Residence Location (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "15[13,16]"
+    },
+    {
+      "row_label": "Appetite score (median [IQR])",
+      "row_group": "Residence Location (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "15[13,16]"
+    },
+    {
+      "row_label": "Appetite score (median [IQR])",
+      "row_group": "Residence Location (%)",
+      "column_label": "P",
+      "value": "0.570"
+    },
+    {
+      "row_label": "Unhealthy Diet (%)",
+      "row_group": "Residence Location (%)",
+      "column_label": "P",
+      "value": "0.934"
+    },
+    {
+      "row_label": "NoneUltra-processed foodsHigh-sugar/fatHigh-saltMultiple",
+      "row_group": "Unhealthy Diet (%)",
+      "column_label": "Overall N = 4006",
+      "value": "2623(65.5)105(2.6)137(3.4)386(9.6)755(18.8)"
+    },
+    {
+      "row_label": "NoneUltra-processed foodsHigh-sugar/fatHigh-saltMultiple",
+      "row_group": "Unhealthy Diet (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1844(65.7)66(2.4)93(3.3)271(9.7)531(18.9)"
+    },
+    {
+      "row_label": "NoneUltra-processed foodsHigh-sugar/fatHigh-saltMultiple",
+      "row_group": "Unhealthy Diet (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "779(64.9)39(3.2)44(3.7)115(9.6)224(18.7)"
+    },
+    {
+      "row_label": "Physical activity level (%)",
+      "row_group": "Unhealthy Diet (%)",
+      "column_label": "P",
+      "value": "0.979"
+    },
+    {
+      "row_label": "LowModerateHigh",
+      "row_group": "Physical activity level (%)",
+      "column_label": "Overall N = 4006",
+      "value": "1202(30.0)2336(58.3) 468(11.7)"
+    },
+    {
+      "row_label": "LowModerateHigh",
+      "row_group": "Physical activity level (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "841(30.0)1644(58.6)320(11.4)"
+    },
+    {
+      "row_label": "LowModerateHigh",
+      "row_group": "Physical activity level (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "361(30.1)692(57.6)148(12.3)"
+    },
+    {
+      "row_label": "Living quality (median [IQR])",
+      "row_group": "Physical activity level (%)",
+      "column_label": "Overall N = 4006",
+      "value": "0.942[0.831,1.00]"
+    },
+    {
+      "row_label": "Living quality (median [IQR])",
+      "row_group": "Physical activity level (%)",
+      "column_label": "Training Set N = 2805",
+      "value": "0.942[0.828, 1.00]"
+    },
+    {
+      "row_label": "Living quality (median [IQR])",
+      "row_group": "Physical activity level (%)",
+      "column_label": "Test Set N = 1201",
+      "value": "0.942[0.831,1.00]"
+    },
+    {
+      "row_label": "Living quality (median [IQR])",
+      "row_group": "Physical activity level (%)",
+      "column_label": "P",
+      "value": "0.906"
+    },
+    {
+      "row_label": "Sedentary risk(%)",
+      "row_group": "Physical activity level (%)",
+      "column_label": "P",
+      "value": "0.892"
+    },
+    {
+      "row_label": "LowModerateHigh",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "1883(47.0)1865(46.6)259(6.4)"
+    },
+    {
+      "row_label": "LowModerateHigh",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "1334(47.6)1298(46.3)173(6.2)"
+    },
+    {
+      "row_label": "LowModerateHigh",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "549(45.7)567(47.2)85(7.1)"
+    },
+    {
+      "row_label": "Self-rated health (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "70[58,81]"
+    },
+    {
+      "row_label": "Self-rated health (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "70[58,81]"
+    },
+    {
+      "row_label": "Self-rated health (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "71[57,81]"
+    },
+    {
+      "row_label": "Self-rated health (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.824"
+    },
+    {
+      "row_label": "Neighborhood relations (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "6[5,6]"
+    },
+    {
+      "row_label": "Neighborhood relations (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "6[4,6]"
+    },
+    {
+      "row_label": "Neighborhood relations (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "6[5,6]"
+    },
+    {
+      "row_label": "Neighborhood relations (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.192"
+    },
+    {
+      "row_label": "Social status (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "4[3,5]"
+    },
+    {
+      "row_label": "Social status (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "4[3,5]"
+    },
+    {
+      "row_label": "Social status (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "4[3,5]"
+    },
+    {
+      "row_label": "Social status (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.794"
+    },
+    {
+      "row_label": "Family health literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "40[35,44]"
+    },
+    {
+      "row_label": "Family health literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "40[35,44]"
+    },
+    {
+      "row_label": "Family health literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "40 [35,44]"
+    },
+    {
+      "row_label": "Family health literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.816"
+    },
+    {
+      "row_label": "Family communication (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "16[14,17]"
+    },
+    {
+      "row_label": "Family communication (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "16[14,17]"
+    },
+    {
+      "row_label": "Family communication (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "16[14,17]"
+    },
+    {
+      "row_label": "Family communication (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.984"
+    },
+    {
+      "row_label": "eHealth literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "14[10,15]"
+    },
+    {
+      "row_label": "eHealth literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "14[10,15]"
+    },
+    {
+      "row_label": "eHealth literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "10[10,15]"
+    },
+    {
+      "row_label": "eHealth literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.521"
+    },
+    {
+      "row_label": "Social support (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "16[13,18]"
+    },
+    {
+      "row_label": "Social support (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "16[13,18]"
+    },
+    {
+      "row_label": "Social support (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "16[13,18]"
+    },
+    {
+      "row_label": "Social support (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.969"
+    },
+    {
+      "row_label": "Perceived stress (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "7.96 ± 1.113"
+    },
+    {
+      "row_label": "Perceived stress (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "7.96 ± 1.127"
+    },
+    {
+      "row_label": "Perceived stress (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "7.95 ± 1.079"
+    },
+    {
+      "row_label": "Perceived stress (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.926"
+    },
+    {
+      "row_label": "Medication literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "18[16,22]"
+    },
+    {
+      "row_label": "Medication literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "18[16,21]"
+    },
+    {
+      "row_label": "Medication literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "18[16,22]"
+    },
+    {
+      "row_label": "Medication literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.209"
+    },
+    {
+      "row_label": "General health literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Overall N = 4006",
+      "value": "11[9,12]"
+    },
+    {
+      "row_label": "General health literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Training Set N = 2805",
+      "value": "11[9,12]"
+    },
+    {
+      "row_label": "General health literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "Test Set N = 1201",
+      "value": "11[9,12]"
+    },
+    {
+      "row_label": "General health literacy (median [IQR])",
+      "row_group": "Sedentary risk(%)",
+      "column_label": "P",
+      "value": "0.300"
+    },
+    {
+      "row_label": "OpennessConscientiousnessExtraversionAgreeablenessNeuroticism",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Overall N = 4006",
+      "value": "6[5,6]7[6,8]6[5,7]7[6,8]6[5,6]"
+    },
+    {
+      "row_label": "OpennessConscientiousnessExtraversionAgreeablenessNeuroticism",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Training Set N = 2805",
+      "value": "6[5,6]7[6,8]6[5,7]7[6,8]6[5,6]"
+    },
+    {
+      "row_label": "OpennessConscientiousnessExtraversionAgreeablenessNeuroticism",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Test Set N = 1201",
+      "value": "6[5,6]7[6,8]6[5,7]7[6,8]6[5,6]"
+    },
+    {
+      "row_label": "OpennessConscientiousnessExtraversionAgreeablenessNeuroticism",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "P",
+      "value": "0.8880.597>0.990.8740.944"
+    },
+    {
+      "row_label": "Psychological resilience (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Overall N = 4006",
+      "value": "5[4,6]"
+    },
+    {
+      "row_label": "Psychological resilience (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Training Set N = 2805",
+      "value": "5[4,6]"
+    },
+    {
+      "row_label": "Psychological resilience (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Test Set N = 1201",
+      "value": "5[4,6]"
+    },
+    {
+      "row_label": "Psychological resilience (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "P",
+      "value": "0.699"
+    },
+    {
+      "row_label": "Risk propensity (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Overall N = 4006",
+      "value": "24[17,28]"
+    },
+    {
+      "row_label": "Risk propensity (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Training Set N = 2805",
+      "value": "24[17,28]"
+    },
+    {
+      "row_label": "Risk propensity (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Test Set N = 1201",
+      "value": "24[18,28]"
+    },
+    {
+      "row_label": "Risk propensity (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "P",
+      "value": "0.838"
+    },
+    {
+      "row_label": "Self-efficacy (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Overall N = 4006",
+      "value": "11[9,12]"
+    },
+    {
+      "row_label": "Self-efficacy (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Training Set N = 2805",
+      "value": "11[9,12]"
+    },
+    {
+      "row_label": "Self-efficacy (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "Test Set N = 1201",
+      "value": "11[9,12]"
+    },
+    {
+      "row_label": "Self-efficacy (median [IQR])",
+      "row_group": "Personality traits (median [IQR])",
+      "column_label": "P",
+      "value": "0.341"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Characteristic</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Overall<break /> <italic toggle=\"yes\">N</italic> = 4006</th><th align=\"left\" colspan=\"2\" rowspan=\"1\">Training Set<break /> <italic toggle=\"yes\">N</italic> = 2805</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Test Set<break /> <italic toggle=\"yes\">N</italic> = 1201</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">\n<italic toggle=\"yes\">P</italic>\n</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Anxiety severity (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.996</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>None</p><p>Mild</p><p>Moderate-to-severe</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2311(57.7)</p><p>1170(29.2)</p><p>525(13.1)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1619(57.7)</p><p>815(29.1)</p><p>371(13.2)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>692(57.6)</p><p>355(29.6)</p><p>154(12.8)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Depression severity (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.979</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>None</p><p>Mild</p><p>Moderate-to-severe</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>1927(48.1)</p><p>1266(31.6)</p><p>813(20.3)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1341(47.8)</p><p>895(31.9)</p><p>569(20.3)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>586(48.8)</p><p>371(30.9)</p><p>244(20.3)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Gender (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.990</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Male</p><p>Female</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2255(56.3)</p><p>1751(43.7)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1581(56.4)</p><p>1224(43.6)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>674(56.1)</p><p>527(43.9)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Age (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">62[53,71]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">62[53,71]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">61[53,71]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.535</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Employment status (%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.971</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Employed</p><p>Student</p><p>Retired</p><p>Freelance</p><p>Unemployed</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>1025(25.6)</p><p>26(0.6)</p><p>1616(40.3)</p><p>743(18.5)</p><p>596(14.9)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>706(25.2)</p><p>19(0.7)</p><p>1143(40.7)</p><p>511(18.2)</p><p>426(15.2)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>319(26.6)</p><p>7(0.6)</p><p>473(39.4)</p><p>232(19.3)</p><p>170(14.2)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Living alone (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.617</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Yes</p><p>No</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>601(15.0)</p><p>3405(85.0)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>431(15.4)</p><p>2374(84.6)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>170(14.2)</p><p>1031(85.8)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Education level (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.968</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Junior high or below</p><p>High school/vocational College</p><p>Bachelor’s+</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2285(57.0)</p><p>870(21.7)</p><p>353(8.8)</p><p>498(12.4)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1604(57.2)</p><p>612(21.8)</p><p>251(8.9)</p><p>338(12.0)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>681(56.7)</p><p>258(21.5)</p><p>102(8.5)</p><p>160(13.3)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Marital status (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.803</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Single</p><p>In relationship</p><p>Married</p><p>Divorced/Widowed</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>90(2.2)</p><p>43(1.1)</p><p>3316(82.8)</p><p>557(13.9)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>64(2.3)</p><p>26(0.9)</p><p>2314(82.5)</p><p>401(14.3)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>26(2.2)</p><p>17(1.4)</p><p>1002(83.4)</p><p>156(13.0)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Household registration (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&gt; 0.99</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Non-agricultural</p><p>Agricultural</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>1676(41.8)</p><p>2330(58.2)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1174(41.9)</p><p>1631(58.1)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>502(41.8)</p><p>699(58.2)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Residential duration (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.430</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Native-born</p><p>≥5 years</p><p>1–5 years</p><p>≤ 1 year</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2615(65.3)</p><p>1074(26.8)</p><p>235(5.9)</p><p>82(2.0)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1808(64.5)</p><p>779(27.8)</p><p>166(5.9)</p><p>52(1.9)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>807(67.2)</p><p>295(24.6)</p><p>69(5.7)</p><p>30(2.5)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Family structure (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.915</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Nuclear</p><p>Stem</p><p>Couple-only</p><p>Single-parent</p><p>Single-person</p><p>Extended</p><p>Skip-generation</p><p>DINK</p><p>Other</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>986(24.6)</p><p>1592(39.7)</p><p>750(18.7)</p><p>216(5.4)</p><p>72(1.8)</p><p>269(6.7)</p><p>73(1.8)</p><p>16(0.4)</p><p>32(0.8)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>699(24.9)</p><p>1101(39.3)</p><p>531(18.9)</p><p>145(5.2)</p><p>52(1.9)</p><p>201(7.2)</p><p>48(1.7)</p><p>10(0.4)</p><p>18(0.6)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>287(23.9)</p><p>491(40.9)</p><p>219(18.2)</p><p>71(5.9)</p><p>20(1.7)</p><p>68(5.7)</p><p>25(2.1)</p><p>6(0.5)</p><p>14(1.2)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Family doctor contract (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.701</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Unaware</p><p>Yes</p><p>No</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2109(52.6)</p><p>424(10.6)</p><p>1473(36.8)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1480(52.8)</p><p>284(10.1)</p><p>1041(37.1)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>629(52.4)</p><p>140(11.7)</p><p>432(36.0)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Smoking intensity (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.843</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Never</p><p>Light (≤ 10/day)</p><p>Moderate (11–20)</p><p>Heavy (&gt; 20)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2750(68.6)</p><p>782(19.5)</p><p>335(8.4)</p><p>139(3.5)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1921(68.5)</p><p>540(19.3)</p><p>239(8.5)</p><p>105(3.7)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>829(69.0)</p><p>242(20.1)</p><p>96(8.0)</p><p>34(2.8)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>\n<bold>Alcohol consumption</bold>\n</p><p>\n<bold>(%)</bold>\n</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.974</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Never</p><p>Light (≤ 50 mL/day) | Moderate (51–150)</p><p>Heavy (&gt; 150)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2994(74.7)</p><p>645(16.1)</p><p>240(6.0)</p><p>127(3.2)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>2107(75.1)</p><p>441(15.7)</p><p>166(5.9)</p><p>91(3.2)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>887(73.9)</p><p>204(17.0)</p><p>74(6.2)</p><p>36(3.0)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Monthly income (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.970</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>&lt;2000</p><p>2000–4000</p><p>4000–6000</p><p>&gt;6000</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>778(19.4)</p><p>1460(36.4)</p><p>1034(25.8)</p><p>734(18.3)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>548(19.5)</p><p>1035(36.9)</p><p>717(25.6)</p><p>505(18.0)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>230(19.2)</p><p>425(35.4)</p><p>317(26.4)</p><p>229(19.1)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>BMI (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23.10[20.81, 25.25]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23.03[20.81,25.15]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>23.23[20.81,</p><p>25.35]</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.561</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Diabetes(%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.997</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Yes</p><p>No</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>661(16.5)</p><p>3345(83.5)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>462(16.5)</p><p>2343(83.5)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>199(16.6)</p><p>1002(83.4)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Hypertension grade (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.915</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>None</p><p>Stage 1</p><p>Stage 2</p><p>Stage 3</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>662(16.5)</p><p>2276(56.8)</p><p>937(23.4)</p><p>131(3.3)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>464(16.5)</p><p>1577(56.2)</p><p>673(24.0)</p><p>91(3.2)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>198(16.5)</p><p>699(58.2)</p><p>264(22.0)</p><p>40(3.3)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><bold>Insurance type (%)</bold>Self-pay</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.998</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Employee insurance</p><p>Resident insurancePublic service</p><p>New Rural Cooperative</p><p>Commercial</p><p>Multiple</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>122(3.0)</p><p>560(14.0)</p><p>1571(39.2)</p><p>196(4.9)</p><p>767(19.1)</p><p>22(0.5)</p><p>768(19.2)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>88(3.1)</p><p>394(14.0)</p><p>1104(39.4)</p><p>132(4.7)</p><p>536(19.1)</p><p>18(0.6)</p><p>533(19.0)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>34(2.8)</p><p>166(13.8)</p><p>467(38.9)</p><p>64(5.3)</p><p>231(19.2)</p><p>4(0.3)</p><p>235(19.6)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Sleep quality (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5[3,7]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">5[3,7]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5[3,7]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.825</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Chronotype (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.924</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Morning</p><p>Intermediate</p><p>Evening</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>31(0.8)</p><p>3008(75.1) 967(24.1)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>21(0.7)</p><p>2118(75.5)</p><p>666(23.7)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>10(0.8)</p><p>890(74.1)</p><p>301(25.1)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Residence Location (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.443</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>City</p><p>Rural Area</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2339(58.4)</p><p>1667(41.6)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1656(59.0)</p><p>1149(41.0)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>683(56.9)</p><p>518(43.1)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Appetite score (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15[13,16]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">15[13,16]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">15[13,16]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.570</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Unhealthy Diet (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.934</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>None</p><p>Ultra-processed foods</p><p>High-sugar/fat</p><p>High-salt</p><p>Multiple</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>2623(65.5)</p><p>105(2.6)</p><p>137(3.4)</p><p>386(9.6)</p><p>755(18.8)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1844(65.7)</p><p>66(2.4)</p><p>93(3.3)</p><p>271(9.7)</p><p>531(18.9)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>779(64.9)</p><p>39(3.2)</p><p>44(3.7)</p><p>115(9.6)</p><p>224(18.7)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Physical activity level (%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.979</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Low</p><p>Moderate</p><p>High</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>1202(30.0)</p><p>2336(58.3) 468(11.7)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>841(30.0)</p><p>1644(58.6)</p><p>320(11.4)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>361(30.1)</p><p>692(57.6)</p><p>148(12.3)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Living quality (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.942[0.831,1.00]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">0.942[0.828, 1.00]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.942[0.831,1.00]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.906</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Sedentary risk(%)</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.892</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">LowModerateHigh</td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>1883(47.0)</p><p>1865(46.6)</p><p>259(6.4)</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>1334(47.6)</p><p>1298(46.3)</p><p>173(6.2)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>549(45.7)</p><p>567(47.2)</p><p>85(7.1)</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Self-rated health (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70[58,81]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">70[58,81]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">71[57,81]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.824</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>\n<bold>Neighborhood relations</bold>\n</p><p>\n<bold>(median [IQR])</bold>\n</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6[5,6]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">6[4,6]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">6[5,6]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.192</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Social status (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4[3,5]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">4[3,5]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4[3,5]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.794</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Family health literacy (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">40[35,44]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">40[35,44]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">40 [35,44]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.816</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Family communication (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16[14,17]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">16[14,17]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16[14,17]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.984</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>eHealth literacy (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">14[10,15]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">14[10,15]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10[10,15]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.521</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Social support (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16[13,18]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">16[13,18]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">16[13,18]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.969</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Perceived stress (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7.96 ± 1.113</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">7.96 ± 1.127</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7.95 ± 1.079</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.926</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Medication literacy (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">18[16,22]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">18[16,21]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">18[16,22]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.209</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>General health literacy (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11[9,12]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">11[9,12]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11[9,12]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.300</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Personality traits (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"2\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>Openness</p><p>Conscientiousness</p><p>Extraversion</p><p>Agreeableness</p><p>Neuroticism</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>6[5,6]</p><p>7[6,8]</p><p>6[5,7]</p><p>7[6,8]</p><p>6[5,6]</p></td><td align=\"left\" colspan=\"2\" rowspan=\"1\"><p>6[5,6]</p><p>7[6,8]</p><p>6[5,7]</p><p>7[6,8]</p><p>6[5,6]</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>6[5,6]</p><p>7[6,8]</p><p>6[5,7]</p><p>7[6,8]</p><p>6[5,6]</p></td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><p>0.888</p><p>0.597</p><p>&gt;0.99</p><p>0.874</p><p>0.944</p></td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Psychological resilience (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5[4,6]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">5[4,6]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5[4,6]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.699</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Risk propensity (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24[17,28]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">24[17,28]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">24[18,28]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.838</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<bold>Self-efficacy (median [IQR])</bold>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11[9,12]</td><td align=\"left\" colspan=\"2\" rowspan=\"1\">11[9,12]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11[9,12]</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.341</td></tr></tbody></table>"
+}

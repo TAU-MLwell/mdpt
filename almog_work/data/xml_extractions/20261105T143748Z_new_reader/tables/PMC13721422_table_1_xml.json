@@ -1,0 +1,105 @@
+{
+  "paper_id": "PMC13721422",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of the two groups",
+  "columns": [
+    "Characteristics",
+    "Tension-Free Repair Group (n = 20)",
+    "Conventional Trans-tendon Group (n = 22)",
+    "P-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Sex (male/female)",
+      "row_group": null,
+      "column_label": "Tension-Free Repair Group (n = 20)",
+      "value": "11 (55.0%) / 9 (45.0%)"
+    },
+    {
+      "row_label": "Sex (male/female)",
+      "row_group": null,
+      "column_label": "Conventional Trans-tendon Group (n = 22)",
+      "value": "9 (40.9%) / 13 (59.1%)"
+    },
+    {
+      "row_label": "Sex (male/female)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.31"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Tension-Free Repair Group (n = 20)",
+      "value": "49.6 ± 10.2"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Conventional Trans-tendon Group (n = 22)",
+      "value": "49.8 ± 9.1"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.95"
+    },
+    {
+      "row_label": "Preoperative CMS score",
+      "row_group": null,
+      "column_label": "Tension-Free Repair Group (n = 20)",
+      "value": "49.7 ± 8.2"
+    },
+    {
+      "row_label": "Preoperative CMS score",
+      "row_group": null,
+      "column_label": "Conventional Trans-tendon Group (n = 22)",
+      "value": "50.5 ± 11.5"
+    },
+    {
+      "row_label": "Preoperative CMS score",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.80"
+    },
+    {
+      "row_label": "Preoperative CMS pain score",
+      "row_group": null,
+      "column_label": "Tension-Free Repair Group (n = 20)",
+      "value": "5.5 ± 2.8"
+    },
+    {
+      "row_label": "Preoperative CMS pain score",
+      "row_group": null,
+      "column_label": "Conventional Trans-tendon Group (n = 22)",
+      "value": "4.3 ± 3.6"
+    },
+    {
+      "row_label": "Preoperative CMS pain score",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.23"
+    },
+    {
+      "row_label": "Surgical side (right/left)",
+      "row_group": null,
+      "column_label": "Tension-Free Repair Group (n = 20)",
+      "value": "13 (65.0%) / 7 (35.0%)"
+    },
+    {
+      "row_label": "Surgical side (right/left)",
+      "row_group": null,
+      "column_label": "Conventional Trans-tendon Group (n = 22)",
+      "value": "14 (63.6%) / 8 (36.4%)"
+    },
+    {
+      "row_label": "Surgical side (right/left)",
+      "row_group": null,
+      "column_label": "P-value",
+      "value": "0.92"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Characteristics</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Tension-Free Repair Group<break /> (<italic toggle=\"yes\">n</italic> = 20)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Conventional Trans-tendon Group<break /> (<italic toggle=\"yes\">n</italic> = 22)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">P</italic>-value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Sex (male/female)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (55.0%) / 9 (45.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9 (40.9%) / 13 (59.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.31</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age (years)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">49.6 ± 10.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">49.8 ± 9.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.95</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Preoperative CMS score</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">49.7 ± 8.2</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">50.5 ± 11.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.80</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Preoperative CMS pain score</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5.5 ± 2.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">4.3 ± 3.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.23</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Surgical side (right/left)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">13 (65.0%) / 7 (35.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">14 (63.6%) / 8 (36.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.92</td></tr></tbody></table>"
+}

@@ -1,0 +1,267 @@
+{
+  "paper_id": "PMC13652250",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of study participants by area of residence (n = 300).",
+  "columns": [
+    "Characteristic",
+    "High-Traffic Area (n = 150)",
+    "Residential Area (n = 150)",
+    "p-value"
+  ],
+  "cells": [
+    {
+      "row_label": "Age, years — mean ± SD",
+      "row_group": null,
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "34.6 ± 9.2"
+    },
+    {
+      "row_label": "Age, years — mean ± SD",
+      "row_group": null,
+      "column_label": "Residential Area (n = 150)",
+      "value": "33.9 ± 8.7"
+    },
+    {
+      "row_label": "Age, years — mean ± SD",
+      "row_group": null,
+      "column_label": "p-value",
+      "value": "0.48"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "72 (48.0%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "Residential Area (n = 150)",
+      "value": "73 (48.7%)"
+    },
+    {
+      "row_label": "Male",
+      "row_group": "Sex",
+      "column_label": "p-value",
+      "value": "0.90"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "78 (52.0%)"
+    },
+    {
+      "row_label": "Female",
+      "row_group": "Sex",
+      "column_label": "Residential Area (n = 150)",
+      "value": "77 (51.3%)"
+    },
+    {
+      "row_label": "Primary/secondary",
+      "row_group": "Education Level",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "61 (40.7%)"
+    },
+    {
+      "row_label": "Primary/secondary",
+      "row_group": "Education Level",
+      "column_label": "Residential Area (n = 150)",
+      "value": "58 (38.7%)"
+    },
+    {
+      "row_label": "Primary/secondary",
+      "row_group": "Education Level",
+      "column_label": "p-value",
+      "value": "0.71"
+    },
+    {
+      "row_label": "Tertiary",
+      "row_group": "Education Level",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "89 (59.3%)"
+    },
+    {
+      "row_label": "Tertiary",
+      "row_group": "Education Level",
+      "column_label": "Residential Area (n = 150)",
+      "value": "92 (61.3%)"
+    },
+    {
+      "row_label": "Employed",
+      "row_group": "Employment status",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "118 (78.7%)"
+    },
+    {
+      "row_label": "Employed",
+      "row_group": "Employment status",
+      "column_label": "Residential Area (n = 150)",
+      "value": "114 (76.0%)"
+    },
+    {
+      "row_label": "Employed",
+      "row_group": "Employment status",
+      "column_label": "p-value",
+      "value": "0.57"
+    },
+    {
+      "row_label": "Unemployed/student",
+      "row_group": "Employment status",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "32 (21.3%)"
+    },
+    {
+      "row_label": "Unemployed/student",
+      "row_group": "Employment status",
+      "column_label": "Residential Area (n = 150)",
+      "value": "36 (24.0%)"
+    },
+    {
+      "row_label": "Years of residence-mean ± SD",
+      "row_group": "Employment status",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "7.4 ± 4.1"
+    },
+    {
+      "row_label": "Years of residence-mean ± SD",
+      "row_group": "Employment status",
+      "column_label": "Residential Area (n = 150)",
+      "value": "6.9 ± 3.8"
+    },
+    {
+      "row_label": "Years of residence-mean ± SD",
+      "row_group": "Employment status",
+      "column_label": "p-value",
+      "value": "0.27"
+    },
+    {
+      "row_label": "Mean LAeq,24h (dBA) ± SD",
+      "row_group": "Noise exposure",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "74.6 ± 6.8"
+    },
+    {
+      "row_label": "Mean LAeq,24h (dBA) ± SD",
+      "row_group": "Noise exposure",
+      "column_label": "Residential Area (n = 150)",
+      "value": "52.3 ± 5.1"
+    },
+    {
+      "row_label": "Mean LAeq,24h (dBA) ± SD",
+      "row_group": "Noise exposure",
+      "column_label": "p-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Mean difference (95% CI)",
+      "row_group": "Noise exposure",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "22.3 (20.9–23.7)"
+    },
+    {
+      "row_label": "Mean difference (95% CI)",
+      "row_group": "Noise exposure",
+      "column_label": "Residential Area (n = 150)",
+      "value": "–"
+    },
+    {
+      "row_label": "Mean difference (95% CI)",
+      "row_group": "Noise exposure",
+      "column_label": "p-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "High exposure >65 dBA, n (%)",
+      "row_group": "Noise exposure",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "117 (78.0%)"
+    },
+    {
+      "row_label": "High exposure >65 dBA, n (%)",
+      "row_group": "Noise exposure",
+      "column_label": "Residential Area (n = 150)",
+      "value": "33 (22.0%)"
+    },
+    {
+      "row_label": "High exposure >65 dBA, n (%)",
+      "row_group": "Noise exposure",
+      "column_label": "p-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "PSS-10 Mean ± SD",
+      "row_group": "Psychosocial measures",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "22.4 ± 5.3"
+    },
+    {
+      "row_label": "PSS-10 Mean ± SD",
+      "row_group": "Psychosocial measures",
+      "column_label": "Residential Area (n = 150)",
+      "value": "14.8 ± 4.7"
+    },
+    {
+      "row_label": "PSS-10 Mean ± SD",
+      "row_group": "Psychosocial measures",
+      "column_label": "p-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "High stress (PSS-10 ≥ 20), n (%)",
+      "row_group": "Psychosocial measures",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "98 (65.3%)"
+    },
+    {
+      "row_label": "High stress (PSS-10 ≥ 20), n (%)",
+      "row_group": "Psychosocial measures",
+      "column_label": "Residential Area (n = 150)",
+      "value": "41 (27.3%)"
+    },
+    {
+      "row_label": "High stress (PSS-10 ≥ 20), n (%)",
+      "row_group": "Psychosocial measures",
+      "column_label": "p-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "PSQI mean ± SD",
+      "row_group": "Psychosocial measures",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "8.1 ± 3.2"
+    },
+    {
+      "row_label": "PSQI mean ± SD",
+      "row_group": "Psychosocial measures",
+      "column_label": "Residential Area (n = 150)",
+      "value": "4.6 ± 2.8"
+    },
+    {
+      "row_label": "PSQI mean ± SD",
+      "row_group": "Psychosocial measures",
+      "column_label": "p-value",
+      "value": "<0.001"
+    },
+    {
+      "row_label": "Poor sleep (PSQI >5), n (%)",
+      "row_group": "Psychosocial measures",
+      "column_label": "High-Traffic Area (n = 150)",
+      "value": "104 (69.3%)"
+    },
+    {
+      "row_label": "Poor sleep (PSQI >5), n (%)",
+      "row_group": "Psychosocial measures",
+      "column_label": "Residential Area (n = 150)",
+      "value": "52 (34.7%)"
+    },
+    {
+      "row_label": "Poor sleep (PSQI >5), n (%)",
+      "row_group": "Psychosocial measures",
+      "column_label": "p-value",
+      "value": "<0.001"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><colgroup span=\"1\"><col align=\"left\" valign=\"middle\" span=\"1\" /><col align=\"left\" valign=\"middle\" span=\"1\" /><col align=\"left\" valign=\"middle\" span=\"1\" /><col align=\"left\" valign=\"middle\" span=\"1\" /></colgroup><thead><tr><th align=\"left\" rowspan=\"1\" colspan=\"1\">Characteristic</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">High-Traffic Area (n = 150)</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">Residential Area (n = 150)</th><th align=\"left\" rowspan=\"1\" colspan=\"1\">p-value</th></tr></thead><tbody><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Age, years — mean ± SD</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">34.6 ± 9.2</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">33.9 ± 8.7</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">\n<bold>0.48</bold>\n</td></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">\n<bold>Sex</bold>\n</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Male</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">72 (48.0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">73 (48.7%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.90</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Female</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">78 (52.0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">77 (51.3%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">\n<bold>Education Level</bold>\n</td><td align=\"left\" rowspan=\"1\" colspan=\"1\" /><td align=\"left\" rowspan=\"1\" colspan=\"1\" /><td align=\"left\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Primary/secondary</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">61 (40.7%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">58 (38.7%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.71</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Tertiary</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">89 (59.3%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">92 (61.3%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">\n<bold>Employment status</bold>\n</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Employed</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">118 (78.7%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">114 (76.0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.57</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Unemployed/student</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">32 (21.3%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">36 (24.0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\" /></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Years of residence-mean ± SD</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">7.4 ± 4.1</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">6.9 ± 3.8</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">0.27</td></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">\n<bold>Noise exposure</bold>\n</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Mean LAeq,24h (dBA) ± SD</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">74.6 ± 6.8</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">52.3 ± 5.1</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Mean difference (95% CI)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">22.3 (20.9–23.7)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">–</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">High exposure &gt;65 dBA, n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">117 (78.0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">33 (22.0%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">\n<bold>Psychosocial measures</bold>\n</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">PSS-10 Mean ± SD</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">22.4 ± 5.3</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">14.8 ± 4.7</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">High stress (PSS-10 ≥ 20), n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">98 (65.3%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">41 (27.3%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">PSQI mean ± SD</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">8.1 ± 3.2</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">4.6 ± 2.8</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr><tr><td align=\"left\" rowspan=\"1\" colspan=\"1\">Poor sleep (PSQI &gt;5), n (%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">104 (69.3%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">52 (34.7%)</td><td align=\"left\" rowspan=\"1\" colspan=\"1\">&lt;0.001</td></tr></tbody></table>"
+}

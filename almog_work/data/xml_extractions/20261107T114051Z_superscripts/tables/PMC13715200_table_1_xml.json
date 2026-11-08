@@ -1,0 +1,645 @@
+{
+  "paper_id": "PMC13715200",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of the study population by HRT in NHANES 1999–2002",
+  "columns": [
+    "Variable",
+    "HRT group (n = 206)",
+    "Non-HRT group (n = 467)",
+    "P value"
+  ],
+  "cells": [
+    {
+      "row_label": "Chronological Age",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "HRT group (n = 206)",
+      "value": "61.00 (55.00, 66.00)"
+    },
+    {
+      "row_label": "Chronological Age",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "64.00 (59.00, 70.00)"
+    },
+    {
+      "row_label": "Chronological Age",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "< 65",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "HRT group (n = 206)",
+      "value": "137 (66.5%)"
+    },
+    {
+      "row_label": "< 65",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "240 (51.4%)"
+    },
+    {
+      "row_label": "≥ 65",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "HRT group (n = 206)",
+      "value": "69 (33.5%)"
+    },
+    {
+      "row_label": "≥ 65",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "227 (48.6%)"
+    },
+    {
+      "row_label": "HorvathAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "HRT group (n = 206)",
+      "value": "-0.34 (-3.16, 2.62)"
+    },
+    {
+      "row_label": "HorvathAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "-0.39 (-2.94, 2.98)"
+    },
+    {
+      "row_label": "HorvathAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "P value",
+      "value": "0.533"
+    },
+    {
+      "row_label": "HannumAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "HRT group (n = 206)",
+      "value": "-0.37 (-2.93, 2.56)"
+    },
+    {
+      "row_label": "HannumAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "-0.10 (-2.98, 3.03)"
+    },
+    {
+      "row_label": "HannumAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "P value",
+      "value": "0.562"
+    },
+    {
+      "row_label": "PhenoAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "HRT group (n = 206)",
+      "value": "-1.19 (-4.89, 2.61)"
+    },
+    {
+      "row_label": "PhenoAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "0.03 (-3.80, 4.80)"
+    },
+    {
+      "row_label": "PhenoAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "P value",
+      "value": "0.044"
+    },
+    {
+      "row_label": "GrimAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "HRT group (n = 206)",
+      "value": "-1.57 (-3.71, 1.97)"
+    },
+    {
+      "row_label": "GrimAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "-0.57 (-2.52, 2.28)"
+    },
+    {
+      "row_label": "GrimAA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "P value",
+      "value": "0.011"
+    },
+    {
+      "row_label": "Grim2AA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "HRT group (n = 206)",
+      "value": "-1.75 (-4.30, 1.75)"
+    },
+    {
+      "row_label": "Grim2AA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "-0.24 (-2.87, 3.04)"
+    },
+    {
+      "row_label": "Grim2AA",
+      "row_group": "Age, median (Q1–Q3)",
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Follow-up Time (month)",
+      "row_group": null,
+      "column_label": "HRT group (n = 206)",
+      "value": "218 (205.00, 230.75)"
+    },
+    {
+      "row_label": "Follow-up Time (month)",
+      "row_group": null,
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "211 (149.00, 231.00)"
+    },
+    {
+      "row_label": "Follow-up Time (month)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Menopause Age",
+      "row_group": null,
+      "column_label": "HRT group (n = 206)",
+      "value": "45.00 (39.25, 50.00)"
+    },
+    {
+      "row_label": "Menopause Age",
+      "row_group": null,
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "47.00 (39.00, 51.00)"
+    },
+    {
+      "row_label": "Menopause Age",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.258"
+    },
+    {
+      "row_label": "Undergo Hysterectomy",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Undergo Hysterectomy",
+      "column_label": "HRT group (n = 206)",
+      "value": "194 (41.5%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Undergo Hysterectomy",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "139 (67.5%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Undergo Hysterectomy",
+      "column_label": "HRT group (n = 206)",
+      "value": "273 (58.5%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Undergo Hysterectomy",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "67 (32.5%)"
+    },
+    {
+      "row_label": "Race",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Non-Hispanic White",
+      "row_group": "Race",
+      "column_label": "HRT group (n = 206)",
+      "value": "113 (54.9%)"
+    },
+    {
+      "row_label": "Non-Hispanic White",
+      "row_group": "Race",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "129 (27.6%)"
+    },
+    {
+      "row_label": "Non-Hispanic Black",
+      "row_group": "Race",
+      "column_label": "HRT group (n = 206)",
+      "value": "33 (16.0%)"
+    },
+    {
+      "row_label": "Non-Hispanic Black",
+      "row_group": "Race",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "128 (27.4%)"
+    },
+    {
+      "row_label": "Mexican American",
+      "row_group": "Race",
+      "column_label": "HRT group (n = 206)",
+      "value": "49 (23.8%)"
+    },
+    {
+      "row_label": "Mexican American",
+      "row_group": "Race",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "146 (31.3%)"
+    },
+    {
+      "row_label": "Hispanic and Other",
+      "row_group": "Race",
+      "column_label": "HRT group (n = 206)",
+      "value": "11 (5.3%)"
+    },
+    {
+      "row_label": "Hispanic and Other",
+      "row_group": "Race",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "64 (13.7%)"
+    },
+    {
+      "row_label": "Education",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Less than High School",
+      "row_group": "Education",
+      "column_label": "HRT group (n = 206)",
+      "value": "48 (23.3%)"
+    },
+    {
+      "row_label": "Less than High School",
+      "row_group": "Education",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "258 (55.2%)"
+    },
+    {
+      "row_label": "High School",
+      "row_group": "Education",
+      "column_label": "HRT group (n = 206)",
+      "value": "59 (28.6%)"
+    },
+    {
+      "row_label": "High School",
+      "row_group": "Education",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "93 (19.9%)"
+    },
+    {
+      "row_label": "More than High School",
+      "row_group": "Education",
+      "column_label": "HRT group (n = 206)",
+      "value": "99 (48.1%)"
+    },
+    {
+      "row_label": "More than High School",
+      "row_group": "Education",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "116 (24.8%)"
+    },
+    {
+      "row_label": "BMI (kg/m²)",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "< 25",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "HRT group (n = 206)",
+      "value": "79 (38.3%)"
+    },
+    {
+      "row_label": "< 25",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "100 (21.4%)"
+    },
+    {
+      "row_label": "25 ~ 30",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "HRT group (n = 206)",
+      "value": "72 (35.0%)"
+    },
+    {
+      "row_label": "25 ~ 30",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "126 (27.0%)"
+    },
+    {
+      "row_label": "> 30",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "HRT group (n = 206)",
+      "value": "55 (26.7%)"
+    },
+    {
+      "row_label": "> 30",
+      "row_group": "BMI (kg/m²)",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "241 (51.6%)"
+    },
+    {
+      "row_label": "PIR",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "< 1.3",
+      "row_group": "PIR",
+      "column_label": "HRT group (n = 206)",
+      "value": "30 (14.6%)"
+    },
+    {
+      "row_label": "< 1.3",
+      "row_group": "PIR",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "184 (39.4%)"
+    },
+    {
+      "row_label": "1.3 ~ 3.5",
+      "row_group": "PIR",
+      "column_label": "HRT group (n = 206)",
+      "value": "82 (39.8%)"
+    },
+    {
+      "row_label": "1.3 ~ 3.5",
+      "row_group": "PIR",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "167 (35.8%)"
+    },
+    {
+      "row_label": "> 3.5",
+      "row_group": "PIR",
+      "column_label": "HRT group (n = 206)",
+      "value": "94 (45.6%)"
+    },
+    {
+      "row_label": "> 3.5",
+      "row_group": "PIR",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "116 (24.8%)"
+    },
+    {
+      "row_label": "Glycemic Status",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Abnormal",
+      "row_group": "Glycemic Status",
+      "column_label": "HRT group (n = 206)",
+      "value": "82 (39.8%)"
+    },
+    {
+      "row_label": "Abnormal",
+      "row_group": "Glycemic Status",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "287 (61.5%)"
+    },
+    {
+      "row_label": "Normal",
+      "row_group": "Glycemic Status",
+      "column_label": "HRT group (n = 206)",
+      "value": "124 (60.2%)"
+    },
+    {
+      "row_label": "Normal",
+      "row_group": "Glycemic Status",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "180 (38.5%)"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Hypertension",
+      "column_label": "HRT group (n = 206)",
+      "value": "140 (68.0%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Hypertension",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "378 (80.9%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Hypertension",
+      "column_label": "HRT group (n = 206)",
+      "value": "66 (32.0%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Hypertension",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "89 (19.1%)"
+    },
+    {
+      "row_label": "Hyperlipidemia",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.167"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Hyperlipidemia",
+      "column_label": "HRT group (n = 206)",
+      "value": "175 (85.0%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Hyperlipidemia",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "416 (89.1%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Hyperlipidemia",
+      "column_label": "HRT group (n = 206)",
+      "value": "31 (15.0%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Hyperlipidemia",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "51 (10.9%)"
+    },
+    {
+      "row_label": "Cardiovascular Diseases",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.602"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Cardiovascular Diseases",
+      "column_label": "HRT group (n = 206)",
+      "value": "27 (13.1%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Cardiovascular Diseases",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "70 (15.0%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Cardiovascular Diseases",
+      "column_label": "HRT group (n = 206)",
+      "value": "179 (86.9%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Cardiovascular Diseases",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "397 (85.0%)"
+    },
+    {
+      "row_label": "Chronic Kidney Disease",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.003"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Chronic Kidney Disease",
+      "column_label": "HRT group (n = 206)",
+      "value": "32 (15.5%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Chronic Kidney Disease",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "124 (26.6%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Chronic Kidney Disease",
+      "column_label": "HRT group (n = 206)",
+      "value": "174 (84.5%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Chronic Kidney Disease",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "343 (73.4%)"
+    },
+    {
+      "row_label": "Cancer",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.226"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Cancer",
+      "column_label": "HRT group (n = 206)",
+      "value": "31 (15.0%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Cancer",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "53 (11.3%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Cancer",
+      "column_label": "HRT group (n = 206)",
+      "value": "175 (85.0%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Cancer",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "414 (88.7%)"
+    },
+    {
+      "row_label": "Smoking",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "0.012"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Smoking",
+      "column_label": "HRT group (n = 206)",
+      "value": "103 (50.0%)"
+    },
+    {
+      "row_label": "Never",
+      "row_group": "Smoking",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "281 (60.2%)"
+    },
+    {
+      "row_label": "Before",
+      "row_group": "Smoking",
+      "column_label": "HRT group (n = 206)",
+      "value": "75 (36.4%)"
+    },
+    {
+      "row_label": "Before",
+      "row_group": "Smoking",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "118 (25.3%)"
+    },
+    {
+      "row_label": "Now",
+      "row_group": "Smoking",
+      "column_label": "HRT group (n = 206)",
+      "value": "28 (13.6%)"
+    },
+    {
+      "row_label": "Now",
+      "row_group": "Smoking",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "68 (14.6%)"
+    },
+    {
+      "row_label": "Drinking",
+      "row_group": null,
+      "column_label": "P value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Drinking",
+      "column_label": "HRT group (n = 206)",
+      "value": "119 (57.8%)"
+    },
+    {
+      "row_label": "Yes",
+      "row_group": "Drinking",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "183 (39.2%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Drinking",
+      "column_label": "HRT group (n = 206)",
+      "value": "87 (42.2%)"
+    },
+    {
+      "row_label": "No",
+      "row_group": "Drinking",
+      "column_label": "Non-HRT group (n = 467)",
+      "value": "284 (60.8%)"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\">Variable</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">HRT group (<italic toggle=\"yes\">n</italic> = 206)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Non-HRT group (<italic toggle=\"yes\">n</italic> = 467)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">P</italic> value</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"4\" rowspan=\"1\">Age, median (Q1–Q3)</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Chronological Age</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">61.00 (55.00, 66.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64.00 (59.00, 70.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> &lt; 65</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">137 (66.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">240 (51.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> ≥ 65</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">69 (33.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">227 (48.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> HorvathAA</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.34 (-3.16, 2.62)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.39 (-2.94, 2.98)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.533</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> HannumAA</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.37 (-2.93, 2.56)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.10 (-2.98, 3.03)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.562</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> PhenoAA</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-1.19 (-4.89, 2.61)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.03 (-3.80, 4.80)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.044</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> GrimAA</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-1.57 (-3.71, 1.97)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.57 (-2.52, 2.28)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.011</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Grim2AA</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-1.75 (-4.30, 1.75)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">-0.24 (-2.87, 3.04)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Follow-up Time (month)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">218 (205.00, 230.75)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">211 (149.00, 231.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Menopause Age</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">45.00 (39.25, 50.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">47.00 (39.00, 51.00)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.258</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Undergo Hysterectomy</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">194 (41.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">139 (67.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">273 (58.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">67 (32.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Race</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Non-Hispanic White</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">113 (54.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">129 (27.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Non-Hispanic Black</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">33 (16.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">128 (27.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Mexican American</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">49 (23.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">146 (31.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Hispanic and Other</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 (5.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">64 (13.7%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Education</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Less than High School</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">48 (23.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">258 (55.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> High School</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">59 (28.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">93 (19.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> More than High School</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">99 (48.1%)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">116 (24.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">BMI (kg/m<sup>²</sup>)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> &lt; 25</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">79 (38.3%)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">100 (21.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> 25 ~ 30</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">72 (35.0%)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">126 (27.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> &gt; 30</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">55 (26.7%)</td><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">241 (51.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">PIR</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td char=\".\" align=\"char\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> &lt; 1.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">30 (14.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">184 (39.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> 1.3 ~ 3.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">82 (39.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">167 (35.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> &gt; 3.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">94 (45.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">116 (24.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Glycemic Status</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Abnormal</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">82 (39.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">287 (61.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Normal</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">124 (60.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">180 (38.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hypertension</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">140 (68.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">378 (80.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">66 (32.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">89 (19.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hyperlipidemia</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.167</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">175 (85.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">416 (89.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31 (15.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">51 (10.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Cardiovascular Diseases</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.602</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">27 (13.1%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70 (15.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">179 (86.9%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">397 (85.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Chronic Kidney Disease</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.003</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">32 (15.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">124 (26.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">174 (84.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">343 (73.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Cancer</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.226</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">31 (15.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">53 (11.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">175 (85.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">414 (88.7%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Smoking</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.012</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Never</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">103 (50.0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">281 (60.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Before</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">75 (36.4%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">118 (25.3%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Now</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">28 (13.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">68 (14.6%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Drinking</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> Yes</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">119 (57.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">183 (39.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"> No</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">87 (42.2%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">284 (60.8%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr></tbody></table>"
+}

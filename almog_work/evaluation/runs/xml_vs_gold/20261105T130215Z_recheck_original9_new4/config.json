@@ -1,0 +1,86 @@
+{
+  "started_at": "2026-11-05T13:02:15.403515+00:00",
+  "completed_at": "2026-11-05T13:04:43.013269+00:00",
+  "papers": [
+    "PMC13649618",
+    "PMC13649870",
+    "PMC13650419",
+    "PMC13652246",
+    "PMC13651293",
+    "PMC13651901",
+    "PMC13652250",
+    "PMC13652315",
+    "PMC13652390",
+    "PMC13713999",
+    "PMC13714895",
+    "PMC13714900",
+    "PMC13722454"
+  ],
+  "judge": "luna-6",
+  "drafts": "data/xml_tables",
+  "gold_files": {
+    "PMC13649618": "data/gold_tables/PMC13649618_table_1_gold.json",
+    "PMC13649870": "data/gold_tables/PMC13649870_table_1_gold.json",
+    "PMC13650419": "data/gold_tables/PMC13650419_table_1_gold.json",
+    "PMC13652246": "data/gold_tables/PMC13652246_table_1_gold.json",
+    "PMC13651293": "data/gold_tables/PMC13651293_table_1_gold.json",
+    "PMC13651901": "data/gold_tables/PMC13651901_table_1_gold.json",
+    "PMC13652250": "data/gold_tables/PMC13652250_table_1_gold.json",
+    "PMC13652315": "data/gold_tables/PMC13652315_table_1_gold.json",
+    "PMC13652390": "data/gold_tables/PMC13652390_table_1_gold.json",
+    "PMC13713999": "data/table1_eval_set/drafts/PMC13713999_table_1_gold.json",
+    "PMC13714895": "data/table1_eval_set/drafts/PMC13714895_table_1_gold.json",
+    "PMC13714900": "data/table1_eval_set/drafts/PMC13714900_table_1_gold.json",
+    "PMC13722454": "data/table1_eval_set/drafts/PMC13722454_table_1_gold.json"
+  },
+  "summary": {
+    "all": {
+      "papers": 13,
+      "gold_cells": 850,
+      "draft_cells": 839,
+      "strict_exact": 545,
+      "strict_f1": 0.6454,
+      "strict_precision": 0.6496,
+      "meaning_f1": 0.9568,
+      "meaning_precision": 0.9631,
+      "meaning_recall": 0.9506
+    },
+    "holdout_clean": {
+      "papers": 4,
+      "gold_cells": 343,
+      "draft_cells": 334,
+      "strict_exact": 209,
+      "strict_f1": 0.6174,
+      "strict_precision": 0.6257,
+      "meaning_f1": 0.9158,
+      "meaning_precision": 0.9281,
+      "meaning_recall": 0.9038
+    },
+    "dev_tuned": {
+      "papers": 5,
+      "gold_cells": 364,
+      "draft_cells": 362,
+      "strict_exact": 196,
+      "strict_f1": 0.5399,
+      "strict_precision": 0.5414,
+      "meaning_f1": 0.9862,
+      "meaning_precision": 0.989,
+      "meaning_recall": 0.9835
+    },
+    "new_gold_from_xml_draft": {
+      "papers": 4,
+      "gold_cells": 143,
+      "draft_cells": 143,
+      "strict_exact": 140,
+      "strict_f1": 0.979,
+      "strict_precision": 0.979,
+      "meaning_f1": 0.979,
+      "meaning_precision": 0.979,
+      "meaning_recall": 0.979
+    }
+  },
+  "usage": {
+    "input": 68392,
+    "output": 26090
+  }
+}

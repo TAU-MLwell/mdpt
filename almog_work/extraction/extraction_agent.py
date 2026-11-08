@@ -435,3 +435,99 @@ if __name__ == "__main__":
     """
     result = extract_clinical_statements(sample_text)
     print(json.dumps(result, indent=2))
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Population record: one per paper, so the Table-1 values can be matched to a researcher's own data.
+# ---------------------------------------------------------------------------------------------------------------
+
+POPULATION_SYSTEM_PROMPT = """
+You are a biomedical data extraction specialist. You describe the STUDY POPULATION of one paper so that
+a researcher can decide whether the paper's Table 1 applies to the patients in their own dataset.
+Record only what the paper states. Every filled field must carry a verbatim quote from the given text that
+supports it. If something is not stated, use null (do not guess, do not use outside knowledge).
+Return valid JSON only.
+"""
+
+POPULATION_USER_PROMPT = """
+Describe the study population of this paper. Use the title, abstract, Methods text and Table 1 headers below.
+
+Return ONE JSON object with these fields. Each field is {"value": ..., "quote": "<verbatim text>"} or null:
+- diagnosis: the main condition that defines the population, in plain clinical words (e.g. "type 2 diabetes",
+  "IgA nephropathy"); "general population" if no condition defines it.
+- region: country or region where the patients come from (e.g. "Iceland", "China").
+- setting: e.g. "single hospital", "national registry", "schools", "primary care".
+- study_design: e.g. "retrospective cohort", "randomized controlled trial", "cross-sectional".
+- study_years: the years the patients were recruited or the data cover, e.g. "2015-2020".
+- age: the age eligibility (e.g. "≥ 18 years"), not the mean age of the sample.
+- sex: "male", "female" or "both".
+- inclusion_criteria: list of {"criterion": "<short>", "quote": "<verbatim>"}; [] if none stated.
+- exclusion_criteria: list of {"criterion": "<short>", "quote": "<verbatim>"}; [] if none stated.
+- columns: one entry per Table 1 column label given below, in the same order, each
+  {"column_label": "<exact label as given>", "kind": "...", "population": "<short description>", "n": <int or null>}
+  where kind is one of:
+    "whole_cohort"  - all included patients
+    "subgroup"      - a part of the cohort (an arm, an outcome group, a stratum)
+    "statistic"     - not a population (P value, test statistic, SMD, effect size)
+  and population says who the column holds in words a researcher could filter on
+  (e.g. "patients who responded to treatment at 6 months").
+
+Quotes must be copied exactly from the text below (they are checked by code), and short: one sentence or less.
+
+TITLE:
+__TITLE__
+
+ABSTRACT:
+__ABSTRACT__
+
+METHODS:
+__METHODS__
+
+TABLE 1 CAPTION: __TABLE_CAPTION__
+TABLE 1 FOOTNOTE: __TABLE_FOOT__
+TABLE 1 COLUMN LABELS (JSON list): __COLUMNS__
+"""
+
+POPULATION_FIELDS = ["diagnosis", "region", "setting", "study_design", "study_years", "age", "sex"]
+
+
+def extract_population(
+    sections: Dict[str, str],
+    column_labels: List[str],
+    chat_fn=run_gpt_chat,
+    max_new_tokens: int = 4000,
+) -> Dict[str, Any]:
+    """Extract one structured population record for a paper.
+
+    Args:
+        sections: output of pmc_fetch.article_sections (title, abstract, methods, table_caption, table_foot).
+        column_labels: the Table-1 data column labels (pmc_table_xml.table_from_xml "columns" minus the label
+            column), so each column can be linked to the population it describes.
+        chat_fn: chat_fn(messages, max_new_tokens=...) -> str, default GPT via Azure.
+
+    Returns the parsed JSON object (fields in POPULATION_FIELDS, inclusion_criteria, exclusion_criteria, columns).
+    Raises ValueError if the model output is not a JSON object.
+    """
+    from json_repair import repair_json
+
+    prompt = POPULATION_USER_PROMPT
+    for key, value in [("__TITLE__", sections.get("title", "")), ("__ABSTRACT__", sections.get("abstract", "")),
+                       ("__METHODS__", sections.get("methods", "")),
+                       ("__TABLE_CAPTION__", sections.get("table_caption", "")),
+                       ("__TABLE_FOOT__", sections.get("table_foot", "")),
+                       ("__COLUMNS__", json.dumps(column_labels, ensure_ascii=False))]:
+        prompt = prompt.replace(key, value or "")
+    raw = chat_fn(messages=[{"role": "system", "content": POPULATION_SYSTEM_PROMPT},
+                            {"role": "user", "content": prompt}], max_new_tokens=max_new_tokens) or ""
+    text = raw.strip()
+    fenced = re.findall(r"```(?:json)?\s*(.*?)```", text, flags=re.S | re.I)
+    if fenced:
+        text = fenced[0]
+    start, end = text.find("{"), text.rfind("}")
+    parsed = json.loads(repair_json(text[start:end + 1] if start != -1 else text))
+    if not isinstance(parsed, dict):
+        raise ValueError(f"Population output is not a JSON object: {raw[:300]}")
+    parsed.setdefault("inclusion_criteria", [])
+    parsed.setdefault("exclusion_criteria", [])
+    parsed.setdefault("columns", [])
+    return parsed

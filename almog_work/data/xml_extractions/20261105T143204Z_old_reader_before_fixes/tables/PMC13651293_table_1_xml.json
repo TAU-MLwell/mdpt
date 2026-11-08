@@ -1,0 +1,796 @@
+{
+  "paper_id": "PMC13651293",
+  "table_number": 1,
+  "found": true,
+  "table_title": "Baseline characteristics of study population for detecting Panx1 mRNA levels in PBMCs",
+  "columns": [
+    "20–30 years (n = 20)",
+    "≥ 65 years (n = 40)",
+    "p value",
+    "Effect size (95% CI)",
+    "Magnitude"
+  ],
+  "cells": [
+    {
+      "row_label": "Male / Female, n",
+      "row_group": null,
+      "column_label": "20–30 years (n = 20)",
+      "value": "11 / 9"
+    },
+    {
+      "row_label": "Male / Female, n",
+      "row_group": null,
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "13 / 27"
+    },
+    {
+      "row_label": "Male / Female, n",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.105"
+    },
+    {
+      "row_label": "Male / Female, n",
+      "row_group": null,
+      "column_label": "Effect size (95% CI)",
+      "value": "V = 0.22; h = − 0.46"
+    },
+    {
+      "row_label": "Male / Female, n",
+      "row_group": null,
+      "column_label": "Magnitude",
+      "value": "Small"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "20–30 years (n = 20)",
+      "value": "25.0 ± 0.6"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "70.0 ± 0.5"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 14.74 (12.05 to 17.43)"
+    },
+    {
+      "row_label": "Age (years)",
+      "row_group": null,
+      "column_label": "Magnitude",
+      "value": "Large"
+    },
+    {
+      "row_label": "Body mass index (kg/m2)",
+      "row_group": null,
+      "column_label": "20–30 years (n = 20)",
+      "value": "22.5 ± 0.7"
+    },
+    {
+      "row_label": "Body mass index (kg/m2)",
+      "row_group": null,
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "23.6 ± 0.4"
+    },
+    {
+      "row_label": "Body mass index (kg/m2)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.203"
+    },
+    {
+      "row_label": "Body mass index (kg/m2)",
+      "row_group": null,
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 0.40 (− 0.14 to 0.93)"
+    },
+    {
+      "row_label": "Body mass index (kg/m2)",
+      "row_group": null,
+      "column_label": "Magnitude",
+      "value": "Small"
+    },
+    {
+      "row_label": "SBP (mmHg)",
+      "row_group": null,
+      "column_label": "20–30 years (n = 20)",
+      "value": "116.4 ± 4.6"
+    },
+    {
+      "row_label": "SBP (mmHg)",
+      "row_group": null,
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "128.5 ± 2.4"
+    },
+    {
+      "row_label": "SBP (mmHg)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.013"
+    },
+    {
+      "row_label": "SBP (mmHg)",
+      "row_group": null,
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 0.70 (0.15 to 1.24)"
+    },
+    {
+      "row_label": "SBP (mmHg)",
+      "row_group": null,
+      "column_label": "Magnitude",
+      "value": "Medium"
+    },
+    {
+      "row_label": "DBP (mmHg)",
+      "row_group": null,
+      "column_label": "20–30 years (n = 20)",
+      "value": "70.8 ± 2.3"
+    },
+    {
+      "row_label": "DBP (mmHg)",
+      "row_group": null,
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "72.1 ± 1.4"
+    },
+    {
+      "row_label": "DBP (mmHg)",
+      "row_group": null,
+      "column_label": "p value",
+      "value": "0.619"
+    },
+    {
+      "row_label": "DBP (mmHg)",
+      "row_group": null,
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 0.14 (− 0.39 to 0.67)"
+    },
+    {
+      "row_label": "DBP (mmHg)",
+      "row_group": null,
+      "column_label": "Magnitude",
+      "value": "Negligible"
+    },
+    {
+      "row_label": "Fasting plasma glucose (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "86.4 ± 2.0"
+    },
+    {
+      "row_label": "Fasting plasma glucose (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "101.7 ± 1.6"
+    },
+    {
+      "row_label": "Fasting plasma glucose (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Fasting plasma glucose (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 1.55 (0.95 to 2.15)"
+    },
+    {
+      "row_label": "Fasting plasma glucose (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Large"
+    },
+    {
+      "row_label": "Total cholesterol (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "189.3 ± 6.9"
+    },
+    {
+      "row_label": "Total cholesterol (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "208.7 ± 6.1"
+    },
+    {
+      "row_label": "Total cholesterol (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "0.055"
+    },
+    {
+      "row_label": "Total cholesterol (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 0.53 (− 0.01 to 1.07)"
+    },
+    {
+      "row_label": "Total cholesterol (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Medium"
+    },
+    {
+      "row_label": "HDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "60.1 ± 3.4"
+    },
+    {
+      "row_label": "HDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "58.3 ± 2.0"
+    },
+    {
+      "row_label": "HDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "0.638"
+    },
+    {
+      "row_label": "HDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "g = − 0.13 (− 0.66 to 0.40)"
+    },
+    {
+      "row_label": "HDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Negligible"
+    },
+    {
+      "row_label": "LDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "114.1 ± 7.1"
+    },
+    {
+      "row_label": "LDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "119.8 ± 4.4"
+    },
+    {
+      "row_label": "LDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "0.479"
+    },
+    {
+      "row_label": "LDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 0.19 (− 0.34 to 0.72)"
+    },
+    {
+      "row_label": "LDL-C (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Negligible"
+    },
+    {
+      "row_label": "Triglycerides (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "85.6 ± 10.8"
+    },
+    {
+      "row_label": "Triglycerides (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "102.4 ± 6.8"
+    },
+    {
+      "row_label": "Triglycerides (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "0.186"
+    },
+    {
+      "row_label": "Triglycerides (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 0.37 (− 0.16 to 0.90)"
+    },
+    {
+      "row_label": "Triglycerides (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Small"
+    },
+    {
+      "row_label": "GPT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "20.7 ± 2.5"
+    },
+    {
+      "row_label": "GPT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "23.0 ± 1.3"
+    },
+    {
+      "row_label": "GPT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "0.081"
+    },
+    {
+      "row_label": "GPT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "r = 0.23; g = 0.24 (− 0.29 to 0.78)"
+    },
+    {
+      "row_label": "GPT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Small"
+    },
+    {
+      "row_label": "GOT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "21.3 ± 1.1"
+    },
+    {
+      "row_label": "GOT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "25.5 ± 1.1"
+    },
+    {
+      "row_label": "GOT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "0.010"
+    },
+    {
+      "row_label": "GOT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "r = 0.33; g = 0.65 (0.11 to 1.19)"
+    },
+    {
+      "row_label": "GOT (U/L)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Medium"
+    },
+    {
+      "row_label": "BUN (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "11.5 ± 0.8"
+    },
+    {
+      "row_label": "BUN (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "14.3 ± 0.6"
+    },
+    {
+      "row_label": "BUN (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "0.012"
+    },
+    {
+      "row_label": "BUN (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 0.75 (0.20 to 1.29)"
+    },
+    {
+      "row_label": "BUN (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Medium"
+    },
+    {
+      "row_label": "Creatinine (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0.8 ± 0.05"
+    },
+    {
+      "row_label": "Creatinine (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "0.8 ± 0.03"
+    },
+    {
+      "row_label": "Creatinine (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "0.183"
+    },
+    {
+      "row_label": "Creatinine (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "g = 0.00 (− 0.53 to 0.53)"
+    },
+    {
+      "row_label": "Creatinine (mg/dL)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Negligible"
+    },
+    {
+      "row_label": "eGFR (mL/min/1.73 m2)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "20–30 years (n = 20)",
+      "value": "109.8 ± 4.5"
+    },
+    {
+      "row_label": "eGFR (mL/min/1.73 m2)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "92.7 ± 3.4"
+    },
+    {
+      "row_label": "eGFR (mL/min/1.73 m2)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "p value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "eGFR (mL/min/1.73 m2)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Effect size (95% CI)",
+      "value": "r = 0.43; g = − 0.80 (− 1.35 to − 0.25)"
+    },
+    {
+      "row_label": "eGFR (mL/min/1.73 m2)",
+      "row_group": "Biochemical characteristics",
+      "column_label": "Magnitude",
+      "value": "Large"
+    },
+    {
+      "row_label": "Alcohol drinker",
+      "row_group": "Health history, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Alcohol drinker",
+      "row_group": "Health history, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Alcohol drinker",
+      "row_group": "Health history, n (%)",
+      "column_label": "p value",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Alcohol drinker",
+      "row_group": "Health history, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Alcohol drinker",
+      "row_group": "Health history, n (%)",
+      "column_label": "Magnitude",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Health history, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Health history, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "1 (2.5%)"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Health history, n (%)",
+      "column_label": "p value",
+      "value": "> 0.999"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Health history, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "V = 0.09; h = 0.32"
+    },
+    {
+      "row_label": "Current smoker",
+      "row_group": "Health history, n (%)",
+      "column_label": "Magnitude",
+      "value": "Negligible"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Health history, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Health history, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "14 (35%)"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Health history, n (%)",
+      "column_label": "p value",
+      "value": "0.002"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Health history, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "V = 0.39; h = 1.27"
+    },
+    {
+      "row_label": "Hypertension",
+      "row_group": "Health history, n (%)",
+      "column_label": "Magnitude",
+      "value": "Medium"
+    },
+    {
+      "row_label": "Diabetes mellitus",
+      "row_group": "Health history, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Diabetes mellitus",
+      "row_group": "Health history, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Diabetes mellitus",
+      "row_group": "Health history, n (%)",
+      "column_label": "p value",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Diabetes mellitus",
+      "row_group": "Health history, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Diabetes mellitus",
+      "row_group": "Health history, n (%)",
+      "column_label": "Magnitude",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Hyperlipidemia",
+      "row_group": "Health history, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "1 (5%)"
+    },
+    {
+      "row_label": "Hyperlipidemia",
+      "row_group": "Health history, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "22 (55%)"
+    },
+    {
+      "row_label": "Hyperlipidemia",
+      "row_group": "Health history, n (%)",
+      "column_label": "p value",
+      "value": "< 0.001"
+    },
+    {
+      "row_label": "Hyperlipidemia",
+      "row_group": "Health history, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "V = 0.49; h = 1.22"
+    },
+    {
+      "row_label": "Hyperlipidemia",
+      "row_group": "Health history, n (%)",
+      "column_label": "Magnitude",
+      "value": "Medium"
+    },
+    {
+      "row_label": "Anti-hypertensive drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Anti-hypertensive drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "14 (35%)"
+    },
+    {
+      "row_label": "Anti-hypertensive drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "p value",
+      "value": "0.002"
+    },
+    {
+      "row_label": "Anti-hypertensive drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "V = 0.39; h = 1.27"
+    },
+    {
+      "row_label": "Anti-hypertensive drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "Magnitude",
+      "value": "Medium"
+    },
+    {
+      "row_label": "ACEI / ARB",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0"
+    },
+    {
+      "row_label": "ACEI / ARB",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "9"
+    },
+    {
+      "row_label": "β-blocker",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0"
+    },
+    {
+      "row_label": "β-blocker",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "7"
+    },
+    {
+      "row_label": "CCB",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0"
+    },
+    {
+      "row_label": "CCB",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "5"
+    },
+    {
+      "row_label": "Diuretics",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0"
+    },
+    {
+      "row_label": "Diuretics",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "1"
+    },
+    {
+      "row_label": "α-blocker",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0"
+    },
+    {
+      "row_label": "α-blocker",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "3"
+    },
+    {
+      "row_label": "Glucose-lowering drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Glucose-lowering drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Glucose-lowering drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "p value",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Glucose-lowering drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Glucose-lowering drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "Magnitude",
+      "value": "N/A"
+    },
+    {
+      "row_label": "Lipid-lowering drugs (statins)",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Lipid-lowering drugs (statins)",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "10 (25%)"
+    },
+    {
+      "row_label": "Lipid-lowering drugs (statins)",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "p value",
+      "value": "0.023"
+    },
+    {
+      "row_label": "Lipid-lowering drugs (statins)",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "V = 0.32; h = 1.05"
+    },
+    {
+      "row_label": "Lipid-lowering drugs (statins)",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "Magnitude",
+      "value": "Medium"
+    },
+    {
+      "row_label": "Anti-platelet drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "20–30 years (n = 20)",
+      "value": "0 (0%)"
+    },
+    {
+      "row_label": "Anti-platelet drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "≥ 65 years (n = 40)",
+      "value": "3 (7.5%)"
+    },
+    {
+      "row_label": "Anti-platelet drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "p value",
+      "value": "0.544"
+    },
+    {
+      "row_label": "Anti-platelet drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "Effect size (95% CI)",
+      "value": "V = 0.16; h = 0.56"
+    },
+    {
+      "row_label": "Anti-platelet drugs",
+      "row_group": "Drug therapy, n (%)",
+      "column_label": "Magnitude",
+      "value": "Small"
+    }
+  ],
+  "raw_table_text": "<table frame=\"hsides\" rules=\"groups\"><thead><tr><th align=\"left\" colspan=\"1\" rowspan=\"1\" /><th align=\"left\" colspan=\"1\" rowspan=\"1\">20–30 years<break /> (<italic toggle=\"yes\">n</italic> = 20)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">≥ 65 years<break /> (<italic toggle=\"yes\">n</italic> = 40)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">p</italic> value</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Effect size (95% CI)</th><th align=\"left\" colspan=\"1\" rowspan=\"1\">Magnitude</th></tr></thead><tbody><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Male / Female, <italic toggle=\"yes\">n</italic></td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11 / 9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">13 / 27</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.105</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">V = 0.22; h = − 0.46</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Small</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Age (years)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25.0 ± 0.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.0 ± 0.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 14.74 (12.05 to 17.43)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Large</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Body mass index (kg/m<sup>2</sup>)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22.5 ± 0.7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23.6 ± 0.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.203</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 0.40 (− 0.14 to 0.93)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Small</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">SBP (mmHg)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">116.4 ± 4.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">128.5 ± 2.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.013</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 0.70 (0.15 to 1.24)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Medium</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">DBP (mmHg)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">70.8 ± 2.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">72.1 ± 1.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.619</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 0.14 (− 0.39 to 0.67)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Negligible</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">\n<italic toggle=\"yes\">Biochemical characteristics</italic>\n</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Fasting plasma glucose (mg/dL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">86.4 ± 2.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">101.7 ± 1.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 1.55 (0.95 to 2.15)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Large</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Total cholesterol (mg/dL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">189.3 ± 6.9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">208.7 ± 6.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.055</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 0.53 (− 0.01 to 1.07)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Medium</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">HDL-C (mg/dL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">60.1 ± 3.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">58.3 ± 2.0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.638</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = − 0.13 (− 0.66 to 0.40)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Negligible</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">LDL-C (mg/dL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">114.1 ± 7.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">119.8 ± 4.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.479</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 0.19 (− 0.34 to 0.72)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Negligible</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Triglycerides (mg/dL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">85.6 ± 10.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">102.4 ± 6.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.186</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 0.37 (− 0.16 to 0.90)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Small</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">GPT (U/L)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">20.7 ± 2.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">23.0 ± 1.3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.081</td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">r</italic> = 0.23; g = 0.24 (− 0.29 to 0.78)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Small</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">GOT (U/L)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">21.3 ± 1.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">25.5 ± 1.1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.010</td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">r</italic> = 0.33; g = 0.65 (0.11 to 1.19)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Medium</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">BUN (mg/dL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">11.5 ± 0.8</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">14.3 ± 0.6</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.012</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 0.75 (0.20 to 1.29)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Medium</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Creatinine (mg/dL)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.8 ± 0.05</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.8 ± 0.03</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.183</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">g = 0.00 (− 0.53 to 0.53)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Negligible</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">eGFR (mL/min/1.73 m<sup>2</sup>)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">109.8 ± 4.5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">92.7 ± 3.4</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td><td align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">r</italic> = 0.43; g = − 0.80 (− 1.35 to − 0.25)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Large</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">Health history</italic>,<italic toggle=\"yes\"> n (%)</italic></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Alcohol drinker</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Current smoker</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 (2.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&gt; 0.999</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">V = 0.09; h = 0.32</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Negligible</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hypertension</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">14 (35%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.002</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">V = 0.39; h = 1.27</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Medium</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Diabetes mellitus</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Hyperlipidemia</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1 (5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">22 (55%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">&lt; 0.001</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">V = 0.49; h = 1.22</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Medium</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\"><italic toggle=\"yes\">Drug therapy</italic>,<italic toggle=\"yes\"> n (%)</italic></td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Anti-hypertensive drugs</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">14 (35%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.002</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">V = 0.39; h = 1.27</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Medium</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">ACEI / ARB</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">9</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">β-blocker</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">7</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">CCB</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">5</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Diuretics</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">1</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">α-blocker</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3</td><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /><td align=\"left\" colspan=\"1\" rowspan=\"1\" /></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Glucose-lowering drugs</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">N/A</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Lipid-lowering drugs (statins)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">10 (25%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.023</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">V = 0.32; h = 1.05</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Medium</td></tr><tr><td align=\"left\" colspan=\"1\" rowspan=\"1\">Anti-platelet drugs</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0 (0%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">3 (7.5%)</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">0.544</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">V = 0.16; h = 0.56</td><td align=\"left\" colspan=\"1\" rowspan=\"1\">Small</td></tr></tbody></table>"
+}

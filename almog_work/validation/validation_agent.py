@@ -162,3 +162,97 @@ if __name__ == "__main__":
     ]
     result = validate_clinical_statements(sample_statements)
     print(json.dumps(result, indent=2))
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Population record validation (record from extraction_agent.extract_population).
+# Two checks: (1) code: every quote must appear in the source text; (2) LLM: the quote supports the value.
+# ---------------------------------------------------------------------------------------------------------------
+
+POPULATION_FIELDS = ["diagnosis", "region", "setting", "study_design", "study_years", "age", "sex"]
+
+
+def _normalize(text: str) -> str:
+    text = (text or "").lower()
+    for a, b in [("–", "-"), ("—", "-"), ("−", "-"), ("’", "'"), ("‘", "'"), ("“", '"'), ("”", '"'),
+                 (" ", " "), (" ", " "), ("≥", ">="), ("≤", "<=")]:
+        text = text.replace(a, b)
+    return " ".join(text.split())
+
+
+def population_items(record: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Flatten a population record into checkable items: {item, value, quote}."""
+    items = []
+    for field in POPULATION_FIELDS:
+        entry = record.get(field)
+        if isinstance(entry, dict) and entry.get("value") not in (None, ""):
+            items.append({"item": field, "value": entry.get("value"), "quote": entry.get("quote") or ""})
+    for kind in ("inclusion_criteria", "exclusion_criteria"):
+        for i, entry in enumerate(record.get(kind) or []):
+            if isinstance(entry, dict):
+                items.append({"item": f"{kind}[{i}]", "value": entry.get("criterion"), "quote": entry.get("quote") or ""})
+    for entry in record.get("columns") or []:
+        if isinstance(entry, dict):
+            items.append({"item": f"column: {entry.get('column_label')}",
+                          "value": f"{entry.get('kind')}: {entry.get('population')} (n={entry.get('n')})",
+                          "quote": entry.get("column_label") or ""})
+    return items
+
+
+def check_quotes(items: List[Dict[str, Any]], source_text: str) -> None:
+    """Set item["quote_found"]: True when the quote appears (after normalizing case, spaces, dashes) in the source."""
+    source = _normalize(source_text)
+    for item in items:
+        quote = _normalize(item.get("quote", ""))
+        item["quote_found"] = bool(quote) and quote in source
+
+
+POPULATION_VALIDATION_PROMPT = """
+Below is the study-population text of a paper and a list of items another assistant extracted from it.
+For each item decide whether the text supports the value (use the quote as a pointer, but judge against the text).
+For "column: ..." items, judge whether the description of who is in that Table 1 column is right.
+
+Verdicts: "supported", "partially_supported" (minor discrepancy or incomplete), "unsupported" (wrong or not in text).
+
+Return a JSON list, one object per item, in the same order:
+[{"item": "<item as given>", "verdict": "...", "explanation": "<one short sentence>"}]
+
+TEXT:
+__TEXT__
+
+ITEMS (JSON):
+__ITEMS__
+"""
+
+
+def validate_population(
+    record: Dict[str, Any],
+    source_text: str,
+    chat_fn=run_gpt_chat,
+    max_new_tokens: int = 4000,
+) -> List[Dict[str, Any]]:
+    """Validate a population record against the text it came from.
+
+    Returns one dict per item: item, value, quote, quote_found (code check), verdict, explanation (LLM check).
+    An item counts as validated when quote_found is True (columns: label exists) and verdict is "supported".
+    """
+    items = population_items(record)
+    check_quotes(items, source_text)
+    if not items:
+        return []
+    raw = chat_fn(messages=[
+        {"role": "system", "content": VALIDATION_SYSTEM_PROMPT},
+        {"role": "user", "content": POPULATION_VALIDATION_PROMPT.replace("__TEXT__", source_text).replace(
+            "__ITEMS__", json.dumps([{k: i[k] for k in ("item", "value", "quote")} for i in items],
+                                    ensure_ascii=False, indent=1))},
+    ], max_new_tokens=max_new_tokens) or "[]"
+    verdicts = {}
+    for v in _clean_json_payload(raw) or []:
+        if isinstance(v, dict) and v.get("item"):
+            verdicts[v["item"]] = v
+    for item in items:
+        v = verdicts.get(item["item"], {})
+        item["verdict"] = v.get("verdict", "missing")
+        item["explanation"] = v.get("explanation", "")
+        item["validated"] = item["quote_found"] and item["verdict"] == "supported"
+    return items
