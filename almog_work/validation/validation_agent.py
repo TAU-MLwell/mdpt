@@ -165,11 +165,10 @@ if __name__ == "__main__":
 
 
 # ---------------------------------------------------------------------------------------------------------------
-# Population record validation (record from extraction_agent.extract_population).
-# Two checks: (1) code: every quote must appear in the source text; (2) LLM: the quote supports the value.
+# Population block validation (block from extraction_agent.extract_population).
+# Two checks per item: (1) code: the sentence / code quote appears in the paper text; (2) LLM: the sentence is about
+# the study population, and the code is stated in its quote with that meaning.
 # ---------------------------------------------------------------------------------------------------------------
-
-POPULATION_FIELDS = ["diagnosis", "region", "setting", "study_design", "study_years", "age", "sex"]
 
 
 def _normalize(text: str) -> str:
@@ -181,21 +180,12 @@ def _normalize(text: str) -> str:
 
 
 def population_items(record: Dict[str, Any]) -> List[Dict[str, Any]]:
-    """Flatten a population record into checkable items: {item, value, quote}."""
-    items = []
-    for field in POPULATION_FIELDS:
-        entry = record.get(field)
-        if isinstance(entry, dict) and entry.get("value") not in (None, ""):
-            items.append({"item": field, "value": entry.get("value"), "quote": entry.get("quote") or ""})
-    for kind in ("inclusion_criteria", "exclusion_criteria"):
-        for i, entry in enumerate(record.get(kind) or []):
-            if isinstance(entry, dict):
-                items.append({"item": f"{kind}[{i}]", "value": entry.get("criterion"), "quote": entry.get("quote") or ""})
-    for entry in record.get("columns") or []:
-        if isinstance(entry, dict):
-            items.append({"item": f"column: {entry.get('column_label')}",
-                          "value": f"{entry.get('kind')}: {entry.get('population')} (n={entry.get('n')})",
-                          "quote": entry.get("column_label") or ""})
+    """Flatten a population block into checkable items: {item, value, quote}."""
+    items = [{"item": f"sentence {i + 1}", "value": sentence, "quote": sentence}
+             for i, sentence in enumerate(record.get("population_text") or [])]
+    items += [{"item": f"code {i + 1}", "value": f"{c.get('system')} {c.get('code')} = {c.get('meaning')}",
+               "quote": c.get("quote") or "", "code": str(c.get("code"))}
+              for i, c in enumerate(record.get("codes") or [])]
     return items
 
 
@@ -205,14 +195,18 @@ def check_quotes(items: List[Dict[str, Any]], source_text: str) -> None:
     for item in items:
         quote = _normalize(item.get("quote", ""))
         item["quote_found"] = bool(quote) and quote in source
+        if "code" in item:  # the code itself must be printed in its quote
+            item["quote_found"] = item["quote_found"] and _normalize(item["code"]) in quote
 
 
 POPULATION_VALIDATION_PROMPT = """
-Below is the study-population text of a paper and a list of items another assistant extracted from it.
-For each item decide whether the text supports the value (use the quote as a pointer, but judge against the text).
-For "column: ..." items, judge whether the description of who is in that Table 1 column is right.
+Below is the text of a paper and a list of items another assistant copied from it to describe the study population.
+- "sentence N" items: is the sentence about WHO the study population is (condition, where/when recruited, data
+  source, age, sex, inclusion or exclusion criteria, how many included)? Sentences about outcomes, statistics,
+  treatments given during the study or ethics approval are not.
+- "code N" items: does the quote state this code, and does the code mean what the value says?
 
-Verdicts: "supported", "partially_supported" (minor discrepancy or incomplete), "unsupported" (wrong or not in text).
+Verdicts: "supported" (yes), "partially_supported" (partly), "unsupported" (no).
 
 Return a JSON list, one object per item, in the same order:
 [{"item": "<item as given>", "verdict": "...", "explanation": "<one short sentence>"}]
@@ -231,10 +225,10 @@ def validate_population(
     chat_fn=run_gpt_chat,
     max_new_tokens: int = 4000,
 ) -> List[Dict[str, Any]]:
-    """Validate a population record against the text it came from.
+    """Validate a population block against the text it came from.
 
     Returns one dict per item: item, value, quote, quote_found (code check), verdict, explanation (LLM check).
-    An item counts as validated when quote_found is True (columns: label exists) and verdict is "supported".
+    An item counts as validated when quote_found is True and verdict is "supported".
     """
     items = population_items(record)
     check_quotes(items, source_text)

@@ -1,1 +1,11 @@
 HANDOVER.md
+REFERENCES.md
+PIPELINE_AND_EVALUATION.md
+Irena_code_results/
+old/
+data/pmc_xml/
+data/pipeline_runs/
+data/database_runs/
+data/rule_db/
+evaluation/runs/final_eval/
+evaluation/runs/population_review/

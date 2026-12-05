@@ -61,19 +61,21 @@ TABLE = {"cells": [
 
 class Export(unittest.TestCase):
     def test_rules_and_mdpt_rows(self):
-        rules = rules_from_table("PMC1", TABLE, {})
+        rules = rules_from_table("PMC1", TABLE)
         self.assertEqual([r["stat_type"] for r in rules], ["count_percent", "mean_sd", "median_iqr", "statistic"])
         self.assertEqual([bool(r.get("skip_reason")) for r in rules], [False, False, True, True])
-        pct = mdpt_row(rules[0], {"population": "drug arm", "kind": "subgroup"}, True)
+        pct = mdpt_row(rules[0], {"population_text": ["Adults with RA."], "codes": [{"system": "ICD-10", "code": "M05",
+                                                                              "meaning": "RA"}]}, True)
+        self.assertEqual((pct["population_text"], pct["population_codes"]), ("Adults with RA.", "ICD-10 M05 (RA)"))
         self.assertEqual((pct["comparison_type"], pct["expected_value"]), ("percentage", "40"))
         self.assertIn("PMC1", pct["references"])
-        rng = mdpt_row(rules[1], {}, False)
+        rng = mdpt_row(rules[1], None, False)
         self.assertEqual((rng["comparison_type"], rng["range_low"], rng["range_high"]), ("range", "30.4", "69.6"))
         self.assertIsNone(mdpt_row(rules[2], {}, True))
 
-    def test_population_marks_statistic_column(self):
-        table = {"cells": [{"row_group": None, "row_label": "Age", "column_label": "Difference", "value": "2 (1)"}]}
-        self.assertEqual(rules_from_table("PMC1", table, {"Difference": "statistic"})[0]["stat_type"], "statistic")
+    def test_statistic_column_by_label(self):
+        table = {"cells": [{"row_group": None, "row_label": "Age", "column_label": "Arm: SMD", "value": "0.2"}]}
+        self.assertEqual(rules_from_table("PMC1", table)[0]["stat_type"], "statistic")
 
 
 class Database(unittest.TestCase):
@@ -81,42 +83,62 @@ class Database(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             conn = rule_db.connect(Path(tmp) / "r.sqlite")
             paper = {"pmcid": "PMC1", "status": "ok", "table1_found": True}
-            population = {"diagnosis": {"value": "RA", "quote": "q"}, "columns": [{"column_label": "A", "kind": "subgroup"}]}
-            items = [{"item": "diagnosis", "value": "RA", "quote": "q", "quote_found": True, "verdict": "supported",
-                      "validated": True}]
-            rules = rules_from_table("PMC1", TABLE, {})
+            population = {"population_text": ["Adults with RA.", "Pregnant women were excluded."], "codes": []}
+            items = [{"item": "sentence 1", "value": "Adults with RA.", "quote": "Adults with RA.", "quote_found": True,
+                      "verdict": "supported", "validated": True}]
+            rules = rules_from_table("PMC1", TABLE)
             rule_db.save_paper(conn, paper, population, items, rules)
             rule_db.save_paper(conn, paper, population, items, rules)
             count = lambda t: conn.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
-            self.assertEqual((count("papers"), count("rules"), count("population_columns")), (1, 4, 1))
-            row = conn.execute("SELECT diagnosis, validated_items, total_items FROM populations").fetchone()
-            self.assertEqual(tuple(row), ("RA", 1, 1))
+            self.assertEqual((count("papers"), count("rules"), count("population_items")), (1, 4, 1))
+            row = conn.execute("SELECT population_text, validated_items, total_items FROM populations").fetchone()
+            self.assertEqual(tuple(row), ("Adults with RA. Pregnant women were excluded.", 1, 1))
             self.assertEqual(json.loads(conn.execute("SELECT source_json FROM rules LIMIT 1").fetchone()[0]), [[2, 1]])
 
 
 class PopulationValidation(unittest.TestCase):
     def test_quote_check(self):
-        record = {"diagnosis": {"value": "RA", "quote": "patients  with RA – aged ≥ 20"},
-                  "region": {"value": "Taiwan", "quote": "in Taiwan we"}, "sex": None,
-                  "inclusion_criteria": [{"criterion": "x", "quote": "not in text"}], "columns": []}
+        record = {"population_text": ["All patients with RA – aged ≥ 20 were included.", "Invented sentence."],
+                  "codes": [{"system": "ICD-10", "code": "M05", "meaning": "RA", "quote": "coded as ICD-10 M05 or M06"},
+                            {"system": "ICD-10", "code": "E11", "meaning": "T2D", "quote": "coded as ICD-10 M05 or M06"}]}
         items = population_items(record)
-        check_quotes(items, "All patients with RA - aged >= 20 years were included.")
+        check_quotes(items, "All patients with RA - aged >= 20 were included. RA was coded as ICD-10 M05 or M06.")
         self.assertEqual({i["item"]: i["quote_found"] for i in items},
-                         {"diagnosis": True, "region": False, "inclusion_criteria[0]": False})
+                         {"sentence 1": True, "sentence 2": False, "code 1": True, "code 2": False})
 
 
 def fake_chat(messages, max_new_tokens=0):
-    """Stands in for GPT: population JSON for the extractor, 'supported' for every validation item."""
+    """Stands in for GPT: population block, 'supported' validation, row classes and code picks."""
     user = messages[-1]["content"]
+    if "ROWS (JSON):" in user:
+        rows = json.loads(user.split("ROWS (JSON):")[1])
+        return json.dumps([{"key": r["key"], "kind": "demographic" if "Age" in r["row"] else "condition",
+                            "name": r["row"]} for r in rows])
+    if "CANDIDATES (JSON):" in user:
+        rows = json.loads(user.split("CANDIDATES (JSON):")[1])
+        return json.dumps([{"key": r["key"], "concept_id": r["candidates"][0]["concept_id"]} for r in rows])
     if "ITEMS (JSON)" in user:
         items = json.loads(user.split("ITEMS (JSON):")[1])
         return json.dumps([{"item": i["item"], "verdict": "supported", "explanation": "ok"} for i in items])
-    columns = json.loads(user.split("TABLE 1 COLUMN LABELS (JSON list):")[1])
     return "```json\n" + json.dumps({
-        "diagnosis": {"value": "rheumatoid arthritis", "quote": "diagnosed with RA"},
-        "region": None, "inclusion_criteria": [], "exclusion_criteria": [],
-        "columns": [{"column_label": c, "kind": "statistic" if c.startswith("P") else "subgroup",
-                     "population": c, "n": None} for c in columns]}) + "\n```"
+        "population_text": ["The prospective cohort included patients aged 20 years or older"], "codes": []}) + "\n```"
+
+
+def fake_search(queries):
+    return [[{"concept_id": 320128, "concept_name": "Essential hypertension", "vocabulary_id": "SNOMED",
+              "concept_code": "59621000", "domain_id": "Condition", "concept_class_id": "Clinical Finding",
+              "distance": 0.1}] for _ in queries]
+
+
+class CodeMapping(unittest.TestCase):
+    def test_map_rows(self):
+        from code_mapping import map_rows
+        rules = rules_from_table("PMC1", TABLE)
+        mapping = map_rows(rules, chat_fn=fake_chat, search_fn=fake_search)
+        self.assertEqual(mapping[" || Age, mean ± SD"]["status"], "demographic")
+        self.assertEqual(mapping["Sex, n (%) || Female"]["concept_code"], "59621000")
+        row = mdpt_row(rules[0], None, False, mapping["Sex, n (%) || Female"])
+        self.assertEqual((row["codes"], row["flag"], row["mapping_status"]), ("[59621000]", "diagnosis", "mapped"))
 
 
 class Pipeline(unittest.TestCase):
@@ -126,12 +148,13 @@ class Pipeline(unittest.TestCase):
             self.skipTest("cached XML missing")
         with tempfile.TemporaryDirectory() as tmp:
             conn = rule_db.connect(Path(tmp) / "r.sqlite")
-            result = run_paper("PMC13721313", "test", conn, skip_llm=False, chat_fn=fake_chat)
+            result = run_paper("PMC13721313", "test", conn, skip_llm=False, chat_fn=fake_chat, search_fn=fake_search)
             self.assertEqual(result["paper"]["status"], "ok")
             self.assertEqual(len(result["rules"]), len(result["table"]["cells"]))
             self.assertTrue(result["mdpt_rows"])
             self.assertTrue(all(r["population_validated"] == "True" for r in result["mdpt_rows"]))
-            self.assertEqual(conn.execute("SELECT diagnosis FROM populations").fetchone()[0], "rheumatoid arthritis")
+            self.assertIn("aged 20 years", conn.execute("SELECT population_text FROM populations").fetchone()[0])
+            self.assertTrue(conn.execute("SELECT COUNT(*) FROM row_concepts").fetchone()[0])
 
 
 if __name__ == "__main__":

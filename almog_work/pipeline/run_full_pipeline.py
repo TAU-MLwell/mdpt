@@ -4,10 +4,14 @@ Stages per paper:
 1. Fetch: article XML from PMC (cached in data/pmc_xml/).
 2. Table 1: pmc_table_xml.table_from_xml (no LLM) + table_checks.check_table. A paper without Table 1, or whose
    Table 1 fails the self-checks, is recorded and stops here.
-3. Population: extraction_agent.extract_population on the title, abstract, Methods text and Table-1 headers.
-4. Validation: validation_agent.validate_population (code: quotes are in the paper; LLM: quotes support values).
+3. Population: extraction_agent.extract_population copies the paper's sentences about the study population word for
+   word, plus any codes the paper states (ICD, SNOMED, ...), from the title, abstract and Methods text.
+4. Validation: validation_agent.validate_population (code: each sentence / code quote is in the paper; LLM: each
+   sentence is about the population and each code means what is stated).
 5. Rule DB: rule_db.save_paper stores the paper, population, validation and one rule per Table-1 cell.
-6. MDPT export: rules with n (%) or mean ± SD become MDPT test rows (mdpt_export.py).
+6. Codes: code_mapping.map_rows gives each distinct Table-1 row a standard code (OMOP concept) via MDPT's concept
+   database (skipped with --skip-llm).
+7. MDPT export: rules with n (%) or mean ± SD become MDPT test rows with their codes (mdpt_export.py).
 
 Outputs: the database (default data/rule_db/rules.sqlite) and a run folder data/pipeline_runs/<time>_<label>/ with
 papers/<pmcid>.json (everything for one paper), mdpt_tests/<pmcid>.csv, mdpt_tests/all_papers.csv, summary.csv,
@@ -40,25 +44,12 @@ from mdpt_export import mdpt_row, rules_from_table, write_mdpt_csv
 RUNS_DIR = ROOT / "data" / "pipeline_runs"
 
 
-def data_columns(table: dict) -> list:
-    """Table-1 column labels that hold values, in table order (the row-label header is left out)."""
-    used = {c["column_label"] for c in table["cells"]}
-    return [c for c in table["columns"] if c in used]
-
-
-def source_text(sections: dict, columns: list) -> str:
+def source_text(sections: dict) -> str:
     return "\n\n".join([sections["title"], sections["abstract"], sections["methods"], sections["table_caption"],
-                        sections["table_foot"], "Table 1 columns: " + " | ".join(columns)])
+                        sections["table_foot"]])
 
 
-def column_validated(items: list) -> dict:
-    """column_label -> True when the column item and the diagnosis item are both validated."""
-    by_item = {i["item"]: i.get("validated", False) for i in items}
-    diagnosis_ok = by_item.get("diagnosis", False)
-    return {item[len("column: "):]: ok and diagnosis_ok for item, ok in by_item.items() if item.startswith("column: ")}
-
-
-def run_paper(pmcid: str, run_id: str, conn, skip_llm: bool, chat_fn=None) -> dict:
+def run_paper(pmcid: str, run_id: str, conn, skip_llm: bool, chat_fn=None, search_fn=None) -> dict:
     """All stages for one paper. Returns the per-paper record (also saved to the database)."""
     started = time.perf_counter()
     paper = {"pmcid": pmcid, "run_id": run_id, "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
@@ -78,27 +69,29 @@ def run_paper(pmcid: str, run_id: str, conn, skip_llm: bool, chat_fn=None) -> di
         rule_db.save_paper(conn, paper)
         return {**record, "paper": paper}
 
-    columns = data_columns(table)
     population, items = None, []
     if not skip_llm:
         from extraction_agent import extract_population
         from validation_agent import validate_population
         kwargs = {"chat_fn": chat_fn} if chat_fn else {}
-        population = extract_population(sections, columns, **kwargs)
-        items = validate_population(population, source_text(sections, columns), **kwargs)
-    kinds = {c.get("column_label"): c.get("kind") for c in (population or {}).get("columns", []) if isinstance(c, dict)}
-    rules = rules_from_table(pmcid, table, kinds, table_hint=sections["table_caption"] + " " + sections["table_foot"])
+        population = extract_population(sections, **kwargs)
+        items = validate_population(population, source_text(sections), **kwargs)
+    rules = rules_from_table(pmcid, table, table_hint=sections["table_caption"] + " " + sections["table_foot"])
+    concepts = {}
+    if not skip_llm:
+        from code_mapping import map_rows
+        kwargs = {k: v for k, v in (("chat_fn", chat_fn), ("search_fn", search_fn)) if v}
+        concepts = map_rows(rules, **kwargs)
     paper["status"] = "ok" if population is not None else "ok_no_population"
-    rule_db.save_paper(conn, paper, population, items, rules)
+    rule_db.save_paper(conn, paper, population, items, rules, concepts)
 
-    column_info = {c.get("column_label"): c for c in (population or {}).get("columns", []) if isinstance(c, dict)}
-    validated = column_validated(items)
-    mdpt_rows = [row for rule in rules
-                 if (row := mdpt_row(rule, column_info.get(rule["column_label"], {}),
-                                     validated.get(rule["column_label"], False)))]
+    validated = bool(items) and all(i.get("validated") for i in items)
+    key = lambda r: f"{r.get('row_group') or ''} || {r.get('row_label') or ''}"
+    mdpt_rows = [row for rule in rules if (row := mdpt_row(rule, population, validated, concepts.get(key(rule))))]
     paper["seconds"] = round(time.perf_counter() - started, 1)
     return {**record, "paper": paper, "table": table, "sections_chars": {k: len(v) for k, v in sections.items()},
-            "population": population, "validation": items, "rules": rules, "mdpt_rows": mdpt_rows}
+            "population": population, "validation": items, "rules": rules, "row_concepts": concepts,
+            "mdpt_rows": mdpt_rows}
 
 
 def main():
@@ -141,8 +134,10 @@ def main():
                 "rules": len(result.get("rules", [])), "mdpt_tests": len(rows),
                 "population_items_validated": sum(bool(i.get("validated")) for i in items),
                 "population_items": len(items),
-                "diagnosis": (population.get("diagnosis") or {}).get("value") if isinstance(population.get("diagnosis"), dict) else "",
-                "region": (population.get("region") or {}).get("value") if isinstance(population.get("region"), dict) else "",
+                "population_sentences": len(population.get("population_text") or []),
+                "codes": len(population.get("codes") or []),
+                "rows_mapped": sum(c.get("status") == "mapped" for c in (result.get("row_concepts") or {}).values()),
+                "rows": len(result.get("row_concepts") or {}),
                 "seconds": result["paper"].get("seconds", "")}
         print("   ", line)
         summary.append(line)
