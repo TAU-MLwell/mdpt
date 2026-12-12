@@ -9,3 +9,10 @@ data/database_runs/
 data/rule_db/
 evaluation/runs/final_eval/
 evaluation/runs/population_review/
+data/generated/
+data/code_dictionary_cache/
+data/runner_results/
+data_profile/dictionaries/synthea_conditions.csv
+data_profile/dictionaries/synthea_observations.csv
+data_profile/dictionaries/synthea_medications.csv
+data_profile/dictionaries/synthea_procedures.csv

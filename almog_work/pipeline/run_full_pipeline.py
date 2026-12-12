@@ -1,4 +1,4 @@
-"""Full pipeline: PMC paper -> Table 1 (XML reader) -> population (LLM) -> validation -> rule DB -> MDPT test CSV.
+"""Full pipeline: PMC paper -> Table 1 (XML reader) -> population (LLM) -> quote check -> codes -> MDPT test CSV.
 
 Stages per paper:
 1. Fetch: article XML from PMC (cached in data/pmc_xml/).
@@ -6,21 +6,23 @@ Stages per paper:
    Table 1 fails the self-checks, is recorded and stops here.
 3. Population: extraction_agent.extract_population copies the paper's sentences about the study population word for
    word, plus any codes the paper states (ICD, SNOMED, ...), from the title, abstract and Methods text.
-4. Validation: validation_agent.validate_population (code: each sentence / code quote is in the paper; LLM: each
-   sentence is about the population and each code means what is stated).
-5. Rule DB: rule_db.save_paper stores the paper, population, validation and one rule per Table-1 cell.
+4. Quote check (code, no LLM): validation_agent.check_quotes confirms every population sentence and every code
+   quote really appears in the paper. (An extra GPT check was dropped on 2026-12-05: in the 10-paper review it caught
+   0 of 4 wrong sentences.)
+5. Rules: one rule per Table-1 cell, with provenance (paper, row, column, exact XML cell) and the parsed value.
 6. Codes: code_mapping.map_rows gives each distinct Table-1 row a standard code (OMOP concept) via MDPT's concept
    database (skipped with --skip-llm).
 7. MDPT export: rules with n (%) or mean ± SD become MDPT test rows with their codes (mdpt_export.py).
 
-Outputs: the database (default data/rule_db/rules.sqlite) and a run folder data/pipeline_runs/<time>_<label>/ with
-papers/<pmcid>.json (everything for one paper), mdpt_tests/<pmcid>.csv, mdpt_tests/all_papers.csv, summary.csv,
-config.json.
+Output: a run folder data/pipeline_runs/<time>_<label>/. Its papers/ folder IS the rule base: one JSON file per paper
+with everything extracted from it (table, population, rules with provenance, codes, tests). Also mdpt_tests/<pmcid>.csv,
+mdpt_tests/all_papers.csv (MDPT test-matrix format), summary.csv, config.json. (The SQLite rule database was dropped
+on 2026-12-05: it duplicated papers/ and nothing read it.)
 
 Usage (from almog_work/):
     .venv/bin/python pipeline/run_full_pipeline.py --pmcids PMC13721313 PMC13715343 --label first3
     .venv/bin/python pipeline/run_full_pipeline.py --query "type 2 diabetes cohort" --n 5
-    .venv/bin/python pipeline/run_full_pipeline.py --pmcids PMC13721313 --skip-llm   # stages 1, 2, 5, 6 only
+    .venv/bin/python pipeline/run_full_pipeline.py --pmcids PMC13721313 --skip-llm   # stages 1, 2, 5, 7 only
 """
 import argparse
 import csv
@@ -38,7 +40,6 @@ for sub in ("common", "data_acquisition", "extraction", "validation", "rule_db")
 from pmc_fetch import article_sections, search_pmc
 from pmc_table_xml import fetch_pmc_xml, table_from_xml
 from table_checks import check_table
-import rule_db
 from mdpt_export import mdpt_row, rules_from_table, write_mdpt_csv
 
 RUNS_DIR = ROOT / "data" / "pipeline_runs"
@@ -49,8 +50,8 @@ def source_text(sections: dict) -> str:
                         sections["table_foot"]])
 
 
-def run_paper(pmcid: str, run_id: str, conn, skip_llm: bool, chat_fn=None, search_fn=None) -> dict:
-    """All stages for one paper. Returns the per-paper record (also saved to the database)."""
+def run_paper(pmcid: str, run_id: str, skip_llm: bool, chat_fn=None, search_fn=None) -> dict:
+    """All stages for one paper. Returns the per-paper record (saved by the caller as papers/<pmcid>.json)."""
     started = time.perf_counter()
     paper = {"pmcid": pmcid, "run_id": run_id, "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     record = {"pmcid": pmcid}
@@ -60,22 +61,22 @@ def run_paper(pmcid: str, run_id: str, conn, skip_llm: bool, chat_fn=None, searc
     paper.update(title=sections["title"], table1_found=table["found"])
     if not table["found"]:
         paper["status"] = "no_table1"
-        rule_db.save_paper(conn, paper)
         return {**record, "paper": paper}
     problems = check_table(xml, table)
     paper["table1_problems"] = problems
     if problems:
         paper["status"] = "table1_failed_checks"
-        rule_db.save_paper(conn, paper)
         return {**record, "paper": paper}
 
     population, items = None, []
     if not skip_llm:
         from extraction_agent import extract_population
-        from validation_agent import validate_population
-        kwargs = {"chat_fn": chat_fn} if chat_fn else {}
-        population = extract_population(sections, **kwargs)
-        items = validate_population(population, source_text(sections), **kwargs)
+        from validation_agent import check_quotes, population_items
+        population = extract_population(sections, **({"chat_fn": chat_fn} if chat_fn else {}))
+        items = population_items(population)
+        check_quotes(items, source_text(sections))
+        for item in items:
+            item["validated"] = item["quote_found"]
     rules = rules_from_table(pmcid, table, table_hint=sections["table_caption"] + " " + sections["table_foot"])
     concepts = {}
     if not skip_llm:
@@ -83,7 +84,6 @@ def run_paper(pmcid: str, run_id: str, conn, skip_llm: bool, chat_fn=None, searc
         kwargs = {k: v for k, v in (("chat_fn", chat_fn), ("search_fn", search_fn)) if v}
         concepts = map_rows(rules, **kwargs)
     paper["status"] = "ok" if population is not None else "ok_no_population"
-    rule_db.save_paper(conn, paper, population, items, rules, concepts)
 
     validated = bool(items) and all(i.get("validated") for i in items)
     key = lambda r: f"{r.get('row_group') or ''} || {r.get('row_label') or ''}"
@@ -101,8 +101,7 @@ def main():
     source.add_argument("--query", help="PMC search query; takes the first --n hits")
     parser.add_argument("--n", type=int, default=5)
     parser.add_argument("--label", default="run")
-    parser.add_argument("--db", default=str(rule_db.DEFAULT_DB), help="SQLite file (default data/rule_db/rules.sqlite)")
-    parser.add_argument("--skip-llm", action="store_true", help="skip population extraction and validation")
+    parser.add_argument("--skip-llm", action="store_true", help="skip population extraction and code mapping")
     args = parser.parse_args()
 
     pmcids = args.pmcids or search_pmc(args.query, retmax=args.n)
@@ -110,17 +109,15 @@ def main():
     out = RUNS_DIR / run_id
     (out / "papers").mkdir(parents=True)
     (out / "config.json").write_text(json.dumps({"run_id": run_id, "pmcids": pmcids, "query": args.query,
-                                                 "db": args.db, "skip_llm": args.skip_llm}, indent=2))
-    conn = rule_db.connect(Path(args.db))
+                                                 "skip_llm": args.skip_llm}, indent=2))
     summary, all_rows = [], []
     for pmcid in pmcids:
         print(f"--- {pmcid}")
         try:
-            result = run_paper(pmcid, run_id, conn, args.skip_llm)
+            result = run_paper(pmcid, run_id, args.skip_llm)
         except Exception as exc:  # one bad paper must not stop the run
             traceback.print_exc()
             paper = {"pmcid": pmcid, "run_id": run_id, "status": "error", "error": repr(exc)[:500]}
-            rule_db.save_paper(conn, paper)
             result = {"pmcid": pmcid, "paper": paper}
         (out / "papers" / f"{pmcid}.json").write_text(json.dumps(result, indent=1, ensure_ascii=False))
         rows = result.get("mdpt_rows", [])
@@ -147,7 +144,7 @@ def main():
         writer = csv.DictWriter(handle, fieldnames=list(summary[0]))
         writer.writeheader()
         writer.writerows(summary)
-    print(f"\nRun folder: {out}\nDatabase: {args.db}")
+    print(f"\nRun folder: {out}")
 
 
 if __name__ == "__main__":

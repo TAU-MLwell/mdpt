@@ -1,0 +1,3 @@
+Table,Field Name,Description,possible values
+cohort,pid,Patient identifier of a patient in the researcher's population.,
+cohort,index_date,Date the patient entered the researcher's population (e.g. first diagnosis of the defining condition).,

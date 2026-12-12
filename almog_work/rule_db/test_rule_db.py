@@ -1,4 +1,4 @@
-"""Tests for the rule database, value parser, MDPT export, population validation and the full pipeline.
+"""Tests for the value parser, MDPT export, population quote check, code mapping and the full pipeline.
 
 The pipeline test uses a fake chat function (no API calls) and a cached paper XML.
 
@@ -6,7 +6,6 @@ Run (from almog_work/): .venv/bin/python -m unittest discover -s rule_db -p "tes
 """
 import json
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 
@@ -14,7 +13,6 @@ ROOT = Path(__file__).resolve().parent.parent
 for sub in ("common", "data_acquisition", "extraction", "validation", "rule_db", "pipeline"):
     sys.path.insert(0, str(ROOT / sub))
 
-import rule_db
 from mdpt_export import mdpt_row, rules_from_table
 from value_parser import parse_value
 from validation_agent import check_quotes, population_items
@@ -78,24 +76,6 @@ class Export(unittest.TestCase):
         self.assertEqual(rules_from_table("PMC1", table)[0]["stat_type"], "statistic")
 
 
-class Database(unittest.TestCase):
-    def test_save_replaces_paper(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            conn = rule_db.connect(Path(tmp) / "r.sqlite")
-            paper = {"pmcid": "PMC1", "status": "ok", "table1_found": True}
-            population = {"population_text": ["Adults with RA.", "Pregnant women were excluded."], "codes": []}
-            items = [{"item": "sentence 1", "value": "Adults with RA.", "quote": "Adults with RA.", "quote_found": True,
-                      "verdict": "supported", "validated": True}]
-            rules = rules_from_table("PMC1", TABLE)
-            rule_db.save_paper(conn, paper, population, items, rules)
-            rule_db.save_paper(conn, paper, population, items, rules)
-            count = lambda t: conn.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
-            self.assertEqual((count("papers"), count("rules"), count("population_items")), (1, 4, 1))
-            row = conn.execute("SELECT population_text, validated_items, total_items FROM populations").fetchone()
-            self.assertEqual(tuple(row), ("Adults with RA. Pregnant women were excluded.", 1, 1))
-            self.assertEqual(json.loads(conn.execute("SELECT source_json FROM rules LIMIT 1").fetchone()[0]), [[2, 1]])
-
-
 class PopulationValidation(unittest.TestCase):
     def test_quote_check(self):
         record = {"population_text": ["All patients with RA – aged ≥ 20 were included.", "Invented sentence."],
@@ -108,7 +88,7 @@ class PopulationValidation(unittest.TestCase):
 
 
 def fake_chat(messages, max_new_tokens=0):
-    """Stands in for GPT: population block, 'supported' validation, row classes and code picks."""
+    """Stands in for GPT: population block, row classes and code picks."""
     user = messages[-1]["content"]
     if "ROWS (JSON):" in user:
         rows = json.loads(user.split("ROWS (JSON):")[1])
@@ -117,9 +97,6 @@ def fake_chat(messages, max_new_tokens=0):
     if "CANDIDATES (JSON):" in user:
         rows = json.loads(user.split("CANDIDATES (JSON):")[1])
         return json.dumps([{"key": r["key"], "concept_id": r["candidates"][0]["concept_id"]} for r in rows])
-    if "ITEMS (JSON)" in user:
-        items = json.loads(user.split("ITEMS (JSON):")[1])
-        return json.dumps([{"item": i["item"], "verdict": "supported", "explanation": "ok"} for i in items])
     return "```json\n" + json.dumps({
         "population_text": ["The prospective cohort included patients aged 20 years or older"], "codes": []}) + "\n```"
 
@@ -146,15 +123,13 @@ class Pipeline(unittest.TestCase):
         from run_full_pipeline import run_paper
         if not (ROOT / "data" / "pmc_xml" / "PMC13721313.xml").exists():
             self.skipTest("cached XML missing")
-        with tempfile.TemporaryDirectory() as tmp:
-            conn = rule_db.connect(Path(tmp) / "r.sqlite")
-            result = run_paper("PMC13721313", "test", conn, skip_llm=False, chat_fn=fake_chat, search_fn=fake_search)
-            self.assertEqual(result["paper"]["status"], "ok")
-            self.assertEqual(len(result["rules"]), len(result["table"]["cells"]))
-            self.assertTrue(result["mdpt_rows"])
-            self.assertTrue(all(r["population_validated"] == "True" for r in result["mdpt_rows"]))
-            self.assertIn("aged 20 years", conn.execute("SELECT population_text FROM populations").fetchone()[0])
-            self.assertTrue(conn.execute("SELECT COUNT(*) FROM row_concepts").fetchone()[0])
+        result = run_paper("PMC13721313", "test", skip_llm=False, chat_fn=fake_chat, search_fn=fake_search)
+        self.assertEqual(result["paper"]["status"], "ok")
+        self.assertEqual(len(result["rules"]), len(result["table"]["cells"]))
+        self.assertTrue(result["mdpt_rows"])
+        self.assertTrue(all(r["population_validated"] == "True" for r in result["mdpt_rows"]))
+        self.assertIn("aged 20 years", result["population"]["population_text"][0])
+        self.assertTrue(result["row_concepts"])
 
 
 if __name__ == "__main__":

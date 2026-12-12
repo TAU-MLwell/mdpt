@@ -27,7 +27,6 @@ ROOT = Path(__file__).resolve().parents[2]
 for sub in ("common", "data_acquisition", "extraction", "validation", "rule_db", "pipeline"):
     sys.path.insert(0, str(ROOT / sub))
 
-import rule_db  # noqa: E402
 from run_full_pipeline import RUNS_DIR, run_paper  # noqa: E402
 
 ESEARCH = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
@@ -64,7 +63,6 @@ def main():
     run_id = f"{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}_final_eval"
     out = RUNS_DIR / run_id
     (out / "papers").mkdir(parents=True)
-    conn = rule_db.connect(out / "rules.sqlite")
     tried, summary, seen = [], [], set()
     for group, relevant, query, quota in GROUPS:
         kept = 0
@@ -75,7 +73,7 @@ def main():
                 continue
             seen.add(pmcid)
             try:
-                result = run_paper(pmcid, run_id, conn, skip_llm=False)
+                result = run_paper(pmcid, run_id, skip_llm=False)
                 status = result["paper"]["status"]
             except Exception as exc:  # one bad paper must not stop the run
                 traceback.print_exc()

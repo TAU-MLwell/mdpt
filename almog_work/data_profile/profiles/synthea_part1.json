@@ -1,0 +1,20 @@
+{
+  "name": "synthea_part1",
+  "population": {
+    "description": "Synthetic patients (Synthea, SyntheticMass) representing the general population of Massachusetts, USA: all ages, both sexes, simulated lifetime health records up to May 2017.",
+    "diagnosis": "Hypertension",
+    "region": "Massachusetts"
+  },
+  "coding_systems": {"diagnosis": "SNOMED", "lab": "LOINC", "drug": "RxNorm", "procedure": "SNOMED"},
+  "data_dictionary": "../dictionaries/synthea_2017_columns.csv",
+  "roles": {
+    "patients": {"table": "patients", "patient_id": "ID", "sex": "GENDER", "birth_date": "BIRTHDATE",
+                 "death_date": "DEATHDATE"},
+    "age": {"reference": "fixed_date", "date": "2017-05-30", "alive_only": true},
+    "diagnoses": {"table": "conditions", "patient_id": "PATIENT", "code": "CODE", "date": "START"},
+    "labs": {"table": "observations", "patient_id": "PATIENT", "code": "CODE", "value": "VALUE", "unit": "UNITS",
+             "date": "DATE"},
+    "drugs": {"table": "medications", "patient_id": "PATIENT", "code": "CODE", "date": "START"},
+    "procedures": {"table": "procedures", "patient_id": "PATIENT", "code": "CODE", "date": "DATE"}
+  }
+}

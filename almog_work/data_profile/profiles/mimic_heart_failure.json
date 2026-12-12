@@ -1,0 +1,111 @@
+{
+  "name": "mimic_heart_failure",
+  "population": {
+    "description": "Adults (18 or older) with heart failure admitted to the intensive care units (medical, surgical, cardiac, trauma) of a tertiary academic hospital in Boston, Massachusetts, USA, 2001-2012.",
+    "diagnosis": "Congestive Heart Failure",
+    "region": "Massachusetts"
+  },
+  "coding_systems": {
+    "diagnosis": "ICD-9",
+    "lab": "local",
+    "drug": "NDC",
+    "procedure": "ICD-9-PROC",
+    "vital": "local"
+  },
+  "data_dictionary": [
+    "../../../definitions_and_dictionaries/mimic_columns minimized.csv",
+    "../dictionaries/researcher_cohort.csv"
+  ],
+  "roles": {
+    "patients": {
+      "table": "PATIENTS",
+      "patient_id": "SUBJECT_ID",
+      "sex": "GENDER",
+      "birth_date": "DOB",
+      "death_date": "DOD"
+    },
+    "age": {
+      "reference": "index",
+      "cap": 90
+    },
+    "diagnoses": {
+      "table": "DIAGNOSES_ICD",
+      "patient_id": "SUBJECT_ID",
+      "code": "ICD9_CODE",
+      "encounter": "HADM_ID"
+    },
+    "labs": {
+      "table": "LABEVENTS",
+      "patient_id": "SUBJECT_ID",
+      "code": "ITEMID",
+      "value": "VALUENUM",
+      "unit": "VALUEUOM",
+      "date": "CHARTTIME"
+    },
+    "drugs": {
+      "table": "PRESCRIPTIONS",
+      "patient_id": "SUBJECT_ID",
+      "code": "NDC",
+      "date": "STARTDATE"
+    },
+    "procedures": {
+      "table": "PROCEDURES_ICD",
+      "patient_id": "SUBJECT_ID",
+      "code": "ICD9_CODE",
+      "encounter": "HADM_ID"
+    },
+    "vitals": {
+      "table": "CHARTEVENTS",
+      "patient_id": "SUBJECT_ID",
+      "code": "ITEMID",
+      "value": "VALUENUM",
+      "unit": "VALUEUOM",
+      "date": "CHARTTIME"
+    },
+    "index": {
+      "table": "cohort",
+      "patient_id": "pid",
+      "date": "index_date"
+    }
+  },
+  "code_dictionaries": {
+    "diagnosis": {
+      "file": "/mnt/mlwell-data1/datasets/mimicIII_1.4/D_ICD_DIAGNOSES.csv",
+      "code": "ICD9_CODE",
+      "description": "LONG_TITLE"
+    },
+    "lab": {
+      "file": "/mnt/mlwell-data1/datasets/mimicIII_1.4/D_LABITEMS.csv",
+      "code": "ITEMID",
+      "description": "LABEL",
+      "loinc": "LOINC_CODE",
+      "context": [
+        "FLUID",
+        "CATEGORY"
+      ]
+    },
+    "procedure": {
+      "file": "/mnt/mlwell-data1/datasets/mimicIII_1.4/D_ICD_PROCEDURES.csv",
+      "code": "ICD9_CODE",
+      "description": "LONG_TITLE"
+    },
+    "vital": {
+      "file": "/mnt/mlwell-data1/datasets/mimicIII_1.4/D_ITEMS.csv",
+      "code": "ITEMID",
+      "description": "LABEL",
+      "context": [
+        "DBSOURCE",
+        "UNITNAME",
+        "CATEGORY"
+      ],
+      "filter": {
+        "LINKSTO": "chartevents"
+      }
+    }
+  },
+  "encounters": {
+    "table": "ADMISSIONS",
+    "id": "HADM_ID",
+    "date": "ADMITTIME"
+  }
+}
