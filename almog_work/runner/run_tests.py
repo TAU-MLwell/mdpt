@@ -10,7 +10,8 @@ an index table. Baseline values are taken around it, because Table 1 describes p
 - age: on the index date (capped at roles.age.cap);
 - conditions and procedures: recorded up to one day after the index date (history at baseline);
 - drugs: prescribed from 365 days before to 30 days after the index date;
-- labs and vital signs: the value closest to the index date, from 365 days before to 30 days after.
+- labs and vital signs: the value closest in time to the index date, from 365 days before to 30 days after (several
+  values at exactly that time are averaged).
 Events without any date (no date column and no encounter date) are used as they are, and the result says so.
 
 Pass/fail (MDPT's thresholds):
@@ -96,7 +97,8 @@ def read_table(path: Path, columns: List[str], keep: Optional[Dict[str, set]] = 
 
 
 def to_date(series: pd.Series) -> pd.Series:
-    return pd.to_datetime(series.astype(str).str.slice(0, 10), errors="coerce")
+    """Full timestamps (date and, where the data has it, time of day)."""
+    return pd.to_datetime(series.astype(str).replace({"": None, "nan": None}), errors="coerce", format="mixed")
 
 
 # ---------- the dataset ----------
@@ -188,8 +190,14 @@ def baseline(events: pd.DataFrame, patients: pd.DataFrame, kind: str) -> pd.Data
     events = events[(events["offset"] >= -WINDOW_BEFORE) & (events["offset"] <= WINDOW_AFTER)]
     if kind == "window":
         return events
+    # closest: each patient's value(s) at the smallest distance from the index date; several values at exactly that
+    # time are averaged, so the result does not depend on row order
     events = events[events["value"].notna()].assign(distance=lambda d: d["offset"].abs())
-    return events.sort_values("distance").groupby("pid").head(1)
+    events = events[events["distance"] == events.groupby("pid")["distance"].transform("min")]
+    agg = {"value": ("value", "mean"), "date": ("date", "first")}
+    if "unit" in events:
+        agg["unit"] = ("unit", "first")
+    return events.groupby("pid", as_index=False).agg(**agg)
 
 
 # ---------- statistics ----------

@@ -7,12 +7,15 @@ unit. When no conversion is known, the test is reported as "unit mismatch", not 
 Conversions are linear: dataset_value = slope * paper_value + intercept (the intercept is non-zero only for
 temperature and HbA1c). SDs are converted with the slope only.
 
-Sources of the factors (see REFERENCES.md):
-- generic SI / conventional factors (g/L <-> g/dL, mg/L <-> mg/dL, kg <-> lb, ...): arithmetic;
-- analyte-specific factors (creatinine 88.4, glucose 18.0, cholesterol 38.67, triglycerides 88.57, uric acid 59.48,
-  bilirubin 17.1, calcium 4.008, magnesium 2.431, phosphate 3.097, urea -> BUN 2.8): standard clinical SI
-  conversion tables (Young 1987);
-- HbA1c IFCC (mmol/mol) -> NGSP (%): % = 0.0915 * mmol/mol + 2.15 (Hoelzel et al. 2004).
+Sources of the factors (see REFERENCES.md, section 3c-3f):
+- generic factors (g/L <-> g/dL, mg/L <-> mg/dL, kg <-> lb, ...): arithmetic (1 L = 10 dL; 1 lb = 0.45359237 kg);
+- analyte-specific factors, mass <-> amount of substance: computed from the molecular (or atomic) weight in PubChem,
+  mmol/L -> mg/dL = weight / 10, umol/L -> mg/dL = weight / 10,000. Triglycerides are expressed as triolein, and
+  urea (mmol/L) -> blood urea nitrogen (mg/dL) uses the weight of its two nitrogen atoms (28.014). Every factor was
+  cross-checked against the MSD Manuals SI conversion table (which cites Young 1987) and the Labcorp SI conversion
+  table, and agrees within 0.5% (common/test_units.py);
+- HbA1c IFCC (mmol/mol) -> NGSP (%): the IFCC-NGSP master equation, % = 0.09148 * mmol/mol + 2.152 (NGSP;
+  Hoelzel et al. 2004).
 """
 import re
 from typing import Optional, Tuple
@@ -43,17 +46,17 @@ _UNIT_IN_TEXT = re.compile(
 
 # analyte keyword -> {(from, to): slope}; the reverse direction is derived
 _ANALYTE = [
-    (r"creatinin", {("umol/l", "mg/dl"): 1 / 88.4}),
-    (r"glucose|glycemi", {("mmol/l", "mg/dl"): 18.0}),
-    (r"cholesterol|\bldl|\bhdl", {("mmol/l", "mg/dl"): 38.67}),
-    (r"triglycerid", {("mmol/l", "mg/dl"): 88.57}),
-    (r"uric", {("umol/l", "mg/dl"): 1 / 59.48}),
-    (r"bilirubin", {("umol/l", "mg/dl"): 1 / 17.1}),
-    (r"calcium", {("mmol/l", "mg/dl"): 4.008}),
-    (r"magnesium", {("mmol/l", "mg/dl"): 2.431}),
-    (r"phosph", {("mmol/l", "mg/dl"): 3.097}),
-    (r"urea|\bbun\b", {("mmol/l", "mg/dl"): 2.8}),
-    (r"sodium|potassium|chloride|bicarbonate|\bco2\b|carbon dioxide", {("meq/l", "mmol/l"): 1.0}),
+    (r"creatinin", {("umol/l", "mg/dl"): 113.12 / 10000}),          # creatinine C4H7N3O, 113.12 g/mol
+    (r"glucose|glycemi", {("mmol/l", "mg/dl"): 180.16 / 10}),        # glucose C6H12O6, 180.16
+    (r"cholesterol|\bldl|\bhdl", {("mmol/l", "mg/dl"): 386.7 / 10}),  # cholesterol C27H46O, 386.7
+    (r"triglycerid", {("mmol/l", "mg/dl"): 885.4 / 10}),             # as triolein C57H104O6, 885.4
+    (r"uric", {("umol/l", "mg/dl"): 168.11 / 10000}),                # uric acid C5H4N4O3, 168.11
+    (r"bilirubin", {("umol/l", "mg/dl"): 584.7 / 10000}),            # bilirubin C33H36N4O6, 584.7
+    (r"calcium", {("mmol/l", "mg/dl"): 40.08 / 10}),                 # Ca, 40.08
+    (r"magnesium", {("mmol/l", "mg/dl"): 24.305 / 10}),              # Mg, 24.305
+    (r"phosph", {("mmol/l", "mg/dl"): 30.974 / 10}),                 # as phosphorus P, 30.974
+    (r"urea|\bbun\b", {("mmol/l", "mg/dl"): 28.014 / 10}),           # urea -> urea nitrogen: 2 N atoms, 28.014
+    (r"sodium|potassium|chloride|bicarbonate|\bco2\b|carbon dioxide", {("meq/l", "mmol/l"): 1.0}),  # charge 1
 ]
 _GENERIC = {("g/l", "g/dl"): 0.1, ("mg/l", "mg/dl"): 0.1, ("mg/dl", "g/l"): 0.01, ("mg/dl", "g/dl"): 0.001,
             ("mg/l", "ng/ml"): 1000.0, ("ug/ml", "ng/ml"): 1000.0, ("mg/l", "ug/ml"): 1.0, ("kg", "lb"): 2.20462,
@@ -92,9 +95,9 @@ def conversion(from_unit: Optional[str], to_unit: Optional[str], analyte: str = 
     if (from_unit, to_unit) == ("f", "c"):
         return 5 / 9, -32 * 5 / 9
     if (from_unit, to_unit) == ("mmol/mol", "%"):
-        return 0.0915, 2.15
+        return 0.09148, 2.152
     if (from_unit, to_unit) == ("%", "mmol/mol"):
-        return 1 / 0.0915, -2.15 / 0.0915
+        return 1 / 0.09148, -2.152 / 0.09148
     tables = [factors for pattern, factors in _ANALYTE if re.search(pattern, analyte or "", re.I)] + [_GENERIC]
     for factors in tables:
         if (from_unit, to_unit) in factors:

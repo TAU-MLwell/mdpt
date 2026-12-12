@@ -33,8 +33,8 @@ class Units(unittest.TestCase):
     def test_paper_values_converted_to_dataset_unit(self):
         test = {"expected": 88.4, "expected_sd": 17.68, "paper_unit": "umol/l", "concept": "Creatinine"}
         out = convert_test(test, "mg/dl")
-        self.assertAlmostEqual(out["expected"], 1.0)
-        self.assertAlmostEqual(out["expected_sd"], 0.2)
+        self.assertAlmostEqual(out["expected"], 1.0, places=4)      # 88.4 umol/L of creatinine is 1 mg/dL
+        self.assertAlmostEqual(out["expected_sd"], 0.2, places=4)
 
     def test_unknown_conversion(self):
         self.assertIsNone(convert_test({"expected": 1, "paper_unit": "g/l", "concept": "X"}, "mmhg"))

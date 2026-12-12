@@ -16,3 +16,7 @@ data_profile/dictionaries/synthea_conditions.csv
 data_profile/dictionaries/synthea_observations.csv
 data_profile/dictionaries/synthea_medications.csv
 data_profile/dictionaries/synthea_procedures.csv
+data/acceptance/
+STAGES_1_2_REPORT.md
+EVALUATION_PLAN.md
+data/mdpt_runs/
