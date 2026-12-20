@@ -12,6 +12,8 @@ evaluation/runs/population_review/
 data/generated/
 data/code_dictionary_cache/
 data/runner_results/
+data/stage3_logs/
+data/stage3_labels/
 data_profile/dictionaries/synthea_conditions.csv
 data_profile/dictionaries/synthea_observations.csv
 data_profile/dictionaries/synthea_medications.csv
@@ -20,3 +22,6 @@ data/acceptance/
 STAGES_1_2_REPORT.md
 EVALUATION_PLAN.md
 data/mdpt_runs/
+STAGE3_RESULTS.md
+STAGE3_METRICS.md
+data/stage3_pilot/

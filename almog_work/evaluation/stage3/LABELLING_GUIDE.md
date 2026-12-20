@@ -64,3 +64,63 @@ once for R1 and once for R2.
 | Pregnant women with preeclampsia | does not fit | does not fit |
 | Septic patients in intensive care, 25% with heart failure | does not fit | does not fit (broader) |
 | Children with hypertension | does not fit | does not fit |
+
+---
+
+## L2, L3, L4 (added 2026-12-13, after the system run and before any L2–L4 label was made)
+
+The sheets are in `data/stage3_labels/` (git-ignored: L3 and L4 show aggregate values from the datasets). Each sheet
+has one row per item, mixed from both systems in random order; which system made an item is not shown (it is in the
+`_KEY.csv` file: **do not open the key files until all labels are done**). Some items still reveal their source
+(a paper title or a web reference); label them on their content anyway.
+
+## L2: is this expected value a fair reference?
+
+**Question:** "If this researcher's dataset were correct, should their patients be close to this expected value?"
+
+**Answers:** `relevant` / `not relevant` / `unsure`, plus a short note for `not relevant` and `unsure`.
+
+- `relevant`: the value describes the same kind of patients as the researcher's population (the L1 rules: same
+  disease, same setting where the researcher is restricted to one, adults), and the variable makes sense in that
+  population.
+- `not relevant`, with the reason in the note:
+  - the value describes a different population: the general population, healthy people, another disease, a
+    narrower or broader group (the L1 rules);
+  - the variable cannot apply to the researcher's population (e.g. "share of people with hypertension" in a
+    population where everyone has hypertension by definition);
+  - the value is a normal range for one healthy person's measurement, while the researcher's patients are known to
+    differ from healthy people on it (e.g. a normal BNP range for patients with heart failure).
+- `unsure`: you cannot tell from what is shown.
+- **What does not matter** (as in L1): the country and the study period; the exact number (do not judge whether the
+  number itself is correct; that is L3's question); whether the test passed (not shown).
+
+## L3: why did this test fail?
+
+The sheet shows the expected value, the value found in the dataset, and the codes used.
+
+**Answers** (one), plus a one-line note:
+- `data problem`: the dataset itself is wrong or incomplete for this variable (e.g. a common diagnosis is almost
+  never recorded; values recorded in two different units).
+- `population difference`: the dataset is fine and the test was done right, but the researcher's patients truly
+  differ from the reference population (other country, era, care setting, severity, or a general-population value).
+- `wrong expected value`: the expected value itself is wrong (misread from the paper, the wrong column, an incorrect
+  number from a web source).
+- `system error`: the test measured the wrong thing in the dataset: codes from a coding system the dataset does not
+  use, wrong or missing codes, a wrong unit, a wrong row or time window. A value of 0% for something common is often
+  this (the codes match nothing).
+- `unsure`.
+
+Only `data problem` counts as "the test found something meaningful". If a failure has two causes, choose the one
+that explains most of the gap and mention the other in the note.
+
+## L4: should this row have become a test?
+
+The sheet shows Table-1 rows of fitting papers that did not become a test that ran, with the reason the system gave.
+
+**Answers:** `yes, missed` / `no, correctly skipped` / `unsure`, plus a short note.
+- `yes, missed`: the row is a baseline characteristic of the patients (a diagnosis, a drug, a procedure, a lab or
+  vital value, age, sex) that a dataset of this kind can record, and the paper gives a number that could be compared
+  (a share, a mean, or a median). Judge what *should* be tested, not what the system's current test types allow: a
+  median of a lab value counts as `yes, missed`.
+- `no, correctly skipped`: an outcome or an event during follow-up; a score computed by the study (e.g. APACHE); a
+  value the dataset cannot record (e.g. a questionnaire); a row of a subgroup only; a P value or test statistic.
